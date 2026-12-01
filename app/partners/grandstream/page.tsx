@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Future-Proof Your Network 
+        Future-Proof Your Network{" "}
         <br />
         and Your Calls.
       </>
@@ -61,7 +61,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        Wi-Fi, switching, routing, 
+        Wi-Fi, switching, routing,{" "}
         <br />
         voice and cloud, together.
       </>
@@ -97,7 +97,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        International experience, 
+        International experience,{" "}
         <br />
         local relevance.
       </>
@@ -133,7 +133,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        Grandstream, 
+        Grandstream,{" "}
         <br />
         answered.
       </>

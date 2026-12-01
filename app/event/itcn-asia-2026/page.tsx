@@ -4,7 +4,6 @@ import Image from "next/image";
 import { Btn } from "@/components/Button";
 import { CtaPanel } from "@/components/CtaPanel";
 import { EventPageHero } from "@/components/EventPageHero";
-import { EventRegistrationForm } from "@/components/EventRegistrationForm";
 import { Glow, PageGlows } from "@/components/Glow";
 import { ProductShowcase } from "@/components/ProductShowcase";
 import { Reveal } from "@/components/Reveal";
@@ -112,7 +111,7 @@ export default function ItcnAsia() {
         compactTitle
         title={d.hero.title}
         text={d.hero.text}
-        href="#visitor-registration"
+        href="#recap"
         buttonLabel={d.hero.primary}
       />
 
@@ -120,8 +119,8 @@ export default function ItcnAsia() {
         className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
         style={{ background: frameBg }}
       >
-        {/* Why visit */}
-        <Reveal as="section" id="why-visit" className="wrap sec">
+        {/* Event recap */}
+        <Reveal as="section" id="recap" className="wrap sec">
           <div className="grid items-start gap-8 min-[1101px]:grid-cols-2 min-[1101px]:gap-16">
             <div>
               <Label>{d.why.label}</Label>
@@ -239,10 +238,7 @@ export default function ItcnAsia() {
         <Reveal as="section" id="showcase" className="wrap sec">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
             <div className="max-w-[760px]">
-              <h2 className={H2}>
-                What We’re Showcasing At{" "}
-                <span className="text-[#b79cff]">ITCN Asia 2026</span>
-              </h2>
+              <h2 className={H2}>{d.showcase.title}</h2>
               <p className={`${P} mt-4`}>{d.showcase.sub}</p>
             </div>
             <Btn v="o" href="https://comtechassociates.store/">
@@ -280,12 +276,11 @@ export default function ItcnAsia() {
         </Reveal>
       </div>
 
-      <EventRegistrationForm />
       <CtaPanel
-        title="See It Live At ITCN Asia 2026"
-        text="Visit Comtech and Cisco at Hall 04, Expo Centre Karachi, 22 to 24 September 2026."
-        label="Visitor Registration"
-        href="#visitor-registration"
+        title="Explore Comtech’s solutions"
+        text="See how Comtech supports enterprise networking, cybersecurity, data center, and managed IT needs."
+        label="Explore Services"
+        href="/services"
       />
     </main>
   );

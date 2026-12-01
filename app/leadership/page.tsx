@@ -96,7 +96,7 @@ export default function Leadership() {
                 >
                   <Image
                     src={p.img}
-                    alt={p.name}
+                    alt={`${p.name}, ${p.role}`}
                     width={p.w}
                     height={p.h}
                     sizes="(min-width: 1101px) 700px, 100vw"

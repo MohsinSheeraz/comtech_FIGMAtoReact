@@ -20,7 +20,7 @@ export function generateMetadata(): Promise<Metadata> {
 const stats: [string, string][] = [
   ["24/7", "Security Operations"],
   ["HIPAA-Aligned", "Practices"],
-  ["250+", "Projects Delivered"],
+  ["1000+", "Projects Delivered"],
   ["4 Cities", "Nationwide"],
 ];
 
@@ -129,7 +129,7 @@ const related = [
   {
     title: "Networking & IT Infrastructure",
     text: "Hospital, clinic, wireless, and multi-site connectivity.",
-    href: "/services/networking",
+    href: "/services/network-support",
   },
 ];
 

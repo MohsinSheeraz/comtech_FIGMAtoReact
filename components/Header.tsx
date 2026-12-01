@@ -3,13 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { FaPhone } from "react-icons/fa";
 import { Btn } from "./Button";
 
 type NavChild = { label: string; href: string; desc?: string };
 type NavItem = { label: string; href: string; children?: NavChild[] };
 export type MenuPost = { slug: string; title: string; image: string };
-
-const VISIBLE = 9; 
 
 const nav: NavItem[] = [
   {
@@ -150,7 +149,7 @@ const nav: NavItem[] = [
       },
       {
         label: "Telecommunications",
-        href: "/industries/telecomunication",
+        href: "/industries/telecom",
         desc: "The backbone behind every connection.",
       },
       {
@@ -226,10 +225,10 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
   const [open, setOpen] = useState(false);
   const [dd, setDd] = useState<string | null>(null);
   const [sub, setSub] = useState<string | null>(null);
-  const [more, setMore] = useState<Record<string, boolean>>({});
   const [h, setH] = useState(0);
   const panels = useRef<Record<string, HTMLDivElement | null>>({});
   const path = usePathname() ?? "/";
+  const showPostSidebar = posts.length >= 2;
 
 
   const isActive = (href: string) =>
@@ -248,7 +247,6 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
   }, [dd]);
 
   const show = (k: string) => {
-    if (dd === null) setMore({});
     setDd(k);
   };
   const hideNow = () => setDd(null); 
@@ -338,8 +336,6 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
             .map((it) => {
               const on = dd === it.label;
               const items = it.children!;
-              const expanded = !!more[it.label];
-              const shown = expanded ? items : items.slice(0, VISIBLE);
               return (
   <div
     key={it.label}
@@ -356,14 +352,14 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
       <span>{it.label}</span>
       <Chevron open={on} />
     </div>
-    <div className={`grid items-start gap-6 ${posts.length ? "grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]" : ""}`}>
+    <div className={`grid items-start gap-6 ${showPostSidebar ? "grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]" : ""}`}>
       <div>
         <ul className="flex flex-wrap gap-4">
-          {shown.map((c) => (
+          {items.map((c) => (
             <li
               key={c.label}
               className={`min-w-0 grow ${
-                posts.length ? "basis-[calc((100%-1rem)/2)]" : "basis-[calc((100%-2rem)/3)]"
+                showPostSidebar ? "basis-[calc((100%-1rem)/2)]" : "basis-[calc((100%-2rem)/3)]"
               }`}
             >
               <Link
@@ -384,22 +380,9 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
           ))}
         </ul>
 
-        {items.length > VISIBLE && (
-          <div className="mt-5 flex justify-center">
-            <button
-              type="button"
-              aria-expanded={expanded}
-              onClick={() => setMore((m) => ({ ...m, [it.label]: !expanded }))}
-              className="inline-flex h-[40px] cursor-pointer items-center gap-2 rounded-xl border border-white/15 px-5 text-[14px] transition-colors hover:border-[#7950e2] hover:bg-white/5"
-            >
-              {expanded ? "Show less" : `Show ${items.length - VISIBLE} more`}
-              <Chevron open={expanded} />
-            </button>
-          </div>
-        )}
       </div>
 
-      {posts.length > 0 && (
+      {showPostSidebar && (
         <div className="flex flex-col gap-2 rounded-2xl border border-white/10 bg-white/[0.03] p-3">
           {posts.map((p) => (
             <Link
@@ -408,7 +391,14 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
               onClick={close}
               className="flex items-center gap-4 rounded-xl p-2 transition-colors hover:bg-white/10"
             >
-              <img src={p.image} alt="" loading="lazy" decoding="async" className="h-[72px] w-[104px] shrink-0 rounded-lg object-cover" />
+              <Image
+                src={p.image}
+                alt={p.title}
+                width={104}
+                height={72}
+                sizes="104px"
+                className="h-[72px] w-[104px] shrink-0 rounded-lg object-cover"
+              />
               <span className="min-w-0">
                 <span className="line-clamp-2 block text-[14px] leading-[20px]">{p.title}</span>
                 <span className="mt-1 block text-[12px] text-[#b79cff]">Read More</span>
@@ -430,31 +420,40 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
         </Btn>
       </div>
 
-      <button
-        type="button"
-        className="burger"
-        aria-label={open ? "Close menu" : "Open menu"}
-        aria-expanded={open}
-        aria-controls="mobile-menu"
-        onClick={() => setOpen((v) => !v)}
-      >
-        <svg
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          aria-hidden
+      <div className="mobile-actions">
+        <a
+          href="tel:+922134404440"
+          className="mobile-call"
+          aria-label="Call Comtech Associates"
         >
-          {open ? (
-            <path d="M5 5l14 14M19 5L5 19" />
-          ) : (
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          )}
-        </svg>
-      </button>
+          <FaPhone size={17} aria-hidden="true" />
+        </a>
+        <button
+          type="button"
+          className="burger"
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
+          aria-controls="mobile-menu"
+          onClick={() => setOpen((v) => !v)}
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            aria-hidden
+          >
+            {open ? (
+              <path d="M5 5l14 14M19 5L5 19" />
+            ) : (
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            )}
+          </svg>
+        </button>
+      </div>
       {open && (
         <div id="mobile-menu" className="mnav">
           {nav.map((it) =>

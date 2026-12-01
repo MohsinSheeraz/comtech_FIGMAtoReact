@@ -72,7 +72,7 @@ const checks = [
   "One accountable partner across cybersecurity, networking, data center, and IT services, instead of four separate vendors who don't talk to each other.",
   "A Cisco Premier Partner with certified engineers across Fortinet, Kaspersky, AWS, Azure, and DevOps disciplines, not a generalist reseller.",
   "Physical presence in four Pakistani cities, so deployment and support don't depend on a single remote team.",
-  "Ten years and 250+ delivered projects, with a track record spanning every service Comtech offers, not just one.",
+  "Ten years and 1000+ delivered projects, with a track record spanning every service Comtech offers, not just one.",
 ];
 
 const faq = [

@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Meetings That Feel Like Everyone 
+        Meetings That Feel Like Everyone{" "}
         <br />
         Is in the Room.
       </>
@@ -60,7 +60,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        Everything between the headset 
+        Everything between the headset{" "}
         <br />
         and the boardroom.
       </>
@@ -96,7 +96,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Great meeting rooms are designed, 
+        Great meeting rooms are designed,{" "}
         <br />
         not just installed.
       </>
@@ -136,7 +136,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        Polycom and HP Poly, 
+        Polycom and HP Poly,{" "}
         <br />
         explained.
       </>

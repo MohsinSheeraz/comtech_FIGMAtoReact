@@ -18,7 +18,7 @@ export function generateMetadata(): Promise<Metadata> {
 }
 
 const stats: [string, string][] = [
-  ["250+", "Projects Delivered"],
+  ["1000+", "Projects Delivered"],
   ["10+ Years", "In Operation"],
   ["24/7", "Security Operations"],
   ["4 Cities", "Nationwide"],
@@ -129,7 +129,7 @@ const related = [
   {
     title: "Networking & IT Infrastructure",
     text: "One secure network design across offices and branches.",
-    href: "/services/networking",
+    href: "/services/network-support",
   },
 ];
 

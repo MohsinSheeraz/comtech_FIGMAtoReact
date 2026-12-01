@@ -8,9 +8,9 @@ import "./viewport-scale.css";
 import "./page-transition.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { HideInAdmin } from "@/components/HideInAdmin";
 import { SmoothScroll } from "@/components/SmoothScroll";
-import { CursorFollower } from "@/components/Cursorfollower";
 import { AnimGate } from "@/components/AnimGate";
 import { ChunkReload } from "@/components/ChunkReload";
 import { PageTransition } from "@/components/PageTransition";
@@ -20,12 +20,12 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://comtech.net.pk"),
   title: "Comtech Associates | IT Solutions Provider in Pakistan",
   description:
-    "Comtech delivers Cisco networking, cybersecurity, data center and software solutions across Pakistan. Talk to our team to strengthen your IT.",
+    "Comtech delivers Cisco networking, cybersecurity, data center, and software solutions across Pakistan, with 1000+ projects delivered.",
   openGraph: {
     type: "website",
     title: "Comtech Associates | IT Solutions Provider in Pakistan",
     description:
-      "Comtech delivers Cisco networking, cybersecurity, data center and software solutions across Pakistan. Talk to our team to strengthen your IT.",
+      "Comtech delivers Cisco networking, cybersecurity, data center, and software solutions across Pakistan, with 1000+ projects delivered.",
     url: "/",
     images: [
       {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Comtech Associates | IT Solutions Provider in Pakistan",
     description:
-      "Comtech delivers Cisco networking, cybersecurity, data center and software solutions across Pakistan. Talk to our team to strengthen your IT.",
+      "Comtech delivers Cisco networking, cybersecurity, data center, and software solutions across Pakistan, with 1000+ projects delivered.",
     images: ["/opengraph-image"],
   },
   // Staging builds (NOINDEX=1) are kept out of search engines.
@@ -81,6 +81,8 @@ export default async function RootLayout({
               "@type": "Organization",
               name: "Comtech Associates",
               url: "https://comtech.net.pk",
+              description:
+                "Comtech delivers enterprise IT solutions across Pakistan and has completed 1000+ projects.",
               telephone: "+92 213 4404440",
               contactPoint: {
                 "@type": "ContactPoint",
@@ -93,9 +95,6 @@ export default async function RootLayout({
         <SmoothScroll />{" "}
         <AnimGate />
         <ChunkReload />
-        <HideInAdmin>
-          <CursorFollower />
-        </HideInAdmin>{" "}
         <PageTransition />{" "}
         <HideInAdmin>
           <Header posts={menuPosts} />
@@ -103,6 +102,9 @@ export default async function RootLayout({
         {children}
         <HideInAdmin>
           <Footer />
+        </HideInAdmin>
+        <HideInAdmin>
+          <WhatsAppButton />
         </HideInAdmin>
       </body>
     </html>

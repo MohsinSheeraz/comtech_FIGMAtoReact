@@ -19,7 +19,7 @@ export function generateMetadata(): Promise<Metadata> {
 const stats: [string, string][] = [
   ["5,000+", "Students on One Comtech-Built Campus Network"],
   ["Wi-Fi 6", "Coverage"],
-  ["250+", "Projects Delivered"],
+  ["1000+", "Projects Delivered"],
   ["4 Cities", "Nationwide"],
 ];
 

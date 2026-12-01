@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
     },
     async redirects() {
         return [
+            { source: "/industries/telecomunication", destination: "/industries/telecom", statusCode: 301 },
             { source: "/services/cybersecurity", destination: "/services/cyber-security", permanent: true },
             { source: "/services/custom-software", destination: "/services/custom-software-development", permanent: true },
             { source: "/services/resourcing", destination: "/services/managed-it-services", permanent: true },

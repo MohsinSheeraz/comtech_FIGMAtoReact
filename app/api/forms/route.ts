@@ -1,0 +1,311 @@
+import { NextResponse } from "next/server";
+import { checkFormRateLimit } from "@/lib/form-rate-limit";
+import type { FormKind } from "@/lib/form-submission";
+
+export const runtime = "nodejs";
+
+type FormFields = Record<string, unknown>;
+
+type EmailSubmission = {
+  subject: string;
+  replyTo: string;
+  text: string;
+};
+
+const fail = (error: string, status = 400, headers?: HeadersInit) =>
+  NextResponse.json({ ok: false, error }, { status, headers });
+
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  typeof value === "object" && value !== null && !Array.isArray(value);
+
+function readText(
+  fields: FormFields,
+  name: string,
+  maximum: number,
+  required = false,
+): string | null {
+  const value = fields[name];
+  if (value === undefined && !required) return "";
+  if (typeof value !== "string" || value.length > maximum) return null;
+  const trimmed = value.trim();
+  return required && !trimmed ? null : trimmed;
+}
+
+function readTopics(fields: FormFields): string[] | null {
+  const value = fields.topics;
+  if (value === undefined) return [];
+  if (!Array.isArray(value) || value.length > 10) return null;
+  const topics: string[] = [];
+  for (const topic of value) {
+    if (typeof topic !== "string" || topic.length > 150) return null;
+    if (topic.trim()) topics.push(topic.trim());
+  }
+  return topics;
+}
+
+function validEmail(value: string) {
+  return value.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+}
+
+function parseSubmission(
+  kind: FormKind,
+  fields: FormFields,
+): EmailSubmission | null {
+  if (kind === "contact") {
+    const name = readText(fields, "fullName", 120, true);
+    const email = readText(fields, "email", 254, true);
+    const company = readText(fields, "company", 200);
+    const phone = readText(fields, "phone", 40);
+    const service = readText(fields, "service", 120);
+    const message = readText(fields, "message", 4000);
+    if (
+      name === null ||
+      email === null ||
+      company === null ||
+      phone === null ||
+      service === null ||
+      message === null ||
+      !validEmail(email)
+    ) {
+      return null;
+    }
+
+    return {
+      subject: "New website contact inquiry",
+      replyTo: email,
+      text: [
+        `Name: ${name}`,
+        `Company: ${company || "(not provided)"}`,
+        `Email: ${email}`,
+        `Phone: ${phone || "(not provided)"}`,
+        `Service: ${service || "(not provided)"}`,
+        `Message: ${message || "(not provided)"}`,
+      ].join("\n"),
+    };
+  }
+
+  if (kind === "event_booking") {
+    const name = readText(fields, "name", 120, true);
+    const email = readText(fields, "email", 254, true);
+    const organization = readText(fields, "org", 200);
+    const role = readText(fields, "role", 120);
+    const phone = readText(fields, "phone", 40);
+    const format = readText(fields, "format", 120);
+    const when = readText(fields, "when", 300);
+    const other = readText(fields, "other", 500);
+    const publication = readText(fields, "publication", 300);
+    const message = readText(fields, "message", 4000);
+    const topics = readTopics(fields);
+    if (
+      name === null ||
+      email === null ||
+      organization === null ||
+      role === null ||
+      phone === null ||
+      format === null ||
+      when === null ||
+      other === null ||
+      publication === null ||
+      message === null ||
+      topics === null ||
+      !validEmail(email)
+    ) {
+      return null;
+    }
+
+    return {
+      subject: "New event booking request",
+      replyTo: email,
+      text: [
+        `Name: ${name}`,
+        `Organization: ${organization || "(not provided)"}`,
+        `Role: ${role || "(not provided)"}`,
+        `Email: ${email}`,
+        `Phone: ${phone || "(not provided)"}`,
+        `Preferred format: ${format || "(not provided)"}`,
+        `Preferred dates and time zone: ${when || "(not provided)"}`,
+        `Topics: ${topics.join(", ") || "(not provided)"}`,
+        `Other topic: ${other || "(not provided)"}`,
+        `Publication or air date: ${publication || "(not provided)"}`,
+        `Message: ${message || "(not provided)"}`,
+      ].join("\n"),
+    };
+  }
+
+  if (kind === "event_registration") {
+    const firstName = readText(fields, "firstName", 80, true);
+    const lastName = readText(fields, "lastName", 80, true);
+    const email = readText(fields, "email", 254, true);
+    const phone = readText(fields, "phone", 40, true);
+    if (
+      firstName === null ||
+      lastName === null ||
+      email === null ||
+      phone === null ||
+      !validEmail(email)
+    ) {
+      return null;
+    }
+
+    return {
+      subject: "New ITCN Asia 2026 visitor registration",
+      replyTo: email,
+      text: [
+        `Name: ${firstName} ${lastName}`,
+        `Email: ${email}`,
+        `Phone: ${phone}`,
+      ].join("\n"),
+    };
+  }
+
+  return null;
+}
+
+export async function POST(request: Request) {
+  const ip =
+    request.headers.get("cf-connecting-ip")?.trim() ||
+    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    request.headers.get("x-real-ip")?.trim() ||
+    "unknown";
+  const limit = checkFormRateLimit(ip);
+  if (!limit.allowed) {
+    return fail(
+      "Too many submissions. Please try again later.",
+      429,
+      { "Retry-After": String(limit.retryAfterSeconds) },
+    );
+  }
+
+  const rawBody = await request.text();
+  if (new TextEncoder().encode(rawBody).length > 16_384) {
+    return fail("The form submission is too large.", 413);
+  }
+
+  let body: unknown;
+  try {
+    body = JSON.parse(rawBody);
+  } catch {
+    return fail("The form submission is not valid JSON.");
+  }
+  if (!isRecord(body) || !isRecord(body.fields)) {
+    return fail("The form submission is incomplete.");
+  }
+
+  const kind = body.formType;
+  if (
+    kind !== "contact" &&
+    kind !== "event_booking" &&
+    kind !== "event_registration"
+  ) {
+    return fail("The form type is not supported.");
+  }
+
+  if (typeof body.honeypot !== "string" || body.honeypot.trim()) {
+    return fail("The form submission was rejected.");
+  }
+
+  const submission = parseSubmission(kind, body.fields);
+  if (!submission) return fail("Please check the form details and try again.");
+  if (
+    typeof body.turnstileToken !== "string" ||
+    body.turnstileToken.length > 2048 ||
+    !body.turnstileToken
+  ) {
+    return fail("Please complete the spam-protection check and try again.");
+  }
+
+  const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?.trim();
+  const secretKey = process.env.TURNSTILE_SECRET_KEY?.trim();
+  const resendApiKey = process.env.RESEND_API_KEY?.trim();
+  const from = process.env.FORM_FROM_EMAIL?.trim();
+  if (!siteKey || !secretKey) {
+    return fail(
+      "Online spam protection is not configured yet. Please call +92 21 3440 4440.",
+      503,
+    );
+  }
+  if (!resendApiKey || !from) {
+    return fail(
+      "Online form delivery is being configured. Please call +92 21 3440 4440.",
+      503,
+    );
+  }
+
+  let verificationResponse: Response;
+  try {
+    verificationResponse = await fetch(
+      "https://challenges.cloudflare.com/turnstile/v0/siteverify",
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({
+          secret: secretKey,
+          response: body.turnstileToken,
+        }),
+        cache: "no-store",
+        signal: AbortSignal.timeout(10_000),
+      },
+    );
+  } catch (error) {
+    console.error("Turnstile verification request failed:", error);
+    return fail("Spam protection could not be reached. Please try again.", 502);
+  }
+
+  if (!verificationResponse.ok) {
+    console.error(
+      "Turnstile verification returned HTTP",
+      verificationResponse.status,
+    );
+    return fail("Spam protection could not be reached. Please try again.", 502);
+  }
+
+  let verification: {
+    success?: boolean;
+    action?: string;
+    hostname?: string;
+  };
+  try {
+    verification = await verificationResponse.json();
+  } catch (error) {
+    console.error("Turnstile returned an invalid response:", error);
+    return fail("Spam protection could not be reached. Please try again.", 502);
+  }
+
+  if (
+    !verification.success ||
+    verification.action !== kind ||
+    (verification.hostname &&
+      verification.hostname !== new URL(request.url).hostname)
+  ) {
+    return fail("Spam protection could not verify this submission.");
+  }
+
+  let emailResponse: Response;
+  try {
+    emailResponse = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${resendApiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from,
+        to: [process.env.FORM_TO_EMAIL?.trim() || "info@comtech.net.pk"],
+        reply_to: submission.replyTo,
+        subject: submission.subject,
+        text: submission.text,
+      }),
+      signal: AbortSignal.timeout(10_000),
+    });
+  } catch (error) {
+    console.error("Form email delivery request failed:", error);
+    return fail("We couldn't send your request. Please try again.", 502);
+  }
+
+  if (!emailResponse.ok) {
+    console.error("Form email delivery returned HTTP", emailResponse.status);
+    return fail("We couldn't send your request. Please try again.", 502);
+  }
+
+  return NextResponse.json({ ok: true });
+}

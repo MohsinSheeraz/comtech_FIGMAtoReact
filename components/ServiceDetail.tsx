@@ -54,7 +54,7 @@ const baseServicePages: ServicePageData[] = [
     stats: [
       ["24/7", "Security Operations"],
       ["10+ Years", "In Operation"],
-      ["250+", "Projects Delivered"],
+      ["1000+", "Projects Delivered"],
       ["4 Cities", "Nationwide"],
     ],
     capabilities: [
@@ -124,7 +124,7 @@ const baseServicePages: ServicePageData[] = [
       },
       {
         title: "A Decade of Proven Delivery",
-        text: "Ten years and 250+ projects across networking, data center, and security.",
+        text: "Ten years and 1000+ projects across networking, data center, and security.",
       },
     ],
     faq: [
@@ -165,7 +165,7 @@ const baseServicePages: ServicePageData[] = [
     ctaLabel: "Request a Data Center Assessment",
     stats: [
       ["10+ Years", "IT Delivery Experience"],
-      ["250+", "Projects Delivered"],
+      ["1000+", "Projects Delivered"],
       ["4 Cities", "Nationwide"],
       ["End to End", "Design to Support"],
     ],
@@ -434,7 +434,7 @@ const baseServicePages: ServicePageData[] = [
     ctaLabel: "Get A Professional Consult Today!",
     stats: [
       ["10+", "Years in Operation"],
-      ["250+", "Projects Delivered"],
+      ["1000+", "Projects Delivered"],
       ["4", "Cities Nationwide"],
       ["15", "Technology Partners"],
     ],
@@ -489,7 +489,7 @@ const baseServicePages: ServicePageData[] = [
       },
       {
         title: "Built by People Who Know Your Environment",
-        text: "Ten years and 250+ projects across networking, data center, and security inform each build.",
+        text: "Ten years and 1000+ projects across networking, data center, and security inform each build.",
       },
       {
         title: "Visible Progress",

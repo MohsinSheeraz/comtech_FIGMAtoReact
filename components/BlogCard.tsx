@@ -18,9 +18,10 @@ export function BlogCard({
       >
         <Image
           src={post.thumbnailImage || post.image}
-          alt=""
+          alt={post.title}
           width={597}
           height={346}
+          sizes="(max-width: 699px) 82vw, (max-width: 1100px) 42vw, 27.5vw"
           className="h-auto w-full"
         />
       </Link>

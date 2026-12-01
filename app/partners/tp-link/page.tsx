@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Connectivity You Can Count On, 
+        Connectivity You Can Count On,{" "}
         <br />
         Nationwide.
       </>
@@ -135,7 +135,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        TP-Link, 
+        TP-Link,{" "}
         <br />
         straight answers.
       </>

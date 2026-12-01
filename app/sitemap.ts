@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${baseUrl}/about`,
+      url: `${baseUrl}/about-us`,
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -29,6 +29,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/industries`,
       changeFrequency: "monthly",
       priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/industries/telecom`,
+      changeFrequency: "monthly",
+      priority: 0.7,
     },
     {
       url: `${baseUrl}/contact-us`,

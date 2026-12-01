@@ -6,6 +6,7 @@ type Props = {
   t: string;
   p: string;
   img: string;
+  href: string;
   className?: string;
   number?: string;
   bullets?: string[];
@@ -15,6 +16,7 @@ export const ServiceCard = ({
   t,
   p,
   img,
+  href,
   className,
   number,
   bullets,
@@ -32,17 +34,19 @@ export const ServiceCard = ({
       </ul>
     )}
     <div className="row mt-3!">
-      <Btn className="btn" v="o" href="/services">
-        Explore our Services
+      <Btn className="btn" v="o" href={href}>
+        Explore Service
       </Btn>
     </div>
-    <Image
-      src={`/images/${img}.png`}
-      alt={t}
-      width={384}
-      height={208}
-      className="mt-3!"
-    />
+    <div className="relative mt-3! aspect-[384/208] w-full overflow-hidden rounded-[30px]">
+      <Image
+        src={`/images/${img}.png`}
+        alt={t}
+        fill
+        sizes="(max-width: 640px) 90vw, (max-width: 1100px) 45vw, 30vw"
+        className="object-cover"
+      />
+    </div>
   </article>
 );
 

@@ -19,7 +19,6 @@ export function AnimatedNumber({ value }: { value: string }) {
     if (!element || !Number.isFinite(target)) return;
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    setCount(0);
 
     let frame = 0;
     let startedAt: number | undefined;

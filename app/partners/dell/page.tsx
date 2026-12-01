@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Dependable Dell Technology, 
+        Dependable Dell Technology,{" "}
         <br />
         From Data Center to Desktop.
       </>
@@ -60,7 +60,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        Everything from the desktop 
+        Everything from the desktop{" "}
         <br />
         to the data center.
       </>
@@ -96,7 +96,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        A reseller that behaves 
+        A reseller that behaves{" "}
         <br />
         like an IT partner.
       </>
@@ -132,7 +132,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        Dell,
+        Dell,{" "}
         <br />
         answered.
       </>

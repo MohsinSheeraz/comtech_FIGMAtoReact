@@ -6,34 +6,40 @@ export const eventsHero = {
 export const events = [
   {
     slug: "cisco-partner-summit-2026",
-    live: true,
     title: "Cisco Partner Summit 2026",
-    date: "26-28 October 2026",
+    startDate: "2026-10-26",
+    endDate: "2026-10-28",
+    date: "26–28 October 2026",
+    location: "Vancouver, Canada",
     excerpt:
-      "From Pakistan to Vancouver: Comtech’s CEO joins Cisco’s global partner community to talk networking, security, and what comes next.",
+      "Comtech CEO Farooq Zaheer represented the company at Cisco’s global partner gathering, where the programme focused on partner growth, security, networking, and AI.",
     image: "/images/CiscoPartnerSummit2026_TitleImage.webp",
+    imageAlt: "Vancouver Convention Centre, venue for Cisco Partner Summit 2026",
   },
   {
     slug: "itcn-asia-2026",
-    live: true,
     title: "ITCN Asia 2026",
-    date: "22-24 September 2026",
+    startDate: "2026-09-22",
+    endDate: "2026-09-24",
+    date: "22–24 September 2026",
+    location: "Expo Centre Karachi, Pakistan",
     excerpt:
-      "See Comtech’s networking, cybersecurity, data center, and IT infrastructure solutions live at the 28th ITCN Asia in Karachi.",
+      "Comtech and Cisco presented enterprise networking, cybersecurity, data center, and collaboration solutions at the 28th ITCN Asia.",
     image: "/images/ITCNAsia2026_TitleImage.webp",
+    imageAlt: "ITCN Asia 2026 event artwork for Comtech Associates and Cisco",
   },
 ];
 
 export const summit = {
-  pill: "Cisco Partner Summit 2026 | Vancouver, Canada",
-  title: "Comtech Associates CEO Farooq Zaheer at Cisco Partner Summit 2026",
-  lead: "From Pakistan to Vancouver: Comtech’s CEO joins Cisco’s global partner community to talk networking, security, and what comes next.",
-  text: "Farooq Zaheer, CEO of Comtech Associates, will be at Cisco Partner Summit 2026 in Vancouver, joining Cisco’s global partner community for three days of strategy, product direction, and partner conversations. He is available for interviews before, during, and after the event.",
+  pill: "Event recap | Vancouver, Canada | 26–28 October 2026",
+  title: "Comtech Associates at Cisco Partner Summit 2026",
+  lead: "Comtech CEO Farooq Zaheer represented the company at Cisco’s global partner gathering in Vancouver.",
+  text: "The 26–28 October summit brought Cisco’s partner community together for conversations about strategy, product direction, partner growth, security, networking, and AI.",
 
   about: {
-    label: "About The Event",
-    title: "Where Cisco’s Partners Meet The People Setting Its Direction",
-    text: "Cisco Partner Summit is an invitation-only gathering of Cisco’s global partner community. This year’s agenda centers on go-to-market priorities, partner profitability and durable growth, the Cisco 360 Partner Program, and the One Cisco Platform’s role in the AI era.",
+    label: "Event Recap",
+    title: "A gathering of Cisco’s global partner community",
+    text: "Cisco Partner Summit was an invitation-only gathering for Cisco’s global partner community. The 2026 programme focused on go-to-market priorities, partner profitability and growth, the Cisco 360 Partner Program, and the One Cisco Platform’s role in the AI era.",
     facts: [
       { date: "26 and 27 October", label: "Global keynotes" },
       {
@@ -50,24 +56,24 @@ export const summit = {
   },
 
   ceo: {
-    label: "Leadership",
-    title: "Meet Farooq Zaheer, CEO At Comtech Associates",
+    label: "Comtech Leadership",
+    title: "Farooq Zaheer represented Comtech Associates",
     name: "Farooq Zaheer",
     role: "CEO, Comtech Associates",
     image: "/images/Muhammad_Farooq_Zaheer.webp",
-    text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15 technology partners. Under his leadership, Comtech’s Cisco partnership has grown from SMB partner to premier integrator, and the company has delivered a Cisco ACI data center deployment and disaster recovery network migration for Bank Islami.",
+    text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15 technology partners. At the summit, he represented Comtech in Cisco’s global partner community and took part in conversations about the direction of the partner ecosystem.",
   },
 
   schedule: {
-    label: "The Schedule",
-    title: "Farooq’s Summit, Day By Day",
-    sub: "Every session Farooq is attending, in Vancouver time. Want to catch him around them? Book a meeting.",
+    label: "Programme Highlights",
+    title: "Three days of partner conversations",
+    sub: "The published programme covered leadership, security, networking, cloud, AI, and partner growth.",
     days: [
       {
         tab: "Monday 26 October",
         title: "Monday 26 October",
         intro:
-          "Leadership conversations, then dinner with Cisco’s Gulf and Levant partners.",
+          "The first day featured leadership discussions and a dinner with Cisco’s Gulf and Levant partners.",
         items: [
           {
             time: "7:00 AM",
@@ -101,7 +107,7 @@ export const summit = {
         tab: "Tuesday 27 October",
         title: "Tuesday 27 October",
         intro:
-          "The business case for security, cloud, and the Cisco 360 program, and an evening award ceremony.",
+          "The second day focused on security, cloud, Cisco 360, and partner growth, followed by an evening awards ceremony.",
         items: [
           {
             time: "7:00 AM",
@@ -164,7 +170,7 @@ export const summit = {
         tab: "Wednesday 28 October",
         title: "Wednesday 28 October",
         intro:
-          "Partner growth with Splunk, hands-on tours, and the EMEA celebration.",
+          "The final day included partner growth sessions, technology tours, and the EMEA celebration.",
         items: [
           {
             time: "7:00 AM",
@@ -242,9 +248,9 @@ export const summit = {
   },
 
   topics: {
-    label: "Ideas Worth Exchanging",
-    title: "What You Can Discuss With Farooq: Six Conversations Worth Having!",
-    sub: "Topics for editors, hosts, and analysts covering the summit.",
+    label: "Summit Themes",
+    title: "Six themes that shaped the conversations",
+    sub: "The summit agenda connected partner strategy with practical technology and customer priorities.",
     items: [
       {
         title: "Cisco’s AI-Era Platform, Seen From Pakistan",
@@ -276,7 +282,7 @@ export const summit = {
   company: {
     label: "Why Comtech",
     title: "The Company Behind The CEO",
-    text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, managed IT, and custom software development to banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 250+ projects, and offices in Karachi, Islamabad, Lahore, and Quetta.",
+    text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, managed IT, and custom software development to banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 1000+ projects, and offices in Karachi, Islamabad, Lahore, and Quetta.",
     image: "/images/CiscoSummitCompany.png",
     imageCaption: "Enterprise networking. Security. Infrastructure.",
     delivers: [
@@ -299,10 +305,9 @@ export const summit = {
   },
 
   impact: {
-    label: "Our Impact",
-    title: "What Comtech Achieved In 2026",
-    // TODO: the last sentence was cut off in the screenshot, confirm the ending
-    text: "In 2026, Comtech Associates delivered secure, scalable networking solutions that help public safety teams work smarter and speed up digital transformation. The work showed what Cisco technologies make possible: resilient, mission-critical infrastructure that supports safer, smarter communities. It reinforces Comtech’s standing as a trusted partner for innovation.",
+    label: "The Takeaway",
+    title: "A Pakistani partner in a global conversation",
+    text: "Comtech’s participation connected its work with enterprise customers in Pakistan to wider conversations across Cisco’s partner community. The summit’s focus on secure infrastructure, AI, and partner growth reflected priorities that are also shaping technology decisions for organisations across the region.",
   },
 
   awards: {
@@ -317,11 +322,4 @@ export const summit = {
     ] as [string, string][],
   },
 
-  book: {
-    label: "Start A Conversation",
-    title: "Book A Meeting With Farooq Zaheer",
-    text: "Tell us what you are working on and when you need it. We will confirm a time, in person in Vancouver or by video call before and after the summit.",
-    when: "26 to 28 October, 2026",
-    where: "Vancouver Convention Center, Vancouver, Canada",
-  },
 };

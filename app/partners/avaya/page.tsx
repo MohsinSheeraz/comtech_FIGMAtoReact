@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Business Communications,
+        Business Communications,{" "}
         <br />
         Without the Complexity.
       </>
@@ -32,7 +32,7 @@ const data: PartnerDetailData = {
   intro: {
     title: (
       <>
-        Communication that keeps
+        Communication that keeps{" "}
         <br />
         your business reachable.
       </>
@@ -68,7 +68,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        Four ways to keep customers and
+        Four ways to keep customers and{" "}
         <br />
         colleagues connected.
       </>
@@ -96,7 +96,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Communication is only as good
+        Communication is only as good{" "}
         <br />
         as the deployment behind it.
       </>
@@ -132,7 +132,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        Avaya,
+        Avaya,{" "}
         <br />
         in plain terms.
       </>

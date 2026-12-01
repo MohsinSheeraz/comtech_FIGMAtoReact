@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Security, Cloud and Infrastructure,
+        Security, Cloud and Infrastructure,{" "}
         <br />
         Built to Work as One.
       </>
@@ -63,7 +63,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        Security, cloud and infrastructure
+        Security, cloud and infrastructure{" "}
         <br />
         on one design.
       </>
@@ -138,7 +138,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-       Common questions about 
+       Common questions about{" "}
         <br />
         Sangfor.
       </>

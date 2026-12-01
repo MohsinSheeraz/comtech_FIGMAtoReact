@@ -46,7 +46,7 @@ export const CeoQuote = ({ title }: { title: string }) => (
 
         <Image
           src="/images/Ceo_Section_Image.webp"
-          alt="Muhammad Farooq Zaheer, CEO"
+          alt="Portrait of Muhammad Farooq Zaheer, CEO of Comtech Associates"
           width={620}
           height={778}
           className="hidden! lg:block! absolute left-[90px] top-[18px] z-10 h-auto w-auto [mask-image:linear-gradient(to_bottom,#000_70%,transparent)]"
@@ -55,7 +55,7 @@ export const CeoQuote = ({ title }: { title: string }) => (
         {/* ForMobile */}
         <Image
           src="/images/Ceo_Section_Image.webp"
-          alt="Muhammad Farooq Zaheer, CEO"
+          alt="Portrait of Muhammad Farooq Zaheer, CEO of Comtech Associates"
           width={420}
           height={578}
           className="block! lg:hidden! absolute left-[90px] top-[18px] z-10 h-auto w-auto [mask-image:linear-gradient(to_bottom,#000_70%,transparent)]"

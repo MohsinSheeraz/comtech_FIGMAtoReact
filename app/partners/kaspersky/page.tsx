@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Cyber Threats Don’t Wait.
+        Cyber Threats Don’t Wait.{" "}
         <br />
         Neither Should Your Defenses.
       </>
@@ -63,7 +63,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        Eight layers of defense,
+        Eight layers of defense,{" "}
         <br />
         from desk to plant floor.
       </>
@@ -107,7 +107,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Threat intelligence is global.
+        Threat intelligence is global.{" "}
         <br />
         Response has to be local.
       </>
@@ -143,7 +143,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        Security questions,
+        Security questions,{" "}
         <br />
         answered.
       </>

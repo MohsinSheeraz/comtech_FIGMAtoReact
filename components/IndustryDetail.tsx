@@ -35,7 +35,7 @@ export const industryPages: IndustryPageData[] = [
     heroText:
       "Comtech delivers IT services for banking in Pakistan, including bank IT support, cybersecurity, and bank data center infrastructure. Plan resilient systems around uptime, security, and the requirements your financial institution must meet.",
     ctaLabel: "Request a Banking IT Assessment",
-    stats: [["10+ Years", "IT Delivery Experience"], ["250+", "Projects Delivered"], ["24/7", "Operational Support"], ["4 Cities", "Nationwide"]],
+    stats: [["10+ Years", "IT Delivery Experience"], ["1000+", "Projects Delivered"], ["24/7", "Operational Support"], ["4 Cities", "Nationwide"]],
     priorities: [
       ["Bank IT Support That Keeps Branches Connected", "Support for branch networks, users, and core IT infrastructure helps maintain consistent operations across locations."],
       ["Cybersecurity for Financial Services", "Layered security and monitoring help protect sensitive information and address evolving cyber risks."],
@@ -62,7 +62,7 @@ export const industryPages: IndustryPageData[] = [
     heroText:
       "Comtech provides healthcare IT services for hospitals and healthcare organizations, including healthcare cybersecurity, reliable connectivity, and managed infrastructure. Keep clinical and administrative systems supported while protecting sensitive patient information.",
     ctaLabel: "Request a Healthcare IT Assessment",
-    stats: [["10+ Years", "IT Delivery Experience"], ["250+", "Projects Delivered"], ["24/7", "Operational Support"], ["4 Cities", "Nationwide"]],
+    stats: [["10+ Years", "IT Delivery Experience"], ["1000+", "Projects Delivered"], ["24/7", "Operational Support"], ["4 Cities", "Nationwide"]],
     priorities: [
       ["Connectivity Across Clinical Spaces", "Plan network coverage and capacity for wards, clinics, labs, administration, and the devices teams depend on."],
       ["Healthcare Cybersecurity", "Protect patient information and critical systems with security controls considered alongside healthcare operations."],
@@ -89,7 +89,7 @@ export const industryPages: IndustryPageData[] = [
     heroText:
       "Comtech delivers IT services for government and public sector organizations in Pakistan. From managed IT services for government to cybersecurity and standards-aligned government IT infrastructure, plan dependable systems with clear support and accountability.",
     ctaLabel: "Request a Government IT Assessment",
-    stats: [["10+ Years", "IT Delivery Experience"], ["250+", "Projects Delivered"], ["24/7", "Operational Support"], ["4 Cities", "Nationwide"]],
+    stats: [["10+ Years", "IT Delivery Experience"], ["1000+", "Projects Delivered"], ["24/7", "Operational Support"], ["4 Cities", "Nationwide"]],
     priorities: [
       ["Government IT Infrastructure", "Plan connected, maintainable infrastructure for departments, facilities, and public-facing services."],
       ["Managed IT Services for Government", "Ongoing operations and user support can be scoped to department responsibilities and service requirements."],
@@ -108,30 +108,41 @@ export const industryPages: IndustryPageData[] = [
   },
   {
     slug: "telecom",
-    title: "Telecom IT Services & Network Infrastructure | Comtech Associates",
+    title: "Telecom Infrastructure & IT Services | Comtech Associates",
     description:
-      "Telecom IT services and infrastructure for operators in Pakistan, including carrier-grade networking, backbone connectivity, and 24/7 support.",
-    keyword: "telecom IT services",
-    heroTitle: "Telecom Infrastructure for Continuous Connectivity",
+      "Telecom infrastructure and IT services in Pakistan: carrier-grade access, transport, routing, data center, and 24/7 support for operators and ISPs.",
+    keyword: "Telecom",
+    heroTitle: "The Backbone Behind Every Connection",
     heroText:
-      "Comtech provides telecom IT services and infrastructure services for operators that need reliable connectivity. Coordinate carrier-grade networking, backbone infrastructure, and ongoing support around network continuity and growth.",
+      "Comtech delivers telecom infrastructure services and telecom IT solutions: access, transport, routing, and data center for operators, ISPs, and telecom businesses that can't afford a dropped connection.",
     ctaLabel: "Request a Telecom Infrastructure Assessment",
-    stats: [["10+ Years", "IT Delivery Experience"], ["250+", "Projects Delivered"], ["24/7", "Operational Support"], ["4 Cities", "Nationwide"]],
+    stats: [["24/7", "Support"], ["5G-Ready", "Backbone Technology"], ["1000+", "Projects Delivered"], ["4 Cities", "Nationwide"]],
     priorities: [
-      ["Carrier-Grade Networking", "Plan routing, switching, and network capacity around service availability and operational requirements."],
-      ["Backbone and Site Connectivity", "Connect sites and infrastructure with a clear view of bandwidth, resilience, and future expansion."],
-      ["Monitoring and Ongoing Support", "Support network operations with monitoring, incident coordination, and planned maintenance."],
+      ["Access, Transport, and Core", "Carrier-grade access, transport, and core infrastructure, including Huawei GPON, optical transmission, and Cisco service-provider routing, planned for subscriber growth."],
+      ["Telecom Business IT and Data Center", "Keep billing, support, and corporate systems running behind the network, with business IT, Cisco data center technology, and HPE or Dell servers."],
+      ["Security and 24/7 Operations", "Protect network and business systems with next-generation firewalls, round-the-clock monitoring, and support after go-live."],
     ],
-    steps: [["01", "Map", "Review sites, network topology, traffic, critical links, and operational constraints."], ["02", "Engineer", "Design capacity and resilience around current services and planned network growth."], ["03", "Deploy", "Coordinate implementation and testing to minimize service disruption."], ["04", "Operate", "Monitor performance and support ongoing network operations and improvement."]],
+    steps: [
+      ["01", "Map the Network", "Review capacity, topology, critical links, and growth plans before any equipment is selected."],
+      ["02", "Design for Growth", "Plan an architecture that scales with subscribers and traffic instead of requiring a redesign as demand changes."],
+      ["03", "Build and Cut Over", "Stage rollouts with fallback paths to reduce risk to live services."],
+      ["04", "Operate and Support", "Provide round-the-clock monitoring and support from engineers who understand the environment."],
+    ],
     reasons: [
-      { title: "Continuity at Network Scale", text: "Plan infrastructure with availability, failure scenarios, and maintenance windows in mind." },
-      { title: "Capacity for Growth", text: "Assess traffic and expansion requirements before links or core systems reach their limits." },
-      { title: "Connected Technical Practices", text: "Coordinate network infrastructure with cybersecurity, data center, and managed IT." },
-      { title: "Local Engineering Support", text: "Comtech's four-city presence supports operators and service teams across Pakistan." },
+      { title: "Network and IT, One Team", text: "Coordinate the backbone and the business systems behind it with one engineering team." },
+      { title: "Carrier-Grade Technology", text: "Use Huawei and Cisco technology designed for service-provider scale." },
+      { title: "Built for Growth", text: "Plan network capacity and architecture around increasing subscribers and traffic." },
+      { title: "Engineers in Four Cities", text: "Comtech supports operations in Karachi, Islamabad, Lahore, and Quetta." },
     ],
-    faq: [["What telecom IT services does Comtech provide?", "Comtech supports telecom networking, infrastructure, connectivity, security, and managed operations, based on project scope."], ["Can you support carrier-grade networking?", "Network design and deployment can be scoped to operator requirements, topology, capacity, and availability targets."], ["Do you support backbone connectivity projects?", "Backbone and site connectivity requirements can be assessed and planned around resilience and traffic needs."], ["Is ongoing telecom network support available?", "Monitoring and support can be included for agreed network components and operational responsibilities."]],
-    ctaTitle: "Strengthen Your Telecom Network Infrastructure",
-    ctaText: "Review your network topology, critical links, and growth plans with Comtech before defining an implementation path.",
+    faq: [
+      ["What does Comtech build for telecom operators and ISPs?", "Comtech supports access, transport, routing, and data center infrastructure, as well as the IT and security systems behind telecom operations."],
+      ["Does Comtech provide telecom IT services for business systems?", "Yes. Comtech supports business IT and security for the billing, support, and corporate systems telecom teams rely on."],
+      ["Can Comtech help plan a 5G-ready network?", "Comtech deploys routing, optical transmission, and GPON technology to support broadband expansion and 5G readiness."],
+      ["Can you migrate a telecom data center without risking live services?", "Migrations can be staged with fallback paths and disaster recovery planning to reduce risk to live services."],
+      ["Is 24/7 support available after deployment?", "Yes. Comtech can provide round-the-clock monitoring and support after go-live."],
+    ],
+    ctaTitle: "Ready to Build a Backbone That Scales?",
+    ctaText: "An assessment maps your network, capacity, and growth plans before anything is proposed.",
   },
   {
     slug: "enterprise",
@@ -143,7 +154,7 @@ export const industryPages: IndustryPageData[] = [
     heroText:
       "Comtech delivers enterprise IT services for large, multi-department organizations in Pakistan. Coordinate enterprise IT support, cybersecurity solutions, and data center infrastructure with networking and managed IT from one accountable team.",
     ctaLabel: "Request an Enterprise IT Assessment",
-    stats: [["10+ Years", "IT Delivery Experience"], ["250+", "Projects Delivered"], ["24/7", "Operational Support"], ["4 Cities", "Nationwide"]],
+    stats: [["10+ Years", "IT Delivery Experience"], ["1000+", "Projects Delivered"], ["24/7", "Operational Support"], ["4 Cities", "Nationwide"]],
     priorities: [
       ["Enterprise IT Support", "Coordinate user support, infrastructure operations, and service responsibilities across teams and locations."],
       ["Cybersecurity Solutions for Enterprise", "Address security posture, access, monitoring, and compliance across a complex technology environment."],

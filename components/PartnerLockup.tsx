@@ -155,7 +155,11 @@ export function PartnerLockup({
       <motion.div variants={side(1)} className="lk-logo lk-logo-r">
         {partner.src ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={partner.src} alt={partner.name} className={partner.plate ? "lk-white" : ""} />
+          <img
+            src={partner.src}
+            alt={`${partner.name} logo`}
+            className={partner.plate ? "lk-white" : ""}
+          />
         ) : (
           <span className="lk-name">{partner.name}</span>
         )}

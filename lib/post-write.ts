@@ -2,7 +2,12 @@ import type { UpdateFilter } from "mongodb";
 import { getDb } from "@/lib/mongodb";
 import type { Post } from "@/lib/posts";
 
-type Doc = Post & { createdAt: Date; updatedAt: Date };
+type Doc = Partial<Post> & {
+    slug: string;
+    createdAt?: Date;
+    updatedAt?: Date;
+    deleted?: boolean;
+};
 
 const col = async () => (await getDb()).collection<Doc>("posts");
 
@@ -14,6 +19,15 @@ export async function createPost(post: Post): Promise<boolean> {
     const c = await col();
     await c.createIndex({ slug: 1 }, { unique: true });
     const now = new Date();
+    const restored = await c.updateOne(
+        { slug: post.slug, deleted: true },
+        {
+            $set: { ...clean(post), createdAt: now, updatedAt: now },
+            $unset: { deleted: "" },
+        },
+    );
+    if (restored.matchedCount) return true;
+
     try {
         await c.insertOne({ ...clean(post), createdAt: now, updatedAt: now });
         return true;
@@ -30,11 +44,24 @@ export async function updatePost(post: Post): Promise<void> {
     const now = new Date();
     const doc = clean(post);
 
+    const unset: Record<string, ""> = { deleted: "" };
+    if (doc.author === undefined) unset.author = "";
+
     const update: UpdateFilter<Doc> = {
         $set: { ...doc, updatedAt: now },
         $setOnInsert: { createdAt: now },
+        $unset: unset,
     };
-    if (doc.author === undefined) update.$unset = { author: "" };
 
     await c.updateOne({ slug: doc.slug }, update, { upsert: true });
+}
+
+export async function deletePost(slug: string): Promise<void> {
+    const c = await col();
+    await c.createIndex({ slug: 1 }, { unique: true });
+    await c.replaceOne(
+        { slug },
+        { slug, deleted: true, updatedAt: new Date() },
+        { upsert: true },
+    );
 }

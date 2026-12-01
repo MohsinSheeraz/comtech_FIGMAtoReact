@@ -1,92 +1,7 @@
-import { ReactNode } from "react";
+import { partnerLogos } from "@/lib/partner-catalog";
 
-/* Drop real logo files in /public/logos and set `src` to replace a wordmark, e.g. { name: "Cisco", src: "/logos/cisco.png" } */
-export type Logo = { name: string; src?: string; mark?: ReactNode };
-
-export const logos: Logo[] = [
-  {
-    name: "Cisco",
-    mark: (
-      <div className="flex flex-col items-center gap-1 text-[#049fd9]">
-        <svg
-          width="46"
-          height="22"
-          viewBox="0 0 46 22"
-          fill="currentColor"
-          aria-hidden
-        >
-          {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-            <rect
-              key={i}
-              x={i * 7}
-              y={[10, 6, 2, 0, 2, 6, 10][i]}
-              width="3"
-              height={
-                [12, 16, 20, 22, 20, 16, 12][i] -
-                [10, 6, 2, 0, 2, 6, 10][i] +
-                [10, 6, 2, 0, 2, 6, 10][i] -
-                [10, 6, 2, 0, 2, 6, 10][i]
-              }
-              rx="1.5"
-            />
-          ))}
-        </svg>
-        <span className="text-[24px] leading-none font-bold tracking-[.14em]">
-          CISCO
-        </span>
-      </div>
-    ),
-  },
-  {
-    name: "Grandstream",
-    mark: (
-      <span className="text-[13px] font-medium tracking-[.3em] text-slate-400">
-        GRANDSTREAM
-      </span>
-    ),
-  },
-  {
-    name: "Symantec",
-    mark: (
-      <span className="flex items-center gap-1 text-[26px] font-medium text-slate-400">
-        <i className="size-9 rounded-full border-[5px] border-[#fdc015]" />
-        Symantec.
-      </span>
-    ),
-  },
-  {
-    name: "HP",
-    mark: (
-      <span className="grid size-[56px] place-items-center rounded-full bg-[#0096d6] text-[30px] leading-none font-bold text-white italic">
-        hp
-      </span>
-    ),
-  },
-  {
-    name: "Lenovo",
-    mark: (
-      <span className="text-[46px] leading-none font-bold tracking-[-.04em] text-[#e2231a]">
-        Lenovo
-      </span>
-    ),
-  },
-  {
-    name: "Semtech",
-    mark: (
-      <span className="text-[22px] font-medium tracking-[.2em] text-[#2dd4bf]">
-        SEMTECH
-      </span>
-    ),
-  },
-  {
-    name: "Emerson",
-    mark: (
-      <span className="text-[22px] font-bold tracking-[.02em] text-[#1d6fd8]">
-        EMERSON
-      </span>
-    ),
-  },
-];
+type Logo = (typeof partnerLogos)[number];
+const logos: Logo[] = partnerLogos;
 
 /* Hover effect: violet halo on the card + glassy rings (translucent band with a bright rim) that keep
    expanding outward from the card's border while the pointer is on it. Nothing inside the card.
@@ -98,15 +13,12 @@ const Card = ({ l }: { l: Logo }) => (
     <span aria-hidden className="partner-wave partner-wave-2" />
     <span aria-hidden className="partner-wave partner-wave-3" />
     <span className="relative z-10 flex items-center justify-center [&>*]:scale-[.72] sm:[&>*]:scale-100">
-      {l.src ? (
-        /* eslint-disable-next-line @next/next/no-img-element */ <img
-          src={l.src}
-          alt={l.name}
-          className="max-h-[54px] max-w-[70%] object-contain"
-        />
-      ) : (
-        l.mark
-      )}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={l.src}
+        alt={`${l.name} logo`}
+        className={`max-h-[54px] max-w-[70%] object-contain ${l.name === "Sangfor" ? "brightness-0 invert" : ""}`}
+      />
     </span>
   </div>
 );

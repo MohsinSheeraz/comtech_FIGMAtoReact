@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { BlogShare } from "@/components/BlogShare";
 import { CtaPanel } from "@/components/CtaPanel";
 import { PageGlows } from "@/components/Glow";
 // import { SideForm } from "@/components/SideForm";
 // import { getPost, posts } from "@/lib/posts";
-import { FaFacebook } from "react-icons/fa6";
-import { FaTwitter } from "react-icons/fa";
-import { SiYoutube } from "react-icons/si";
-import { RiInstagramFill } from "react-icons/ri";
 import {
   getAdjacentPosts,
   getAllSlugs,
@@ -20,6 +17,7 @@ import { DEFAULT_SIZES, headings, slugify } from "@/lib/post-code";
 import { PostBlock } from "@/components/PostBlock";
 import { PostNav } from "@/components/PostNav";
 import { buildSchema, DEFAULT_SCHEMA } from "@/lib/post-schema";
+import { INFRASTRUCTURE_SUPPORT_SLUG } from "@/lib/post-data";
 
 export async function generateStaticParams() {
   return (await getAllSlugs()).map((slug) => ({ slug }));
@@ -58,13 +56,6 @@ export async function generateMetadata({
 const H2 = "mt-8 text-[34px] font-medium leading-[44px] tracking-tighter";
 const P = "mt-4 text-[18px] leading-[31px] tracking-tighter";
 
-const icons = [
-  { label: "Facebook", icon: FaFacebook, href: "#" },
-  { label: "X", icon: FaTwitter, href: "#" },
-  { label: "YouTube", icon: SiYoutube, href: "#" },
-  { label: "Instagram", icon: RiInstagramFill, href: "#" },
-];
-
 const frameBg =
   "linear-gradient(180deg, transparent 0%, rgba(69, 22, 187, 0.42) 38%, rgba(69, 22, 187, 0.55) 62%, #040404 100%)";
 
@@ -74,6 +65,10 @@ export default async function BlogPost({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  if (/^infrastructure-support-reduces-downtime-(?:[1-9]|1\d|2[0-3])$/.test(slug)) {
+    permanentRedirect(`/blog/${INFRASTRUCTURE_SUPPORT_SLUG}`);
+  }
+
   const post = await getPost(slug);
   if (!post) notFound();
 
@@ -82,8 +77,10 @@ export default async function BlogPost({
 
   const sz = post.sizes ?? DEFAULT_SIZES;
   // the Table of Contents lists the real headings of the article ([] = hidden)
-  const auto = post.content ? headings(post.content) : post.sections.map((s) => s.h);
-  const toc = post.toc && post.toc.length === 0 ? [] : post.content ? auto : (post.toc ?? auto);
+  const articleHeadings = post.content
+    ? headings(post.content)
+    : post.sections.map((section) => section.h);
+  const toc = post.toc?.length === 0 ? [] : articleHeadings;
 
   const schema = buildSchema(
     {
@@ -112,11 +109,11 @@ export default async function BlogPost({
 
       <section className="wrap pt-12!">
         <div className="gborder-new relative md:aspect-[1400/500] overflow-hidden rounded-[40px]">
-          <Image src={post.image} alt="" fill priority sizes="1400px" className="hidden! md:block! object-cover" />
+          <Image src={post.image} alt={post.title} fill priority sizes="1400px" className="hidden! md:block! object-cover" />
           {/* ForMobile */}
           <Image
             src={post.image}
-            alt=""
+            alt={post.title}
             width={1400}
             height={250}
             className="block! md:hidden! object-cover"
@@ -189,65 +186,55 @@ export default async function BlogPost({
                 </nav>
               )}
 
-              <div className="rounded-[30px] leadership-border p-4">
-                <ul className="flex flex-col gap-4">
-                  {recent.map((r) => (
-                    <li key={r.slug}>
-                      <Link
-                        href={`/blog/${r.slug}`}
-                        className="flex items-center gap-4"
-                      >
-                        <Image
-                          src={r.image}
-                          alt=""
-                          width={96}
-                          height={64}
-                          className="h-16 w-24 shrink-0 rounded-xl object-cover"
-                        />
-                        <span>
-                          <span className="block text-[15px] leading-[20px] tracking-normal">
-                            From the land of smiles to the kingdom of wonder
+              {recent.length > 0 && (
+                <div className="rounded-[30px] leadership-border p-4">
+                  <ul className="flex flex-col gap-4">
+                    {recent.map((r) => (
+                      <li key={r.slug}>
+                        <Link
+                          href={`/blog/${r.slug}`}
+                          className="flex items-center gap-4"
+                        >
+                          <Image
+                            src={r.image}
+                            alt={r.title}
+                            width={96}
+                            height={64}
+                            sizes="96px"
+                            className="h-16 w-24 shrink-0 rounded-xl object-cover"
+                          />
+                          <span>
+                            <span className="block text-[15px] leading-[20px] tracking-normal">
+                              From the land of smiles to the kingdom of wonder
+                            </span>
+                            <span className="mt-1 block text-[11px] text-white/60 tracking-normal">
+                              05 days ago
+                            </span>
                           </span>
-                          <span className="mt-1 block text-[11px] text-white/60 tracking-normal">
-                            05 days ago
-                          </span>
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div className="flex items-center justify-between px-1">
-                <span className="text-[15px] tracking-normal">
-                  Share this article
-                </span>
-                <div className="flex gap-3">
-                  {icons.map((ic) => {
-                    const Icon = ic.icon;
-                    return (
-                      <a
-                        key={ic.label}
-                        href={ic.href}
-                        aria-label={`Share on ${ic.label}`}
-                        className="grid size-9 place-items-center rounded-full"
-                      >
-                        {" "}
-                        <Icon size={25} aria-hidden="true" />{" "}
-                      </a>
-                    );
-                  })}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-              </div>
+              )}
+
+              <BlogShare
+                url={`https://comtech.net.pk/blog/${post.slug}`}
+                title={post.title}
+              />
             </aside>
           </div>
         </section>
       </div>
 
       <CtaPanel
-        title="Let's Build a Network That Never Lets You Down"
-        text="Whether you're outgrowing your current setup or building a new office from scratch, a conversation with our network team is the place to start."
-        label="Get a Free Network Consultation"
+        title={post.cta?.title ?? "Talk to Our Team About Your IT Needs"}
+        text={
+          post.cta?.text ??
+          "Share your challenge with Comtech Associates and discuss an approach that fits your organization."
+        }
+        label={post.cta?.label ?? "Contact Our Team"}
+        href={post.cta?.href}
       />
     </main>
   );

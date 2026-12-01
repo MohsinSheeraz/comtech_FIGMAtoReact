@@ -3,6 +3,7 @@ import { pageMetadata } from "@/lib/page-seo";
 import { PageGlows } from "@/components/Glow";
 import { CtaPanel } from "@/components/CtaPanel";
 import { ContactForm } from "@/components/Contactform";
+import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/contact-us", {
@@ -12,17 +13,28 @@ export function generateMetadata(): Promise<Metadata> {
 
 
 const details = {
-  email: "info@comtech.com",
+  email: "info@comtech.net.pk",
   phone: "+92 213 4404440",
   address:
     "The Hive 3rd Floor, NASTP Faisal Cantonment Main shahrah e faisal, Karachi.",
 };
 
 const socials = [
-  { label: "Facebook", href: "#", icon: "/images/icon_Facebook.png" },
-  { label: "Twitter", href: "#", icon: "/images/icon_Twitter.png" },
-  { label: "YouTube", href: "#", icon: "/images/icon_YouTube.png" },
-  { label: "Instagram", href: "#", icon: "/images/icon_Insta.png" },
+  {
+    label: "Facebook",
+    Icon: FaFacebookF,
+    href: "https://www.facebook.com/Comtech.Associates",
+  },
+  {
+    label: "Instagram",
+    Icon: FaInstagram,
+    href: "https://www.instagram.com/comtech_associate",
+  },
+  {
+    label: "LinkedIn",
+    Icon: FaLinkedinIn,
+    href: "https://www.linkedin.com/company/comtechassociates/",
+  },
 ];
 
 const steps = [
@@ -69,22 +81,29 @@ export default function Contact() {
               <p>
                 <a href="tel:+922134404440">{details.phone}</a>
               </p>
-              <p className="max-w-[611px]">{details.address}</p>
+              <p className="max-w-[611px]">
+                <a
+                  href="https://maps.app.goo.gl/uj3JGdZnYY3v2LVf9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  {details.address}
+                </a>
+              </p>
             </div>
 
             <div className="mt-10 flex gap-3">
-              {socials.map((s) => (
+              {socials.map(({ label, Icon, href }) => (
                 <a
-                  key={s.label}
-                  href={s.href}
-                  aria-label={s.label}
-                  className="flex size-[33px] items-center justify-center overflow-hidden rounded-full"
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label}
+                  className="rounded-full bg-[#6739DD] p-2 text-black transition-colors hover:bg-[#5528C7] hover:text-white"
                 >
-                  <img
-                    src={s.icon}
-                    alt=""
-                    className="size-full object-contain"
-                  />
+                  <Icon size={15} aria-hidden="true" />
                 </a>
               ))}
             </div>

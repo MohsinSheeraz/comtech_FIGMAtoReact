@@ -20,7 +20,8 @@ export type Post = {
   sections: Section[];   // old posts
   content?: Block[];     // new posts: headings and paragraphs from the editor
   sizes?: TextSizes;     // new posts: px sizes for h1/h2/h3/p
-  toc?: string[];        // Table of Contents entries; [] = hidden
+  toc?: string[];        // [] = hidden; visible entries come from article headings
+  cta?: { title: string; text: string; label: string; href?: string };
   schema?: PostSchema;   // JSON-LD settings; missing = Blog post, no FAQ
   seo: {
     metaTitle?: string;       // falls back to "<title> | Comtech Associates"
@@ -33,12 +34,12 @@ export type Post = {
 export const PER_PAGE = 12;
 const MAX_LISTED_POSTS = PER_PAGE * 2;
 
-// the 120 static placeholder posts in post-data.ts all use this slug pattern
+// Exclude legacy numbered copies if they still exist in stored posts.
 const PLACEHOLDER = /^infrastructure-support-reduces-downtime-\d+$/;
 export const isDynamicPost = (p: Post) => !PLACEHOLDER.test(p.slug);
 
 // posts saved from the admin (newest first); the site keeps working if the database is down
-async function dbPosts(): Promise<Post[]> {
+async function dbPosts(): Promise<{ posts: Post[]; deletedSlugs: string[] }> {
   try {
     const db = await getDb();
     const docs = await db
@@ -46,17 +47,24 @@ async function dbPosts(): Promise<Post[]> {
       .find({}, { projection: { _id: 0, createdAt: 0, updatedAt: 0 } })
       .sort({ createdAt: -1 })
       .toArray();
-    return docs as unknown as Post[];
+    const deletedSlugs = docs
+      .filter((doc) => doc.deleted === true)
+      .map((doc) => String(doc.slug));
+    const posts = docs
+      .filter((doc) => doc.deleted !== true)
+      .map((doc) => doc as unknown as Post);
+    return { posts, deletedSlugs };
   } catch (e) {
     console.error("Couldn't read posts from the database:", e);
-    return [];
+    return { posts: [], deletedSlugs: [] };
   }
 }
 
 // Mongo posts first, then the static ones; if a slug exists in both, Mongo wins
 const loadAll = cache(async (): Promise<Post[]> => {
-  const fromDb = await dbPosts();
+  const { posts: fromDb, deletedSlugs } = await dbPosts();
   const seen = new Set(fromDb.map((p) => p.slug));
+  for (const slug of deletedSlugs) seen.add(slug);
   return [...fromDb, ...postsData.filter((p) => !seen.has(p.slug))];
 });
 

@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Smarter Networks for Pakistan,
+        Smarter Networks for Pakistan,{" "}
         <br />
         Built on Huawei.
       </>
@@ -68,7 +68,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-       Built for the sectors 
+       Built for the sectors{" "}
         <br />
         that keep Pakistan moving.
       </>
@@ -96,7 +96,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Why organizations choose 
+        Why organizations choose{" "}
         <br />
         Comtech for Huawei.
       </>
@@ -132,7 +132,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        Huawei, 
+        Huawei,{" "}
         <br />
         straight answers.
       </>

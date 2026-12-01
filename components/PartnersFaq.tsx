@@ -9,7 +9,7 @@ export function PartnersFaq({ text, items }: { text: string; items: { q: string;
           head={
             <>
               <h2 className="text-3xl font-normal leading-tight text-white md:text-4xl lg:text-[40px]">
-                Frequently
+                Frequently{" "}
                 <br />
                 Asked Questions
               </h2>

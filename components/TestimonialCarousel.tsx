@@ -1,6 +1,5 @@
 "use client";
 import { useState } from "react";
-import Image from "next/image";
 
 const items = [
   {
@@ -55,7 +54,7 @@ export function TestimonialCarousel() {
   };
   const t = items[i];
   return (
-    <div className="mt-12 min-[1101px]:mt-24 grid items-center gap-10 min-[1101px]:grid-cols-[1fr_minmax(0,636px)]">
+    <div className="mt-8 sm:mt-12 min-[1101px]:mt-20">
       <div className="max-w-[640px]">
         <h2 className="h2">
           We Provide Real Results,
@@ -97,9 +96,6 @@ export function TestimonialCarousel() {
             <Arrow dir="r" />
           </button>
         </div>
-      </div>
-      <div className="relative mx-auto aspect-square w-full max-w-[636px]">
-        <img src="/images/globe-spin.webp" alt="" width={636} height={619} loading="lazy" decoding="async" style={{ height: "auto" }} />
       </div>
     </div>
   );

@@ -222,7 +222,7 @@ export default function Cisco() {
       <PartnerHero
         title={
           <>
-            Advancing Pakistan’s Digital Future
+            Advancing Pakistan’s Digital Future{" "}
             <br />
             as a Cisco Premier Partner
           </>
@@ -247,7 +247,7 @@ export default function Cisco() {
         <section className="pb-10 pt-10 lg:pb-0 lg:pt-[40px]!">
           <Container>
             <SectionHeading className="pt-20! pb-10!">
-              A Partnership That Grew Into
+              A Partnership That Grew Into{" "}
               <br />
               Something Real
             </SectionHeading>
@@ -319,7 +319,7 @@ export default function Cisco() {
             <WhyCisco
               heading={
                 <SectionHeading>
-                  Why Cisco: A Technology Partner
+                  Why Cisco: A Technology Partner{" "}
                   <br />
                   With a Stated Purpose
                 </SectionHeading>
@@ -360,7 +360,7 @@ export default function Cisco() {
         <section className="relative pb-16 pt-20 lg:pb-0 lg:pt-[150px]">
           <Container>
             <SectionHeading>
-              Why Businesses Choose Comtech
+              Why Businesses Choose Comtech{" "}
               <br />
               as Their Cisco Partner
             </SectionHeading>
@@ -407,7 +407,7 @@ export default function Cisco() {
                   }}
                 >
                   <h3 className="text-[28px] font-normal leading-[36px] text-white lg:text-[32px] lg:leading-[40px]">
-                    Premier Integrator
+                    Premier Integrator{" "}
                     <br />
                     Certified
                   </h3>
@@ -505,7 +505,7 @@ export default function Cisco() {
               head={
                 <>
                   <h2 className="text-3xl font-normal leading-tight text-white md:text-4xl lg:text-[40px]">
-                    Cisco Partnership,
+                    Cisco Partnership,{" "}
                     <br />
                     Straight Answers
                   </h2>

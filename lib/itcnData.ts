@@ -1,24 +1,24 @@
 export const itcn = {
   hero: {
-    title: "Meet Comtech Associates x Cisco at ITCN Asia 2026",
-    text: "See Comtech’s networking, cybersecurity, data center, and IT infrastructure solutions live at the 28th ITCN Asia, September 22–24, at Expo Centre Karachi.",
-    primary: "Visitor Registration",
+    title: "Comtech and Cisco at ITCN Asia 2026: event recap",
+    text: "Comtech Associates and Cisco presented enterprise technology solutions at the 28th ITCN Asia, held September 22–24, 2026, at Expo Centre Karachi.",
+    primary: "View Event Recap",
   },
 
   why: {
-    label: "Why Comtech",
-    title: "Why Visit Comtech At ITCN Asia",
+    label: "Event Recap",
+    title: "What Comtech and Cisco presented",
     paragraphs: [
-      "Comtech Associates is Pakistan’s enterprise networking, cybersecurity, and IT infrastructure partner, with 10+ years in operation, 250+ projects delivered, and offices in Karachi, Islamabad, Lahore, and Quetta.",
-      "At ITCN Asia 2026, we’re bringing that track record to the show floor: live demos of the networking, cybersecurity, and data center solutions we build for banks, telecoms, hospitals, and government bodies across Pakistan. Stop by Booths D-119 to D124 and D133 to D138 to see it firsthand and talk to our engineers directly.",
+      "Comtech Associates is Pakistan’s enterprise networking, cybersecurity, and IT infrastructure partner, with 10+ years in operation, 1000+ projects delivered, and offices in Karachi, Islamabad, Lahore, and Quetta.",
+      "At ITCN Asia 2026, Comtech and Cisco presented networking, cybersecurity, data center, and collaboration solutions for organisations across Pakistan. Their showcase included Cisco switching, firewalls, routing, Wi-Fi, collaboration devices, servers, IP phones, and Meraki products at Hall 04, booths D-119 to D-124 and D-133 to D-138.",
     ],
   },
 
   find: {
-    label: "Find Us",
-    title: "Where to Find Us at the Event",
+    label: "Event Details",
+    title: "Comtech and Cisco at Expo Centre Karachi",
     image: "/images/ITCNBoothMap.webp",
-    imageAlt: "ITCN Asia 2026 event and booth information",
+    imageAlt: "ITCN Asia 2026 booth information for Comtech Associates and Cisco",
     maps: [
       {
         image: "/images/ITCNBoothLocation.svg",
@@ -39,7 +39,7 @@ export const itcn = {
 
   comtechTeam: {
     label: "Leadership",
-    title: "Meet The Comtech Team",
+    title: "The Comtech team at ITCN Asia",
     people: [
       { name: "Muhammad Farooq Zaheer", role: "CEO", image: "/images/FarooqZaheer_Small.webp" },
       { name: "Abdul Rehman Zaheer", role: "Director", image: "/images/RehmanZaheer_Small.webp" },
@@ -51,7 +51,7 @@ export const itcn = {
 
   ciscoTeam: {
     label: "Leadership",
-    title: "Meet The Cisco Team",
+    title: "Cisco colleagues at ITCN Asia",
     people: [
       { name: "Kashif Ul Haque", role: "Country General Manager at Cisco Systems", image: "/images/KashifulHaque_Small.webp" },
       { name: "Arsalan Zahid", role: "Systems Architect at Cisco Systems", image: "/images/ArsalanZahid_Small.webp" },
@@ -64,7 +64,7 @@ export const itcn = {
   solutions: {
     label: "Our Solutions",
     title: "Solutions Built for Enterprise",
-    sub: "From networking to custom software, here’s what Comtech builds, secures, and manages for businesses across Pakistan.",
+    sub: "The event showcase reflected the networking, cybersecurity, data center, and managed IT solutions Comtech builds and supports for organisations across Pakistan.",
     items: [
       {
         title: "Cybersecurity",
@@ -94,8 +94,8 @@ export const itcn = {
   },
 
   showcase: {
-    title: "What We’re Showcasing at ITCN Asia 2026",
-    sub: "Live demos of the Cisco-powered networking, security, and collaboration technology Comtech deploys for enterprises across Pakistan. Stop by our booths to see it in action.",
+    title: "Solutions showcased at ITCN Asia 2026",
+    sub: "The Comtech and Cisco showcase featured networking, security, and collaboration technologies used in enterprise environments across Pakistan.",
     items: [
       {
         title: "Switch",
@@ -141,11 +141,11 @@ export const itcn = {
   },
 
   awards: {
-    label: "Awards",
-    title: "Why Choose Comtech",
+    label: "Comtech Track Record",
+    title: "Experience behind the event showcase",
     stats: [
       ["10+", "Years in Operation"],
-      ["250+", "Projects Delivered"],
+      ["1000+", "Projects Delivered"],
       ["4+", "Cities Nationwide"],
       ["16+", "Technology Partners"],
     ] as [string, string][],

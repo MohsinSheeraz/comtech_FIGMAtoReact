@@ -8,6 +8,7 @@ export const services = [
   {
     number: "01",
     t: "Networking Infrastructure",
+    href: "/services/network-support",
     p: S1,
     img: "Hand_shake",
     bullets: [
@@ -21,6 +22,7 @@ export const services = [
   {
     number: "02",
     t: "Cybersecurity",
+    href: "/services/cyber-security",
     p: CYBER,
     img: "Privacy_Protection",
     bullets: [
@@ -33,6 +35,7 @@ export const services = [
   {
     number: "03",
     t: "Data Center & Cloud Solutions",
+    href: "/services/data-center",
     p: DATA_CENTER,
     img: "Cloud_Services",
     bullets: [
@@ -46,6 +49,7 @@ export const services = [
   {
     number: "04",
     t: "Custom Software Development",
+    href: "/services/custom-software-development",
     p: SOFTWARE,
     img: "Custom_Software_development",
     bullets: [
@@ -59,6 +63,7 @@ export const services = [
   {
     number: "05",
     t: "IT Services & Managed IT",
+    href: "/services/managed-it-services",
     p: MANAGED_IT,
     img: "IT_Management",
     bullets: [

@@ -6,6 +6,7 @@ import { seoIssues } from "@/lib/seo-audit";
 import { listAuthors, type Author } from "@/lib/authors";
 import { logout } from "@/app/admin/action";
 import { AuthorsPanel } from "./AuthorsPanel";
+import { DeletePostButton } from "./DeletePostButton";
 
 export default async function AdminDashboard() {
     if (!(await isAdmin())) redirect("/admin/login");
@@ -98,6 +99,7 @@ export default async function AdminDashboard() {
                                         >
                                             View
                                         </Link>
+                                        <DeletePostButton slug={post.slug} title={post.title} />
                                     </td>
                                 </tr>
                             );

@@ -41,22 +41,35 @@ export const PageGlows = (_props: { variant?: "home" | "inner" }) => (
     <HeroLightScroll />
     <div className="wave-art">
       {/* colour boost (saturate/contrast/brightness) is baked into the image, so no live CSS filter is needed */}
-      <Image
-        src="/images/wavesImg-baked.webp"
-        alt=""
-        fill
-        fetchPriority="low"
-        sizes="(max-width: 640px) 220vw, 165vw"
-        className="wave-layer wave-layer-one"
-      />
-      <Image
-        src="/images/wavesImg-baked.webp"
-        alt=""
-        fill
-        fetchPriority="low"
-        sizes="(max-width: 640px) 220vw, 165vw"
-        className="wave-layer wave-layer-two"
-      />
+      <picture className="absolute inset-0">
+        <source
+          media="(max-width: 640px)"
+          srcSet="/images/wavesImg-mobile.webp"
+        />
+        <Image
+          src="/images/wavesImg-baked.webp"
+          alt=""
+          fill
+          loading="eager"
+          fetchPriority="high"
+          sizes="(max-width: 363px) 220vw, (max-width: 640px) 800px, (max-width: 1242px) 165vw, 2050px"
+          className="wave-layer wave-layer-one"
+        />
+      </picture>
+      <picture className="absolute inset-0">
+        <source
+          media="(max-width: 640px)"
+          srcSet="/images/wavesImg-mobile.webp"
+        />
+        <Image
+          src="/images/wavesImg-baked.webp"
+          alt=""
+          fill
+          fetchPriority="low"
+          sizes="(max-width: 363px) 220vw, (max-width: 640px) 800px, (max-width: 1242px) 165vw, 2050px"
+          className="wave-layer wave-layer-two"
+        />
+      </picture>
     </div>
   </div>
 );

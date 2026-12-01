@@ -1,10 +1,10 @@
 import { NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 import { isAdmin } from "@/lib/admin-auth";
-import { getPost } from "@/lib/posts";
+import { getPost, isDynamicPost } from "@/lib/posts";
 import { readPostForm, toPost } from "@/lib/post-form";
 import { deleteImage, imageErrorMessage, readImage, saveImage } from "@/lib/post-image";
-import { createPost } from "@/lib/post-write";
+import { createPost, deletePost } from "@/lib/post-write";
 
 export const runtime = "nodejs";
 
@@ -64,4 +64,29 @@ export async function POST(req: Request) {
 
     revalidatePath("/", "layout");
     return NextResponse.json({ ok: true, slug: form.slug });
+}
+
+export async function DELETE(req: Request) {
+    if (!(await isAdmin())) return fail("You're not logged in.", 401);
+
+    const slug = new URL(req.url).searchParams.get("slug")?.trim();
+    if (!slug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+        return fail("A valid post slug is required.");
+    }
+
+    const post = await getPost(slug);
+    if (!post || !isDynamicPost(post)) return fail("Post not found.", 404);
+
+    try {
+        await deletePost(slug);
+    } catch (e) {
+        console.error("Couldn't delete post from the database:", e);
+        return fail("Couldn't delete the post.", 500);
+    }
+
+    await deleteImage(post.image);
+    if (post.thumbnailImage) await deleteImage(post.thumbnailImage);
+
+    revalidatePath("/", "layout");
+    return NextResponse.json({ ok: true });
 }

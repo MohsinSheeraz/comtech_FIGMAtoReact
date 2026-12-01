@@ -18,7 +18,7 @@ export function generateMetadata(): Promise<Metadata> {
 }
 
 const stats: [string, string][] = [
-  ["250+", "Projects Delivered"],
+  ["1000+", "Projects Delivered"],
   ["10+ Years", "In Operation"],
   ["2 Documented", "Bank Deployments"],
   ["24/7", "Security Operations"],

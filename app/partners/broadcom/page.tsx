@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Private Cloud, Modernized:
+        Private Cloud, Modernized:{" "}
         <br />
         VMware Cloud Foundation in Pakistan.
       </>
@@ -62,7 +62,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        Who a private 
+        Who a private{" "}
         <br />
         cloud suits best.
       </>
@@ -90,7 +90,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        A VMware project is only as strong 
+        A VMware project is only as strong{" "}
         <br />
         as the team behind it.
       </>
@@ -126,7 +126,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        Private cloud, 
+        Private cloud,{" "}
         <br />
         explained.
       </>

@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Wireless That Reaches Everything 
+        Wireless That Reaches Everything{" "}
         <br />
         Your Business Does.
       </>
@@ -136,7 +136,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        TP-Link,
+        Ubiquiti,{" "}
         <br />
         straight answers.
       </>

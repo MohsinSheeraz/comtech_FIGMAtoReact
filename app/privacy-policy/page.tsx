@@ -18,7 +18,10 @@ const collect: [string, string][] = [
     "What you tell us you need",
     "Business requirements you submit through our contact or quote forms.",
   ],
-  ["Technical information", "Your IP address, browser type and device type."],
+  [
+    "Technical information",
+    "Your IP address, browser type and device type. Cloudflare Turnstile may process technical information and a verification token to help prevent automated form submissions.",
+  ],
   [
     "Usage information",
     "How you move around the site, gathered through cookies and analytics tools.",
@@ -172,8 +175,11 @@ export default function PrivacyPolicyPage() {
         <PolicySection eyebrow="Sharing" title="Who else may see it.">
           <p>
             We do not sell, trade or rent your information. We may share it with
-            trusted partners who help us run the website and our services. They
-            are bound by confidentiality agreements.
+            trusted partners who help us run the website and our services,
+            including Cloudflare for spam prevention and our configured email
+            provider to deliver form submissions. These providers process
+            information under their applicable service and data-protection
+            terms.
           </p>
         </PolicySection>
 

@@ -13,7 +13,7 @@ export default function Credentials() {
           <div className="mt-8 space-y-6 text-[18px] leading-[30px] text-white lg:mt-[38px] lg:space-y-[38px] lg:text-[24px] lg:leading-[38px]">
             {credentials.blocks.map((b, i) => (
               <p key={i}>
-                {b.heading}
+                {b.heading}{" "}
                 <br />
                 {b.text}
               </p>

@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Networks That Stay Up, 
+        Networks That Stay Up,{" "}
         <br />
         From Switch to Camera.
       </>
@@ -137,7 +137,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        D-Link, 
+        D-Link,{" "}
         <br />
        straight answers.
       </>

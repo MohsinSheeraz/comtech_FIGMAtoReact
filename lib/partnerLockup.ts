@@ -15,8 +15,7 @@ export const LOCKUP_PARTNERS: Record<string, LockupPartner> = {
   kaspersky: { name: "Kaspersky", src: "/images/partner-logos/kaspersky.svg" },
   sangfor: {
     name: "Sangfor",
-    src: "/images/partner-logos/sangfor.jpg",
-    plate: true,
+    src: "/images/partner-logos/sangfor-transparent.png",
   },
   hpe: { name: "HPE", src: "/images/partner-logos/hpe.svg" },
   dell: { name: "Dell", src: "/images/partner-logos/dell.svg" },

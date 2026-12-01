@@ -43,7 +43,7 @@ export default function Partners() {
         logos={false}
         title={
           <>
-            Comtech’s Technology Partners
+            Comtech’s Technology Partners{" "}
             <br />
             in Pakistan
           </>
@@ -51,7 +51,7 @@ export default function Partners() {
         text={
           <>
             15 certified technology partnerships, one accountable team
-            designing,
+            designing,{" "}
             <br />
             deploying, and supporting all of it.
           </>

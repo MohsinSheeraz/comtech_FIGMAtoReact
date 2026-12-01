@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Networking, Computing and Security 
+        Networking, Computing and Security{" "}
         <br />
         From One Digital Infrastructure Vendor.
       </>
@@ -62,7 +62,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        Six product families, 
+        Six product families,{" "}
         <br />
         one digital infrastructure vendor.
       </>
@@ -98,7 +98,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Fewer vendors, 
+        Fewer vendors,{" "}
         <br />
         fewer handoffs.
       </>
@@ -134,7 +134,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        H3C,
+        H3C,{" "}
         <br />
         explained.
       </>

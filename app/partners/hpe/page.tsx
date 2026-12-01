@@ -15,7 +15,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Infrastructure From the Data Center 
+        Infrastructure From the Data Center{" "}
         <br />
         to the Wireless Edge.
       </>
@@ -95,7 +95,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        A partner that designs 
+        A partner that designs{" "}
         <br />
         before it quotes.
       </>
@@ -135,7 +135,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        HPE, 
+        HPE,{" "}
 
         <br />
         in plain terms.

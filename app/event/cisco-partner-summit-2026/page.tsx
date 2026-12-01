@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/page-seo";
 import Image from "next/image";
-import { Btn } from "@/components/Button";
 import { CtaPanel } from "@/components/CtaPanel";
-import { EventBookingForm } from "@/components/EventBookingForm";
 import { EventPageHero } from "@/components/EventPageHero";
 import { EventSchedule } from "@/components/EventSchedule";
 import { Glow, PageGlows } from "@/components/Glow";
@@ -55,11 +53,11 @@ export default function CiscoPartnerSummit() {
         }
         lead={s.lead}
         text={s.text}
-        href="#book"
-        buttonLabel="Book a Meeting"
+        href="#about-event"
+        buttonLabel="View Summit Recap"
       />
 
-      {/* gradient frame: about + CEO + schedule + topics */}
+      {/* Recap, leadership, programme highlights, and themes */}
       <div
         className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
         style={{ background: frameBg }}
@@ -122,9 +120,6 @@ export default function CiscoPartnerSummit() {
           <Label center>{s.schedule.label}</Label>
           <SecHead title={s.schedule.title} sub={s.schedule.sub} />
           <EventSchedule days={s.schedule.days} />
-          <div className="mt-10 flex justify-center">
-            <Btn href="#book">Book a Meeting</Btn>
-          </div>
         </Reveal>
 
         {/* Topics */}
@@ -189,9 +184,6 @@ export default function CiscoPartnerSummit() {
               </GlowCard>
             ))}
           </div>
-          <div className="mt-10">
-            <Btn href="#book">Book an Interview</Btn>
-          </div>
         </Reveal>
 
         <Reveal as="section" id="impact" className="wrap sec mt-10!">
@@ -219,28 +211,11 @@ export default function CiscoPartnerSummit() {
         </Reveal>
       </div>
 
-      {/* Book a meeting */}
-      <section id="book" className="wrap sec scroll-mt-8">
-        <div className="grid items-start gap-12 min-[1101px]:grid-cols-[minmax(0,1fr)_minmax(0,754px)] min-[1101px]:gap-[60px]">
-          <div>
-            <Label>{s.book.label}</Label>
-            <h2 className={H2}>{s.book.title}</h2>
-            <span className="bar mt-8!" />
-            <p className={`${P} max-w-[560px]`}>{s.book.text}</p>
-            <div className="mt-8 space-y-3 text-[18px] leading-[28px] tracking-tighter">
-              <p>{s.book.when}</p>
-              <p className="max-w-[460px]">{s.book.where}</p>
-            </div>
-          </div>
-          <EventBookingForm />
-        </div>
-      </section>
-
       <CtaPanel
-        title="Meet Comtech’s CEO In Vancouver"
-        text="Twenty-six to twenty-eight October. One conversation could be all it takes."
-        label="Book an Interview"
-        href="#book"
+        title="Explore Comtech’s services"
+        text="Learn more about Comtech’s networking, cybersecurity, data center, and managed IT capabilities."
+        label="Explore Services"
+        href="/services"
       />
     </main>
   );

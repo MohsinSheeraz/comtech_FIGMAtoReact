@@ -12,7 +12,7 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Your Network Is Only as Secure
+        Your Network Is Only as Secure{" "}
         <br />
         as Its Weakest Connection.
       </>
@@ -47,7 +47,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        One Security Fabric,
+        One Security Fabric,{" "}
         <br />
         Every Layer Covered
       </>
@@ -83,7 +83,7 @@ const data: PartnerDetailData = {
   faq: {
     title: (
       <>
-        Fortinet Deployments,
+        Fortinet Deployments,{" "}
         <br />
         Straight Answers
       </>

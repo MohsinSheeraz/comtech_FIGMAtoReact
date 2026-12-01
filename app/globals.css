@@ -1387,6 +1387,37 @@ a {
 }
 
 /* header: burger + mobile menu (hidden on desktop) */
+.mobile-actions {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobile-call {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+  color: #fff;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+}
+
+.mobile-call:hover {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.mobile-call:focus-visible {
+  outline: 2px solid #7950e2;
+  outline-offset: 3px;
+}
+
 .burger {
   display: none;
   width: 44px;
@@ -1480,6 +1511,10 @@ a {
 @media (max-width: 1100px) {
   .hdr nav {
     display: none;
+  }
+
+  .mobile-actions {
+    display: flex;
   }
 
   .burger {
@@ -2510,7 +2545,7 @@ button.btn.p::after {
 
 @media (max-width: 640px) {
   .page-glows .wave-art {
-    width: 220vw;
+    width: min(220vw, 800px);
     bottom: -5%;
     opacity: 0.62;
   }

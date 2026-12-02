@@ -1,7 +1,113 @@
+import type { ReactNode } from "react";
 import { partnerLogos } from "@/lib/partner-catalog";
 
-type Logo = (typeof partnerLogos)[number];
-const logos: Logo[] = partnerLogos;
+type Logo = { name: string; src?: string; mark?: ReactNode };
+
+// Homepage-only legacy vendors; the shared partner catalog stays unchanged.
+const legacyHomepageLogos: Logo[] = [
+  {
+    name: "Grandstream",
+    mark: (
+      <span className="text-[13px] font-medium tracking-[.3em] text-white">
+        GRANDSTREAM
+      </span>
+    ),
+  },
+  {
+    name: "Symantec",
+    mark: (
+      <span className="flex items-center gap-1 text-[26px] font-medium text-white">
+        <i className="size-9 rounded-full border-[5px] border-[#fdc015]" />
+        Symantec.
+      </span>
+    ),
+  },
+  {
+    name: "HP",
+    mark: (
+      <span className="grid size-[56px] place-items-center rounded-full bg-[#0096d6] text-[30px] leading-none font-bold italic text-white">
+        hp
+      </span>
+    ),
+  },
+  {
+    name: "Lenovo",
+    mark: (
+      <span className="text-[46px] leading-none font-bold tracking-[-.04em] text-white">
+        Lenovo
+      </span>
+    ),
+  },
+  {
+    name: "Semtech",
+    mark: (
+      <span className="text-[22px] font-medium tracking-[.2em] text-white">
+        SEMTECH
+      </span>
+    ),
+  },
+  {
+    name: "Emerson",
+    mark: (
+      <span className="text-[22px] font-bold tracking-[.02em] text-white">
+        EMERSON
+      </span>
+    ),
+  },
+];
+
+const whiteWordmark = (
+  name: string,
+  iconSrc: string,
+  wordmark: string,
+  iconSize: string,
+): Logo => ({
+  name,
+  mark: (
+    <span className="flex items-center gap-2">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={iconSrc}
+        alt=""
+        className={`${iconSize} shrink-0 object-contain`}
+      />
+      <span className="text-[18px] font-semibold tracking-tight text-white sm:text-[20px]">
+        {wordmark}
+      </span>
+    </span>
+  ),
+});
+
+const homepageLogoOverrides: Record<string, Logo> = {
+  Fortinet: {
+    name: "Fortinet",
+    src: "/images/partner-logos/fortinet-marquee.png",
+  },
+  Huawei: whiteWordmark(
+    "Huawei",
+    "/images/huaweiLogo.png",
+    "HUAWEI",
+    "h-[48px] w-[48px] sm:h-[58px] sm:w-[58px]",
+  ),
+  Ubiquiti: whiteWordmark(
+    "Ubiquiti",
+    "/images/uniquitiLogo.png",
+    "Ubiquiti",
+    "h-[48px] w-[48px] sm:h-[58px] sm:w-[58px]",
+  ),
+  "TP-Link": whiteWordmark(
+    "TP-Link",
+    "/images/tplinkLogo.png",
+    "tp-link",
+    "h-[38px] w-[38px] sm:h-[44px] sm:w-[44px]",
+  ),
+};
+
+const logos: Logo[] = [
+  ...partnerLogos.slice(0, 1),
+  ...legacyHomepageLogos,
+  ...partnerLogos.slice(1),
+].map((logo) => homepageLogoOverrides[logo.name] ?? logo);
 
 /* Hover effect: violet halo on the card + glassy rings (translucent band with a bright rim) that keep
    expanding outward from the card's border while the pointer is on it. Nothing inside the card.
@@ -12,13 +118,21 @@ const Card = ({ l }: { l: Logo }) => (
     <span aria-hidden className="partner-wave" />
     <span aria-hidden className="partner-wave partner-wave-2" />
     <span aria-hidden className="partner-wave partner-wave-3" />
-    <span className="relative z-10 flex items-center justify-center [&>*]:scale-[.72] sm:[&>*]:scale-100">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={l.src}
-        alt={`${l.name} logo`}
-        className={`max-h-[54px] max-w-[70%] object-contain ${l.name === "Sangfor" ? "brightness-0 invert" : ""}`}
-      />
+    <span className="relative z-10 flex items-center justify-center">
+      {l.src ? (
+        /* eslint-disable-next-line @next/next/no-img-element */
+        <img
+          src={l.src}
+          alt={`${l.name} logo`}
+          className={
+            l.name === "Fortinet"
+              ? "h-[38px] w-[150px] object-contain sm:h-[42px] sm:w-[210px]"
+              : "h-[54px] w-[130px] object-contain sm:h-[72px] sm:w-[180px]"
+          }
+        />
+      ) : (
+        l.mark
+      )}
     </span>
   </div>
 );
@@ -35,7 +149,7 @@ export function PartnerSlider() {
     </div>
   );
   return (
-    <div className="group/slider mt-8 sm:mt-14 overflow-hidden py-8 sm:py-14 [mask-image:linear-gradient(90deg,transparent,#000_5%,#000_95%,transparent)]">
+    <div className="group/slider mt-8 overflow-hidden py-8 sm:mt-14 sm:py-14 [mask-image:linear-gradient(90deg,transparent,#000_5%,#000_95%,transparent)]">
       <style>{`@keyframes partner-marquee{to{transform:translateX(-50%)}}
 @keyframes edge-wave{
   0%{opacity:1;box-shadow:0 0 0 0 rgba(124,88,230,.36),0 0 0 1px rgba(210,190,255,.9),0 0 28px 7px rgba(121,80,226,.68)}
@@ -65,7 +179,7 @@ export function PartnerSlider() {
 @media (prefers-reduced-motion:reduce){
   .partner-card:hover .partner-wave{animation:none;opacity:0}
 }`}</style>
-      <div className="flex w-max [animation:partner-marquee_40s_linear_infinite] group-hover/slider:[animation-play-state:paused] motion-reduce:animate-none">
+      <div className="flex w-max will-change-transform [animation:partner-marquee_40s_linear_infinite] group-hover/slider:[animation-play-state:paused] motion-reduce:animate-none">
         {list(false)}
         {list(true)}
       </div>

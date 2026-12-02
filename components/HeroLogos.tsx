@@ -9,13 +9,13 @@ export function HeroLogos({ className = "" }: { className?: string }) {
       {partnerLogos.map((l) => (
         <div
           key={l.name}
-          className={`flex h-[48px] w-[112px] shrink-0 items-center justify-center ${l.name === "Sangfor" ? "opacity-100 grayscale-0" : "opacity-65 grayscale"} transition-[filter,opacity] duration-300 hover:opacity-100 hover:grayscale-0 sm:h-[56px] sm:w-[136px] ${l.name === "Cisco" ? "" : "[&>*]:scale-[.68]"}`}
+          className="flex h-[58px] w-[124px] shrink-0 items-center justify-center rounded-xl bg-[#f7f7f5] p-3 sm:h-[72px] sm:w-[148px]"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={l.src}
             alt={`${l.name} logo`}
-            className={`max-h-[48px] max-w-[76%] object-contain ${l.name === "Sangfor" ? "brightness-0 invert" : ""}`}
+            className="max-h-full max-w-full object-contain"
           />
         </div>
       ))}

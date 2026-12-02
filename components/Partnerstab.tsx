@@ -20,18 +20,14 @@ function PartnerCard({ p }: { p: Partner }) {
           }}
         >
 
-          <span
-            className={`absolute left-[23px] top-0 flex size-[88px] -translate-y-1/2 items-center justify-center rounded-full border border-[#3a2a7a] ${
-              p.logoBackground === "light" ? "bg-white" : "bg-[#0c0a1f]"
-            }`}
-          >
+          <span className="absolute left-[23px] top-0 flex h-[78px] w-[150px] -translate-y-1/2 items-center justify-center rounded-2xl border border-[#e5e7eb] bg-[#f7f7f5] px-4 py-3">
             {p.logo ? (
               <Image
                 src={p.logo}
                 alt={`${p.name} logo`}
-                width={p.logoSize === "wide" ? 72 : 54}
-                height={40}
-                className="object-contain"
+                width={140}
+                height={56}
+                className={`max-h-full object-contain ${p.logoSize === "wide" ? "max-w-[128px]" : "max-w-[82px]"}`}
               />
             ) : (
               <span

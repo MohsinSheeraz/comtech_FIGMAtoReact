@@ -3,7 +3,6 @@ export type Partner = {
   name: string;
   logo: string;
   logoSize?: "standard" | "wide";
-  logoBackground?: "light";
   text: string;
 };
 
@@ -27,7 +26,7 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "huawei",
         name: "Huawei",
-        logo: "/images/huaweiLogo.png",
+        logo: "/images/partner-logos/huawei-official.png",
         text: "Networking and connectivity technology for business infrastructure and multi-site environments.",
       },
       {
@@ -39,21 +38,20 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "d-link",
         name: "D-Link",
-        logo: "/images/dlinkLogoxbig.png",
+        logo: "/images/partner-logos/dlink-official.svg",
         logoSize: "wide",
-        logoBackground: "light",
         text: "Network connectivity products for business environments, from access to site-wide infrastructure.",
       },
       {
         slug: "tp-link",
         name: "TP-Link",
-        logo: "/images/tplinkLogo.png",
+        logo: "/images/partner-logos/tp-link-official.svg",
         text: "Business networking and wireless connectivity for offices and growing organizations.",
       },
       {
         slug: "h3c",
         name: "H3C",
-        logo: "/images/hecLogo.png",
+        logo: "/images/partner-logos/h3c-official.png",
         text: "Enterprise networking technology for organizations building connected infrastructure.",
       },
     ],
@@ -67,7 +65,6 @@ export const partnerTabs: PartnerTab[] = [
         name: "Fortinet",
         logo: "/images/fortinetLogo.png",
         logoSize: "wide",
-        logoBackground: "light",
         text: "Comtech is a Fortinet Authorized Partner in Pakistan, delivering FortiGate firewall deployment, Fortinet SD-WAN, and Fortinet SASE/ZTNA architecture for enterprises that need security built in.",
       },
       {
@@ -81,7 +78,6 @@ export const partnerTabs: PartnerTab[] = [
         slug: "sangfor",
         name: "Sangfor",
         logo: "/images/partner-logos/sangfor-transparent.png",
-        logoBackground: "light",
         text: "Cybersecurity and infrastructure technology for organizations reviewing their security architecture.",
       },
     ],
@@ -111,7 +107,7 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "avaya",
         name: "Avaya",
-        logo: "/images/partner-logos/avaya.svg",
+        logo: "/images/partner-logos/avaya-official.svg",
         logoSize: "wide",
         text: "Business communications, unified communications, and contact center technology for connected teams.",
       },

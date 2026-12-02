@@ -12,6 +12,7 @@ import {
   TurnstileField,
   type TurnstileFieldHandle,
 } from "@/components/TurnstileField";
+import { FormPrivacyNotice } from "@/components/FormPrivacyNotice";
 import { collectFormValues } from "@/lib/form-submission";
 
 const field =
@@ -191,9 +192,12 @@ export function EventRegistrationForm() {
             </div>
           </div>
           <div className="mt-7 flex flex-wrap items-center gap-5">
-            <button type="submit" className="btn p cursor-pointer" disabled={sending}>
-              {sending ? "Sending..." : "Visitor Registration"}
-            </button>
+            <div className="flex flex-col items-start">
+              <button type="submit" className="btn p cursor-pointer" disabled={sending}>
+                {sending ? "Sending..." : "Visitor Registration"}
+              </button>
+              <FormPrivacyNotice />
+            </div>
             {notice && (
               <p role="status" className="text-[14px] leading-6 text-white/70">
                 {notice}

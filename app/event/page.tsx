@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/events", {
-    alternates: { canonical: "https://comtech.net.pk/events/" },
+    alternates: { canonical: "https://comtech.net.pk/events" },
   });
 }
 
@@ -22,10 +22,8 @@ const frameBg =
 
 function EventCards({
   items,
-  past,
 }: {
   items: EventItem[];
-  past: boolean;
 }) {
   return (
     <div className="grid grid-cols-1 gap-x-[33px] gap-y-14 min-[700px]:grid-cols-2">
@@ -54,7 +52,7 @@ function EventCards({
           </p>
           <div className="mt-8">
             <Btn v="o" href={`/events/${event.slug}`}>
-              {past ? "Read recap" : "Event details"}
+              Read recap
             </Btn>
           </div>
         </article>
@@ -67,9 +65,6 @@ export default function Events() {
   const today = new Intl.DateTimeFormat("sv-SE", {
     timeZone: "Asia/Karachi",
   }).format(new Date());
-  const upcomingEvents = events
-    .filter((event) => event.endDate >= today)
-    .sort((a, b) => a.startDate.localeCompare(b.startDate));
   const pastEvents = events
     .filter((event) => event.endDate < today)
     .sort((a, b) => b.startDate.localeCompare(a.startDate));
@@ -81,8 +76,7 @@ export default function Events() {
         logos={false}
         title={eventsHero.title}
         text={eventsHero.text}
-        primary="Talk to an IT Consultant"
-        secondary="Explore our Services"
+        primary="Talk to Our Solutions Team"
       />
 
       <div
@@ -90,41 +84,23 @@ export default function Events() {
         style={{ background: frameBg }}
       >
         <section className="wrap sec">
-          <section aria-labelledby="upcoming-events-heading">
-            <h2
-              id="upcoming-events-heading"
-              className="mb-10 text-[34px] font-medium leading-[42px] tracking-tighter"
-            >
-              Upcoming Events
-            </h2>
-            {upcomingEvents.length ? (
-              <EventCards items={upcomingEvents} past={false} />
-            ) : (
-              <p className="text-[18px] leading-[31px] tracking-tighter text-white/75">
-                No upcoming events have been announced yet. Check back for
-                updates.
-              </p>
-            )}
-          </section>
-
           <section
             aria-labelledby="past-events-heading"
-            className="mt-20"
           >
             <h2
               id="past-events-heading"
               className="mb-10 text-[34px] font-medium leading-[42px] tracking-tighter"
             >
-              Past Events
+              Event Recaps
             </h2>
-            <EventCards items={pastEvents} past />
+            <EventCards items={pastEvents} />
           </section>
         </section>
       </div>
 
       <CtaPanel
         title="Ready to Solve Your IT Challenge?"
-        text="Whether it’s one service or all four, a conversation with Comtech’s team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we’ll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
+        text="Whether it’s one service or all five, a conversation with Comtech’s team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we’ll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
         label="Request an IT Assessment"
       />
     </main>

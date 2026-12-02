@@ -5,6 +5,7 @@ import type { NextConfig } from "next";
 const isStaging = process.env.NOINDEX === "1";
 
 const nextConfig: NextConfig = {
+    trailingSlash: false,
     ...(isStaging ? { output: "standalone" as const } : {}),
     images: {
         ...(isStaging ? { unoptimized: true } : {}),
@@ -13,6 +14,9 @@ const nextConfig: NextConfig = {
     },
     async redirects() {
         return [
+            { source: "/event", destination: "/events", permanent: true },
+            { source: "/event/:path*", destination: "/events/:path*", permanent: true },
+            { source: "/partners/dlink", destination: "/partners/d-link", permanent: true },
             { source: "/industries/telecomunication", destination: "/industries/telecom", statusCode: 301 },
             { source: "/services/cybersecurity", destination: "/services/cyber-security", permanent: true },
             { source: "/services/custom-software", destination: "/services/custom-software-development", permanent: true },

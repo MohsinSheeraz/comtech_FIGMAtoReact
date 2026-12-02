@@ -11,10 +11,10 @@ type L = [string, string];
 
 const svc: L[] = [
   ["Cybersecurity", "/services/cyber-security"],
-  ["Networking & IT Infrastructure", "/services/network-support"],
-  ["Data Center & Cloud Solution", "/services/data-center"],
-  ["IT Services & Managed Services", "/services/managed-it-services"],
-  ["Custom Software Development", "/services/custom-software-development"],
+  ["Network & IT Infrastructure", "/services/network-support"],
+  ["Data Center & Cloud Solutions", "/services/data-center"],
+  ["IT & Managed Services", "/services/managed-it-services"],
+  ["Software Development", "/services/custom-software-development"],
 ];
 const ql: L[] = [
   ["Home", "/"],

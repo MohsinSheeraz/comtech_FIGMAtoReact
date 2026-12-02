@@ -95,6 +95,12 @@ const homepageLogoOverrides: Record<string, Logo> = {
     "Ubiquiti",
     "h-[48px] w-[48px] sm:h-[58px] sm:w-[58px]",
   ),
+  Sangfor: whiteWordmark(
+    "Sangfor",
+    "/images/partner-logos/sangfor-transparent.png",
+    "Sangfor",
+    "h-[38px] w-[38px] sm:h-[44px] sm:w-[44px]",
+  ),
   "TP-Link": whiteWordmark(
     "TP-Link",
     "/images/tplinkLogo.png",

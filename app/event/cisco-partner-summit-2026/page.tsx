@@ -13,7 +13,7 @@ import { summit as s } from "@/lib/eventData";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/events/cisco-partner-summit-2026", {
-    alternates: { canonical: "https://comtech.net.pk/events/cisco-partner-summit-2026/" },
+    alternates: { canonical: "https://comtech.net.pk/events/cisco-partner-summit-2026" },
   });
 }
 
@@ -47,8 +47,8 @@ export default function CiscoPartnerSummit() {
         eyebrow={s.pill}
         title={
           <>
-            Comtech Associates CEO Farooq Zaheer at Cisco Partner{" "}
-            <span className="text-[#2ab9e8]">Summit 2026</span>
+            Comtech Associates at Cisco Partner Summit 2026:{" "}
+            <span className="text-[#2ab9e8]">A Recap</span>
           </>
         }
         lead={s.lead}

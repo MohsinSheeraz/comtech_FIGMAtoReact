@@ -1,6 +1,6 @@
 export const eventsHero = {
-  title: "Events",
-  text: "Where Comtech shows up: summits, expos, and conversations with the partners and customers shaping Pakistan’s IT landscape.",
+  title: "Past Event Recaps",
+  text: "A look back at the summits, expos, and conversations Comtech joined with the partners and customers shaping Pakistan’s IT landscape.",
 };
 
 export const events = [
@@ -32,7 +32,7 @@ export const events = [
 
 export const summit = {
   pill: "Event recap | Vancouver, Canada | 26–28 October 2026",
-  title: "Comtech Associates at Cisco Partner Summit 2026",
+  title: "Comtech Associates’ Cisco Partner Summit 2026 Recap",
   lead: "Comtech CEO Farooq Zaheer represented the company at Cisco’s global partner gathering in Vancouver.",
   text: "The 26–28 October summit brought Cisco’s partner community together for conversations about strategy, product direction, partner growth, security, networking, and AI.",
 
@@ -99,7 +99,6 @@ export const summit = {
             time: "7:30 PM",
             title:
               "Dinner with Cisco’s Gulf and Levant partner community, hosted by Cisco’s partner sales leadership",
-            meta: "Venue close to the convention centre, to be confirmed",
           },
         ],
       },
@@ -254,15 +253,15 @@ export const summit = {
     items: [
       {
         title: "Cisco’s AI-Era Platform, Seen From Pakistan",
-        text: "What One Cisco and the Cisco 360 Partner Program mean for a partner serving an emerging market.",
+        text: "What One Cisco and the Cisco 360 Partner Program meant for a partner serving an emerging market.",
       },
       {
         title: "Securing Regulated Industries",
-        text: "How Pakistani banks and other regulated sectors are preparing for the State Bank’s Cyber Shield strategy and the national push for security operations centers.",
+        text: "How Pakistani banks and other regulated sectors were preparing for the State Bank’s Cyber Shield strategy and the national push for security operations centers.",
       },
       {
         title: "From SMB Partner To Premier Integrator",
-        text: "What it takes to grow a Cisco partnership, one credential at a time.",
+        text: "What it took to grow a Cisco partnership, one credential at a time.",
       },
       {
         title: "The Data Center That Cannot Go Down",
@@ -270,11 +269,11 @@ export const summit = {
       },
       {
         title: "The Network As A Business Decision",
-        text: "Why Wi-Fi 7 and network refresh planning now belong in the boardroom, not just the server room.",
+        text: "The summit put Wi-Fi 7 and network refresh planning on the boardroom agenda, not just in the server room.",
       },
       {
         title: "Pakistan’s Place In A Global Partner Ecosystem",
-        text: "What a Pakistani integrator brings to Cisco’s worldwide partner community, and what it takes home.",
+        text: "What a Pakistani integrator brought to Cisco’s worldwide partner community, and what it took home.",
       },
     ],
   },
@@ -286,11 +285,11 @@ export const summit = {
     image: "/images/CiscoSummitCompany.png",
     imageCaption: "Enterprise networking. Security. Infrastructure.",
     delivers: [
-      "Networking and IT Infrastructure",
+      "Network & IT Infrastructure",
       "Cybersecurity",
-      "Data Center and Cloud",
-      "Managed IT Services",
-      "Custom Software Development",
+      "Data Center & Cloud Solutions",
+      "IT & Managed Services",
+      "Software Development",
     ],
     cards: [
       {

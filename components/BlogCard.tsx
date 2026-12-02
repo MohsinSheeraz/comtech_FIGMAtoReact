@@ -3,13 +3,32 @@ import Link from "next/link";
 import { Btn } from "./Button";
 import type { Post } from "@/lib/posts";
 
+const excerptLimit = 80;
+
+function shortenExcerpt(excerpt: string, limit = excerptLimit) {
+  const words = excerpt.trim().split(/\s+/);
+  let shortened = "";
+
+  for (const word of words) {
+    const next = shortened ? `${shortened} ${word}` : word;
+    if (next.length > limit) {
+      return `${shortened || word}…`;
+    }
+    shortened = next;
+  }
+
+  return shortened;
+}
+
 export function BlogCard({
   post,
-  clampExcerpt = false,
+  truncateExcerpt = false,
 }: {
   post: Post;
-  clampExcerpt?: boolean;
+  truncateExcerpt?: boolean;
 }) {
+  const excerpt = truncateExcerpt ? shortenExcerpt(post.excerpt) : post.excerpt;
+
   return (
     <article className="group flex flex-col border border-gray-700 rounded-[30px] p-6 transition-transform duration-300 ease-out hover:-translate-y-1">
       <Link
@@ -39,8 +58,8 @@ export function BlogCard({
       <h3 className="mt-4 text-[26px] font-medium leading-[34px] tracking-tighter">
         {post.title}
       </h3>
-      <p className={`mt-4 text-[18px]! leading-[31px]! tracking-tighter! ${clampExcerpt ? "line-clamp-2" : ""}`}>
-        {post.excerpt}
+      <p className="mt-4 text-[18px]! leading-[31px]! tracking-tighter!">
+        {excerpt}
       </p>
       <div className="mt-8">
         <Btn v="o" href={`/blog/${post.slug}`}>

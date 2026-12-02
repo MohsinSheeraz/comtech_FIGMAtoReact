@@ -15,6 +15,7 @@ export const Hero = ({
   text,
   primary,
   secondary,
+  secondaryHref = "/services",
   globe,
   logos = true,
   className,
@@ -25,6 +26,7 @@ export const Hero = ({
   text?: React.ReactNode;
   primary: string;
   secondary?: string;
+  secondaryHref?: string;
   globe?: boolean;
   logos?: boolean;
   className?: string;
@@ -56,7 +58,7 @@ export const Hero = ({
     <div className="row" style={{ marginTop: globe ? 24 : 0 }}>
       <Btn href="/contact-us">{primary}</Btn>
       {secondary && (
-        <Btn v="o" href="/services">
+        <Btn v="o" href={secondaryHref}>
           {secondary}
         </Btn>
       )}

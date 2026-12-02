@@ -6,8 +6,8 @@ import {
 } from "@/components/PartnerDetail";
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/partners/dlink", {
-    alternates: { canonical: "https://comtech.net.pk/partners/dlink" },
+  return pageMetadata("/partners/d-link", {
+    alternates: { canonical: "https://comtech.net.pk/partners/d-link" },
   });
 }
 

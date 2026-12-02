@@ -4,6 +4,7 @@ import Image from "next/image";
 import { CtaPanel } from "@/components/CtaPanel";
 import { PageGlows } from "@/components/Glow";
 import { Hero } from "@/components/Hero";
+import { FaLinkedinIn } from "react-icons/fa";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/leadership", {
@@ -14,12 +15,25 @@ export function generateMetadata(): Promise<Metadata> {
 const frameBg =
   "linear-gradient(180deg, transparent 8.06%, rgba(69, 22, 187, 0.42) 43.03%, #040404 80.62%)";
 
+type Person = {
+  name: string;
+  role: string;
+  bio: string;
+  linkedin?: string;
+  img: string;
+  w: number;
+  h: number;
+  text: string;
+  pic: string;
+};
+
 // rows are 12px high on desktop: [row-start, row-span] per card, copied from the Figma stagger
-const people = [
+const people: Person[] = [
   {
     name: "Muhammad Farooq Zaheer",
     role: "CEO, Comtech Associates",
     bio: "Leads Comtech Associates' strategic direction and overall business operations. Represented Comtech at the 27th ITCN Asia in Lahore, showcasing enterprise Cisco solutions alongside Cisco teams, and has overseen milestone deployments including Bank Islami's Cisco ACI rollout and disaster recovery network migration.",
+    linkedin: "https://www.linkedin.com/in/farooqzaheer/",
     img: "/images/Muhammad_Farooq_Zaheer.webp",
     w: 699,
     h: 659,
@@ -30,6 +44,7 @@ const people = [
     name: "Rehan Shaikh",
     role: "Director Sales, Pakistan & UAE",
     bio: "Drives sales growth, business development, and customer relationships across Pakistan and the UAE. Represents Comtech at major industry events, including ITCN Asia, and leads the sales relationships behind engagements such as Karakoram Bank's SD-WAN deployment.",
+    linkedin: "https://www.linkedin.com/in/rehanshaikh02/",
     img: "/images/Rehan_Shaikh.webp",
     w: 1024,
     h: 1536,
@@ -88,6 +103,18 @@ export default function Leadership() {
                   </p>
                   <span className="bar mt-8!" />
                   <p className="max-w-[560px] text-[18px] leading-[31px] tracking-tighter">{p.bio}</p>
+                  {p.linkedin && (
+                    <a
+                      href={p.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${p.name} on LinkedIn`}
+                      className="mt-5 inline-flex w-fit items-center gap-2 text-[16px] font-medium text-[#a88aff] transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a88aff]"
+                    >
+                      <FaLinkedinIn size={18} aria-hidden="true" />
+                      LinkedIn profile
+                    </a>
+                  )}
                 </div>
               ) : (
                 <div
@@ -111,7 +138,7 @@ export default function Leadership() {
 
       <CtaPanel
         title="Let's Build Something Together"
-        text="Whether it's one service or all four, a conversation with Comtech's team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
+        text="Whether it's one service or all five, a conversation with Comtech's team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
         label="Request an IT Assessment"
       />
     </main>

@@ -127,7 +127,7 @@ const related = [
     href: "/services/data-center",
   },
   {
-    title: "Networking & IT Infrastructure",
+    title: "Network & IT Infrastructure",
     text: "Hospital, clinic, wireless, and multi-site connectivity.",
     href: "/services/network-support",
   },

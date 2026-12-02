@@ -34,7 +34,7 @@ const services = [
     text: "Public bodies hold data citizens never agreed to lose. Comtech builds secure communication and data management systems, with firewalls and advanced threat protection watched around the clock.",
   },
   {
-    title: "Managed IT Services for Government Agencies",
+    title: "IT & Managed Services for Government Agencies",
     text: "Government managed IT services free internal teams from routine operations. As a managed IT services provider for public entities, Comtech runs helpdesk, desktop support, monitoring, and maintenance, with government IT maintenance services on a clear schedule.",
   },
   {
@@ -138,12 +138,12 @@ const related = [
     href: "/services/cyber-security",
   },
   {
-    title: "Networking & IT Infrastructure",
+    title: "Network & IT Infrastructure",
     text: "Secure department, facility, and multi-site connectivity.",
     href: "/services/network-support",
   },
   {
-    title: "IT Services & Managed IT",
+    title: "IT & Managed Services",
     text: "Helpdesk, desktop support, monitoring, and ongoing operations.",
     href: "/services/managed-it-services",
   },
@@ -178,12 +178,12 @@ export default function Government() {
         className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
         style={{ background: frameBg }}
       >
-        <section className="wrap sec">
+        {/* <section className="wrap sec">
           <SecHead
             title="What Public Sector IT Has to Prove"
             sub="Public systems answer to citizens, auditors, and standards, not just users. Comtech's IT services and consulting for government are built to be specified clearly, delivered on scope, and documented end to end."
           />
-        </section>
+        </section> */}
 
         <section className="wrap sec mt-16!">
           <SecHead title="What We Deliver for Government and Public Entities" />

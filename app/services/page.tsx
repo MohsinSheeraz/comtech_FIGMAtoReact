@@ -26,9 +26,9 @@ const off = [
     "/services/cyber-security",
   ],
   [
-    "Networking & IT Infrastructure",
+    "Network & IT Infrastructure",
     "Network design, deployment, and 24/7 monitoring for banks, hospitals, and enterprises that cannot afford downtime. Covers LAN/WAN architecture, SD-WAN, structured cabling, wireless networking, and network monitoring, delivered by a Cisco Premier Partner with certified engineers on staff.",
-    "Explore Networking & IT Infrastructure",
+    "Explore Network & IT Infrastructure",
     "/services/network-support",
   ],
   [
@@ -38,9 +38,9 @@ const off = [
     "/services/data-center",
   ],
   [
-    "IT Services & Managed IT",
+    "IT & Managed Services",
     "IT staff augmentation, custom software development, asset lifecycle management, and after-sales support, delivered as one accountable partner instead of three separate vendors. Certified engineers across Cisco, AWS, Azure, and DevOps disciplines support your team directly.",
-    "Explore IT Services & Managed IT",
+    "Explore IT & Managed Services",
     "/services/managed-it-services",
   ],
 ];
@@ -69,7 +69,7 @@ const steps: [string, string, string][] = [
 ];
 
 const checks = [
-  "One accountable partner across cybersecurity, networking, data center, and IT services, instead of four separate vendors who don't talk to each other.",
+  "One accountable partner across Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Software Development, instead of separate vendors who don't talk to each other.",
   "A Cisco Premier Partner with certified engineers across Fortinet, Kaspersky, AWS, Azure, and DevOps disciplines, not a generalist reseller.",
   "Physical presence in four Pakistani cities, so deployment and support don't depend on a single remote team.",
   "Ten years and 1000+ delivered projects, with a track record spanning every service Comtech offers, not just one.",
@@ -78,7 +78,7 @@ const checks = [
 const faq = [
   [
     "What services does Comtech Associates offer?",
-    "Four connected practices: cybersecurity, networking and IT infrastructure, data center and cloud solutions, and IT services and managed IT. Each has its own dedicated page with full detail.",
+    "Five connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Software Development. Each has its own dedicated page with full detail.",
   ],
   [
     "Does Comtech work with small and mid-size businesses, or only large enterprises?",
@@ -97,7 +97,7 @@ const faq = [
 const industries = [
   "Banking & Finance",
   "Healthcare",
-  "Public Sector & Govern",
+  "Public Sector & Government",
   "Telecom",
   "Education",
 ];
@@ -112,9 +112,10 @@ export default function Services() {
       <Hero
         className="p-40! mt-14!"
         title="Your Go To Enterprise IT Solutions"
-        text="Comtech Associates delivers four connected IT practices, cybersecurity, networking and infrastructure, data center and cloud, and managed IT, as one accountable partner across Karachi, Islamabad, Lahore, and Quetta, not four disconnected vendors."
+        text="Comtech Associates delivers five connected IT practices, Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Software Development, as one accountable partner across Karachi, Islamabad, Lahore, and Quetta."
         primary="Talk to an IT Consultant"
-        secondary="Explore our Services"
+        secondary="Browse Industries"
+        secondaryHref="/industries"
       />
 
       <div className="relative overflow-x-clip">
@@ -149,17 +150,26 @@ export default function Services() {
               <span className="bar mt-8!" />
               <p className="lead text-[24px] leading-[38px] tracking-tighter">
                 Comtech Associates is an enterprise IT solutions company built
-                around four practices that work together rather than in
-                isolation: cybersecurity, networking and IT infrastructure, data
-                center and cloud solutions, and IT services and managed IT. Most
+                around five practices that work together rather than in
+                isolation: Cybersecurity, Network &amp; IT Infrastructure, Data
+                Center &amp; Cloud Solutions, IT &amp; Managed Services, and
+                Software Development. Most
                 businesses end up coordinating separate vendors for each of
-                these. Comtech delivers all four as one accountable team, so a
+                these. Comtech delivers all five as one accountable team, so a
                 networking decision accounts for the security layer, and a data
                 center migration accounts for the compliance requirements your
                 sector already carries.
               </p>
             </div>
-            <img src="/images/globe-spin.webp" alt="" width={636} height={619} loading="lazy" decoding="async" style={{ height: "auto" }} />
+            <img
+              src="/images/globe-spin.webp"
+              alt=""
+              width={636}
+              height={619}
+              loading="lazy"
+              decoding="async"
+              style={{ height: "auto" }}
+            />
           </section>
 
           <section className="wrap sec">
@@ -196,7 +206,7 @@ export default function Services() {
                   style={{ gridColumn: "1 / -1" }}
                 >
                   <div className="card svc svc-dark gborder-new bg-[#0f0826]!">
-                    <h3 className="h3 h3-lg">Custom Software Development</h3>
+                    <h3 className="h3 h3-lg">Software Development</h3>
                     <p>
                       Custom enterprise application development, legacy system
                       modernization, API integrations, and internal tools, built
@@ -205,7 +215,7 @@ export default function Services() {
                     </p>
                     <div>
                       <Btn href="/services/custom-software-development">
-                        Explore Custom Software Development
+                        Explore Software Development
                       </Btn>
                     </div>
                   </div>
@@ -294,7 +304,7 @@ export default function Services() {
           <div className="card stick aspect-[16/10] overflow-hidden">
             <Image
               src={ComtechRightChoice_SectionImage}
-              alt=""
+              alt="Business professionals connected through a global network"
               width={652}
               height={641}
               style={{ width: "100%", height: "100%", objectFit: "cover" }}
@@ -324,7 +334,7 @@ export default function Services() {
 
       <CtaPanel
         title="Ready to Solve Your IT Challenge?"
-        text="Whether it's one service or all four, a conversation with Comtech's team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
+        text="Whether it's one service or all five, a conversation with Comtech's team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
         label="Request an IT Assessment"
       />
     </main>

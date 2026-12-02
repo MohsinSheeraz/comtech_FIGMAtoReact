@@ -15,28 +15,28 @@ const nav: NavItem[] = [
     label: "Services",
     href: "/services",
     children: [
+       {
+        label: "Network & IT Infrastructure",
+        href: "/services/networking",
+        desc: "Design, deployment and 24/7 monitoring for networks that can't go down.",
+      },
       {
         label: "Cybersecurity",
         href: "/services/cyber-security",
         desc: "24/7 SOC monitoring, VAPT and compliance-aligned protection.",
       },
       {
-        label: "Data Center & Cloud",
+        label: "Data Center & Cloud Solutions",
         href: "/services/data-center",
         desc: "Data center design, migration and hybrid cloud connectivity.",
       },
       {
-        label: "Networking & IT Infrastructure",
-        href: "/services/network-support",
-        desc: "Design, deployment and 24/7 monitoring for networks that can't go down.",
-      },
-      {
-        label: "Managed IT Services",
+        label: "IT & Managed Services",
         href: "/services/managed-it-services",
         desc: "Helpdesk, desktop support and asset lifecycle from one accountable team.",
       },
       {
-        label: "Custom Software Development",
+        label: "Software Development",
         href: "/services/custom-software-development",
         desc: "Internal tools, platforms and integrations built around your workflow.",
       },
@@ -228,7 +228,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
   const [h, setH] = useState(0);
   const panels = useRef<Record<string, HTMLDivElement | null>>({});
   const path = usePathname() ?? "/";
-  const showPostSidebar = posts.length >= 2;
+  const showPostSidebar = posts.length > 2;
 
 
   const isActive = (href: string) =>
@@ -369,9 +369,9 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
                 className="group flex h-full items-center justify-between gap-4 rounded-2xl border border-white/10 p-5 transition-colors hover:border-[#7950e2] hover:bg-white/5"
               >
                 <span>
-                  <span className="block text-[17px] font-medium leading-[24px]">{c.label}</span>
+                  <span className="block text-[18px] font-medium leading-[25px]">{c.label}</span>
                   {c.desc && (
-                    <span className="mt-1 block text-[13px] leading-[20px] text-white/60">{c.desc}</span>
+                    <span className="mt-1 block text-[16px] leading-[24px] text-white/80">{c.desc}</span>
                   )}
                 </span>
                 <ArrowCircle />
@@ -400,8 +400,8 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
                 className="h-[72px] w-[104px] shrink-0 rounded-lg object-cover"
               />
               <span className="min-w-0">
-                <span className="line-clamp-2 block text-[14px] leading-[20px]">{p.title}</span>
-                <span className="mt-1 block text-[12px] text-[#b79cff]">Read More</span>
+                <span className="line-clamp-2 block text-[16px] font-medium leading-[23px]">{p.title}</span>
+                <span className="mt-1 block text-[15px] text-[#c9b6ff]">Read More</span>
               </span>
             </Link>
           ))}

@@ -14,6 +14,10 @@ for (const { partners } of partnerTabs) {
 
 export const LOCKUP_PARTNERS: Record<string, LockupPartner> = {
   ...catalogLockups,
+  hpe: {
+    name: "HPE",
+    src: "/images/partner-logos/hpe-wordmark.svg",
+  },
   dlink: catalogLockups["d-link"],
   broadcom: {
     name: "Broadcom",

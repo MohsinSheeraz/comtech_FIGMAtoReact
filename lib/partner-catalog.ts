@@ -58,7 +58,7 @@ export const partnerTabs: PartnerTab[] = [
   },
   {
     id: "security",
-    label: "Cyber Security",
+    label: "Cybersecurity",
     partners: [
       {
         slug: "fortinet",

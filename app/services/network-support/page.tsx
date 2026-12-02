@@ -118,9 +118,9 @@ const more = [
     "/services/cyber-security",
   ],
   [
-    "Custom Software Development",
+    "Software Development",
     "Custom enterprise application development, legacy system modernization, API integrations, and internal tools, built and supported by the same team that manages your infrastructure, not a vendor who disappears after launch.",
-    "Explore Custom Software Development",
+    "Explore Software Development",
     "/services/custom-software-development",
   ],
   [
@@ -130,9 +130,9 @@ const more = [
     "/services/data-center",
   ],
   [
-    "IT Services & Managed IT",
+    "IT & Managed Services",
     "IT staff augmentation, custom software development, asset lifecycle management, and after-sales support, delivered as one accountable partner instead of three separate vendors. Certified engineers across Cisco, AWS, Azure, and DevOps disciplines support your team directly.",
-    "Explore IT Services & Managed IT",
+    "Explore IT & Managed Services",
     "/services/managed-it-services",
   ],
 ];
@@ -152,11 +152,13 @@ function Feature({
   flip,
   children,
   image,
+  imageAlt,
 }: {
   title: string;
   flip?: boolean;
   children: React.ReactNode;
   image: string;
+  imageAlt: string;
 }) {
   return (
     <div className="grid items-center gap-10 min-[1101px]:grid-cols-2 min-[1101px]:gap-24">
@@ -169,7 +171,7 @@ function Feature({
       >
         <Image
           src={image}
-          alt=""
+          alt={imageAlt}
           width={597}
           height={346}
           className="h-auto w-full rounded-[28px]"
@@ -203,6 +205,8 @@ export default function Networking() {
           </>
         }
         primary="Get a Professional Consult Today"
+        secondary="Explore Cybersecurity"
+        secondaryHref="/services/cyber-security"
       />
 
       {/* capabilities: outer cards peek in from the edges and sit higher, like Figma */}
@@ -317,6 +321,7 @@ export default function Networking() {
           <Feature
             title="Security Built Into the Network, Not Bolted On"
             image="/images/Privacy_Protection.webp"
+            imageAlt="A digital shield protecting a lock on a connected network"
           >
             <p>
               Network segmentation and access controls are designed to support
@@ -334,6 +339,7 @@ export default function Networking() {
             title="Built for the Environments Where Downtime Isn't an Option"
             flip
             image="/images/BuiltForEnvironment.webp"
+            imageAlt="Two professionals reviewing a tablet outside an office building"
           >
             <p>
               We design hospital network infrastructure where a dropped
@@ -354,6 +360,7 @@ export default function Networking() {
           <Feature
             title="Results You Can Verify"
             image="/images/VerifyResults.webp"
+            imageAlt="An hourglass beside a laptop during a work discussion"
           >
             <p>
               Comtech implemented a Fortinet Secure SD-WAN solution for

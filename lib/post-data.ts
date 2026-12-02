@@ -107,7 +107,8 @@ const realPosts: Post[] = [
   {
     slug: "mazda-rx-8-brief-review",
     title: "Mazda RX-8 Brief Review",
-    excerpt: "This is in detail blog for How Mazda RX-8 is very good for drifting",
+    excerpt:
+      "A short review of the Mazda RX-8, focusing on the qualities that make it an engaging choice for drift enthusiasts.",
     author: "Author2",
     date: "15-10-2026",
     category: "Automorts",

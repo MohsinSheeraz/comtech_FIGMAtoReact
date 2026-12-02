@@ -1,50 +1,147 @@
-/* =====================================================================
-   PINNED STORY ("Why Businesses Choose Comtech")
-   Desktop: the whole block (heading, image, one card) is pinned to the screen while the
-   scroll wheel swaps the cards in place. After the last card the page scrolls on normally.
-   Phones, tablets, short windows and "reduce motion" visitors get the classic stacked list.
-   ===================================================================== */
-
-/* ---- classic (non-pinned) mode: cards rise in as they scroll into view ---- */
-.pin-card[data-rise] {
-  opacity: 0;
-  translate: 0 36px;
-  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), translate 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+.why-slider {
+  margin-top: 32px;
 }
-.pin-card[data-rise="1"] { opacity: 1; translate: 0 0; }
 
-.why-dots { display: none; }
-
-/* ---- pinned mode ---- */
-/* scroll length = one screen + one "step" per card change (~62% of a screen each) */
-.why-track.is-pinned {
-  height: calc(100vh / var(--z, 1) + (var(--n) - 1) * 62vh / var(--z, 1));
+.why-slider-row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 14px;
 }
-.why-track.is-pinned .why-sticky {
-  position: sticky;
-  top: 0;
-  height: calc(100vh / var(--z, 1));   /* vh is scaled by the laptop zoom, so undo that (see viewport-scale.css) */
+
+.why-slider .stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  min-width: 0;
+  min-height: 360px;
+  margin: 0;
+  gap: 0;
+}
+
+.why-slider .pin-card {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.why-slider-arrow {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgba(183, 156, 255, 0.4);
+  border-radius: 9999px;
+  background: rgba(16, 8, 38, 0.82);
+  color: white;
+  cursor: pointer;
+  transition:
+    border-color 220ms ease,
+    background-color 220ms ease,
+    color 220ms ease,
+    transform 220ms ease;
+}
+
+.why-slider-arrow:hover {
+  transform: scale(1.06);
+  border-color: #b79cff;
+  background: #5724d8;
+}
+
+.why-slider-arrow:focus-visible,
+.why-dots button:focus-visible {
+  outline: 2px solid #b79cff;
+  outline-offset: 3px;
+}
+
+.why-pagination {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.why-dots {
   display: flex;
   align-items: center;
-}
-.why-track.is-pinned .why { width: 100%; align-items: center; }
-
-/* all cards sit in the same grid cell; the stage is as tall as the tallest card */
-.why-track.is-pinned .stack { display: grid; gap: 0; margin-top: 34px; }
-.why-track.is-pinned .pin-card { grid-area: 1 / 1; will-change: transform, opacity; transform-origin: 50% 60%; }
-
-/* the whole block is pinned, so the image no longer needs its own sticky behaviour */
-.why-track.is-pinned .stick { position: static; }
-.why-track.is-pinned .stick img {
-  max-height: calc(100vh / var(--z, 1) - 150px);
-  object-fit: cover;
+  justify-content: center;
+  gap: 5px;
 }
 
-.why-track.is-pinned .why-dots { display: flex; align-items: center; gap: 8px; margin-top: 26px; }
-.why-dots i {
-  display: block; width: 8px; height: 8px; border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.22);
-  transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1), background 0.4s ease;
+.why-dots button {
+  display: grid;
+  width: 25px;
+  height: 24px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
 }
-.why-dots i[data-active] { width: 30px; background: #7950e2; }
-.why-dots span { margin-left: 10px; font-size: 13px; letter-spacing: 0.04em; color: rgba(255, 255, 255, 0.55); font-variant-numeric: tabular-nums; }
+
+.why-dots button span {
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.28);
+  transition:
+    width 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 320ms ease;
+}
+
+.why-dots button[aria-current="true"] span {
+  width: 24px;
+  background: #9c7aff;
+}
+
+.why-count {
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+}
+
+.why-media {
+  padding: 22px;
+  border-radius: 35px;
+}
+
+.why-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 30px;
+}
+
+@media (max-width: 1100px) {
+  .why-slider-row {
+    grid-template-columns: 36px minmax(0, 1fr) 36px;
+    gap: 8px;
+  }
+
+  .why-slider-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .why-slider .stack {
+    min-height: 340px;
+  }
+
+  .why-media {
+    padding: 12px;
+    border-radius: 26px;
+  }
+
+  .why-media img {
+    border-radius: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .why-slider-arrow,
+  .why-dots button span {
+    transition: none;
+  }
+}

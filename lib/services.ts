@@ -7,8 +7,9 @@ const MANAGED_IT = "Most businesses juggle a staffing agency, a hardware reselle
 export const services = [
   {
     number: "01",
-    t: "Networking Infrastructure",
+    t: "Network & IT Infrastructure",
     href: "/services/network-support",
+    summary: "Design, deploy and manage business networks.",
     p: S1,
     img: "Hand_shake",
     bullets: [
@@ -23,6 +24,7 @@ export const services = [
     number: "02",
     t: "Cybersecurity",
     href: "/services/cyber-security",
+    summary: "Protect systems, users and data around the clock.",
     p: CYBER,
     img: "Privacy_Protection",
     bullets: [
@@ -36,6 +38,7 @@ export const services = [
     number: "03",
     t: "Data Center & Cloud Solutions",
     href: "/services/data-center",
+    summary: "Build, migrate and support data centers and cloud.",
     p: DATA_CENTER,
     img: "Cloud_Services",
     bullets: [
@@ -48,8 +51,9 @@ export const services = [
   },
   {
     number: "04",
-    t: "Custom Software Development",
+    t: "Software Development",
     href: "/services/custom-software-development",
+    summary: "Build custom software, integrations and business tools.",
     p: SOFTWARE,
     img: "Custom_Software_development",
     bullets: [
@@ -62,8 +66,9 @@ export const services = [
   },
   {
     number: "05",
-    t: "IT Services & Managed IT",
+    t: "IT & Managed Services",
     href: "/services/managed-it-services",
+    summary: "Keep IT operations, users and assets supported.",
     p: MANAGED_IT,
     img: "IT_Management",
     bullets: [

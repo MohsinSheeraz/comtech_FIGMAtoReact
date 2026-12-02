@@ -54,8 +54,8 @@ export function TestimonialCarousel() {
   };
   const t = items[i];
   return (
-    <div className="mt-8 sm:mt-12 min-[1101px]:mt-20">
-      <div className="max-w-[640px]">
+    <div className="mt-8 sm:mt-12 md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] md:items-center md:gap-8 min-[1101px]:mt-20 min-[1101px]:grid-cols-[minmax(0,1fr)_minmax(0,636px)]">
+      <div className="min-w-0 max-w-[640px]">
         <h2 className="h2">
           We Provide Real Results,
           <br />
@@ -96,6 +96,18 @@ export function TestimonialCarousel() {
             <Arrow dir="r" />
           </button>
         </div>
+      </div>
+      <div className="relative mx-auto hidden aspect-square w-full max-w-[636px] md:block">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/images/globe-spin.webp"
+          alt=""
+          width={636}
+          height={619}
+          loading="lazy"
+          decoding="async"
+          className="h-full w-full object-contain"
+        />
       </div>
     </div>
   );

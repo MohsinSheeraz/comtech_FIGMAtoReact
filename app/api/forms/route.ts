@@ -55,7 +55,9 @@ function parseSubmission(
     const name = readText(fields, "fullName", 120, true);
     const email = readText(fields, "email", 254, true);
     const company = readText(fields, "company", 200);
-    const phone = readText(fields, "phone", 40);
+    const phone = readText(fields, "phone", 40, true);
+    const country = readText(fields, "country", 120);
+    const city = readText(fields, "city", 120);
     const service = readText(fields, "service", 120);
     const message = readText(fields, "message", 4000);
     if (
@@ -63,6 +65,8 @@ function parseSubmission(
       email === null ||
       company === null ||
       phone === null ||
+      country === null ||
+      city === null ||
       service === null ||
       message === null ||
       !validEmail(email)
@@ -77,7 +81,9 @@ function parseSubmission(
         `Name: ${name}`,
         `Company: ${company || "(not provided)"}`,
         `Email: ${email}`,
-        `Phone: ${phone || "(not provided)"}`,
+        `Phone: ${phone}`,
+        `Country: ${country || "(not provided)"}`,
+        `City: ${city || "(not provided)"}`,
         `Service: ${service || "(not provided)"}`,
         `Message: ${message || "(not provided)"}`,
       ].join("\n"),
@@ -220,13 +226,13 @@ export async function POST(request: Request) {
   const from = process.env.FORM_FROM_EMAIL?.trim();
   if (!siteKey || !secretKey) {
     return fail(
-      "Online spam protection is not configured yet. Please call +92 21 3440 4440.",
+      "Online spam protection is not configured yet. Please call +92 213 4404440.",
       503,
     );
   }
   if (!resendApiKey || !from) {
     return fail(
-      "Online form delivery is being configured. Please call +92 21 3440 4440.",
+      "Online form delivery is being configured. Please call +92 213 4404440.",
       503,
     );
   }

@@ -26,7 +26,7 @@ const stats: [string, string][] = [
 
 const services = [
   {
-    title: "Managed IT Services for Banks",
+    title: "IT & Managed Services for Banks",
     text: "Managed IT services for banks that keep core systems, branches, and back offices running, with a single team answering when something breaks. Bank IT support that doesn't depend on who happens to be on shift.",
     bullets: [
       "24/7 monitoring and incident response",
@@ -152,7 +152,7 @@ const related = [
     href: "/services/data-center",
   },
   {
-    title: "Networking & IT Infrastructure",
+    title: "Network & IT Infrastructure",
     text: "Branch connectivity, switching, and wireless built for always-on operations.",
     href: "/services/network-support",
   },
@@ -242,12 +242,12 @@ export default function BankingAndFinance() {
           <HowWeWork steps={steps} />
         </section>
 
-        <section className="wrap sec mt-16!">
+        {/* <section className="wrap sec mt-16!">
           <SecHead
             title="Built Around the Standards Banks Answer To"
             sub="Delivery practices are aligned to PCI DSS and ISO 27001 requirements, and applied to the frameworks your institution actually reports against."
           />
-        </section>
+        </section> */}
 
         <section className="wrap sec mt-16!">
           <SecHead

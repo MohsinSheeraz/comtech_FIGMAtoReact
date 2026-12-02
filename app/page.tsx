@@ -11,10 +11,19 @@ import { ServiceCard, StatementCard } from "@/components/ServiceCard";
 import { services } from "@/lib/services";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 import { PartnerSlider } from "@/components/PartnerSlider";
+import { TechnologySection } from "@/components/TechnologySection";
 import { PinnedStory } from "@/components/Pinnedstory";
 import { Reveal } from "@/components/Reveal";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/page-seo";
+import {
+  FaCloud,
+  FaCogs,
+  FaCode,
+  FaNetworkWired,
+  FaShieldAlt,
+} from "react-icons/fa";
+import type { IconType } from "react-icons";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/", {
@@ -126,13 +135,39 @@ const fullIndustries: [string, string][] = [
 ];
 
 const driveImages = [
-  "/images/whatDriveus1.webp",
-  "/images/whatDriveus2.webp",
-  "/images/whatDriveus3.webp",
-  "/images/whatDriveus4.webp",
-  "/images/whatDriveus5.webp",
-  "/images/whatDriveus6.webp",
+  {
+    src: "/images/whatDriveus1.webp",
+    alt: "Colleagues collaborating around a laptop",
+  },
+  {
+    src: "/images/whatDriveus2.webp",
+    alt: "Colleagues discussing a project around a laptop",
+  },
+  {
+    src: "/images/whatDriveus3.webp",
+    alt: "A team reviewing charts and business reports",
+  },
+  {
+    src: "/images/whatDriveus4.webp",
+    alt: "Colleagues planning together at a table",
+  },
+  {
+    src: "/images/whatDriveus5.webp",
+    alt: "A digital security lock protecting network equipment",
+  },
+  {
+    src: "/images/whatDriveus6.webp",
+    alt: "Colleagues working together at a computer",
+  },
 ];
+
+const serviceIcons: Record<string, IconType> = {
+  "/services/network-support": FaNetworkWired,
+  "/services/cyber-security": FaShieldAlt,
+  "/services/data-center": FaCloud,
+  "/services/custom-software-development": FaCode,
+  "/services/managed-it-services": FaCogs,
+};
 
 export default function Home() {
   return (
@@ -152,7 +187,6 @@ export default function Home() {
         primary="Connect with Us"
         secondary="Explore our Services"
         globe
-        logos={false}
       />
 
       <section className="wrap mt-8!">
@@ -198,7 +232,7 @@ export default function Home() {
             </div>
             <Image
               src="/images/Hand_shake_two.webp"
-              alt=""
+              alt="Two business professionals shaking hands in front of network screens"
               width={490}
               height={323}
               style={{ width: "100%", height: "100%", objectFit: "cover" }}
@@ -211,34 +245,47 @@ export default function Home() {
         <div className="mx-auto max-w-[1050px]">
           <div className="mb-6 text-center">
             <h2 className="text-[30px] font-medium leading-[38px] tracking-tighter sm:text-[40px] sm:leading-[48px]">
-              IT that works as one system
+              What We Do
             </h2>
             <p className="mx-auto mt-3 max-w-[720px] text-[16px] leading-[26px] tracking-tight text-white/75 sm:text-[18px] sm:leading-[29px]">
-              Comtech designs, secures, and supports the infrastructure
-              Pakistan&apos;s organisations depend on. Explore a service for
-              the details.
+              Five connected services to keep your organization running.
             </p>
           </div>
-          <nav
-            aria-label="Comtech services"
-            className="divide-y divide-white/10 border-y border-white/10"
-          >
-            {services.map((service) => (
-              <Link
-                key={service.href}
-                href={service.href}
-                className="group flex min-h-16 items-center justify-between gap-4 py-4 text-[18px] font-medium leading-6 tracking-tight transition-colors hover:text-[#b79cff] sm:text-[20px]"
-              >
-                <span>{service.t}</span>
-                <span
-                  aria-hidden="true"
-                  className="text-[22px] text-[#b79cff] transition-transform group-hover:translate-x-1"
+          <div className="grid gap-3 sm:grid-cols-2">
+            {services.map((service, index) => {
+              const Icon = serviceIcons[service.href];
+              return (
+                <article
+                  key={service.href}
+                  className={`card gborder-new bg-transparent! p-4! ${
+                    index === services.length - 1 ? "sm:col-span-2" : ""
+                  }`}
                 >
-                  →
-                </span>
-              </Link>
-            ))}
-          </nav>
+                  <div className="flex items-start gap-3">
+                    <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#7950e2]/15 text-[#b79cff]">
+                      <Icon aria-hidden="true" size={20} />
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <h3 className="text-[16px] font-semibold leading-5 tracking-tight">
+                        {service.t}
+                      </h3>
+                      <p className="mt-1 line-clamp-1 text-[14px] leading-5 text-white/70">
+                        {service.summary}
+                      </p>
+                      <Link
+                        href={service.href}
+                        aria-label={`Explore ${service.t} services`}
+                        className="mt-2 inline-flex items-center gap-1 text-[14px] font-medium text-[#b79cff] transition-colors hover:text-white"
+                      >
+                        Explore service
+                        <span aria-hidden="true">→</span>
+                      </Link>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
         </div>
       </section>
 
@@ -266,7 +313,7 @@ export default function Home() {
             cta
           />
           <div className="mx-auto mb-10 flex w-full max-w-[1230px] items-center overflow-visible min-[1101px]:mb-20">
-            {driveImages.map((src, index) => (
+            {driveImages.map(({ src, alt }, index) => (
               <div
                 key={src}
                 className={`w-[20.83%] shrink-0 transition-transform duration-300 ease-out hover:-translate-y-3 ${index ? "-ml-[5%]" : ""} ${index === 0 || index === 5 ? "translate-y-6" : index === 1 || index === 4 ? "translate-y-2" : ""}`}
@@ -274,7 +321,7 @@ export default function Home() {
                 <Image
                   className="h-auto w-full"
                   src={src}
-                  alt=""
+                  alt={alt}
                   width={276}
                   height={276}
                 />
@@ -304,6 +351,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <div className="hidden md:block">
+        <TechnologySection />
+      </div>
 
       <div className="hidden md:block">
         <PinnedStory
@@ -345,10 +396,10 @@ export default function Home() {
             </div>
           ))}
           media={
-            <Reveal as="div" className="card stick" delay={0.15}>
+            <Reveal as="div" className="card why-media" delay={0.15}>
               <Image
                 src="/images/Section_Business_Enterprise.webp"
-                alt=""
+                alt="Business professionals meeting beneath a connected globe graphic"
                 width={652}
                 height={641}
               />

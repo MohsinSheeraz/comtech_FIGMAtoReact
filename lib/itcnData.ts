@@ -73,19 +73,19 @@ export const itcn = {
         href: "/services/cyber-security",
       },
       {
-        title: "Networking & IT Infrastructure",
+        title: "Network & IT Infrastructure",
         text: "Enterprise-grade network infrastructure and vendor-backed deployments that scale with your business.",
         img: "/images/Hand_shake.webp",
         href: "/services/network-support",
       },
       {
-        title: "Data Center",
+        title: "Data Center & Cloud Solutions",
         text: "Data center design, migration, and hybrid cloud connectivity, built around uptime.",
         img: "/images/Cloud_Services.webp",
         href: "/services/data-center",
       },
       {
-        title: "IT Services & Managed IT",
+        title: "IT & Managed Services",
         text: "Custom software development and IT staff augmentation — so your team never runs short.",
         img: "/images/IT_Management.webp",
         href: "/services/managed-it-services",

@@ -50,7 +50,7 @@ const credentials: [string][] = [
   ["Security Partner\nBadge"],
   ["Services Partner\nBadge"],
   ["Cloud & AI Infrastructure\nPartner Badge"],
-  ["Cisco Registered\nRegistration"],
+  ["Secure Enterprise \nInfrastructure"],
   ["SMB & Mid-Market\nBusiness Practice"],
   ["Extended Detection &\nResponse XDR Specialization"],
 ];
@@ -69,7 +69,7 @@ const portfolio = [
   },
   {
     id: 3,
-    title: "Data Center & Cloud",
+    title: "Data Center & Cloud Solutions",
     text: "Data center switching and cloud software that simplify hybrid infrastructure instead of complicating it.",
   },
   {

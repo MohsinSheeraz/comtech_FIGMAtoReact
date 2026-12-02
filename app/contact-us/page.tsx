@@ -11,7 +11,6 @@ export function generateMetadata(): Promise<Metadata> {
   });
 }
 
-
 const details = {
   email: "info@comtech.net.pk",
   phone: "+92 213 4404440",

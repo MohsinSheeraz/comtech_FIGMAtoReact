@@ -13,7 +13,7 @@ import { itcn as d } from "@/lib/itcnData";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/events/itcn-asia-2026", {
-    alternates: { canonical: "https://comtech.net.pk/events/itcn-asia-2026/" },
+    alternates: { canonical: "https://comtech.net.pk/events/itcn-asia-2026" },
   });
 }
 

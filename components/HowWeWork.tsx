@@ -5,12 +5,12 @@ import { ScrollReveal } from "@/components/Scrollreveal";
 
 type Step = [string, string, string];
 
-// Card centre (% of stage) + tilt, measured from Figma
+// Card centre (% of stage) + restrained tilt.
 const slots = [
-    "min-[1101px]:left-[22.7%] min-[1101px]:top-[18.3%] min-[1101px]:rotate-[-6deg]",
-    "min-[1101px]:left-[78%] min-[1101px]:top-[34.1%] min-[1101px]:rotate-[7deg]",
-    "min-[1101px]:left-[22.7%] min-[1101px]:top-[61.5%] min-[1101px]:rotate-[8deg]",
-    "min-[1101px]:left-[72%] min-[1101px]:top-[81.2%] min-[1101px]:rotate-[-8deg]",
+    "min-[1101px]:left-[22.7%] min-[1101px]:top-[18.3%] min-[1101px]:rotate-[-3deg]",
+    "min-[1101px]:left-[78%] min-[1101px]:top-[34.1%] min-[1101px]:rotate-[3deg]",
+    "min-[1101px]:left-[22.7%] min-[1101px]:top-[61.5%] min-[1101px]:rotate-[3deg]",
+    "min-[1101px]:left-[72%] min-[1101px]:top-[81.2%] min-[1101px]:rotate-[-3deg]",
 ];
 
 // Path nodes in the 500x410 stage space (card edges where the dotted line attaches)
@@ -77,10 +77,10 @@ export function HowWeWork({ steps }: { steps: Step[] }) {
                         <span className="text-[34px] font-medium leading-none text-white min-[1101px]:text-[4.4cqw]">
                             {n}
                         </span>
-                        <h3 className="mt-2 text-[22px] font-medium leading-tight tracking-normal text-white min-[1101px]:mt-[0.6cqw] min-[1101px]:text-[2.4cqw]">
+                        <h3 className="mt-2 text-[24px] font-medium leading-tight tracking-normal text-white min-[1101px]:mt-[0.6cqw] min-[1101px]:text-[2.6cqw]">
                             {t}
                         </h3>
-                        <p className="mt-2 text-[15px] leading-[1.5] tracking-normal text-white/90 min-[1101px]:mt-[0.8cqw] min-[1101px]:text-[1.45cqw]">
+                        <p className="mt-2 text-[18px] leading-[1.55] tracking-normal text-white/95 min-[1101px]:mt-[0.8cqw] min-[1101px]:text-[1.8cqw]">
                             {d}
                         </p>
                     </ScrollReveal>

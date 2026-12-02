@@ -12,6 +12,7 @@ import {
   TurnstileField,
   type TurnstileFieldHandle,
 } from "@/components/TurnstileField";
+import { FormPrivacyNotice } from "@/components/FormPrivacyNotice";
 import { collectFormValues } from "@/lib/form-submission";
 
 const field =
@@ -70,7 +71,7 @@ export function EventBookingForm() {
         setErrors(nextErrors);
         if (Object.keys(nextErrors).length > 0) return;
         if (!siteKey) {
-          setStatusMessage("Online form protection is being configured. Please call +92 21 3440 4440.");
+          setStatusMessage("Online form protection is being configured. Please call +92 213 4404440.");
           return;
         }
 
@@ -225,9 +226,12 @@ export function EventBookingForm() {
       </div>
 
       <div className="mt-[30px] flex flex-wrap items-center gap-5">
-        <button type="submit" className="btn p cursor-pointer" disabled={sending}>
-          {sending ? "Sending..." : "Book an Interview"}
-        </button>
+        <div className="flex flex-col items-start">
+          <button type="submit" className="btn p cursor-pointer" disabled={sending}>
+            {sending ? "Sending..." : "Book an Interview"}
+          </button>
+          <FormPrivacyNotice />
+        </div>
         {sent && (
           <p role="status" className="text-[16px] text-white/80">
             Thanks, we&apos;ll confirm a time shortly.

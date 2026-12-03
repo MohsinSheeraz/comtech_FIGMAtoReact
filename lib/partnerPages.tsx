@@ -18,7 +18,7 @@ const pages: PartnerPage[] = [
     category: "Networking & Infrastructure",
     keyword: "Huawei networking solutions",
     description: "Huawei networking solutions for business infrastructure in Pakistan from Comtech Associates.",
-    overview: "Explore Huawei networking solutions for business connectivity and infrastructure. Comtech helps organizations assess requirements, plan deployments, and coordinate technology with the rest of their IT environment.",
+    overview: "Explore Huawei networking solutions for business connectivity and infrastructure. Comtech Associates helps organizations assess requirements, plan deployments, and coordinate technology with the rest of their IT environment.",
     audiences: [
       { title: "Multi-site organizations", text: "Connectivity planning for teams and facilities operating across multiple locations." },
       { title: "Enterprise IT teams", text: "Networking options considered alongside existing infrastructure and operational requirements." },
@@ -38,7 +38,7 @@ const pages: PartnerPage[] = [
     category: "Networking & Infrastructure",
     keyword: "Ubiquiti wireless networking",
     description: "Ubiquiti wireless networking and business connectivity solutions in Pakistan from Comtech Associates.",
-    overview: "Plan Ubiquiti wireless networking around the way people use your offices, campuses, and sites. Comtech helps map coverage needs and fit wireless connectivity into your wider business network.",
+    overview: "Plan Ubiquiti wireless networking around the way people use your offices, campuses, and sites. Comtech Associates helps map coverage needs and fit wireless connectivity into your wider business network.",
     audiences: [
       { title: "Office environments", text: "Wireless coverage planned around users, meeting spaces, and daily operations." },
       { title: "Campuses and facilities", text: "Connectivity considerations for multiple buildings and different user densities." },
@@ -58,7 +58,7 @@ const pages: PartnerPage[] = [
     category: "Networking & Infrastructure",
     keyword: "D-Link business networking",
     description: "D-Link business networking and connectivity solutions in Pakistan from Comtech Associates.",
-    overview: "Explore D-Link business networking for office and site connectivity. Comtech can help assess your network requirements and plan how the selected technology fits with your existing infrastructure.",
+    overview: "Explore D-Link business networking for office and site connectivity. Comtech Associates can help assess your network requirements and plan how the selected technology fits with your existing infrastructure.",
     audiences: [
       { title: "Business offices", text: "Connectivity planning for employees, business applications, and shared workspaces." },
       { title: "Multi-site teams", text: "Network requirements considered across branches and remote facilities." },
@@ -78,7 +78,7 @@ const pages: PartnerPage[] = [
     category: "Networking & Infrastructure",
     keyword: "TP-Link business networking",
     description: "TP-Link business networking and wireless connectivity in Pakistan from Comtech Associates.",
-    overview: "Comtech helps organizations plan TP-Link business networking and wireless connectivity around site needs, users, and the systems already in place.",
+    overview: "Comtech Associates helps organizations plan TP-Link business networking and wireless connectivity around site needs, users, and the systems already in place.",
     audiences: [
       { title: "Small and midsize businesses", text: "Network planning that fits business operations and available IT resources." },
       { title: "Offices and branches", text: "Connectivity requirements mapped across work areas and locations." },
@@ -98,7 +98,7 @@ const pages: PartnerPage[] = [
     category: "Networking & Infrastructure",
     keyword: "H3C enterprise networking",
     description: "H3C enterprise networking and infrastructure solutions in Pakistan from Comtech Associates.",
-    overview: "Evaluate H3C enterprise networking as part of a broader infrastructure plan. Comtech works with organizations to understand requirements, coordinate design, and plan deployment with the surrounding IT environment in view.",
+    overview: "Evaluate H3C enterprise networking as part of a broader infrastructure plan. Comtech Associates works with organizations to understand requirements, coordinate design, and plan deployment with the surrounding IT environment in view.",
     audiences: [
       { title: "Enterprise networks", text: "Infrastructure planning for organizations with complex connectivity needs." },
       { title: "Distributed organizations", text: "Network requirements reviewed across branches, facilities, and teams." },
@@ -117,7 +117,7 @@ const pages: PartnerPage[] = [
     name: "Fortinet",
     category: "Cybersecurity",
     keyword: "Fortinet cybersecurity solutions",
-    description: "Comtech is a Fortinet Advanced Partner (Integrator) in Pakistan, with SD-WAN, OT and SASE specializations and 5 Fortinet Certified Engineers.",
+    description: "Comtech Associates is a Fortinet Advanced Partner (Integrator) in Pakistan, with SD-WAN, OT and SASE specializations and 5 Fortinet Certified Engineers.",
     overview: "Comtech Associates is a Fortinet Advanced Partner in Pakistan, deploying FortiGate firewalls, Secure SD-WAN and managed network security built to close the gaps attackers actually look for.",
     audiences: [
       { title: "Financial services", text: "Security planning for organizations with demanding availability and compliance needs." },
@@ -138,7 +138,7 @@ const pages: PartnerPage[] = [
     category: "Cybersecurity & Infrastructure",
     keyword: "Sangfor cybersecurity and infrastructure",
     description: "Sangfor cybersecurity and infrastructure technology planning in Pakistan from Comtech Associates.",
-    overview: "Consider Sangfor cybersecurity and infrastructure technology alongside your existing systems and business priorities. Comtech helps assess requirements, plan integration, and coordinate deployment.",
+    overview: "Consider Sangfor cybersecurity and infrastructure technology alongside your existing systems and business priorities. Comtech Associates helps assess requirements, plan integration, and coordinate deployment.",
     audiences: [
       { title: "Enterprise organizations", text: "Technology planning for environments with multiple systems and operational stakeholders." },
       { title: "Security teams", text: "Security priorities and integration needs reviewed before a solution is selected." },
@@ -158,7 +158,7 @@ const pages: PartnerPage[] = [
     category: "Servers, Storage & Data Center",
     keyword: "HPE server and data center solutions",
     description: "HPE server and data center solutions planned and supported in Pakistan by Comtech Associates.",
-    overview: "Plan HPE server and data center solutions around your workloads, capacity, resilience, and operating requirements. Comtech can help assess the environment and coordinate infrastructure decisions with networking and cloud.",
+    overview: "Plan HPE server and data center solutions around your workloads, capacity, resilience, and operating requirements. Comtech Associates can help assess the environment and coordinate infrastructure decisions with networking and cloud.",
     audiences: [
       { title: "Enterprise IT teams", text: "Server and data center planning for business-critical workloads." },
       { title: "Growing organizations", text: "Infrastructure options considered alongside capacity and expansion needs." },
@@ -178,7 +178,7 @@ const pages: PartnerPage[] = [
     category: "Servers, Storage & Data Center",
     keyword: "Dell server and data center solutions",
     description: "Dell server and data center solutions planned and supported in Pakistan by Comtech Associates.",
-    overview: "Explore Dell server and data center solutions based on your workloads, current infrastructure, and operational goals. Comtech can help scope requirements and plan integration with the rest of your environment.",
+    overview: "Explore Dell server and data center solutions based on your workloads, current infrastructure, and operational goals. Comtech Associates can help scope requirements and plan integration with the rest of your environment.",
     audiences: [
       { title: "Enterprise infrastructure", text: "Server and data center needs reviewed for business-critical applications." },
       { title: "Multi-site organizations", text: "Infrastructure requirements considered across locations and teams." },
@@ -225,12 +225,12 @@ export function toPartnerDetail(page: PartnerPage): PartnerDetailData {
       items: page.solutions,
     },
     why: {
-      title: `Why work with Comtech on ${page.name}?`,
+      title: `Why work with Comtech Associates on ${page.name}?`,
       items: [
         { title: "Start With Your Requirements", text: `Recommendations for ${page.keyword} begin with your environment, priorities, and operating requirements.` },
         { title: "Integration in View", text: `${page.name} technology is considered alongside your network, security, and existing infrastructure.` },
         { title: "One Team Through Delivery", text: "Coordinate assessment, planning, deployment, and support with one accountable team." },
-        { title: "Local Engagement", text: "Comtech supports organizations across Pakistan, with offices in Karachi, Islamabad, Lahore, and Quetta." },
+        { title: "Local Engagement", text: "Comtech Associates supports organizations across Pakistan, with offices in Karachi, Islamabad, Lahore, and Quetta." },
       ],
     },
     status: {
@@ -245,7 +245,7 @@ export function toPartnerDetail(page: PartnerPage): PartnerDetailData {
     faq: {
       title: <>{page.name} questions,{" "}<br />answered.</>,
       items: [
-        [`What ${page.name} solutions can Comtech help with?`, `Comtech can assess and plan ${page.keyword} based on your systems, requirements, and project scope.`],
+        [`What ${page.name} solutions can Comtech Associates help with?`, `Comtech Associates can assess and plan ${page.keyword} based on your systems, requirements, and project scope.`],
         [`How do we choose the right ${page.name} solution?`, "Start by reviewing the current environment, business requirements, integration needs, and support expectations."],
         [`Can ${page.name} technology work with our existing infrastructure?`, "Integration requirements are reviewed during assessment so the proposed approach accounts for existing systems and operations."],
         ["Is support available after implementation?", "Support responsibilities and coverage can be defined as part of the project scope."],
@@ -253,7 +253,7 @@ export function toPartnerDetail(page: PartnerPage): PartnerDetailData {
     },
     cta: {
       title: `Plan your ${page.name} environment.`,
-      text: `Discuss your ${page.keyword} requirements with Comtech. An assessment can map your current environment and identify the right next steps.`,
+      text: `Discuss your ${page.keyword} requirements with Comtech Associates. An assessment can map your current environment and identify the right next steps.`,
       label: `Request a ${page.name} Assessment`,
     },
   };

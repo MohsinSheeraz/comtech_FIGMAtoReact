@@ -32,7 +32,7 @@ const people: Person[] = [
   {
     name: "Muhammad Farooq Zaheer",
     role: "CEO, Comtech Associates",
-    bio: "Leads Comtech Associates' strategic direction and overall business operations. Represented Comtech at the 27th ITCN Asia in Lahore, showcasing enterprise Cisco solutions alongside Cisco teams, and has overseen milestone deployments including Bank Islami's Cisco ACI rollout and disaster recovery network migration.",
+    bio: "Leads Comtech Associates' strategic direction and overall business operations. Represented Comtech Associates at the 27th ITCN Asia in Lahore, showcasing enterprise Cisco solutions alongside Cisco teams, and has overseen milestone deployments including Bank Islami's Cisco ACI rollout and disaster recovery network migration.",
     linkedin: "https://www.linkedin.com/in/farooqzaheer/",
     img: "/images/Muhammad_Farooq_Zaheer.webp",
     w: 699,
@@ -43,7 +43,7 @@ const people: Person[] = [
   {
     name: "Rehan Shaikh",
     role: "Director Sales, Pakistan & UAE",
-    bio: "Drives sales growth, business development, and customer relationships across Pakistan and the UAE. Represents Comtech at major industry events, including ITCN Asia, and leads the sales relationships behind engagements such as Karakoram Bank's SD-WAN deployment.",
+    bio: "Drives sales growth, business development, and customer relationships across Pakistan and the UAE. Represents Comtech Associates at major industry events, including ITCN Asia, and leads the sales relationships behind engagements such as Karakoram Bank's SD-WAN deployment.",
     linkedin: "https://www.linkedin.com/in/rehanshaikh02/",
     img: "/images/Rehan_Shaikh.webp",
     w: 1024,
@@ -77,7 +77,7 @@ export default function Leadership() {
       <PageGlows variant="inner" />
       <Hero
         className="p-40! mt-14!"
-        title={<>Leadership at Comtech<br />Associates</>}
+        title={<>Leadership at Comtech Associates<br />Associates</>}
         text="Meet the team leading our mission to deliver reliable, secure, and scalable IT solutions across Pakistan."
         primary="Talk to an IT Consultant"
         secondary="Explore our Services"
@@ -138,7 +138,7 @@ export default function Leadership() {
 
       <CtaPanel
         title="Let's Build Something Together"
-        text="Whether it's one service or all five, a conversation with Comtech's team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
+        text="Whether it's one service or all five, a conversation with Comtech Associates' team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
         label="Request an IT Assessment"
       />
     </main>

@@ -228,7 +228,7 @@ export function WhyCisco({
 
             <Image
               src="/images/CiscoPartner_NestedImage.webp"
-              alt="Comtech and Cisco partner exhibition booth"
+              alt="Comtech Associates and Cisco partner exhibition booth"
               width={926}
               height={436}
               sizes="(min-width: 1024px) 55vw, 100vw"

@@ -33,7 +33,7 @@ const data: PartnerDetailData = {
   intro: {
     title: "Local expertise, global protection.",
     paragraphs: [
-      "Ransomware, phishing, supply-chain breaches and insider risks keep growing. Comtech pairs its local presence and certified expertise with Kaspersky’s technology to meet them. As an Authorized Kaspersky Partner, Comtech implements, integrates and manages enterprise-level Kaspersky solutions.",
+      "Ransomware, phishing, supply-chain breaches and insider risks keep growing. Comtech Associates pairs its local presence and certified expertise with Kaspersky’s technology to meet them. As an Authorized Kaspersky Partner, Comtech Associates implements, integrates and manages enterprise-level Kaspersky solutions.",
     ],
     tagline:
       "Local knowledge. Global threat intelligence. One accountable partner.",
@@ -152,7 +152,7 @@ const data: PartnerDetailData = {
     items: [
       [
         "Do you cover EDR as well as endpoint protection?",
-        "Yes. Kaspersky Endpoint Security for Business and Kaspersky Endpoint Detection and Response are both part of what Comtech delivers.",
+        "Yes. Kaspersky Endpoint Security for Business and Kaspersky Endpoint Detection and Response are both part of what Comtech Associates delivers.",
       ],
       [
         "Can Kaspersky protect our mail and web traffic?",
@@ -160,7 +160,7 @@ const data: PartnerDetailData = {
       ],
       [
         "We run industrial systems. Is there a fit?",
-        "Kaspersky Industrial CyberSecurity (KICS) is designed for industrial and operational environments, and Comtech can scope it for your site.",
+        "Kaspersky Industrial CyberSecurity (KICS) is designed for industrial and operational environments, and Comtech Associates can scope it for your site.",
       ],
       [
         "What if we only have a small office?",

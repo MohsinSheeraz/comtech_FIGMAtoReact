@@ -1,34 +1,34 @@
 export const itcn = {
   hero: {
-    title: "Comtech and Cisco at ITCN Asia 2026: event recap",
+    title: "Comtech Associates and Cisco at ITCN Asia 2026: event recap",
     text: "Comtech Associates and Cisco presented enterprise technology solutions at the 28th ITCN Asia, held September 22–24, 2026, at Expo Centre Karachi.",
     primary: "View Event Recap",
   },
 
   why: {
     label: "Event Recap",
-    title: "What Comtech and Cisco presented",
+    title: "What Comtech Associates and Cisco presented",
     paragraphs: [
       "Comtech Associates is Pakistan’s enterprise networking, cybersecurity, and IT infrastructure partner, with 10+ years in operation, 1000+ projects delivered, and offices in Karachi, Islamabad, Lahore, and Quetta.",
-      "At ITCN Asia 2026, Comtech and Cisco presented networking, cybersecurity, data center, and collaboration solutions for organisations across Pakistan. Their showcase included Cisco switching, firewalls, routing, Wi-Fi, collaboration devices, servers, IP phones, and Meraki products at Hall 04, booths D-119 to D-124 and D-133 to D-138.",
+      "At ITCN Asia 2026, Comtech Associates and Cisco presented networking, cybersecurity, data center, and collaboration solutions for organisations across Pakistan. Their showcase included Cisco switching, firewalls, routing, Wi-Fi, collaboration devices, servers, IP phones, and Meraki products at Hall 04, booths D-119 to D-124 and D-133 to D-138.",
     ],
   },
 
   find: {
     label: "Event Details",
-    title: "Comtech and Cisco at Expo Centre Karachi",
+    title: "Comtech Associates and Cisco at Expo Centre Karachi",
     image: "/images/ITCNBoothMap.webp",
     imageAlt: "ITCN Asia 2026 booth information for Comtech Associates and Cisco",
     maps: [
       {
         image: "/images/ITCNBoothLocation.svg",
-        alt: "Comtech and Cisco booth location at ITCN Asia",
+        alt: "Comtech Associates and Cisco booth location at ITCN Asia",
         width: 1052,
         height: 592,
       },
       {
         image: "/images/ITCNBoothPlan.svg",
-        alt: "Comtech and Cisco booth plan at ITCN Asia",
+        alt: "Comtech Associates and Cisco booth plan at ITCN Asia",
         width: 826,
         height: 152,
       },
@@ -39,7 +39,7 @@ export const itcn = {
 
   comtechTeam: {
     label: "Leadership",
-    title: "The Comtech team at ITCN Asia",
+    title: "The Comtech Associates team at ITCN Asia",
     people: [
       { name: "Muhammad Farooq Zaheer", role: "CEO", image: "/images/FarooqZaheer_Small.webp" },
       { name: "Abdul Rehman Zaheer", role: "Director", image: "/images/RehmanZaheer_Small.webp" },
@@ -64,7 +64,7 @@ export const itcn = {
   solutions: {
     label: "Our Solutions",
     title: "Solutions Built for Enterprise",
-    sub: "The event showcase reflected the networking, cybersecurity, data center, and managed IT solutions Comtech builds and supports for organisations across Pakistan.",
+    sub: "The event showcase reflected the networking, cybersecurity, data center, and managed IT solutions Comtech Associates builds and supports for organisations across Pakistan.",
     items: [
       {
         title: "Cybersecurity",
@@ -95,7 +95,7 @@ export const itcn = {
 
   showcase: {
     title: "Solutions showcased at ITCN Asia 2026",
-    sub: "The Comtech and Cisco showcase featured networking, security, and collaboration technologies used in enterprise environments across Pakistan.",
+    sub: "The Comtech Associates and Cisco showcase featured networking, security, and collaboration technologies used in enterprise environments across Pakistan.",
     items: [
       {
         title: "Switch",
@@ -109,7 +109,7 @@ export const itcn = {
       },
       {
         title: "Network Router",
-        text: "Cisco Catalyst 8300 and 8200L series Edge Platforms, purpose-built for SD-WAN, security, and multicloud connectivity at the branch, the same routing platform behind Comtech’s SD-WAN deployments.",
+        text: "Cisco Catalyst 8300 and 8200L series Edge Platforms, purpose-built for SD-WAN, security, and multicloud connectivity at the branch, the same routing platform behind Comtech Associates’ SD-WAN deployments.",
         image: "/images/ITCNProductRouter.webp",
       },
       {
@@ -141,7 +141,7 @@ export const itcn = {
   },
 
   awards: {
-    label: "Comtech Track Record",
+    label: "Comtech Associates Track Record",
     title: "Experience behind the event showcase",
     stats: [
       ["10+", "Years in Operation"],

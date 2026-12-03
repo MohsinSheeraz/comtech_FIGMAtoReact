@@ -72,7 +72,7 @@ const checks = [
   "One accountable partner across Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Software Development, instead of separate vendors who don't talk to each other.",
   "A Cisco Premier Partner with certified engineers across Fortinet, Kaspersky, AWS, Azure, and DevOps disciplines, not a generalist reseller.",
   "Physical presence in four Pakistani cities, so deployment and support don't depend on a single remote team.",
-  "Ten years and 1000+ delivered projects, with a track record spanning every service Comtech offers, not just one.",
+  "Ten years and 1000+ delivered projects, with a track record spanning every service Comtech Associates offers, not just one.",
 ];
 
 const faq = [
@@ -81,16 +81,16 @@ const faq = [
     "Five connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Software Development. Each has its own dedicated page with full detail.",
   ],
   [
-    "Does Comtech work with small and mid-size businesses, or only large enterprises?",
+    "Does Comtech Associates work with small and mid-size businesses, or only large enterprises?",
     "Yes. Engagements range from a single office LAN to a multi-city enterprise backbone, and most conversations start with a short assessment of your current environment to size the right solution.",
   ],
   [
-    "Does Comtech serve clients outside Karachi?",
-    "Yes. Comtech has offices in Karachi, Islamabad, Lahore, and Quetta, so deployment and support don't depend on a single remote team.",
+    "Does Comtech Associates serve clients outside Karachi?",
+    "Yes. Comtech Associates has offices in Karachi, Islamabad, Lahore, and Quetta, so deployment and support don't depend on a single remote team.",
   ],
   [
-    "How do I get started with Comtech?",
-    "Start with a conversation. Tell us what you're dealing with and we'll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations begin with a short assessment of your current environment.",
+    "How do I get started with Comtech Associates?",
+    "Start with a conversation. Tell us what you're dealing with and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations begin with a short assessment of your current environment.",
   ],
 ];
 
@@ -155,7 +155,7 @@ export default function Services() {
                 Center &amp; Cloud Solutions, IT &amp; Managed Services, and
                 Software Development. Most
                 businesses end up coordinating separate vendors for each of
-                these. Comtech delivers all five as one accountable team, so a
+                these. Comtech Associates delivers all five as one accountable team, so a
                 networking decision accounts for the security layer, and a data
                 center migration accounts for the compliance requirements your
                 sector already carries.
@@ -238,8 +238,8 @@ export default function Services() {
               Built on Enterprise Grade Technology
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              Comtech&apos;s practice runs on 15 confirmed technology
-              partnerships, including Cisco, where Comtech holds Premier Partner
+              Comtech Associates&apos; practice runs on 15 confirmed technology
+              partnerships, including Cisco, where Comtech Associates holds Premier Partner
               status, alongside Fortinet, Kaspersky, Sangfor, Ubiquiti, TP-Link,
               D-Link, HPE, H3C, Broadcom, and Dell. Which partners apply depends
               on the service, each pillar page lists the specific subset
@@ -257,7 +257,7 @@ export default function Services() {
               Compliance You Can <br /> Count On
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              Comtech&apos;s services are built around the compliance frameworks
+              Comtech Associates&apos; services are built around the compliance frameworks
               Pakistani enterprises are actually held to, not a generic
               international checklist: ISO 27001, PCI DSS, HIPAA, and GDPR where
               relevant, plus Pakistan-specific requirements including the SBP
@@ -293,7 +293,7 @@ export default function Services() {
       <section className="wrap sec max-w-[1764px]! p-5 sm:p-20! mt-20! testing">
         <div className="why">
           <div>
-            <h2 className="h2">Here’s Why Comtech Is The Right Choice</h2>
+            <h2 className="h2">Here’s Why Comtech Associates Is The Right Choice</h2>
             <div className="check">
               {checks.map((c) => (
                 <p key={c}>{c}</p>
@@ -334,7 +334,7 @@ export default function Services() {
 
       <CtaPanel
         title="Ready to Solve Your IT Challenge?"
-        text="Whether it's one service or all five, a conversation with Comtech's team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
+        text="Whether it's one service or all five, a conversation with Comtech Associates' team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
         label="Request an IT Assessment"
       />
     </main>

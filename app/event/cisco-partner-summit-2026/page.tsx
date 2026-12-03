@@ -164,7 +164,7 @@ export default function CiscoPartnerSummit() {
           </div>
 
           <h3 className="mt-16 text-center text-[30px] font-medium leading-[38px] tracking-tighter">
-            What Comtech Delivers
+            What Comtech Associates Delivers
           </h3>
           <div className="chips mt-8">
             {s.company.delivers.map((c, i) => (
@@ -212,8 +212,8 @@ export default function CiscoPartnerSummit() {
       </div>
 
       <CtaPanel
-        title="Explore Comtech’s services"
-        text="Learn more about Comtech’s networking, cybersecurity, data center, and managed IT capabilities."
+        title="Explore Comtech Associates’ services"
+        text="Learn more about Comtech Associates’ networking, cybersecurity, data center, and managed IT capabilities."
         label="Explore Services"
         href="/services"
       />

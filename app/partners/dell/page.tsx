@@ -30,7 +30,7 @@ const data: PartnerDetailData = {
   intro: {
     title: <>A strategic partner, not just a reseller.</>,
     paragraphs: [
-      "Innovation drives sustainable business success, and Comtech helps organizations use Dell technology for efficiency, security and scalability, from the data center to the workstation.",
+      "Innovation drives sustainable business success, and Comtech Associates helps organizations use Dell technology for efficiency, security and scalability, from the data center to the workstation.",
       "We are authorized to sell Dell products with manufacturer-backed support and authenticity assurance. Our certified professionals handle consultation, solution design and post-deployment technical support for small and mid-sized enterprises and large corporations alike.",
     ],
     tagline: "Every product is genuine, performance tested and covered by Dell’s official warranty.",
@@ -140,7 +140,7 @@ const data: PartnerDetailData = {
     items: [
       [
         "Can you supply laptops and servers in one order?",
-        "Yes. Comtech supplies business laptops and desktops, servers, storage, monitors and networking from Dell.",
+        "Yes. Comtech Associates supplies business laptops and desktops, servers, storage, monitors and networking from Dell.",
       ],
       [
         "What does Dell offer for backup?",
@@ -148,7 +148,7 @@ const data: PartnerDetailData = {
       ],
       [
         "Whose warranty covers the hardware?",
-        "Dell’s official warranty covers every product, with Comtech’s after-sales service on top.",
+        "Dell’s official warranty covers every product, with Comtech Associates’ after-sales service on top.",
       ],
       [
         "Do you help work out what to buy?",

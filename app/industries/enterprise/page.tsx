@@ -98,12 +98,12 @@ const why = [
 
 const faq: [string, string][] = [
   [
-    "What does Comtech's enterprise IT service cover?",
+    "What does Comtech Associates' enterprise IT service cover?",
     "Networking, cybersecurity, data center, and managed IT support, delivered by one team across all your sites.",
   ],
   [
     "Can you take over IT from several existing vendors?",
-    "Yes. Comtech inventories what is in place, standardizes it, and consolidates where it makes sense, rather than replacing everything at once.",
+    "Yes. Comtech Associates inventories what is in place, standardizes it, and consolidates where it makes sense, rather than replacing everything at once.",
   ],
   [
     "How do you keep security consistent across branches?",
@@ -111,7 +111,7 @@ const faq: [string, string][] = [
   ],
   [
     "Do you work alongside our in-house IT team?",
-    "Yes. Many organizations keep a core team and add Comtech for coverage, specialist work, or after-hours support.",
+    "Yes. Many organizations keep a core team and add Comtech Associates for coverage, specialist work, or after-hours support.",
   ],
 ];
 
@@ -152,7 +152,7 @@ export default function Enterprise() {
             Site, and System
           </>
         }
-        text="Comtech delivers enterprise IT services for large, multi-site organizations: networking, security, and data center under one accountable team, with enterprise IT support that doesn't change from branch to branch."
+        text="Comtech Associates delivers enterprise IT services for large, multi-site organizations: networking, security, and data center under one accountable team, with enterprise IT support that doesn't change from branch to branch."
         primary="Request an Enterprise IT Assessment"
         secondary="Explore our Services"
       />
@@ -165,7 +165,7 @@ export default function Enterprise() {
         <section className="wrap sec">
           <SecHead
             title="Where Enterprise IT Usually Breaks"
-            sub="Comtech's job is to venture into all three areas and fix whatever is wrong!"
+            sub="Comtech Associates' job is to venture into all three areas and fix whatever is wrong!"
           />
           <div className="grid gap-6 md:grid-cols-3 lg:gap-[28px]">
             {breaks.map((item) => (
@@ -205,7 +205,7 @@ export default function Enterprise() {
         </section>
 
         <section className="wrap sec mt-16!">
-          <SecHead title="Why Enterprises Choose Comtech" />
+          <SecHead title="Why Enterprises Choose Comtech Associates" />
           <NumberedCards items={why} />
         </section>
       </div>

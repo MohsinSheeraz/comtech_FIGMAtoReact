@@ -31,7 +31,7 @@ const data: PartnerDetailData = {
   intro: {
     title: <>From implementation expert to trusted partner.</>,
     paragraphs: [
-      "Broadcom leads in enterprise software infrastructure across private cloud, cybersecurity and mainframe, with a focus on VMware Cloud Foundation. Comtech is an authorized Broadcom partner supporting digital transformation in Pakistan.",
+      "Broadcom leads in enterprise software infrastructure across private cloud, cybersecurity and mainframe, with a focus on VMware Cloud Foundation. Comtech Associates is an authorized Broadcom partner supporting digital transformation in Pakistan.",
       "Our focus is enterprise VMware deployments and cloud infrastructure that move organizations toward a modern private cloud.",
     ],
     tagline:
@@ -134,7 +134,7 @@ const data: PartnerDetailData = {
     items: [
       [
         "What is VMware Cloud Foundation?",
-        "It is Broadcom’s private cloud platform, and the focus of Comtech’s enterprise VMware deployments.",
+        "It is Broadcom’s private cloud platform, and the focus of Comtech Associates’ enterprise VMware deployments.",
       ],
       [
         "What do vSphere and vSAN do?",
@@ -145,7 +145,7 @@ const data: PartnerDetailData = {
         "NSX brings network virtualization and security into the private cloud.",
       ],
       [
-        "Can Comtech see us through to support?",
+        "Can Comtech Associates see us through to support?",
         "Yes. The service runs from consultation through deployment to ongoing support.",
       ],
     ],

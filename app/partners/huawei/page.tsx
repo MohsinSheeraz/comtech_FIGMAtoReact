@@ -38,7 +38,7 @@ const data: PartnerDetailData = {
       </>
     ),
     paragraphs: [
-      "Huawei, founded in 1987, operates in more than 170 countries across networking, cloud, AI and telecommunications. Comtech brings that technology to Pakistan and fits it to local conditions: infrastructure limits, fast-growing demand and tight budgets.",
+      "Huawei, founded in 1987, operates in more than 170 countries across networking, cloud, AI and telecommunications. Comtech Associates brings that technology to Pakistan and fits it to local conditions: infrastructure limits, fast-growing demand and tight budgets.",
       "Regular technical training and post-deployment support keep every Huawei deploymentrunning the way it was designed.",
     ],
     tagline: "Authorized by Huawei, and committed to consistent performance and long-term partnership.",
@@ -98,7 +98,7 @@ const data: PartnerDetailData = {
       <>
         Why organizations choose{" "}
         <br />
-        Comtech for Huawei.
+        Comtech Associates for Huawei.
       </>
     ),
     items: [
@@ -140,20 +140,20 @@ const data: PartnerDetailData = {
     // TODO: answers 2-4 are drafted from the page copy (not in the design), replace with final copy
     items: [
       [
-        "What Huawei status does Comtech hold?",
+        "What Huawei status does Comtech Associates hold?",
         "Comtech Associates is an Authorized Huawei Partner, committed to consistent performance and long-term partnership.",
       ],
       [
-        "Which Huawei products does Comtech deploy?",
+        "Which Huawei products does Comtech Associates deploy?",
         "AirEngine Wi-Fi 6 and S-Series switches, FusionServer, OceanStor and FusionCompute, USG firewalls, and GPON, optical and enterprise routing products.",
     ],
       [
         "Will it work with our existing network?",
-        "Yes. Post-deployment support and regular technical training are part of how Comtech delivers Huawei solutions.",
+        "Yes. Post-deployment support and regular technical training are part of how Comtech Associates delivers Huawei solutions.",
       ],
       [
         "Can Huawei suit a campus network?",
-        "Yes. Comtech has deployed Huawei switches and access points on a university campus serving over 5,000 students.",
+        "Yes. Comtech Associates has deployed Huawei switches and access points on a university campus serving over 5,000 students.",
       ],
     ],
   },

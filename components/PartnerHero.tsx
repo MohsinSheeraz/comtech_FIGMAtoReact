@@ -6,7 +6,7 @@ import { Btn } from "@/components/Button";
 import { EASE } from "@/components/Reveal";
 import { PartnerLockup } from "@/components/PartnerLockup";
 
-/* Partner page hero: text on the left, animated "Comtech + Partner" card on the right.
+/* Partner page hero: text on the left, animated "Comtech Associates + Partner" card on the right.
    Stacks on tablet/phone (text first, card below). Any <br/> in the title is ignored so the
    headline wraps naturally in the narrower column. */
 export function PartnerHero({

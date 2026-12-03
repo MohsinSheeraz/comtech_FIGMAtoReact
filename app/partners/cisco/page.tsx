@@ -30,7 +30,7 @@ export function generateMetadata(): Promise<Metadata> {
 /* ---------- content (copy from the Figma PDF; PLACEHOLDER = not in the design, replace) ---------- */
 
 const intro = {
-  a: "As a certified Cisco partner, Comtech designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
+  a: "As a certified Cisco partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
   b: "We serve enterprises in four major cities, backed by certified engineers, not a reseller who ships hardware and disappears.",
 };
 
@@ -143,7 +143,7 @@ const events = [
   {
     year: "2025",
     title: "Cisco Connect 2025, Dubai",
-    desc: "Comtech represented at Cisco's regional flagship event.",
+    desc: "Comtech Associates represented at Cisco's regional flagship event.",
     href: "/events",
   },
   {
@@ -172,23 +172,23 @@ const faq = {
   items: [
     [
       "Is Cisco technology secure and sustainable?",
-      "Cisco states that it builds products under its Secure Development Lifecycle and has committed to net zero greenhouse gas emissions by 2040 (Cisco Purpose Report 2021). Comtech can walk you through the security features relevant to your deployment.",
+      "Cisco states that it builds products under its Secure Development Lifecycle and has committed to net zero greenhouse gas emissions by 2040 (Cisco Purpose Report 2021). Comtech Associates can walk you through the security features relevant to your deployment.",
     ],
     [
-      "What Cisco partner tier is Comtech?",
+      "What Cisco partner tier is Comtech Associates?",
       "Comtech Associates is recognized as a Cisco Premier Partner (Premier Integrator), backed by seven confirmed Cisco credentials spanning registration, SMB and Mid-Market Business practice, Extended Detection and Response (XDR), Services, Security, Networking, and Cloud & AI Infrastructure.",
     ],
     [
-      "Is Comtech an authorized Cisco reseller, or something more?",
-      "More. Comtech consults, architects, deploys, and supports Cisco environments end to end, the definition of an integrator rather than a reseller.",
+      "Is Comtech Associates an authorized Cisco reseller, or something more?",
+      "More. Comtech Associates consults, architects, deploys, and supports Cisco environments end to end, the definition of an integrator rather than a reseller.",
     ],
     [
-      "Which Cisco products does Comtech deploy?",
+      "Which Cisco products does Comtech Associates deploy?",
       "Enterprise switching and wireless, SD-WAN and routers, data center and cloud infrastructure, IP telephony, service provider infrastructure, and industrial-grade networking equipment.",
     ],
     [
-      "Does Comtech support Cisco deployments after installation?",
-      "Yes. Comtech's Services partner badge covers ongoing support, not just initial deployment.",
+      "Does Comtech Associates support Cisco deployments after installation?",
+      "Yes. Comtech Associates' Services partner badge covers ongoing support, not just initial deployment.",
     ],
   ] as [string, string][],
 };
@@ -356,11 +356,11 @@ export default function Cisco() {
               "radial-gradient(closest-side, rgba(40,95,230,0.45), rgba(40,95,230,0) 100%)",
           }}
         />
-        {/* Why Businesses Choose Comtech as Their Cisco Partner */}
+        {/* Why Businesses Choose Comtech Associates as Their Cisco Partner */}
         <section className="relative pb-16 pt-20 lg:pb-0 lg:pt-[150px]">
           <Container>
             <SectionHeading>
-              Why Businesses Choose Comtech{" "}
+              Why Businesses Choose Comtech Associates{" "}
               <br />
               as Their Cisco Partner
             </SectionHeading>
@@ -413,7 +413,7 @@ export default function Cisco() {
                   </h3>
                   <Underline className="mt-6" />
                   <p className="mt-5 text-[17px] leading-[29px] text-white/85 lg:text-[18px] lg:leading-[31px]">
-                    Cisco&apos;s recognition of Comtech&apos;s technical delivery
+                    Cisco&apos;s recognition of Comtech Associates&apos; technical delivery
                     capability
                   </p>
                   <Link

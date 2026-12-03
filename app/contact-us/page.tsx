@@ -22,7 +22,7 @@ const socials = [
   {
     label: "Facebook",
     Icon: FaFacebookF,
-    href: "https://www.facebook.com/Comtech.Associates",
+    href: "https://www.facebook.com/Comtech Associates.Associates",
   },
   {
     label: "Instagram",

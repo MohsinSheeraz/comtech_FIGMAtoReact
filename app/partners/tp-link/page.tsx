@@ -30,7 +30,7 @@ const data: PartnerDetailData = {
   intro: {
     title: <>An authorized partner, not just a supplier.</>,
     paragraphs: [
-      "Seamless connectivity is now essential for businesses, institutions, service providers and homes. As an Authorized TP-Link Partner, Comtech promotes and supports TP-Link products across Pakistan.",
+      "Seamless connectivity is now essential for businesses, institutions, service providers and homes. As an Authorized TP-Link Partner, Comtech Associates promotes and supports TP-Link products across Pakistan.",
       "We cover the whole journey: consultation, installation and ongoing support, delivered by certified engineers.",
     ],
     tagline: "A strategic technology partner, not only a seller of boxes.",
@@ -96,7 +96,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Why organizations choose Comtech for TP-Link.
+        Why organizations choose Comtech Associates for TP-Link.
         {/* <br />
         not just installed. */}
       </>
@@ -142,19 +142,19 @@ const data: PartnerDetailData = {
     ),
     items: [
       [
-        "What TP-Link status does Comtech hold?",
+        "What TP-Link status does Comtech Associates hold?",
         "Comtech Associates is an Authorized TP-Link Partner.",
       ],
       [
-        "Which TP-Link products does Comtech deliver?",
+        "Which TP-Link products does Comtech Associates deliver?",
         "Archer and Deco routers, Omada access points and controllers, JetStream and Omada switches, outdoor and CPE devices, Tapo and Kasa smart devices, and adapters and extenders.",
       ],
       [
-        "Can Comtech check our existing Wi-Fi?",
+        "Can Comtech Associates check our existing Wi-Fi?",
         "Yes. A Wi-Fi network audit is the first step: we review your coverage and performance, then recommend what to change.",
       ],
       [
-        "Does Comtech support TP-Link after installation?",
+        "Does Comtech Associates support TP-Link after installation?",
         "Yes. Ongoing support is part of the service, alongside consultation and installation.",
       ],
     ],

@@ -31,7 +31,7 @@ const data: PartnerDetailData = {
   intro: {
     title: <>Reliable, innovative and built around your success.</>,
     paragraphs: [
-      "With more than a decade of experience in IT supply and integration, Comtech works with D-Link to deliver networking you can rely on. Every D-Link product we deliver is genuine, performance tested and backed by the manufacturer’s warranty.",
+      "With more than a decade of experience in IT supply and integration, Comtech Associates works with D-Link to deliver networking you can rely on. Every D-Link product we deliver is genuine, performance tested and backed by the manufacturer’s warranty.",
       "Our certified professionals work with D-Link’s regional support teams on consultation, network design, deployment and maintenance.",
     ],
     tagline: "Secure office networks. Campus Wi-Fi. Smart surveillance.",
@@ -97,7 +97,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Why organizations choose Comtech for D-Link.
+        Why organizations choose Comtech Associates for D-Link.
 
         {/* <br />
         not just installed. */}
@@ -144,19 +144,19 @@ const data: PartnerDetailData = {
     ),
     items: [
       [
-        "Is Comtech an authorized D-Link partner?",
-        "Yes. Comtech supplies D-Link networking products with consultation, technical expertise and after-sales support.",
+        "Is Comtech Associates an authorized D-Link partner?",
+        "Yes. Comtech Associates supplies D-Link networking products with consultation, technical expertise and after-sales support.",
       ],
       [
-        "Which D-Link products does Comtech deliver?",
+        "Which D-Link products does Comtech Associates deliver?",
         "Switches, routers and access points, CCTV and IP cameras, NAS storage, and network accessories such as patch panels and media converters.",
       ],
       [
         "Are the products genuine?",
-        "Yes. Comtech states that every D-Link product it delivers is genuine, performance tested and backed by manufacturer warranties.",
+        "Yes. Comtech Associates states that every D-Link product it delivers is genuine, performance tested and backed by manufacturer warranties.",
       ],
       [
-        "Does Comtech help with design and installation?",
+        "Does Comtech Associates help with design and installation?",
         "Yes. Certified professionals handle consultation, network design, deployment and maintenance.",
       ],
     ],

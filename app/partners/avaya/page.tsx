@@ -38,7 +38,7 @@ const data: PartnerDetailData = {
       </>
     ),
     paragraphs: [
-      "Customers, staff and partners all expect to reach you, and to be heard clearly when they do. Comtech helps organizations plan, deploy and support Avaya communications so calls, meetings and customer conversations just work.",
+      "Customers, staff and partners all expect to reach you, and to be heard clearly when they do. Comtech Associates helps organizations plan, deploy and support Avaya communications so calls, meetings and customer conversations just work.",
       "Our certified engineers integrate Avaya into your existing IT environment and support it after go-live.",
     ],
     tagline: "Plan it. Deploy it. Keep it running.",
@@ -140,7 +140,7 @@ const data: PartnerDetailData = {
     // TODO: answers 2-4 are drafted from the page copy (not in the design), replace with final copy
     items: [
       [
-        "What status does Comtech hold with Avaya?",
+        "What status does Comtech Associates hold with Avaya?",
         "Comtech Associates is an Authorized Avaya Partner.",
       ],
       [
@@ -149,11 +149,11 @@ const data: PartnerDetailData = {
       ],
       [
         "Will it work with our existing network?",
-        "Comtech integrates Avaya into your existing IT and network environment as part of each deployment.",
+        "Comtech Associates integrates Avaya into your existing IT and network environment as part of each deployment.",
       ],
       [
         "Who supports it afterward?",
-        "Comtech continues to support the deployment after go-live.",
+        "Comtech Associates continues to support the deployment after go-live.",
       ],
     ],
   },

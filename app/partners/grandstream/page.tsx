@@ -30,7 +30,7 @@ const data: PartnerDetailData = {
   intro: {
     title: <>Genuine Grandstream. Certified deployment.</>,
     paragraphs: [
-      "Reliable communication and connectivity are now business-critical. Comtech and Grandstream bring scalable, high-speed and affordable systems to enterprises, educational institutions and service providers.",
+      "Reliable communication and connectivity are now business-critical. Comtech Associates and Grandstream bring scalable, high-speed and affordable systems to enterprises, educational institutions and service providers.",
       "Our Authorized Partner status guarantees genuine Grandstream solutions, and our engineers have the skills to deploy and support VoIP, Wi-Fi and networking.",
     ],
     tagline:
@@ -141,7 +141,7 @@ const data: PartnerDetailData = {
     items: [
       [
         "Is it genuine Grandstream?",
-        "Yes. Comtech’s Authorized Partner status guarantees genuine Grandstream solutions.",
+        "Yes. Comtech Associates’ Authorized Partner status guarantees genuine Grandstream solutions.",
       ],
       [
         "Can several sites be managed together?",

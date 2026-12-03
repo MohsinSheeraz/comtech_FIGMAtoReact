@@ -27,7 +27,7 @@ const socials = [
   {
     label: "Facebook",
     Icon: FaFacebookF,
-    href: "https://www.facebook.com/Comtech.Associates",
+    href: "https://www.facebook.com/Comtech Associates.Associates",
   },
   {
     label: "Instagram",
@@ -42,7 +42,7 @@ const socials = [
   // {
   //   label: "Twitter",
   //   Icon: FaTwitter,
-  //   href: "https://twitter.com/Comtech.Associates",
+  //   href: "https://twitter.com/Comtech Associates.Associates",
   // },
 ];
 

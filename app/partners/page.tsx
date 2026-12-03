@@ -17,21 +17,20 @@ export function generateMetadata(): Promise<Metadata> {
   });
 }
 
-
 const why = {
   heading: "Why the Partner Behind the Product Matters",
-  text: "Anyone can put a vendor’s logo on a website. A certified partnership means Comtech’s engineers hold active certifications on that platform, get direct vendor-level support when something’s urgent, and have real product and pricing access, not a general reseller markup.",
+  text: "Anyone can put a vendor’s logo on a website. A certified partnership means Comtech Associates’ engineers hold active certifications on that platform, get direct vendor-level support when something’s urgent, and have real product and pricing access, not a general reseller markup.",
   alt: "Business professionals shaking hands in front of a global network overlay",
 };
 
 const intro = {
-  a: "As a certified Cisco partner, Comtech designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
+  a: "As a certified Cisco partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
   b: "We serve enterprises in four major cities, backed by certified engineers, not a reseller who ships hardware and disappears.",
 };
 
 const cta = {
   title: "Ready to Solve Your IT Challenge?",
-  text: "Whether it’s one service or all five, a conversation with Comtech’s team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we’ll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed.",
+  text: "Whether it’s one service or all five, a conversation with Comtech Associates’ team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we’ll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed.",
   label: "Request an IT Assessment",
 };
 
@@ -43,16 +42,14 @@ export default function Partners() {
         logos={false}
         title={
           <>
-            Comtech’s Technology Partners{" "}
-            <br />
+            Comtech Associates’ Technology Partners <br />
             in Pakistan
           </>
         }
         text={
           <>
             15 certified technology partnerships, one accountable team
-            designing,{" "}
-            <br />
+            designing, <br />
             deploying, and supporting all of it.
           </>
         }
@@ -96,7 +93,7 @@ export default function Partners() {
 
         <section className="pb-12 pt-[80px] lg:pb-[76px] lg:pt-[150px]">
           <div className="wrap">
-            <SectionHeading>Here’s all the partners of Comtech</SectionHeading>
+            <SectionHeading>Here’s all the partners of Comtech Associates</SectionHeading>
             <SectionIntro intro={intro} className="mt-4 lg:mt-[29px]" />
             <PartnersTabs />
           </div>

@@ -34,7 +34,7 @@ export type PartnerDetailData = {
 
 // same two-line intro used on the Cisco page
 const WHY_INTRO = {
-  a: "As a certified partner, Comtech designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
+  a: "As a certified partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
   b: "We serve enterprises in four major cities, backed by certified engineers, not a reseller who ships hardware and disappears.",
 };
 
@@ -118,7 +118,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
           </Container>
         </section>
 
-        {/* why Comtech (numbered 01-04) */}
+        {/* why Comtech Associates (numbered 01-04) */}
         <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
           <Container>
             <SectionHeading>{d.why.title}</SectionHeading>

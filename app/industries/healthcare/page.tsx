@@ -27,19 +27,19 @@ const stats: [string, string][] = [
 const services = [
   {
     title: "Cybersecurity for Healthcare",
-    text: "Cybersecurity for healthcare means protecting the records, devices, and connections clinicians rely on, without slowing them down. Comtech builds healthcare IT security around the cyber security threats in healthcare that matter most, from ransomware to stolen patient records.",
+    text: "Cybersecurity for healthcare means protecting the records, devices, and connections clinicians rely on, without slowing them down. Comtech Associates builds healthcare IT security around the cyber security threats in healthcare that matter most, from ransomware to stolen patient records.",
   },
   {
     title: "Managed IT for Healthcare",
-    text: "Managed IT services for healthcare take routine IT off clinical and administrative teams. As a managed service provider for healthcare, Comtech handles helpdesk, desktop support, and monitoring, with IT support for medical staff who can't wait on hold.",
+    text: "Managed IT services for healthcare take routine IT off clinical and administrative teams. As a managed service provider for healthcare, Comtech Associates handles helpdesk, desktop support, and monitoring, with IT support for medical staff who can't wait on hold.",
   },
   {
     title: "Healthcare Data Center and Disaster Recovery",
-    text: "A healthcare data center needs a plan for the day something fails. Comtech designs, migrates, and supports data center environments with disaster recovery built in, using Cisco and HPE.",
+    text: "A healthcare data center needs a plan for the day something fails. Comtech Associates designs, migrates, and supports data center environments with disaster recovery built in, using Cisco and HPE.",
   },
   {
     title: "Hospital and Clinic IT Infrastructure",
-    text: "Healthcare IT infrastructure has to work at every hour. Comtech designs and supports networks, wireless, and servers for hospitals, multi-site clinics, and labs, so records, imaging, and scheduling stay reachable.",
+    text: "Healthcare IT infrastructure has to work at every hour. Comtech Associates designs and supports networks, wireless, and servers for hospitals, multi-site clinics, and labs, so records, imaging, and scheduling stay reachable.",
   },
 ];
 
@@ -95,19 +95,19 @@ const why = [
 const faq: [string, string][] = [
   [
     "What does a healthcare IT service provider actually do?",
-    "Comtech secures patient data, keeps hospital and clinic systems available, and handles day to day IT support, so clinical and administrative teams can focus on patients.",
+    "Comtech Associates secures patient data, keeps hospital and clinic systems available, and handles day to day IT support, so clinical and administrative teams can focus on patients.",
   ],
   [
     "How do you protect patient records from a data breach?",
     "Layered controls: firewalls and segmentation, endpoint and email protection, access control, and 24/7 monitoring, backed by regular security assessments.",
   ],
   [
-    "Is Comtech HIPAA compliant?",
-    "Comtech's delivery practices are aligned to HIPAA requirements. Compliance itself rests with your organization, and Comtech designs your environment to support it.",
+    "Is Comtech Associates HIPAA compliant?",
+    "Comtech Associates' delivery practices are aligned to HIPAA requirements. Compliance itself rests with your organization, and Comtech Associates designs your environment to support it.",
   ],
   [
     "Can you run a healthcare data center or host our systems?",
-    "Comtech designs, migrates, and supports data center infrastructure, on premises or hybrid. It is an integrator and does not operate colocation facilities.",
+    "Comtech Associates designs, migrates, and supports data center infrastructure, on premises or hybrid. It is an integrator and does not operate colocation facilities.",
   ],
   [
     "Do you support clinics and hospitals across several cities?",
@@ -152,7 +152,7 @@ export default function Healthcare() {
             Records Private and Care Running
           </>
         }
-        text="Comtech is a healthcare IT service provider for hospitals, clinics, and diagnostic centers: healthcare cybersecurity, resilient infrastructure, and managed IT support, built around compliance."
+        text="Comtech Associates is a healthcare IT service provider for hospitals, clinics, and diagnostic centers: healthcare cybersecurity, resilient infrastructure, and managed IT support, built around compliance."
         primary="Request a Healthcare IT Assessment"
         secondary="Explore our Services"
       />
@@ -165,7 +165,7 @@ export default function Healthcare() {
         <section className="wrap sec">
           <SecHead
             title="Two Promises Every Healthcare System Has to Keep"
-            sub="Patients trust you with their records, and clinicians trust the systems to be there. Comtech's healthcare IT solutions and services are built around both. We promise to maintain patient privacy and keep your systems running!"
+            sub="Patients trust you with their records, and clinicians trust the systems to be there. Comtech Associates' healthcare IT solutions and services are built around both. We promise to maintain patient privacy and keep your systems running!"
           />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
             {services.map((service) => (
@@ -185,7 +185,7 @@ export default function Healthcare() {
         <section className="wrap sec mt-16!">
           <SecHead
             title="Experience Carried In From Always-On Sectors"
-            sub="Healthcare shares its hardest requirements with banking: continuity, privacy, and no tolerance for surprises. Comtech has delivered both for regulated financial institutions."
+            sub="Healthcare shares its hardest requirements with banking: continuity, privacy, and no tolerance for surprises. Comtech Associates has delivered both for regulated financial institutions."
           />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
             {experience.map((item) => (
@@ -209,7 +209,7 @@ export default function Healthcare() {
 
         <section className="wrap sec mt-16!">
           <SecHead
-            title="Why Healthcare Teams Choose Comtech"
+            title="Why Healthcare Teams Choose Comtech Associates"
             sub="Clinical teams should never have to think about IT. We make sure they don't."
           />
           <NumberedCards items={why} />

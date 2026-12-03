@@ -31,15 +31,15 @@ const services = [
   },
   {
     title: "Secure Communications and Data Protection",
-    text: "Public bodies hold data citizens never agreed to lose. Comtech builds secure communication and data management systems, with firewalls and advanced threat protection watched around the clock.",
+    text: "Public bodies hold data citizens never agreed to lose. Comtech Associates builds secure communication and data management systems, with firewalls and advanced threat protection watched around the clock.",
   },
   {
     title: "IT & Managed Services for Government Agencies",
-    text: "Government managed IT services free internal teams from routine operations. As a managed IT services provider for public entities, Comtech runs helpdesk, desktop support, monitoring, and maintenance, with government IT maintenance services on a clear schedule.",
+    text: "Government managed IT services free internal teams from routine operations. As a managed IT services provider for public entities, Comtech Associates runs helpdesk, desktop support, monitoring, and maintenance, with government IT maintenance services on a clear schedule.",
   },
   {
     title: "IT Staff Augmentation for Government Projects",
-    text: "When a project needs skilled hands for a fixed period, Comtech supplies IT engineers and technical specialists as part of a broader managed IT engagement. This is government IT staffing for technology work, not general recruitment.",
+    text: "When a project needs skilled hands for a fixed period, Comtech Associates supplies IT engineers and technical specialists as part of a broader managed IT engagement. This is government IT staffing for technology work, not general recruitment.",
   },
 ];
 
@@ -110,24 +110,24 @@ const why = [
 
 const faq: [string, string][] = [
   [
-    "What IT services does Comtech provide for government agencies?",
+    "What IT services does Comtech Associates provide for government agencies?",
     "Infrastructure design and deployment, cybersecurity, managed IT, desktop support, and technical staff augmentation, delivered by one team.",
   ],
   [
-    "Can Comtech provide managed IT for a public entity with multiple departments?",
+    "Can Comtech Associates provide managed IT for a public entity with multiple departments?",
     "Yes. Managed IT engagements are scoped per department or organization-wide, with defined service levels and written reporting.",
   ],
   [
-    "How does Comtech handle security for sensitive public data?",
+    "How does Comtech Associates handle security for sensitive public data?",
     "Layered protection: firewalls, segmentation, endpoint and email security, data center security, and 24/7 monitoring, designed to your classification and policy requirements.",
   ],
   [
-    "Does Comtech provide IT staffing for government projects?",
-    "Comtech provides IT staff augmentation for technology projects, as part of managed IT. It is not a recruitment agency for general government hiring.",
+    "Does Comtech Associates provide IT staffing for government projects?",
+    "Comtech Associates provides IT staff augmentation for technology projects, as part of managed IT. It is not a recruitment agency for general government hiring.",
   ],
   [
-    "Is Comtech a recognized technology partner?",
-    "Yes. Comtech is a Cisco Premier Partner and a Huawei Loyalty Partner, with Fortinet and other vendor partnerships across its 15 technology partners.",
+    "Is Comtech Associates a recognized technology partner?",
+    "Yes. Comtech Associates is a Cisco Premier Partner and a Huawei Loyalty Partner, with Fortinet and other vendor partnerships across its 15 technology partners.",
   ],
 ];
 
@@ -168,7 +168,7 @@ export default function Government() {
             Accountability at Scale
           </>
         }
-        text="Comtech is a trusted IT solutions provider for the public sector: government IT infrastructure, security, and managed IT services for government agencies and public entities."
+        text="Comtech Associates is a trusted IT solutions provider for the public sector: government IT infrastructure, security, and managed IT services for government agencies and public entities."
         primary="Request a Public Sector IT Assessment"
         secondary="Explore our Services"
       />
@@ -181,7 +181,7 @@ export default function Government() {
         {/* <section className="wrap sec">
           <SecHead
             title="What Public Sector IT Has to Prove"
-            sub="Public systems answer to citizens, auditors, and standards, not just users. Comtech's IT services and consulting for government are built to be specified clearly, delivered on scope, and documented end to end."
+            sub="Public systems answer to citizens, auditors, and standards, not just users. Comtech Associates' IT services and consulting for government are built to be specified clearly, delivered on scope, and documented end to end."
           />
         </section> */}
 
@@ -205,7 +205,7 @@ export default function Government() {
         <section className="wrap sec mt-16!">
           <SecHead
             title="Procurement-Ready: What You Can Verify"
-            sub="Public sector buyers need credentials they can check. Comtech's are specific."
+            sub="Public sector buyers need credentials they can check. Comtech Associates' are specific."
           />
           <NumberedCards items={procurement.slice(0, 4)} />
           <div className="mx-auto mt-6 max-w-[700px]">
@@ -228,8 +228,8 @@ export default function Government() {
 
         <section className="wrap sec mt-16!">
           <SecHead
-            title="Why Public Entities Choose Comtech"
-            sub="Public sector IT should be predictable. Comtech makes it that way."
+            title="Why Public Entities Choose Comtech Associates"
+            sub="Public sector IT should be predictable. Comtech Associates makes it that way."
           />
           <NumberedCards items={why} />
         </section>

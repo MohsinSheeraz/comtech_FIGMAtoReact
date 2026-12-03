@@ -56,11 +56,11 @@ const reasons = [
   },
   {
     title: "Support beyond deployment",
-    text: "After-sales support, extended warranty programs, and managed services keep Comtech involved after go-live.",
+    text: "After-sales support, extended warranty programs, and managed services keep Comtech Associates involved after go-live.",
   },
   {
     title: "Certified technology expertise",
-    text: "Comtech works with Cisco, Fortinet, Huawei, Dell, HPE, Kaspersky, and other technology partners.",
+    text: "Comtech Associates works with Cisco, Fortinet, Huawei, Dell, HPE, Kaspersky, and other technology partners.",
   },
   {
     title: "Experience across Pakistan",
@@ -374,7 +374,7 @@ export default function Home() {
                 as="h2"
                 className="h2 text-[46px]! leading-[54px]! tracking-tighter!"
               >
-                Why Businesses Choose Comtech as Their Enterprise IT Solutions
+                Why Businesses Choose Comtech Associates as Their Enterprise IT Solutions
                 Provider
               </Reveal>
               <Btn v="p" href="/contact-us">
@@ -443,7 +443,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-[1050px] gap-12 min-[900px]:grid-cols-2 min-[900px]:gap-16">
           <div>
             <h2 className="text-[30px] font-medium leading-[38px] tracking-tighter sm:text-[40px] sm:leading-[48px]">
-              Why organisations choose Comtech
+              Why organisations choose Comtech Associates
             </h2>
             <div className="mt-5 divide-y divide-white/10 border-y border-white/10">
               {reasons.map((reason) => (
@@ -476,7 +476,7 @@ export default function Home() {
                     {industry.title}
                   </summary>
                   <p className="mt-3 pl-7 text-[16px] leading-[26px] tracking-tight text-white/75">
-                    Explore Comtech&apos;s IT services and infrastructure
+                    Explore Comtech Associates&apos; IT services and infrastructure
                     experience for {industry.title.toLowerCase()}.
                   </p>
                   <Link
@@ -506,7 +506,7 @@ export default function Home() {
 
       <CtaPanel
         title="Ready to Strengthen Your IT Infrastructure?"
-        text="Talk with Comtech about networking, cybersecurity, or infrastructure support for your organisation."
+        text="Talk with Comtech Associates about networking, cybersecurity, or infrastructure support for your organisation."
         label="Get in Touch"
       />
     </main>

@@ -5,21 +5,21 @@ const items = [
   {
     type: "Customer testimonial",
     quote:
-      "“Comtech's Cisco ACI deployment gave our data center the speed and simplicity we needed. The centralized visibility and control have made a real difference in how confidently we can scale.”",
+      "“Comtech Associates' Cisco ACI deployment gave our data center the speed and simplicity we needed. The centralized visibility and control have made a real difference in how confidently we can scale.”",
     name: "Bank Islami",
     title: "Unleashing the Power of Cisco ACI",
   },
   {
     type: "Customer testimonial",
     quote:
-      "“Comtech's SD-WAN rollout has strengthened connectivity across every branch and made our digital transformation feel achievable, not just aspirational.”",
+      "“Comtech Associates' SD-WAN rollout has strengthened connectivity across every branch and made our digital transformation feel achievable, not just aspirational.”",
     name: "Karakoram Bank",
     title: "Fortinet Secure SD-WAN Deployment",
   },
   {
     type: "Customer testimonial",
     quote:
-      "“Comtech didn't just build our network and leave. They've stayed with us since, keeping everything running smoothly. That kind of after-sales support is rare.”",
+      "“Comtech Associates didn't just build our network and leave. They've stayed with us since, keeping everything running smoothly. That kind of after-sales support is rare.”",
     name: "Karwan-e-Hayat",
     title: "Complete Network Infrastructure Deployment",
   },

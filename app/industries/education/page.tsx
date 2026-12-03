@@ -17,7 +17,7 @@ export function generateMetadata(): Promise<Metadata> {
 }
 
 const stats: [string, string][] = [
-  ["5,000+", "Students on One Comtech-Built Campus Network"],
+  ["5,000+", "Students on One Comtech Associates-Built Campus Network"],
   ["Wi-Fi 6", "Coverage"],
   ["1000+", "Projects Delivered"],
   ["4 Cities", "Nationwide"],
@@ -28,7 +28,7 @@ const running: [React.ReactNode, string][] = [
     <>
       Wi-Fi That Reaches <br /> Every Block, Hostel, and Lab
     </>,
-    "Coverage is the first thing students notice and the last thing they forgive. Comtech designs campus networks by density, not just floor area, so a full lecture hall gets the same connection as an empty corridor.",
+    "Coverage is the first thing students notice and the last thing they forgive. Comtech Associates designs campus networks by density, not just floor area, so a full lecture hall gets the same connection as an empty corridor.",
   ],
   [
     <>
@@ -88,12 +88,12 @@ const why = [
 
 const faq: [string, string][] = [
   [
-    "Can Comtech run our IT as an outsourced service?",
-    "Yes. Comtech provides managed IT, helpdesk, and on-site desktop support for institutions that want outsourced IT services instead of building a large in-house team. Many institutions keep a small team and add Comtech for coverage.",
+    "Can Comtech Associates run our IT as an outsourced service?",
+    "Yes. Comtech Associates provides managed IT, helpdesk, and on-site desktop support for institutions that want outsourced IT services instead of building a large in-house team. Many institutions keep a small team and add Comtech Associates for coverage.",
   ],
   [
     "Can one Wi-Fi network handle thousands of students?",
-    "Yes, when it is designed for density rather than floor area. Comtech plans campus Wi-Fi around how many people connect in each space, and one live Comtech-built campus network serves 5,000+ students.",
+    "Yes, when it is designed for density rather than floor area. Comtech Associates plans campus Wi-Fi around how many people connect in each space, and one live Comtech Associates-built campus network serves 5,000+ students.",
   ],
   [
     "How do you secure a network that students bring their own devices to?",
@@ -126,7 +126,7 @@ export default function Education() {
             Everyone Logs On at Once
           </>
         }
-        text="Comtech delivers IT services for the education industry: campus-wide connectivity, cybersecurity, and managed IT support for schools, colleges, and universities."
+        text="Comtech Associates delivers IT services for the education industry: campus-wide connectivity, cybersecurity, and managed IT support for schools, colleges, and universities."
         primary="Request a Campus IT Assessment"
         secondary="Explore our Services"
       />
@@ -136,7 +136,7 @@ export default function Education() {
       <section className="wrap sec mt-16">
         <SecHead
           title="One Page, Two Kinds of Campus"
-          sub="A school and a university don’t need the same IT. Comtech builds for both."
+          sub="A school and a university don’t need the same IT. Comtech Associates builds for both."
         />
         <div className="two">
           <div className="flex flex-col">
@@ -206,8 +206,8 @@ export default function Education() {
 
         <section className="wrap sec">
           <SecHead
-            title="Why Education Teams Choose Comtech"
-            sub="Campus IT isn’t glamorous until it fails. Comtech makes sure it doesn’t."
+            title="Why Education Teams Choose Comtech Associates"
+            sub="Campus IT isn’t glamorous until it fails. Comtech Associates makes sure it doesn’t."
           />
           <NumberedCards items={why} />
         </section>

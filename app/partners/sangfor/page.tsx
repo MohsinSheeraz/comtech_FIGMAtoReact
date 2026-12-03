@@ -33,7 +33,7 @@ const data: PartnerDetailData = {
   intro: {
     title: <>Integrated protection for distributed businesses.</>,
     paragraphs: [
-      "Cybersecurity underpins sustainable growth, especially as networks, applications and data spread across sites and clouds. Comtech and Sangfor deliver integrated, adaptive technology that improves protection, visibility and business continuity.",
+      "Cybersecurity underpins sustainable growth, especially as networks, applications and data spread across sites and clouds. Comtech Associates and Sangfor deliver integrated, adaptive technology that improves protection, visibility and business continuity.",
       "The partnership gives clients in Pakistan access to Sangfor’s technology suite, tailored to local requirements.",
     ],
     tagline: "Innovation. Reliability. Customer-focused service.",
@@ -158,7 +158,7 @@ const data: PartnerDetailData = {
       ],
       [
         "Can security and cloud be planned together?",
-        "Yes. Comtech designs the two as one ecosystem, with the Sangfor Cloud Platform providing secure hybrid cloud and multi-tenant management.",
+        "Yes. Comtech Associates designs the two as one ecosystem, with the Sangfor Cloud Platform providing secure hybrid cloud and multi-tenant management.",
       ],
     ],
   },

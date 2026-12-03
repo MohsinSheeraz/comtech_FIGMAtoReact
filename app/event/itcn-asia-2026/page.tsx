@@ -277,8 +277,8 @@ export default function ItcnAsia() {
       </div>
 
       <CtaPanel
-        title="Explore Comtech’s solutions"
-        text="See how Comtech supports enterprise networking, cybersecurity, data center, and managed IT needs."
+        title="Explore Comtech Associates’ solutions"
+        text="See how Comtech Associates supports enterprise networking, cybersecurity, data center, and managed IT needs."
         label="Explore Services"
         href="/services"
       />

@@ -196,7 +196,7 @@ export default function Networking() {
         }
         text={
           <>
-            As a certified Cisco partner, Comtech designs, deploys, and monitors
+            As a certified Cisco partner, Comtech Associates designs, deploys, and monitors
             the network infrastructure banks, hospitals, and manufacturers
             depend on, 24/7.
             <br />
@@ -284,7 +284,7 @@ export default function Networking() {
             title="How We Get You Connected"
             sub="Every network project, whether it's a single-office LAN or a multi-city SD-WAN rollout, follows the same disciplined process."
           />
-          <HowWeWork steps={steps} />
+          <HowWeWork steps={steps} compact />
         </section>
       </div>
 
@@ -311,7 +311,7 @@ export default function Networking() {
               relationship, alongside Ubiquiti, TP-Link, D-Link, and HPE
               hardware. That range matters in practice: the right hardware gets
               chosen for your environment, not whatever a single-vendor
-              relationship happens to stock. Comtech maintains 15 confirmed
+              relationship happens to stock. Comtech Associates maintains 15 confirmed
               technology partnerships across our full-service portfolio.
             </p>
           </div>
@@ -363,7 +363,7 @@ export default function Networking() {
             imageAlt="An hourglass beside a laptop during a work discussion"
           >
             <p>
-              Comtech implemented a Fortinet Secure SD-WAN solution for
+              Comtech Associates implemented a Fortinet Secure SD-WAN solution for
               Karakoram Bank (KCBL), a leading financial institution in
               Gilgit-Baltistan, delivering advanced connectivity that improved
               speed, reliability, and security across every branch as part of
@@ -384,7 +384,7 @@ export default function Networking() {
 
         <section className="wrap sec mt-40!">
           <h2 className={`${H2} mx-auto max-w-[760px] text-center`}>
-            Why Businesses Trust Comtech
+            Why Businesses Trust Comtech Associates
             <br />
             With Their Network
           </h2>

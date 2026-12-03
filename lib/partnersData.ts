@@ -10,7 +10,7 @@ export const hero = {
 };
 
 const credentialsText =
-  "Anyone can put a vendor’s logo on a website. A certified partnership means Comtech’s engineers hold active certifications on that platform, get direct vendor-level support when something’s urgent, and have real product and pricing access, not a general reseller markup.";
+  "Anyone can put a vendor’s logo on a website. A certified partnership means Comtech Associates’ engineers hold active certifications on that platform, get direct vendor-level support when something’s urgent, and have real product and pricing access, not a general reseller markup.";
 
 export const credentials = {
   title: "Credentials That Set Us Apart",
@@ -24,7 +24,7 @@ export const credentials = {
 
 // Two sentences so the intro breaks into two lines on desktop, like the design.
 const intro = {
-  a: "As a certified Cisco partner, Comtech designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
+  a: "As a certified Cisco partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
   b: "We serve enterprises in four major cities, backed by certified engineers, not a reseller who ships hardware and disappears.",
 };
 
@@ -39,11 +39,11 @@ export const deliver = {
 };
 
 const textA =
-  "Networking isn’t a category we dabble in; it’s where Comtech was built. As a certified Cisco partner in Pakistan, we design and deploy the data,";
+  "Networking isn’t a category we dabble in; it’s where Comtech Associates was built. As a certified Cisco partner in Pakistan, we design and deploy the data,";
 const textB =
   "Cyberattacks in Pakistan aren’t a someday problem; they’re a Tuesday problem. As a managed security service provider.";
 const textC =
-  "Networking isn’t a category we dabble in; it’s where Comtech was built. As a certified Cisco partner in Pakistan, we design and deploy.";
+  "Networking isn’t a category we dabble in; it’s where Comtech Associates was built. As a certified Cisco partner in Pakistan, we design and deploy.";
 
 export const products = {
   title: "Cisco Technology / Product Deep Dive",
@@ -61,7 +61,7 @@ export const products = {
 };
 
 export const partnership = {
-  titleTop: "Comtech + Cisco",
+  titleTop: "Comtech Associates + Cisco",
   titleBottom: "A Trusted Technology Partnership",
   intro,
   items: [
@@ -81,14 +81,14 @@ export const faq = {
       a: "Five connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Software Development. Each has its own dedicated page with full detail.",
     },
     // Answers below were not in the design — PLACEHOLDER copy, replace.
-    { q: "Does Comtech work with small and mid-size businesses, or only large enterprises?", a: "Placeholder answer — replace with the final copy." },
-    { q: "Does Comtech serve clients outside Karachi?", a: "Placeholder answer — replace with the final copy." },
-    { q: "How do I get started with Comtech?", a: "Placeholder answer — replace with the final copy." },
+    { q: "Does Comtech Associates work with small and mid-size businesses, or only large enterprises?", a: "Placeholder answer — replace with the final copy." },
+    { q: "Does Comtech Associates serve clients outside Karachi?", a: "Placeholder answer — replace with the final copy." },
+    { q: "How do I get started with Comtech Associates?", a: "Placeholder answer — replace with the final copy." },
   ],
 };
 
 export const cta = {
   title: "Ready to Solve Your IT Challenge?",
-  text: "Whether it’s one service or all five, a conversation with Comtech’s team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we’ll walk you through how Comtech would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed.",
+  text: "Whether it’s one service or all five, a conversation with Comtech Associates’ team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we’ll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed.",
   button: { label: "Request an IT Assessment", href: "/contact-us" },
 };

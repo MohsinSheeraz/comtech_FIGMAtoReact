@@ -23,7 +23,7 @@ const GEMS: [number, number, number, number][] = [
   [11, 30, 1.2, 0.9],
 ];
 
-/* Glowing "Comtech + Partner" card (partner hero + FAQ side panel, same look).
+/* Glowing "Comtech Associates + Partner" card (partner hero + FAQ side panel, same look).
    Plays once on scroll-in, then idles. Mouse tilt is desktop only.
    Reduced motion = shown finished, no movement.
    `layout` is kept so existing usages keep working; both layouts now render the same card. */

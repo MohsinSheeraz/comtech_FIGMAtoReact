@@ -1,6 +1,6 @@
 export const eventsHero = {
   title: "Past Event Recaps",
-  text: "A look back at the summits, expos, and conversations Comtech joined with the partners and customers shaping Pakistan’s IT landscape.",
+  text: "A look back at the summits, expos, and conversations Comtech Associates joined with the partners and customers shaping Pakistan’s IT landscape.",
 };
 
 export const events = [
@@ -12,7 +12,7 @@ export const events = [
     date: "26–28 October 2026",
     location: "Vancouver, Canada",
     excerpt:
-      "Comtech CEO Farooq Zaheer represented the company at Cisco’s global partner gathering, where the programme focused on partner growth, security, networking, and AI.",
+      "Comtech Associates CEO Farooq Zaheer represented the company at Cisco’s global partner gathering, where the programme focused on partner growth, security, networking, and AI.",
     image: "/images/CiscoPartnerSummit2026_TitleImage.webp",
     imageAlt: "Vancouver Convention Centre, venue for Cisco Partner Summit 2026",
   },
@@ -24,7 +24,7 @@ export const events = [
     date: "22–24 September 2026",
     location: "Expo Centre Karachi, Pakistan",
     excerpt:
-      "Comtech and Cisco presented enterprise networking, cybersecurity, data center, and collaboration solutions at the 28th ITCN Asia.",
+      "Comtech Associates and Cisco presented enterprise networking, cybersecurity, data center, and collaboration solutions at the 28th ITCN Asia.",
     image: "/images/ITCNAsia2026_TitleImage.webp",
     imageAlt: "ITCN Asia 2026 event artwork for Comtech Associates and Cisco",
   },
@@ -33,7 +33,7 @@ export const events = [
 export const summit = {
   pill: "Event recap | Vancouver, Canada | 26–28 October 2026",
   title: "Comtech Associates’ Cisco Partner Summit 2026 Recap",
-  lead: "Comtech CEO Farooq Zaheer represented the company at Cisco’s global partner gathering in Vancouver.",
+  lead: "Comtech Associates CEO Farooq Zaheer represented the company at Cisco’s global partner gathering in Vancouver.",
   text: "The 26–28 October summit brought Cisco’s partner community together for conversations about strategy, product direction, partner growth, security, networking, and AI.",
 
   about: {
@@ -56,12 +56,12 @@ export const summit = {
   },
 
   ceo: {
-    label: "Comtech Leadership",
+    label: "Comtech Associates Leadership",
     title: "Farooq Zaheer represented Comtech Associates",
     name: "Farooq Zaheer",
     role: "CEO, Comtech Associates",
     image: "/images/Muhammad_Farooq_Zaheer.webp",
-    text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15 technology partners. At the summit, he represented Comtech in Cisco’s global partner community and took part in conversations about the direction of the partner ecosystem.",
+    text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15 technology partners. At the summit, he represented Comtech Associates in Cisco’s global partner community and took part in conversations about the direction of the partner ecosystem.",
   },
 
   schedule: {
@@ -279,7 +279,7 @@ export const summit = {
   },
 
   company: {
-    label: "Why Comtech",
+    label: "Why Comtech Associates",
     title: "The Company Behind The CEO",
     text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, managed IT, and custom software development to banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 1000+ projects, and offices in Karachi, Islamabad, Lahore, and Quetta.",
     image: "/images/CiscoSummitCompany.png",
@@ -298,7 +298,7 @@ export const summit = {
       },
       {
         title: "On The Stage With Cisco",
-        text: "Cisco Connect 2025 in Dubai, a Cisco reseller event hosted by Comtech in 2025, and ITCN Asia 2025 and 2026. Silver sponsor of the 28th ITCN Asia, Expo Centre Karachi, 22 to 24 September 2026.",
+        text: "Cisco Connect 2025 in Dubai, a Cisco reseller event hosted by Comtech Associates in 2025, and ITCN Asia 2025 and 2026. Silver sponsor of the 28th ITCN Asia, Expo Centre Karachi, 22 to 24 September 2026.",
       },
     ],
   },
@@ -306,12 +306,12 @@ export const summit = {
   impact: {
     label: "The Takeaway",
     title: "A Pakistani partner in a global conversation",
-    text: "Comtech’s participation connected its work with enterprise customers in Pakistan to wider conversations across Cisco’s partner community. The summit’s focus on secure infrastructure, AI, and partner growth reflected priorities that are also shaping technology decisions for organisations across the region.",
+    text: "Comtech Associates’ participation connected its work with enterprise customers in Pakistan to wider conversations across Cisco’s partner community. The summit’s focus on secure infrastructure, AI, and partner growth reflected priorities that are also shaping technology decisions for organisations across the region.",
   },
 
   awards: {
     label: "Awards",
-    title: "Where Comtech’s Been Recognized By Cisco",
+    title: "Where Comtech Associates Has Been Recognized by Cisco",
     items: [
       ["2026", "Cisco Beyond the Blueprint Award"],
       ["2026", "Cisco Cloud & AI Partner of the Year"],

@@ -107,20 +107,20 @@ const why = [
 // TODO: answers 2-4 were not in the design; drafted from existing site copy, replace with final copy.
 const faq: [string, string][] = [
   [
-    "Does Comtech offer a different solution per industry, or one package for all?",
+    "Does Comtech Associates offer a different solution per industry, or one package for all?",
     "Different starting points on the same engineering base. A bank's conversation begins with uptime and audit trails, a campus's with coverage and user density. The sector pages show where each one starts.",
   ],
   [
-    "Which compliance frameworks does Comtech work to?",
+    "Which compliance frameworks does Comtech Associates work to?",
     "Delivery practices are aligned to ISO 27001, PCI DSS, HIPAA, and GDPR, applied according to what your sector requires.",
   ],
   [
-    "Can Comtech support an organization spread across several cities?",
+    "Can Comtech Associates support an organization spread across several cities?",
     "Yes. With offices in Karachi, Islamabad, Lahore, and Quetta, multi-site deployments get engineers close to each location.",
   ],
   [
-    "My industry isn't listed. Can Comtech still help?",
-    "The seven sector pages cover where Comtech has documented work. If yours is different, request an assessment and the team will tell you plainly whether it's a fit.",
+    "My industry isn't listed. Can Comtech Associates still help?",
+    "The seven sector pages cover where Comtech Associates has documented work. If yours is different, request an assessment and the team will tell you plainly whether it's a fit.",
   ],
 ];
 
@@ -155,7 +155,7 @@ export default function Industries() {
             Actually Runs
           </>
         }
-        text="A bank can’t go offline. A campus can’t go quiet. Comtech delivers IT services for six sectors across Pakistan, each built to its own definition of uptime."
+        text="A bank can’t go offline. A campus can’t go quiet. Comtech Associates delivers IT services for six sectors across Pakistan, each built to its own definition of uptime."
         primary="Request an Industry IT Assessment"
         secondary="Explore our Services"
       />
@@ -238,7 +238,7 @@ export default function Industries() {
 
         <section className="wrap sec mt-16!">
           <SecHead
-            title="Why Regulated Sectors Choose Comtech"
+            title="Why Regulated Sectors Choose Comtech Associates"
             sub="When uptime and compliance aren’t optional, you need one team accountable for the whole stack."
           />
           <NumberedCards items={why} />

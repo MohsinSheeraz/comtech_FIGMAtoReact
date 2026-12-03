@@ -17,7 +17,7 @@ const nav: NavItem[] = [
     children: [
        {
         label: "Network & IT Infrastructure",
-        href: "/services/networking",
+        href: "/services/networking-it-infrastructure",
         desc: "Design, deployment and 24/7 monitoring for networks that can't go down.",
       },
       {
@@ -178,7 +178,7 @@ const nav: NavItem[] = [
       {
         label: "Leadership",
         href: "/leadership",
-        desc: "Meet the people leading Comtech.",
+        desc: "Meet the people leading Comtech Associates.",
       },
     ],
   },

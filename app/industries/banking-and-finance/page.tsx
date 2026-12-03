@@ -36,7 +36,7 @@ const services = [
   },
   {
     title: "Cybersecurity for Banking",
-    text: "Cybersecurity for banks is a daily discipline, not an annual audit. Comtech builds and runs banking cyber security around the threats financial institutions actually face, with information security for banks designed in from the start.",
+    text: "Cybersecurity for banks is a daily discipline, not an annual audit. Comtech Associates builds and runs banking cyber security around the threats financial institutions actually face, with information security for banks designed in from the start.",
     bullets: [
       "Next-generation firewalls and Fortinet-based network protection",
       "24/7 Security Operations Center monitoring",
@@ -46,7 +46,7 @@ const services = [
   },
   {
     title: "Bank Data Center and Disaster Recovery",
-    text: "A bank data center has to be fast, resilient, and recoverable. Comtech designs, migrates, and supports data center environments on Cisco and HPE, with disaster recovery planned before it's needed.",
+    text: "A bank data center has to be fast, resilient, and recoverable. Comtech Associates designs, migrates, and supports data center environments on Cisco and HPE, with disaster recovery planned before it's needed.",
     bullets: [
       "Cisco ACI data center design and deployment",
       "Disaster recovery network migration",
@@ -55,7 +55,7 @@ const services = [
   },
   {
     title: "Branch Networks and Secure SD-WAN",
-    text: "Every branch should behave like part of one network. Comtech connects branches over encrypted, centrally managed links.",
+    text: "Every branch should behave like part of one network. Comtech Associates connects branches over encrypted, centrally managed links.",
     bullets: [
       "Fortinet Secure SD-WAN across branch locations",
       "Branch switching, wireless, and banking IT systems integration",
@@ -119,23 +119,23 @@ const why = [
 
 const faq: [string, string][] = [
   [
-    "What IT services does Comtech provide for banks?",
+    "What IT services does Comtech Associates provide for banks?",
     "Managed IT, cybersecurity, data center and disaster recovery, and branch networking, delivered by one team. That covers everything from IT services for banks day to day support through to large infrastructure projects.",
   ],
   [
-    "How does Comtech approach cybersecurity in banking?",
+    "How does Comtech Associates approach cybersecurity in banking?",
     "As an ongoing operation: firewalls and endpoint protection, 24/7 SOC monitoring, and security assessments, designed around cybersecurity in banking threats and compliance needs.",
   ],
   [
-    "Can Comtech migrate a bank data center without disrupting operations?",
-    "Migrations are staged and planned around live operations, with disaster recovery in place first. Comtech has delivered a Cisco ACI deployment and DR network migration for Bank Islami.",
+    "Can Comtech Associates migrate a bank data center without disrupting operations?",
+    "Migrations are staged and planned around live operations, with disaster recovery in place first. Comtech Associates has delivered a Cisco ACI deployment and DR network migration for Bank Islami.",
   ],
   [
-    "Can Comtech connect and secure our branch network?",
+    "Can Comtech Associates connect and secure our branch network?",
     "Yes. Fortinet Secure SD-WAN links branches over encrypted, centrally managed connections, as deployed for Karakoram Bank.",
   ],
   [
-    "Does Comtech provide ongoing support after a project ends?",
+    "Does Comtech Associates provide ongoing support after a project ends?",
     "Yes. Managed IT, monitoring, and after-sales support continue after go-live.",
   ],
 ];
@@ -178,7 +178,7 @@ export default function BankingAndFinance() {
             <br />a Maintenance Window
           </>
         }
-        text="Comtech delivers IT services for banking: networking, cybersecurity, data center, and managed IT support, built for institutions where uptime and compliance aren't optional."
+        text="Comtech Associates delivers IT services for banking: networking, cybersecurity, data center, and managed IT support, built for institutions where uptime and compliance aren't optional."
         primary="Request a Banking IT Assessment"
         secondary="Explore our Services"
       />
@@ -220,7 +220,7 @@ export default function BankingAndFinance() {
         <section className="wrap sec mt-16!">
           <SecHead
             title="Proven in Pakistani Banking"
-            sub="Two documented bank deployments, delivered by Comtech."
+            sub="Two documented bank deployments, delivered by Comtech Associates."
           />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
             {deployments.map((deployment) => (
@@ -251,7 +251,7 @@ export default function BankingAndFinance() {
 
         <section className="wrap sec mt-16!">
           <SecHead
-            title="Why Banks Choose Comtech"
+            title="Why Banks Choose Comtech Associates"
             sub="When uptime and compliance aren't optional, you need one team accountable for the whole stack."
           />
           <NumberedCards items={why} />

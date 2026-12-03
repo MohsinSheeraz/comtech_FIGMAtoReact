@@ -1,7 +1,7 @@
 import { GlowCard, Underline } from "@/components/PartnersUI";
 
 /* 2x2 numbered cards (01-04): same GlowCard + number badge used on /partners/cisco
-   ("Comtech + Cisco" section). Used by /industries and /industries/education. */
+   ("Comtech Associates + Cisco" section). Used by /industries and /industries/education. */
 export function NumberedCards({
   items,
   interactive = false,

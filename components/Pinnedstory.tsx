@@ -107,7 +107,7 @@ export function PinnedStory({ glow, head, cards, media }: Props) {
             className="why-slider"
             role="region"
             aria-roledescription="carousel"
-            aria-label="Why businesses choose Comtech"
+            aria-label="Why businesses choose Comtech Associates"
           >
             <div className="why-slider-row">
               <button

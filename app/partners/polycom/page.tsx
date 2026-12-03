@@ -31,7 +31,7 @@ const data: PartnerDetailData = {
     title: <>Formerly Polycom. Now HP Poly.</>,
     paragraphs: [
       "Remote and hybrid work bring real challenges: staying connected, staying focused and staying productive. HP Poly, formerly Polycom, is a communication technology company focused on audio and video collaboration, now part of HP.",
-      "Comtech helps organizations choose, install and support Poly systems, and integrate them into the IT infrastructure they already run.",
+      "Comtech Associates helps organizations choose, install and support Poly systems, and integrate them into the IT infrastructure they already run.",
     ],
     tagline: "Clear audio. Sharp video. Simple to manage.",
   },
@@ -144,7 +144,7 @@ const data: PartnerDetailData = {
     items: [
       [
         "Where did Polycom go?",
-        "HP Poly was formerly Polycom, before it merged with HP. Comtech is an Authorized HP Poly Partner.",
+        "HP Poly was formerly Polycom, before it merged with HP. Comtech Associates is an Authorized HP Poly Partner.",
       ],
       [
         "Will Poly work with our meeting platform?",
@@ -152,7 +152,7 @@ const data: PartnerDetailData = {
       ],
       [
         "What if we only need headsets?",
-        "Yes. Headsets with noise cancellation are one of the product categories Comtech delivers, alongside room systems.",
+        "Yes. Headsets with noise cancellation are one of the product categories Comtech Associates delivers, alongside room systems.",
       ],
       [
         "How do we manage a lot of devices?",

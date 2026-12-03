@@ -59,7 +59,7 @@ export function SectionIntro({
   );
 }
 
-// Black frame -> gradient hairline border -> dark card ("What We Deliver" and "Comtech + Cisco").
+// Black frame -> gradient hairline border -> dark card ("What We Deliver" and "Comtech Associates + Cisco").
 export function GlowCard({
   className = "",
   style,

@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Comtech Associates",
-    short_name: "Comtech",
+    short_name: "Comtech Associates",
     description:
       "IT solutions provider delivering networking, cybersecurity, data center, and software services across Pakistan.",
     start_url: "/",

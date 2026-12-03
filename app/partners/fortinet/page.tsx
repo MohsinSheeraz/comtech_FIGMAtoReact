@@ -35,7 +35,7 @@ const data: PartnerDetailData = {
     tagline: "One security fabric. Every layer covered.",
   },
   audience: {
-    title: "How Fortinet + Comtech Closes the Gap",
+    title: "How Fortinet + Comtech Associates Closes the Gap",
     sub: "From branch offices to endpoints and email, we connect security across the network.",
     items: [
       { title: "Secure Branch Links", text: "Branch offices connecting over unsecured or unreliable links get Fortinet Secure SD-WAN, encrypted and centrally managed across every site." },
@@ -52,7 +52,7 @@ const data: PartnerDetailData = {
         Every Layer Covered
       </>
     ),
-    sub: "This is what Comtech actually deploys, layer by layer.",
+    sub: "This is what Comtech Associates actually deploys, layer by layer.",
     items: [
       { title: "Network Edge", text: "FortiGate next-generation firewalls inspect traffic at every entry point." },
       { title: "Wide Area Network", text: "FortiGate Secure SD-WAN replaces costly, unreliable branch links." },
@@ -63,10 +63,10 @@ const data: PartnerDetailData = {
     ],
   },
   why: {
-    title: "Why Enterprises Choose Comtech for Fortinet",
+    title: "Why Enterprises Choose Comtech Associates for Fortinet",
     items: [
       { title: "Security-First, Not Bolted On", text: "Fortinet is deployed as the network's security layer from day one, not added after the fact." },
-      { title: "One Dashboard, Every Site", text: "FortiManager gives a single view across every branch, firewall and access point Comtech deploys." },
+      { title: "One Dashboard, Every Site", text: "FortiManager gives a single view across every branch, firewall and access point Comtech Associates deploys." },
       { title: "Proven in Regulated Banking", text: "Live in production for a regulated financial institution, not a lab environment or demo." },
       { title: "Advanced Partner, Certified Engineers", text: "An authorized Fortinet Advanced Partner (Integrator), with 5 Fortinet Certified Engineers on deployments." },
     ],
@@ -90,15 +90,15 @@ const data: PartnerDetailData = {
     ),
     items: [
       ["What's the difference between Fortinet Secure SD-WAN and a traditional network setup?", "Secure SD-WAN combines networking and security into one managed layer, routing branch traffic over encrypted links with built-in threat inspection instead of relying on separate routers and a perimeter firewall."],
-      ["Is Fortinet only for large enterprises, or does it work for smaller networks too?", "Fortinet's product line scales from single-site firewalls to multi-branch SD-WAN deployments. Comtech sizes the deployment to the network, not the other way around."],
-      ["Does Comtech monitor Fortinet deployments after installation?", "Yes. Comtech offers managed SOC and 24/7 monitoring, plus ongoing support, for Fortinet environments, not just initial setup."],
-      ["Can Fortinet work with the network equipment we already have?", "Yes. Fortinet firewalls and SD-WAN commonly run alongside hardware from other vendors. Comtech designs the integration so security policy stays consistent."],
-      ["Does Comtech test our security, or only install equipment?", "Both. Comtech delivers security assessments and vulnerability assessment and penetration testing, so you can see where your network is exposed before deciding what to deploy."],
+      ["Is Fortinet only for large enterprises, or does it work for smaller networks too?", "Fortinet's product line scales from single-site firewalls to multi-branch SD-WAN deployments. Comtech Associates sizes the deployment to the network, not the other way around."],
+      ["Does Comtech Associates monitor Fortinet deployments after installation?", "Yes. Comtech Associates offers managed SOC and 24/7 monitoring, plus ongoing support, for Fortinet environments, not just initial setup."],
+      ["Can Fortinet work with the network equipment we already have?", "Yes. Fortinet firewalls and SD-WAN commonly run alongside hardware from other vendors. Comtech Associates designs the integration so security policy stays consistent."],
+      ["Does Comtech Associates test our security, or only install equipment?", "Both. Comtech Associates delivers security assessments and vulnerability assessment and penetration testing, so you can see where your network is exposed before deciding what to deploy."],
     ],
   },
   cta: {
     title: "Ready to Close the Gaps in Your Network?",
-    text: "Whether it's replacing branch routers with Secure SD-WAN or putting a real firewall at the edge, Comtech's Fortinet Advanced Partner team can scope it.",
+    text: "Whether it's replacing branch routers with Secure SD-WAN or putting a real firewall at the edge, Comtech Associates' Fortinet Advanced Partner team can scope it.",
     label: "Request a Fortinet Security Assessment",
   },
 };

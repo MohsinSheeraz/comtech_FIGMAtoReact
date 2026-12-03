@@ -32,7 +32,7 @@ const data: PartnerDetailData = {
     title: <>One vendor, edge to cloud.</>,
     paragraphs: [
       "HPE’s portfolio spans compute, storage, networking, private cloud, AI, software and services. The hard part is choosing the pieces that suit your organization and making them work together.",
-      "Comtech helps with exactly that. As an authorized partner and system integrator, we start from what you need to run, not from a price list.",
+      "Comtech Associates helps with exactly that. As an authorized partner and system integrator, we start from what you need to run, not from a price list.",
     ],
     tagline: "Choose what you need. We’ll make it work together.",
   },
@@ -152,7 +152,7 @@ const data: PartnerDetailData = {
       ],
       [
         "Does HPE offer security products?",
-        "HPE’s portfolio includes Aruba Networking Unified SASE and Juniper SRX Series firewalls. Comtech scopes which pieces suit your environment.",
+        "HPE’s portfolio includes Aruba Networking Unified SASE and Juniper SRX Series firewalls. Comtech Associates scopes which pieces suit your environment.",
       ],
       [
         "Where do we start?",

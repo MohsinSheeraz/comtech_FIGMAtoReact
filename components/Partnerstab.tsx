@@ -51,7 +51,8 @@ function PartnerCard({ p }: { p: Partner }) {
             href={`/partners/${p.slug}`}
             className="mt-[28px] inline-flex h-[43px] items-center self-start rounded-[10px] border border-[#242424] bg-[#0b0b0b] px-6 text-[16px] text-white transition-colors hover:border-[#7950E2]"
           >
-            Read More
+            {/* Read More */}
+           { p.buttonText ?? "Read More" }
           </Link>
         </div>
       </div>

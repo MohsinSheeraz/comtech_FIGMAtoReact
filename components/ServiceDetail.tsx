@@ -49,7 +49,7 @@ const baseServicePages: ServicePageData[] = [
     keyword: "managed cybersecurity",
     heroTitle: "Your Business Is a Target. Let's Make Sure You're Ready.",
     heroText:
-      "Cyberattacks in Pakistan don't wait for a convenient moment, and neither should your defense. As one of Pakistan's established cybersecurity companies, trusted by banks, telecoms, and healthcare providers, Comtech delivers managed cybersecurity services backed by certified Cisco and Fortinet partnerships.",
+      "Cyberattacks in Pakistan don't wait for a convenient moment, and neither should your defense. As one of Pakistan's established cybersecurity companies, trusted by banks, telecoms, and healthcare providers, Comtech Associates delivers managed cybersecurity services backed by certified Cisco and Fortinet partnerships.",
     ctaLabel: "Explore Our Security Services",
     stats: [
       ["24/7", "Security Operations"],
@@ -138,15 +138,15 @@ const baseServicePages: ServicePageData[] = [
       ],
       [
         "What does a penetration test cost in Pakistan?",
-        "Scope, environment size, and whether testing is network, application, or full-stack determine the cost. Comtech scopes engagements individually after assessment.",
+        "Scope, environment size, and whether testing is network, application, or full-stack determine the cost. Comtech Associates scopes engagements individually after assessment.",
       ],
       [
         "Do I actually need ISO 27001 certification?",
         "It is not legally required for every sector, but enterprise clients and regulators increasingly expect it, particularly in banking and healthcare.",
       ],
       [
-        "Does Comtech provide cyber security services outside Karachi?",
-        "Yes. Comtech operates from Karachi, Islamabad, Lahore, and Quetta.",
+        "Does Comtech Associates provide cyber security services outside Karachi?",
+        "Yes. Comtech Associates operates from Karachi, Islamabad, Lahore, and Quetta.",
       ],
     ],
     ctaTitle: "Let's Find Your Security Gaps Before Someone Else Does",
@@ -161,7 +161,7 @@ const baseServicePages: ServicePageData[] = [
     keyword: "data center and cloud solutions",
     heroTitle: "Your Data Center Shouldn't Be Your Biggest Risk.",
     heroText:
-      "Comtech designs, migrates, and manages data center infrastructure end-to-end. We're the data center solution provider enterprises call before a failure hits, not after. Built on Cisco and HPE, we're integrators, not a colocation facility.",
+      "Comtech Associates designs, migrates, and manages data center infrastructure end-to-end. We're the data center solution provider enterprises call before a failure hits, not after. Built on Cisco and HPE, we're integrators, not a colocation facility.",
     ctaLabel: "Request a Data Center Assessment",
     stats: [
       ["10+ Years", "IT Delivery Experience"],
@@ -241,8 +241,8 @@ const baseServicePages: ServicePageData[] = [
         "The physical and virtual infrastructure, servers, storage, networking, and power systems, that houses systems a business depends on.",
       ],
       [
-        "Does Comtech operate its own data center facility?",
-        "No. Comtech designs, builds, migrates, and manages infrastructure in your own facility or a hosted or cloud environment.",
+        "Does Comtech Associates operate its own data center facility?",
+        "No. Comtech Associates designs, builds, migrates, and manages infrastructure in your own facility or a hosted or cloud environment.",
       ],
       [
         "What's the difference between data center migration and cloud migration?",
@@ -259,7 +259,7 @@ const baseServicePages: ServicePageData[] = [
     ],
     ctaTitle: "Plan Your Next Data Center or Cloud Project",
     ctaText:
-      "Tell Comtech about your workloads, migration plans, or recovery requirements. A technical assessment will establish a practical starting point.",
+      "Tell Comtech Associates about your workloads, migration plans, or recovery requirements. A technical assessment will establish a practical starting point.",
   },
   {
     slug: "managed-it-services",
@@ -269,20 +269,20 @@ const baseServicePages: ServicePageData[] = [
     keyword: "IT services and managed IT",
     heroTitle: "One Team. Every IT Need Covered.",
     heroText:
-      "Comtech delivers IT staff augmentation, asset management, desktop support, and after-sales care as one accountable practice, not four disconnected vendors. We're one of Pakistan's leading IT companies, giving businesses enterprise IT solutions without the overhead of managing it themselves.",
+      "Comtech Associates delivers IT staff augmentation, asset management, desktop support, and after-sales care as one accountable practice, not four disconnected vendors. We're one of Pakistan's leading IT companies, giving businesses enterprise IT solutions without the overhead of managing it themselves.",
     ctaLabel: "Request an IT Operations Assessment",
     stats: [],
     capabilitiesTitle: "IT Services & Managed IT Solutions",
     capabilitiesIntro:
-      "Comtech brings staffing, asset management, desktop support, and after-sales care together as one accountable IT operations practice.",
+      "Comtech Associates brings staffing, asset management, desktop support, and after-sales care together as one accountable IT operations practice.",
     stepsTitle: "How We Get You Supported",
-    reasonsTitle: "Why Businesses Trust Comtech With Their IT Operations",
+    reasonsTitle: "Why Businesses Trust Comtech Associates With Their IT Operations",
     capabilities: [
       [
         "Scale Your Team Without the Six-Month Hiring Process",
-        "Staff augmentation is one part of how we support your IT operations, alongside asset lifecycle management, desktop support, and after-sales care. When you need people rather than a project handed off, our service places vetted Comtech engineers onto your team on your timeline, without direct-hiring overhead.",
+        "Staff augmentation is one part of how we support your IT operations, alongside asset lifecycle management, desktop support, and after-sales care. When you need people rather than a project handed off, our service places vetted Comtech Associates engineers onto your team on your timeline, without direct-hiring overhead.",
         [
-          "Hire Cisco-certified engineers, cloud engineers across AWS and Azure, DevOps engineers, or cybersecurity analysts, sourced and vetted by Comtech directly.",
+          "Hire Cisco-certified engineers, cloud engineers across AWS and Azure, DevOps engineers, or cybersecurity analysts, sourced and vetted by Comtech Associates directly.",
           "A dedicated development team built for a single project, scoped to start and end with the work.",
           "An offshore IT team or fully remote extended team for ongoing capacity, without the overhead of direct hiring.",
           "A full managed IT team for year-round coverage, not just a short-term placement.",
@@ -345,7 +345,7 @@ const baseServicePages: ServicePageData[] = [
       },
       {
         title: "Certified, Vetted Engineers",
-        text: "Certified engineers across Cisco, AWS, Azure, and DevOps disciplines, sourced and vetted by Comtech directly, not a generic staffing agency filling a seat.",
+        text: "Certified engineers across Cisco, AWS, Azure, and DevOps disciplines, sourced and vetted by Comtech Associates directly, not a generic staffing agency filling a seat.",
       },
       {
         title: "Decade of Asset Lifecycle Experience",
@@ -359,7 +359,7 @@ const baseServicePages: ServicePageData[] = [
     faq: [
       [
         "What's the difference between IT staff augmentation and outsourcing?",
-        "Staff augmentation places Comtech engineers directly on your team under your direction. Outsourcing hands over an entire function for Comtech to run independently. We offer both, scoped to what the engagement actually needs.",
+        "Staff augmentation places Comtech Associates engineers directly on your team under your direction. Outsourcing hands over an entire function for Comtech Associates to run independently. We offer both, scoped to what the engagement actually needs.",
       ],
       [
         "Do you offer offshore or remote developers, or only on-site staff?",
@@ -383,7 +383,7 @@ const baseServicePages: ServicePageData[] = [
       title: "Backed by Real Vendor Relationships, Not a Reseller Catalog",
       paragraphs: [
         "Our IT services practice partners with Dell, HPE, and D-Link for hardware, alongside a certified engineering bench across Cisco, a certified Cisco partner relationship, AWS, and Azure.",
-        "That combination of hardware relationships and certified staff lets us handle procurement, deployment, and ongoing support as one connected service, not three disconnected ones. Comtech maintains 15 confirmed technology partnerships across our full service portfolio.",
+        "That combination of hardware relationships and certified staff lets us handle procurement, deployment, and ongoing support as one connected service, not three disconnected ones. Comtech Associates maintains 15 confirmed technology partnerships across our full service portfolio.",
       ],
     },
     industries: [
@@ -423,14 +423,14 @@ const baseServicePages: ServicePageData[] = [
   },
   {
     slug: "custom-software-development",
-    title: "Custom Software Development in Pakistan | Comtech",
+    title: "Custom Software Development in Pakistan | Comtech Associates",
     description:
       "Custom software development for Pakistani enterprises – internal tools, platforms and legacy modernisation, built and supported in-house.",
     keyword: "custom software development",
     heroTitle:
       "Software That's Actually Yours, Not a Black Box Someone Else Controls",
     heroText:
-      "Most software companies deploy your application and disappear, leaving you to find someone else to host and maintain it. Comtech is different: the team that builds your software also manages the infrastructure it runs on.",
+      "Most software companies deploy your application and disappear, leaving you to find someone else to host and maintain it. Comtech Associates is different: the team that builds your software also manages the infrastructure it runs on.",
     ctaLabel: "Get A Professional Consult Today!",
     stats: [
       ["10+", "Years in Operation"],
@@ -507,7 +507,7 @@ const baseServicePages: ServicePageData[] = [
       ],
       [
         "How is this different from hiring a software development agency?",
-        "Comtech also manages the infrastructure, security, and support around what we build.",
+        "Comtech Associates also manages the infrastructure, security, and support around what we build.",
       ],
       [
         "Can you modernize an existing system instead of building from scratch?",
@@ -518,7 +518,7 @@ const baseServicePages: ServicePageData[] = [
         "Yes. Maintenance and support are part of how we deliver software.",
       ],
       [
-        "Can Comtech integrate with our existing CRM or ERP?",
+        "Can Comtech Associates integrate with our existing CRM or ERP?",
         "Yes. API development and third-party integrations are core parts of what we build.",
       ],
     ],
@@ -624,7 +624,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
           <SecHead
             title={
               service.reasonsTitle ??
-              `Why Organizations Choose Comtech for ${service.keyword}`
+              `Why Organizations Choose Comtech Associates for ${service.keyword}`
             }
           />
           <NumberedCards items={service.reasons} interactive />
@@ -701,7 +701,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
                 Asked Questions
               </h2>
               <p className="mt-5">
-                Straight answers about {service.keyword} and how Comtech can
+                Straight answers about {service.keyword} and how Comtech Associates can
                 help.
               </p>
               <Btn href="/contact-us">Talk to an IT Consultant</Btn>

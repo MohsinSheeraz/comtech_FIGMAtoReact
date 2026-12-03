@@ -32,7 +32,7 @@ const data: PartnerDetailData = {
     title: <>A Vendor that came to Pakistan through its partners.</>,
     paragraphs: [
       "H3C announced its entry into the Pakistani market in November 2019 with a partner event in Islamabad.",
-      "Comtech brings H3C’s range to organizations that want one vendor across their network, servers, storage and security, with a local team to plan and support it.",
+      "Comtech Associates brings H3C’s range to organizations that want one vendor across their network, servers, storage and security, with a local team to plan and support it.",
     ],
     tagline:
       "Global scale. Local support.",

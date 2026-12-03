@@ -34,14 +34,25 @@ const LINE_END = 0.85;
 const FADE = 0.08;
 const cardFrom = nodeDots.map((n) => n.at * LINE_END);
 
-export function HowWeWork({ steps }: { steps: Step[] }) {
+export function HowWeWork({
+    steps,
+    compact = false,
+}: {
+    steps: Step[];
+    compact?: boolean;
+}) {
     const stageRef = useRef<HTMLDivElement>(null);
     const progress = useScrollProgress(stageRef, 0.8, 0.5); // shared by the line and the cards
 
     return (
         // Stage: every size inside is in cqw, so the whole zigzag scales as one piece.
         // Change max-w-[1000px] to make it bigger or smaller.
-        <div ref={stageRef} className="@container relative mx-auto mt-10 w-full max-w-[1000px] min-[1101px]:aspect-[500/410]">
+        <div
+            ref={stageRef}
+            className={`@container relative mx-auto mt-10 w-full min-[1101px]:aspect-[500/410] ${
+                compact ? "max-w-[900px]" : "max-w-[1000px]"
+            }`}
+        >
             {/* dotted path + nodes, drawn in code (desktop only), above the cards like Figma. Draws with scroll. */}
             <svg
                 aria-hidden
@@ -72,7 +83,7 @@ export function HowWeWork({ steps }: { steps: Step[] }) {
                         progress={progress}
                         from={i === 0 ? -1 : cardFrom[i]}
                         to={i === 0 ? 0 : cardFrom[i] + FADE}
-                        className={`flex flex-col items-center justify-center rounded-[28px] border-[5px] border-black bg-[#6b43e2] px-6 py-8 text-center min-[1101px]:[opacity:var(--rv,1)] min-[1101px]:[scale:var(--rs,1)] min-[1101px]:absolute min-[1101px]:z-10 min-[1101px]:h-[28cqw] min-[1101px]:w-[31cqw] min-[1101px]:-translate-x-1/2 min-[1101px]:-translate-y-1/2 min-[1101px]:rounded-[2.8cqw] min-[1101px]:border-[0.55cqw] min-[1101px]:px-[2.2cqw] min-[1101px]:py-[1.8cqw] ${slots[i]}`}
+                        className={`flex flex-col items-center justify-center rounded-[28px] border-[5px] border-black bg-[#6b43e2] px-6 py-8 text-center min-[1101px]:[opacity:var(--rv,1)] min-[1101px]:[scale:var(--rs,1)] min-[1101px]:absolute min-[1101px]:z-10 ${compact ? "min-[1101px]:h-[31cqw] min-[1101px]:w-[34cqw]" : "min-[1101px]:h-[28cqw] min-[1101px]:w-[31cqw]"} min-[1101px]:-translate-x-1/2 min-[1101px]:-translate-y-1/2 min-[1101px]:rounded-[2.8cqw] min-[1101px]:border-[0.55cqw] min-[1101px]:px-[2.2cqw] min-[1101px]:py-[1.8cqw] ${slots[i]}`}
                     >
                         <span className="text-[34px] font-medium leading-none text-white min-[1101px]:text-[4.4cqw]">
                             {n}

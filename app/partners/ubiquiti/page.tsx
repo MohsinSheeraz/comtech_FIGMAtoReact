@@ -31,7 +31,7 @@ const data: PartnerDetailData = {
   intro: {
     title: <>Design, deployment and support, from one partner.</>,
     paragraphs: [
-      "Comtech handles the full Ubiquiti journey: design, deployment, installation and technical support. From Wi-Fi coverage in an office to long-distance links between sites, we make sure the network is planned before it is installed.",
+      "Comtech Associates handles the full Ubiquiti journey: design, deployment, installation and technical support. From Wi-Fi coverage in an office to long-distance links between sites, we make sure the network is planned before it is installed.",
       "We also showcase Ubiquiti technology at national IT exhibitions, so you can see it working before you decide.",
     ],
     tagline: "Planned properly. Installed cleanly. Supported after.",
@@ -97,7 +97,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Why organizations choose Comtech for Ubiquiti.
+        Why organizations choose Comtech Associates for Ubiquiti.
         {/* <br />
         not just installed. */}
       </>
@@ -143,11 +143,11 @@ const data: PartnerDetailData = {
     ),
     items: [
       [
-        "Is Comtech an authorized Ubiquiti partner?",
-        "Yes. Comtech is an Authorized Ubiquiti Wireless Networking Partner in Pakistan.",
+        "Is Comtech Associates an authorized Ubiquiti partner?",
+        "Yes. Comtech Associates is an Authorized Ubiquiti Wireless Networking Partner in Pakistan.",
       ],
       [
-        "Which Ubiquiti products does Comtech deliver?",
+        "Which Ubiquiti products does Comtech Associates deliver?",
         "UniFi access points, controllers, switches, cloud gateways, Protect, Access and Talk, plus EdgeMAX, airMAX, airFiber, AirVision and LTU systems.",
       ],
       [
@@ -155,7 +155,7 @@ const data: PartnerDetailData = {
         "Yes. airMAX, airFiber and LTU systems are built for long-distance and point-to-point links, and UniFi access points cover campuses and venues.",
       ],
       [
-        "Does Comtech support Ubiquiti networks after installation?",
+        "Does Comtech Associates support Ubiquiti networks after installation?",
         "Yes. Design, deployment, installation and technical support are all part of the service.",
       ],
     ],

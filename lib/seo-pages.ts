@@ -3,8 +3,8 @@ import { industryPages } from "@/components/IndustryDetail";
 import { getPartnerPage, getPartnerSlugs } from "@/lib/partnerPages";
 
 /**
- * Every public page whose meta title / description can be edited from /admin/seo.
- * `title` and `description` here are the defaults; an override saved in the admin wins.
+ * Every public page whose meta slug, title, and description can be edited from /admin/seo.
+ * The slug, title, and description here are defaults; an admin override wins.
  * Blog posts are not listed: each post has its own SEO fields in the post editor.
  */
 export type SeoPage = {
@@ -12,6 +12,8 @@ export type SeoPage = {
   label: string;
   title: string;
   description: string;
+  /** physical route that renders this page when it differs from its SEO URL */
+  routePath?: string;
   /** other URLs that render the same page (refreshed together on save) */
   aliases?: string[];
 };
@@ -36,7 +38,7 @@ const staticPages: SeoPage[] = [
   { path: "/partners/broadcom", label: "Partners › Broadcom", title: "Broadcom Partner in Pakistan | Comtech Associates", description: "VMware Cloud Foundation, vSphere, vSAN and NSX in Pakistan, deployed by Comtech Associates, an authorized Broadcom partner." },
   { path: "/partners/cisco", label: "Partners › Cisco", title: "Cisco Premier Partner in Pakistan | Comtech Associates", description: "Comtech Associates is a Cisco Premier Partner in Pakistan, delivering enterprise networking, security, data center, and cloud infrastructure solutions." },
   { path: "/partners/dell", label: "Partners › Dell", title: "Dell Partner in Pakistan | Comtech Associates", description: "Dell servers, storage, PowerProtect backup and business PCs in Pakistan, supplied and supported by Comtech Associates, an authorized Dell partner." },
-  { path: "/partners/dlink", label: "Partners › Dlink", title: "D-Link Partner in Pakistan | Comtech Associates", description: "Comtech Associates is an authorized D-Link partner in Pakistan, supplying switches, Wi-Fi, IP cameras and storage with design and after-sales support." },
+  { path: "/partners/d-link", label: "Partners › Dlink", title: "D-Link Partner in Pakistan | Comtech Associates", description: "Comtech Associates is an authorized D-Link partner in Pakistan, supplying switches, Wi-Fi, IP cameras and storage with design and after-sales support.", aliases: ["/partners/dlink"] },
   { path: "/partners/fortinet", label: "Partners › Fortinet", title: "Fortinet Partner in Pakistan | Comtech Associates", description: "Comtech Associates is a Fortinet Advanced Partner (Integrator) in Pakistan, with SD-WAN, OT and SASE specializations and 5 Fortinet Certified Engineers." },
   { path: "/partners/grandstream", label: "Partners › Grandstream", title: "Grandstream Partner in Pakistan | Comtech Associates", description: "Grandstream Wi-Fi 6 access points, switches, routers and UC in Pakistan, deployed by Comtech Associates, an authorized Grandstream partner." },
   { path: "/partners/h3c", label: "Partners › H3c", title: "H3C Partner in Pakistan | Comtech Associates", description: "H3C switches, routers, wireless, UniServer servers, storage and security in Pakistan, supplied and supported by Comtech Associates, an authorized partner." },
@@ -49,7 +51,7 @@ const staticPages: SeoPage[] = [
   { path: "/partners/ubiquiti", label: "Partners › Ubiquiti", title: "Ubiquiti Partner in Pakistan | Comtech Associates", description: "Comtech Associates is an authorized Ubiquiti wireless networking partner in Pakistan: UniFi Wi-Fi, switching, surveillance and long-range links." },
   { path: "/privacy-policy", label: "Privacy Policy", title: "Privacy Policy | Comtech Associates", description: "How Comtech Associates collects, uses and protects your information when you use comtech.net.pk, and how to reach us about your data." },
   { path: "/services", label: "Services", title: "IT Services in Pakistan | Comtech Associates", description: "Enterprise IT services in Pakistan: networking, managed cybersecurity, data center, managed IT and IT resourcing from one partner." },
-  { path: "/services/network-support", label: "Services › Network Support", title: "Networking & IT Infrastructure | Comtech Associates", description: "Network design, deployment and 24/7 monitoring in Pakistan by Cisco-certified engineers – campus, branch and data center networks that stay up." },
+  { path: "/services/network-support", routePath: "/services/networking-it-infrastructure", aliases: ["/services/networking-it-infrastructure"], label: "Services › Network Support", title: "Networking & IT Infrastructure | Comtech Associates", description: "Network design, deployment and 24/7 monitoring in Pakistan by Cisco-certified engineers – campus, branch and data center networks that stay up." },
   { path: "/terms-and-conditions", label: "Terms And Conditions", title: "Terms and Conditions | Comtech Associates", description: "The terms for using comtech.net.pk, the website of Comtech Associates, including content use, links, liability and how to contact us." },
 ];
 
@@ -87,6 +89,31 @@ export const seoPages: SeoPage[] = [
   ...dynamicPages.filter((p) => !taken.has(p.path)),
 ].sort((a, b) => (a.path === "/" ? -1 : b.path === "/" ? 1 : a.path.localeCompare(b.path)));
 
-const byPath = new Map(seoPages.map((p) => [p.path, p]));
+export const reservedSeoPaths = [
+  "/admin",
+  "/api",
+  "/_next",
+  "/event",
+  "/industries/telecomunication",
+  "/industries/telecommunication",
+  "/services/cybersecurity",
+  "/services/custom-software",
+  "/services/custom-software-development",
+  "/services/resourcing",
+  "/services/managed-it",
+  "/services/it-services",
+  "/services/it-resourcing",
+  "/services/it-asset-lifecycle",
+  "/services/desktop-support",
+  "/index",
+];
 
-export const getSeoPage = (path: string) => byPath.get(path);
+const byPath = new Map(seoPages.map((p) => [p.path, p]));
+const byAlias = new Map(seoPages.flatMap((p) => (p.aliases ?? []).map((alias) => [alias, p] as const)));
+
+export const getSeoPage = (path: string) => byPath.get(path) ?? byAlias.get(path);
+
+export function getSeoSlugPath(path: string, slug: string): string {
+  const parent = path.slice(0, path.lastIndexOf("/"));
+  return slug ? `${parent}/${slug}` : parent || "/";
+}

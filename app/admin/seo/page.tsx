@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/admin-auth";
 import { getDb } from "@/lib/mongodb";
 import { SEO_COLLECTION, type SeoOverride } from "@/lib/page-seo";
-import { seoPages } from "@/lib/seo-pages";
+import { getSeoPage, seoPages } from "@/lib/seo-pages";
 import { SeoManager, type SeoRow } from "./SeoManager";
 
 export default async function AdminSeo() {
@@ -17,7 +17,13 @@ export default async function AdminSeo() {
             .collection<SeoOverride>(SEO_COLLECTION)
             .find({}, { projection: { _id: 0 } })
             .toArray();
-        overrides = new Map(docs.map((d) => [d.path, d]));
+        overrides = new Map();
+        for (const doc of docs) {
+            const canonicalPath = getSeoPage(doc.path)?.path ?? doc.path;
+            if (doc.path === canonicalPath || !overrides.has(canonicalPath)) {
+                overrides.set(canonicalPath, doc);
+            }
+        }
     } catch {
         loadError = true;
     }
@@ -27,8 +33,10 @@ export default async function AdminSeo() {
         return {
             path: p.path,
             label: p.label,
+            defaultSlug: p.path.split("/").pop() || "",
             defaultTitle: p.title,
             defaultDescription: p.description,
+            slug: o?.slug || p.path.split("/").pop() || "",
             title: o?.title || p.title,
             description: o?.description || p.description,
             updatedAt: o?.updatedAt ? new Date(o.updatedAt).toISOString() : null,
@@ -41,7 +49,7 @@ export default async function AdminSeo() {
                 <div>
                     <h1 className="text-[36px] font-medium leading-[44px] tracking-tighter">Page SEO</h1>
                     <p className="mt-1 text-[15px] text-white/60">
-                        Meta title and description for every page. Changes go live as soon as you save.
+                        Meta slug, title, and description for every page. Changes go live as soon as you save.
                     </p>
                 </div>
                 <Link

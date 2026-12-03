@@ -6,8 +6,10 @@ import { saveSeo } from "./actions";
 export type SeoRow = {
     path: string;
     label: string;
+    defaultSlug: string;
     defaultTitle: string;
     defaultDescription: string;
+    slug: string;
     title: string;
     description: string;
     updatedAt: string | null;
@@ -20,6 +22,11 @@ const field =
 const TITLE_LIMIT = 60;
 const DESCRIPTION_LIMIT = 160;
 
+function pagePath(path: string, slug: string) {
+    if (path === "/") return slug ? `/${slug}` : "/";
+    return `${path.slice(0, path.lastIndexOf("/") + 1)}${slug}`;
+}
+
 function Count({ n, limit }: { n: number; limit: number }) {
     const color = n === 0 ? "text-white/40" : n > limit ? "text-amber-300" : "text-emerald-300";
     return (
@@ -30,21 +37,35 @@ function Count({ n, limit }: { n: number; limit: number }) {
 }
 
 function SeoCard({ row }: { row: SeoRow }) {
-    const [saved, setSaved] = useState({ title: row.title, description: row.description, updatedAt: row.updatedAt });
+    const [saved, setSaved] = useState({
+        slug: row.slug,
+        title: row.title,
+        description: row.description,
+        updatedAt: row.updatedAt,
+    });
+    const [slug, setSlug] = useState(row.slug);
     const [title, setTitle] = useState(row.title);
     const [description, setDescription] = useState(row.description);
     const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
     const [pending, start] = useTransition();
 
-    const dirty = title !== saved.title || description !== saved.description;
-    const custom = saved.title !== row.defaultTitle || saved.description !== row.defaultDescription;
+    const dirty = slug !== saved.slug || title !== saved.title || description !== saved.description;
+    const custom =
+        saved.slug !== row.defaultSlug ||
+        saved.title !== row.defaultTitle ||
+        saved.description !== row.defaultDescription;
 
-    const submit = (t: string, d: string) =>
+    const submit = (s: string, t: string, d: string) =>
         start(async () => {
             setMessage(null);
-            const res = await saveSeo(row.path, t, d);
+            const res = await saveSeo(row.path, s, t, d);
             if (!res.ok) return setMessage({ ok: false, text: res.error });
-            const next = { title: t.trim() || row.defaultTitle, description: d.trim() || row.defaultDescription };
+            const next = {
+                slug: s.trim().toLowerCase() || row.defaultSlug,
+                title: t.trim() || row.defaultTitle,
+                description: d.trim() || row.defaultDescription,
+            };
+            setSlug(next.slug);
             setTitle(next.title);
             setDescription(next.description);
             setSaved({ ...next, updatedAt: res.updatedAt });
@@ -57,11 +78,11 @@ function SeoCard({ row }: { row: SeoRow }) {
                 <div className="flex flex-wrap items-center gap-3">
                     <p className="font-medium">{row.label}</p>
                     <a
-                        href={row.path}
+                        href={pagePath(row.path, saved.slug)}
                         target="_blank"
                         className="text-[13px] text-white/50 hover:text-white/80 hover:underline"
                     >
-                        {row.path}
+                        {pagePath(row.path, saved.slug)}
                     </a>
                     {custom ? (
                         <span className="rounded-full bg-[#5522d6]/25 px-3 py-0.5 text-[12px] text-[#c9b6ff]">Custom</span>
@@ -77,6 +98,19 @@ function SeoCard({ row }: { row: SeoRow }) {
             </div>
 
             <div className="mt-4 grid gap-4">
+                <label className="block text-[12px] text-white/60">
+                    Meta slug
+                    <input
+                        className={field}
+                        value={slug}
+                        maxLength={80}
+                        placeholder={row.defaultSlug || "home"}
+                        onChange={(e) => setSlug(e.target.value)}
+                    />
+                    <span className="mt-1 block text-[12px] text-white/40">
+                        Only the final URL segment. Use lowercase letters, numbers, and hyphens.
+                    </span>
+                </label>
                 <label className="block text-[12px] text-white/60">
                     <span className="flex items-center justify-between">
                         Meta title <Count n={title.trim().length} limit={TITLE_LIMIT} />
@@ -107,7 +141,7 @@ function SeoCard({ row }: { row: SeoRow }) {
                 <button
                     type="button"
                     disabled={!dirty || pending}
-                    onClick={() => submit(title, description)}
+                    onClick={() => submit(slug, title, description)}
                     className="cursor-pointer rounded-xl bg-[#5522d6] px-5 py-2 text-[14px] text-white hover:bg-[#6a3be6] disabled:cursor-not-allowed disabled:opacity-40"
                 >
                     {pending ? "Saving…" : "Save"}
@@ -116,6 +150,7 @@ function SeoCard({ row }: { row: SeoRow }) {
                     <button
                         type="button"
                         onClick={() => {
+                            setSlug(saved.slug);
                             setTitle(saved.title);
                             setDescription(saved.description);
                             setMessage(null);
@@ -128,7 +163,7 @@ function SeoCard({ row }: { row: SeoRow }) {
                 {custom && !dirty && !pending && (
                     <button
                         type="button"
-                        onClick={() => submit(row.defaultTitle, row.defaultDescription)}
+                        onClick={() => submit(row.defaultSlug, row.defaultTitle, row.defaultDescription)}
                         className="cursor-pointer rounded-xl border border-white/20 px-4 py-2 text-[14px] hover:bg-white/10"
                     >
                         Reset to default
@@ -148,7 +183,7 @@ export function SeoManager({ rows }: { rows: SeoRow[] }) {
         const s = q.trim().toLowerCase();
         if (!s) return rows;
         return rows.filter((r) =>
-            [r.label, r.path, r.title, r.description].some((v) => v.toLowerCase().includes(s))
+            [r.label, r.path, r.slug, r.title, r.description].some((v) => v.toLowerCase().includes(s))
         );
     }, [q, rows]);
 

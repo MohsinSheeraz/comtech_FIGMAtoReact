@@ -2,8 +2,6 @@ import type { ReactNode } from "react";
 import { partnerLogos } from "@/lib/partner-catalog";
 
 type Logo = { name: string; src?: string; mark?: ReactNode };
-
-// Homepage-only legacy vendors; the shared partner catalog stays unchanged.
 const legacyHomepageLogos: Logo[] = [
   {
     name: "Grandstream",
@@ -65,7 +63,6 @@ const whiteWordmark = (
   name,
   mark: (
     <span className="flex items-center gap-2">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={iconSrc}
         alt=""
@@ -114,10 +111,6 @@ const logos: Logo[] = [
   ...legacyHomepageLogos,
   ...partnerLogos.slice(1),
 ].map((logo) => homepageLogoOverrides[logo.name] ?? logo);
-
-/* Hover effect: violet halo on the card + glassy rings (translucent band with a bright rim) that keep
-   expanding outward from the card's border while the pointer is on it. Nothing inside the card.
-   All layers are separate spans, so the gradient border (gborder-new) is untouched. */
 const Card = ({ l }: { l: Logo }) => (
   <div className="partner-card group/card relative flex h-[84px] w-[170px] sm:h-[113px] sm:w-[240px] shrink-0 items-center justify-center rounded-[28px] sm:rounded-[40px] border border-[#5b3bd1]/80 bg-gradient-to-b from-[#05010d] to-[#0b0722] cursor-pointer gborder-new">
     <span aria-hidden className="partner-halo" />

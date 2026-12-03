@@ -21,7 +21,7 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "cisco",
         name: "Cisco",
-        logo: "/images/ciscoLogo.png",
+        logo: "/images/CiscoTransparentBG.png",
         text: "Whether you're searching for a Cisco Gold Partner in Pakistan or need a certified Cisco Systems Integrator, Comtech Associates designs and deploys Cisco networking, security, and wireless infrastructure across the country.",
         buttonText: "Explore Cisco Solutions",
       },
@@ -113,7 +113,7 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "broadcom",
         name: "Broadcom",
-        logo: "/images/partner-logos/broadcom.svg",
+        logo: "/images/broadcom-red-logo.png",
         text: "Broadcom's infrastructure and virtualization technology, including VMware, underpins the hybrid and multi-cloud environments Comtech builds for clients running mixed on-premises and cloud workloads. It's a foundational layer of our data center practice, supporting the platforms our other partnerships run on.",
         buttonText: "Explore Broadcom Solutions",
       },
@@ -134,7 +134,7 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "polycom",
         name: "Polycom",
-        logo: "/images/partner-logos/polycom.svg",
+        logo: "/images/PolycomLogoTransparent.png",
         logoSize: "wide",
         text: "Whether you're comparing Polycom video conferencing systems or looking for a Polycom Gold Partner in Pakistan, Comtech deploys Polycom RealPresence and broader unified communications solutions for businesses that need reliable meetings across multiple sites.",
         buttonText: "Explore Polycom Solutions",
@@ -142,7 +142,7 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "grandstream",
         name: "Grandstream",
-        logo: "/images/partner-logos/grandstream.svg",
+        logo: "/images/GrandstreamColorTransparent.png",
         logoSize: "wide",
         text: "As a Grandstream distributor partner in Pakistan, Comtech deploys Grandstream IP PBX systems and Grandstream VoIP phones for businesses that need cost-effective, reliable telephony.",
         buttonText: "Explore Grandstream Solutions",

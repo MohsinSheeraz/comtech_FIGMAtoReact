@@ -13,7 +13,7 @@ import {
   getPost,
   getRecentPosts,
 } from "@/lib/posts";
-import { DEFAULT_SIZES, headings, slugify } from "@/lib/post-code";
+import { DEFAULT_SIZES, faqFromBlocks, headings, slugify } from "@/lib/post-code";
 import { PostBlock } from "@/components/PostBlock";
 import { PostNav } from "@/components/PostNav";
 import { buildSchema, DEFAULT_SCHEMA } from "@/lib/post-schema";
@@ -82,6 +82,9 @@ export default async function BlogPost({
     : post.sections.map((section) => section.h);
   const toc = post.toc?.length === 0 ? [] : articleHeadings;
 
+  const baseSchema = post.schema ?? DEFAULT_SCHEMA;
+  const blockFaq = post.content ? faqFromBlocks(post.content) : [];
+
   const schema = buildSchema(
     {
       slug: post.slug,
@@ -93,7 +96,7 @@ export default async function BlogPost({
       category: post.category,
       keywords: post.seo.metaTags ?? [],
     },
-    post.schema ?? DEFAULT_SCHEMA
+    blockFaq.length ? { ...baseSchema, faq: blockFaq } : baseSchema
   );
 
   return (

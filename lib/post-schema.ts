@@ -85,3 +85,95 @@ export function buildSchema(i: SchemaInput, s: PostSchema): object | null {
         });
     return { "@context": "https://schema.org", "@graph": graph };
 }
+
+export type ParsedSchema = {
+    type?: SchemaType;
+    title?: string;
+    description?: string;
+    image?: string;
+    authors: string[];
+    date?: string; // YYYY-MM-DD
+    category?: string;
+    keywords?: string; // "a, b, c"
+    slug?: string;
+    articleBody?: string;
+    faq: { q: string; a: string }[];
+};
+
+type Node = Record<string, unknown>;
+const ARTICLE_TYPES: string[] = ["BlogPosting", "Article", "NewsArticle"];
+
+const asArray = <T,>(v: T | T[] | undefined | null): T[] => (v == null ? [] : Array.isArray(v) ? v : [v]);
+const txt = (v: unknown) => (typeof v === "string" ? v.trim() : "");
+const plain = (s: string) => s.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+const typesOf = (n: Node) => asArray(n["@type"]).map(String);
+
+// accepts the bare JSON, an array, an @graph, or the whole <script type="application/ld+json"> tag
+export function parseSchemaInput(raw: string): ParsedSchema | { error: string } {
+    const text = raw.replace(/<\/?script[^>]*>/gi, "").trim();
+    if (!text) return { error: "Paste a schema first." };
+
+    let json: unknown;
+    try {
+        json = JSON.parse(text);
+    } catch {
+        return { error: "That isn't valid JSON. Paste the full schema, with or without the <script> tag." };
+    }
+
+    const nodes: Node[] = [];
+    const walk = (v: unknown) => {
+        if (Array.isArray(v)) return v.forEach(walk);
+        if (v && typeof v === "object") {
+            const o = v as Node;
+            if (o["@graph"]) walk(o["@graph"]);
+            nodes.push(o);
+        }
+    };
+    walk(json);
+
+    const article = nodes.find((n) => typesOf(n).some((t) => ARTICLE_TYPES.includes(t)));
+    const faqNode = nodes.find((n) => typesOf(n).includes("FAQPage"));
+    if (!article && !faqNode) return { error: "No Article, BlogPosting, NewsArticle or FAQPage found in that schema." };
+
+    const faq = faqNode
+        ? asArray(faqNode.mainEntity as Node | Node[])
+              .flatMap((q) => {
+                  const name = plain(txt(q?.name));
+                  const a = plain(txt((q?.acceptedAnswer as Node | undefined)?.text));
+                  return name && a ? [{ q: name.slice(0, 300), a: a.slice(0, 2000) }] : [];
+              })
+              .slice(0, 20)
+        : [];
+
+    const out: ParsedSchema = { authors: [], faq };
+    if (article) {
+        out.type = typesOf(article).find((t) => ARTICLE_TYPES.includes(t)) as SchemaType;
+        out.title = txt(article.headline) || txt(article.name) || undefined;
+        out.description = txt(article.description) || undefined;
+        out.category = txt(article.articleSection) || undefined;
+        out.keywords = asArray(article.keywords as string | string[]).map(String).join(", ") || undefined;
+        out.articleBody = txt(article.articleBody) || undefined;
+
+        const img = asArray(article.image as unknown)[0];
+        out.image = typeof img === "string" ? img : txt((img as Node | undefined)?.url) || undefined;
+
+        out.authors = asArray(article.author as unknown)
+            .filter((x) => typeof x === "string" || !typesOf(x as Node).includes("Organization"))
+            .map((x) => (typeof x === "string" ? x.trim() : txt((x as Node).name)))
+            .filter(Boolean);
+
+        const d = txt(article.datePublished).slice(0, 10);
+        out.date = /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : undefined;
+
+        const main = article.mainEntityOfPage;
+        const ids = [typeof main === "string" ? main : txt((main as Node | undefined)?.["@id"]), txt(article["@id"]), txt(article.url)];
+        for (const id of ids) {
+            const m = /\/blog\/([a-z0-9]+(?:-[a-z0-9]+)*)/.exec(id);
+            if (m) {
+                out.slug = m[1];
+                break;
+            }
+        }
+    }
+    return out;
+}

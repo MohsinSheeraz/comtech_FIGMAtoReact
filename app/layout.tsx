@@ -20,12 +20,12 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://comtech.net.pk"),
   title: "Comtech Associates | IT Solutions Provider in Pakistan",
   description:
-    "Comtech Associates delivers Cisco networking, cybersecurity, data center, and software solutions across Pakistan, with 1000+ projects delivered.",
+    "Comtech Associates delivers Cisco networking, cybersecurity, data center, and managed IT services across Pakistan, with 1000+ projects delivered.",
   openGraph: {
     type: "website",
     title: "Comtech Associates | IT Solutions Provider in Pakistan",
     description:
-      "Comtech Associates delivers Cisco networking, cybersecurity, data center, and software solutions across Pakistan, with 1000+ projects delivered.",
+      "Comtech Associates delivers Cisco networking, cybersecurity, data center, and managed IT services across Pakistan, with 1000+ projects delivered.",
     url: "/",
     images: [
       {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Comtech Associates | IT Solutions Provider in Pakistan",
     description:
-      "Comtech Associates delivers Cisco networking, cybersecurity, data center, and software solutions across Pakistan, with 1000+ projects delivered.",
+      "Comtech Associates delivers Cisco networking, cybersecurity, data center, and managed IT services across Pakistan, with 1000+ projects delivered.",
     images: ["/opengraph-image"],
   },
   // Staging builds (NOINDEX=1) are kept out of search engines.

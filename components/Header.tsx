@@ -35,11 +35,6 @@ const nav: NavItem[] = [
         href: "/services/managed-it-services",
         desc: "Helpdesk, desktop support and asset lifecycle from one accountable team.",
       },
-      {
-        label: "Software Development",
-        href: "/services/custom-software-development",
-        desc: "Internal tools, platforms and integrations built around your workflow.",
-      },
     ],
   },
   {

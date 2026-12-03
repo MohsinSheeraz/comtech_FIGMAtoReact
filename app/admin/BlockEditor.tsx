@@ -20,6 +20,8 @@ export function newBlock(t: Block["t"] = "p"): EBlock {
             return { id, t, src: "" };
         case "table":
             return { id, t, rows: [["", "", ""], ["", "", ""], ["", "", ""]] };
+        case "faq":
+            return { id, t, items: [{ q: "", a: "" }] };
         case "hr":
             return { id, t };
         default:
@@ -41,8 +43,9 @@ export function hasContent(b: Block): boolean {
     if (b.t === "hr") return true;
     if (b.t === "img") return !!b.src;
     if (b.t === "table") return b.rows.some((r) => r.some((c) => c.trim()));
-    if ("items" in b) return b.items.some((i) => i.trim());
-    return !!b.text.trim();
+    if (b.t === "faq") return b.items.some((i) => i.q.trim() || i.a.trim());
+    if (b.t === "ul" || b.t === "ol") return b.items.some((i) => i.trim());
+    return "text" in b && !!b.text.trim();
 }
 
 // the element that gets the cursor after a block is added
@@ -59,6 +62,7 @@ const ELEMENTS: { t: Block["t"]; label: string; icon: string }[] = [
     { t: "ul", label: "Bulleted list", icon: "•" },
     { t: "ol", label: "Numbered list", icon: "1." },
     { t: "quote", label: "Quote", icon: "❝" },
+    { t: "faq", label: "FAQ", icon: "?" },
     { t: "hr", label: "Divider", icon: "—" },
 ];
 
@@ -342,6 +346,52 @@ export function BlockEditor({
     /* ---------- one block ---------- */
     const edit = (b: EBlock, i: number) => {
         if (b.t === "hr") return <hr className="border-white/20" />;
+
+        if (b.t === "faq") {
+            const setItems = (items: typeof b.items) => patch(b.id, { items } as Partial<EBlock>);
+            return (
+                <section aria-label="FAQ block" className="space-y-3 rounded-xl border border-white/10 bg-white/[0.03] p-4">
+                    <p className="text-[13px] font-medium uppercase tracking-wide text-white/60">FAQ</p>
+                    {b.items.map((item, k) => (
+                        <div key={k} className="rounded-lg border border-white/10 p-3">
+                            <input
+                                data-focus={k === 0 ? b.id : undefined}
+                                aria-label={`FAQ question ${k + 1}`}
+                                value={item.q}
+                                placeholder="Question"
+                                onChange={(e) => setItems(b.items.map((x, j) => j === k ? { ...x, q: e.target.value } : x))}
+                                className="w-full bg-transparent text-[15px] font-medium outline-none placeholder:text-white/30"
+                            />
+                            <textarea
+                                aria-label={`FAQ answer ${k + 1}`}
+                                value={item.a}
+                                placeholder="Answer"
+                                rows={2}
+                                onChange={(e) => setItems(b.items.map((x, j) => j === k ? { ...x, a: e.target.value } : x))}
+                                className="mt-2 w-full resize-y bg-transparent text-[14px] leading-6 outline-none placeholder:text-white/30"
+                            />
+                            <button
+                                type="button"
+                                aria-label={`Remove FAQ ${k + 1}`}
+                                onClick={() => setItems(b.items.filter((_, j) => j !== k))}
+                                className="mt-2 rounded-md border border-white/15 px-2 py-1 text-[11px] text-white/60 hover:bg-white/10 hover:text-white"
+                            >
+                                Remove question
+                            </button>
+                        </div>
+                    ))}
+                    <button
+                        type="button"
+                        disabled={b.items.length >= 20}
+                        onClick={() => setItems([...b.items, { q: "", a: "" }])}
+                        className="rounded-md border border-white/15 px-3 py-1.5 text-[12px] text-white/70 hover:bg-white/10 hover:text-white disabled:opacity-40"
+                    >
+                        + Add question
+                    </button>
+                    <p className="text-[11px] text-white/40">Use the ↑ and ↓ controls to move this FAQ within the article.</p>
+                </section>
+            );
+        }
 
         if (b.t === "ul" || b.t === "ol") {
             const List = b.t;

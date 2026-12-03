@@ -14,7 +14,6 @@ const svc: L[] = [
   ["Network & IT Infrastructure", "/services/network-support"],
   ["Data Center & Cloud Solutions", "/services/data-center"],
   ["IT & Managed Services", "/services/managed-it-services"],
-  ["Software Development", "/services/custom-software-development"],
 ];
 const ql: L[] = [
   ["Home", "/"],

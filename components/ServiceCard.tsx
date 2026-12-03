@@ -50,8 +50,8 @@ export const ServiceCard = ({
   </article>
 );
 
-export const StatementCard = () => (
-  <article className="h-137 p-10! gap-12! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center">
+export const StatementCard = ({ className = "" }: { className?: string }) => (
+  <article className={`h-96 p-10! gap-12! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center ${className}`}>
     <LiquidBg />
     <h2 className="h2 relative z-10">
       We work across four connected disciplines because modern IT infrastructure

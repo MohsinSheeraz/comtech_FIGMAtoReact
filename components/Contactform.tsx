@@ -24,7 +24,6 @@ const services = [
     "Network & IT Infrastructure",
     "Data Center & Cloud Solutions",
     "IT & Managed Services",
-    "Software Development",
     "IT Resourcing",
 ];
 

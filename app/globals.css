@@ -2284,21 +2284,6 @@ button.btn.p::after {
   animation-play-state: paused !important;
 }
 
-/* ---------- Technology section: energy bolts ---------- */
-.tech-flow {
-  animation: tech-flow linear infinite;
-}
-
-@keyframes tech-flow {
-  from {
-    stroke-dashoffset: 0;
-  }
-
-  to {
-    stroke-dashoffset: -1000;
-  }
-}
-
 .tech-flicker {
   animation: tech-flicker linear infinite;
 }
@@ -2360,7 +2345,6 @@ button.btn.p::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tech-flow,
   .tech-flicker,
   .tech-breathe {
     animation: none;

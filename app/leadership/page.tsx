@@ -138,7 +138,7 @@ export default function Leadership() {
 
       <CtaPanel
         title="Let's Build Something Together"
-        text="Whether it's one service or all five, a conversation with Comtech Associates' team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
+        text="Whether it's one service or all four, a conversation with Comtech Associates' team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
         label="Request an IT Assessment"
       />
     </main>

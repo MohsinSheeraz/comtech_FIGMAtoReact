@@ -19,7 +19,6 @@ import { pageMetadata } from "@/lib/page-seo";
 import {
   FaCloud,
   FaCogs,
-  FaCode,
   FaNetworkWired,
   FaShieldAlt,
 } from "react-icons/fa";
@@ -49,37 +48,10 @@ export function generateMetadata(): Promise<Metadata> {
   });
 }
 
-const reasons = [
-  {
-    title: "One accountable infrastructure partner",
-    text: "Networking, security, infrastructure, and software work together under one team.",
-  },
-  {
-    title: "Support beyond deployment",
-    text: "After-sales support, extended warranty programs, and managed services keep Comtech Associates involved after go-live.",
-  },
-  {
-    title: "Certified technology expertise",
-    text: "Comtech Associates works with Cisco, Fortinet, Huawei, Dell, HPE, Kaspersky, and other technology partners.",
-  },
-  {
-    title: "Experience across Pakistan",
-    text: "Over a decade of enterprise IT work across Karachi, Islamabad, Lahore, and Quetta.",
-  },
-];
-
-const industries = [
-  { title: "Banking & Financial Services", slug: "banking" },
-  { title: "Telecommunications", slug: "telecom" },
-  { title: "Healthcare", slug: "healthcare" },
-  { title: "Government & Public Sector", slug: "government" },
-  { title: "Enterprise", slug: "enterprise" },
-];
-
 const why: [string, string][] = [
   [
     "One Partner, Not Five Vendors",
-    "Networking, security, infrastructure, and software work together under one accountable team, not across vendors who point fingers when something breaks.",
+    "Networking, security, and infrastructure work together under one accountable team, not across vendors who point fingers when something breaks.",
   ],
   [
     "Compliance-Aligned by Design",
@@ -165,7 +137,6 @@ const serviceIcons: Record<string, IconType> = {
   "/services/network-support": FaNetworkWired,
   "/services/cyber-security": FaShieldAlt,
   "/services/data-center": FaCloud,
-  "/services/custom-software-development": FaCode,
   "/services/managed-it-services": FaCogs,
 };
 
@@ -196,7 +167,7 @@ export default function Home() {
         <Stats />
       </section>
 
-      <section className="wrap sec hidden md:block">
+      <section className="wrap sec">
         <div className="split">
           <div className="card big">
             <h2 className="h2 tracking-tighter!">
@@ -214,9 +185,9 @@ export default function Home() {
               over a decade building that layer for some of Pakistan&apos;s most
               demanding organizations. We are a full-spectrum IT solutions
               company specializing in enterprise networking, system
-              integration, managed cybersecurity, IT infrastructure, and
-              custom software development, engineered as one connected
-              ecosystem built around how your business operates.
+              integration, managed cybersecurity, and IT infrastructure,
+              engineered as one connected ecosystem built around how your
+              business operates.
             </p>
             <div className="row" style={{ marginTop: 30 }}>
               <Btn href="/contact-us">Connect with Us</Btn>
@@ -227,7 +198,7 @@ export default function Home() {
           </div>
           <div className="side">
             <div className="purple flex items-center justify-center p-10! text-3xl! md:px-13! md:py-16! md:text-auto!">
-              IT infrastructure isn&apos;t five separate problems; it&apos;s one
+              IT infrastructure isn&apos;t four separate problems; it&apos;s one
               system.
             </div>
             <Image
@@ -248,18 +219,16 @@ export default function Home() {
               What We Do
             </h2>
             <p className="mx-auto mt-3 max-w-[720px] text-[16px] leading-[26px] tracking-tight text-white/75 sm:text-[18px] sm:leading-[29px]">
-              Five connected services to keep your organization running.
+              Four connected services to keep your organization running.
             </p>
           </div>
           <div className="grid gap-3 sm:grid-cols-2">
-            {services.map((service, index) => {
+            {services.map((service) => {
               const Icon = serviceIcons[service.href];
               return (
                 <article
                   key={service.href}
-                  className={`card gborder-new bg-transparent! p-4! ${
-                    index === services.length - 1 ? "sm:col-span-2" : ""
-                  }`}
+                  className="card gborder-new bg-transparent! p-4!"
                 >
                   <div className="flex items-start gap-3">
                     <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#7950e2]/15 text-[#b79cff]">
@@ -286,6 +255,48 @@ export default function Home() {
               );
             })}
           </div>
+          <div className="mt-4">
+            <StatementCard />
+          </div>
+        </div>
+      </section>
+
+      <section className="wrap sec md:hidden">
+        <SecHead
+          title="What Drives Us"
+          sub="The purpose behind every network we build, every system we secure, and every partnership we keep."
+          cta
+        />
+        <div className="grid grid-cols-2 gap-3">
+          {driveImages.map(({ src, alt }) => (
+            <Image
+              key={src}
+              className="h-auto w-full rounded-[20px]"
+              src={src}
+              alt={alt}
+              width={276}
+              height={276}
+            />
+          ))}
+        </div>
+        <div className="mt-8 grid gap-4">
+          <article className="card gborder-new p-6">
+            <h2 className="h3">Mission</h2>
+            <p className="mt-3 text-[16px] leading-[27px] tracking-tight">
+              We deliver reliable networking, security, and IT solutions by
+              integrating technical expertise, innovation, and exceptional
+              service to build lasting partnerships and enable sustainable
+              business growth.
+            </p>
+          </article>
+          <article className="card gborder-new p-6">
+            <h2 className="h3">Vision</h2>
+            <p className="mt-3 text-[16px] leading-[27px] tracking-tight">
+              To be a trusted leader in network and IT solutions, enabling
+              digital transformation through innovative, secure, and scalable
+              technologies that empower business growth and long-term success.
+            </p>
+          </article>
         </div>
       </section>
 
@@ -293,7 +304,7 @@ export default function Home() {
         <div className="wrap">
           <SecHead
             title="What We Do"
-            sub="We work across five connected disciplines because modern IT infrastructure isn't separate problems, it's one system."
+            sub="We work across four connected disciplines because modern IT infrastructure is one integrated system, not separate problems."
             cta
           />
           <div className="g3">
@@ -304,7 +315,7 @@ export default function Home() {
                 {...service}
               />
             ))}
-            <StatementCard />
+            <StatementCard className="col-span-2" />
           </div>
           <SecHead
             className="mt-16 min-[1101px]:mt-40"
@@ -352,11 +363,11 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="hidden md:block">
+      <div>
         <TechnologySection />
       </div>
 
-      <div className="hidden md:block">
+      <div>
         <PinnedStory
           glow={
             <div
@@ -408,7 +419,7 @@ export default function Home() {
         />
       </div>
 
-      <section className="wrap sec mt-40 hidden md:block">
+      <section className="wrap sec mt-40">
         <SecHead
           className="cta-spaced"
           title={
@@ -435,62 +446,9 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="hidden md:block">
+      <div>
         <CeoQuote title="A Message from Our CEO" />
       </div>
-
-      <section className="wrap sec md:hidden">
-        <div className="mx-auto grid max-w-[1050px] gap-12 min-[900px]:grid-cols-2 min-[900px]:gap-16">
-          <div>
-            <h2 className="text-[30px] font-medium leading-[38px] tracking-tighter sm:text-[40px] sm:leading-[48px]">
-              Why organisations choose Comtech Associates
-            </h2>
-            <div className="mt-5 divide-y divide-white/10 border-y border-white/10">
-              {reasons.map((reason) => (
-                <details key={reason.title} className="group py-4">
-                  <summary className="cursor-pointer list-none pr-6 text-[18px] font-medium leading-7 tracking-tight marker:hidden [&::-webkit-details-marker]:hidden">
-                    <span className="mr-3 text-[#b79cff]" aria-hidden="true">
-                      +
-                    </span>
-                    {reason.title}
-                  </summary>
-                  <p className="mt-3 pl-7 text-[16px] leading-[26px] tracking-tight text-white/75">
-                    {reason.text}
-                  </p>
-                </details>
-              ))}
-            </div>
-          </div>
-
-          <div>
-            <h2 className="text-[30px] font-medium leading-[38px] tracking-tighter sm:text-[40px] sm:leading-[48px]">
-              Industries we support
-            </h2>
-            <div className="mt-5 divide-y divide-white/10 border-y border-white/10">
-              {industries.map((industry) => (
-                <details key={industry.slug} className="group py-4">
-                  <summary className="cursor-pointer list-none pr-6 text-[18px] font-medium leading-7 tracking-tight marker:hidden [&::-webkit-details-marker]:hidden">
-                    <span className="mr-3 text-[#b79cff]" aria-hidden="true">
-                      +
-                    </span>
-                    {industry.title}
-                  </summary>
-                  <p className="mt-3 pl-7 text-[16px] leading-[26px] tracking-tight text-white/75">
-                    Explore Comtech Associates&apos; IT services and infrastructure
-                    experience for {industry.title.toLowerCase()}.
-                  </p>
-                  <Link
-                    href={`/industries/${industry.slug}`}
-                    className="mt-3 ml-7 inline-block text-[15px] font-medium text-[#b79cff] underline underline-offset-4 hover:text-white"
-                  >
-                    Explore {industry.title}
-                  </Link>
-                </details>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
 
       <section id="partners" className="panel pan-b-new">
         <div className="wrap">

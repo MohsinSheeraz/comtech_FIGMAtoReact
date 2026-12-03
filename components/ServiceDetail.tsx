@@ -413,118 +413,7 @@ const baseServicePages: ServicePageData[] = [
         href: "/services/data-center",
         linkLabel: "Explore Data Center Services",
       },
-      {
-        title: "Custom Software Development",
-        text: "Application development and legacy modernization, delivered by the same team managing your infrastructure.",
-        href: "/services/custom-software-development",
-        linkLabel: "Explore Software Development",
-      },
     ],
-  },
-  {
-    slug: "custom-software-development",
-    title: "Custom Software Development in Pakistan | Comtech Associates",
-    description:
-      "Custom software development for Pakistani enterprises – internal tools, platforms and legacy modernisation, built and supported in-house.",
-    keyword: "custom software development",
-    heroTitle:
-      "Software That's Actually Yours, Not a Black Box Someone Else Controls",
-    heroText:
-      "Most software companies deploy your application and disappear, leaving you to find someone else to host and maintain it. Comtech Associates is different: the team that builds your software also manages the infrastructure it runs on.",
-    ctaLabel: "Get A Professional Consult Today!",
-    stats: [
-      ["10+", "Years in Operation"],
-      ["1000+", "Projects Delivered"],
-      ["4", "Cities Nationwide"],
-      ["15", "Technology Partners"],
-    ],
-    capabilities: [
-      [
-        "Custom Enterprise Application Development",
-        "Greenfield builds and extensions of platforms you already run, shaped around how your team operates.",
-      ],
-      [
-        "Legacy System Modernization",
-        "Replace unsupported software in stages instead of forcing a risky rip-and-replace.",
-      ],
-      [
-        "API Development & Integrations",
-        "Connect CRM, ERP, and internal tools instead of forcing a system switch.",
-      ],
-      [
-        "Internal Tools & Workflow Automation",
-        "Purpose-built dashboards and automation that replace spreadsheet-and-email processes.",
-      ],
-      [
-        "Ongoing Maintenance & Support",
-        "Updates and fixes from the team that built the software and manages its infrastructure.",
-      ],
-    ],
-    steps: [
-      [
-        "01",
-        "We Assess",
-        "Understand the actual problem and review current systems and workflows before writing code.",
-      ],
-      [
-        "02",
-        "We Design",
-        "Map architecture and scope to your requirements and existing environment.",
-      ],
-      [
-        "03",
-        "We Develop",
-        "Build in visible stages so you can react throughout delivery, not receive a black box at the end.",
-      ],
-      [
-        "04",
-        "We Manage",
-        "Post-launch maintenance and updates from the team that built and hosts the software.",
-      ],
-    ],
-    reasons: [
-      {
-        title: "One Team, Software and Infrastructure",
-        text: "The team that builds the software also manages the infrastructure it runs on.",
-      },
-      {
-        title: "Built by People Who Know Your Environment",
-        text: "Ten years and 1000+ projects across networking, data center, and security inform each build.",
-      },
-      {
-        title: "Visible Progress",
-        text: "Development proceeds in stages you can see and react to.",
-      },
-      {
-        title: "Support That Doesn't Start Over",
-        text: "Ongoing support comes from the same team that built the system.",
-      },
-    ],
-    faq: [
-      [
-        "How much does custom software development cost in Pakistan?",
-        "It depends on scope. We scope every project individually after understanding your requirements.",
-      ],
-      [
-        "How is this different from hiring a software development agency?",
-        "Comtech Associates also manages the infrastructure, security, and support around what we build.",
-      ],
-      [
-        "Can you modernize an existing system instead of building from scratch?",
-        "Yes. Legacy modernization replaces outdated software in stages.",
-      ],
-      [
-        "Do you offer ongoing maintenance after delivery?",
-        "Yes. Maintenance and support are part of how we deliver software.",
-      ],
-      [
-        "Can Comtech Associates integrate with our existing CRM or ERP?",
-        "Yes. API development and third-party integrations are core parts of what we build.",
-      ],
-    ],
-    ctaTitle: "Have an Idea That Off-the-Shelf Software Can't Handle?",
-    ctaText:
-      "Tell us what you're trying to solve, and we'll tell you honestly whether custom software is the right answer.",
   },
 ];
 
@@ -539,13 +428,11 @@ const getBaseServicePage = (slug: string): ServicePageData => {
 const cyberSecurityPage = getBaseServicePage("cyber-security");
 const dataCenterPage = getBaseServicePage("data-center");
 const managedItPage = getBaseServicePage("managed-it-services");
-const customSoftwarePage = getBaseServicePage("custom-software-development");
 
 export const servicePages: ServicePageData[] = [
   cyberSecurityPage,
   dataCenterPage,
   managedItPage,
-  customSoftwarePage,
 ];
 
 export function ServiceDetail({ service }: { service: ServicePageData }) {

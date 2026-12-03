@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { slugify, type Block, type TextSizes } from "@/lib/post-code";
+import { PostFaq } from "@/components/PostFaq";
 
 /* One blog block, drawn the same way on the blog page and in the admin preview.
    (The admin editor uses blockGap + textProps too, so what you edit is what you get.) */
@@ -73,5 +74,7 @@ export function PostBlock({ b, sizes }: { b: Block; sizes: TextSizes }) {
                 </table>
             </div>
         );
+    if (b.t === "faq")
+        return <PostFaq items={b.items} className={gap} />;
     return <hr className={`${gap} border-white/20`} />;
 }

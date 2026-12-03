@@ -86,7 +86,7 @@ export const itcn = {
       },
       {
         title: "IT & Managed Services",
-        text: "Custom software development and IT staff augmentation — so your team never runs short.",
+        text: "IT staff augmentation and managed support — so your team never runs short.",
         img: "/images/IT_Management.webp",
         href: "/services/managed-it-services",
       },

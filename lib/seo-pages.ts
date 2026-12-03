@@ -17,7 +17,7 @@ export type SeoPage = {
 };
 
 const staticPages: SeoPage[] = [
-  { path: "/", label: "Home", title: "Comtech Associates | IT Solutions Provider in Pakistan", description: "Cisco networking, cybersecurity, data center, and software solutions across Pakistan. 1000+ projects delivered by Comtech Associates." },
+  { path: "/", label: "Home", title: "Comtech Associates | IT Solutions Provider in Pakistan", description: "Cisco networking, cybersecurity, data center, and managed IT services across Pakistan. 1000+ projects delivered by Comtech Associates." },
   { path: "/about-us", label: "About Us", title: "About Comtech Associates | IT Solutions Company in Pakistan", description: "Comtech Associates delivers networking, security, and data center solutions across Pakistan, with 1000+ projects delivered." },
   { path: "/blog", label: "Blog", title: "IT & Cybersecurity Blog | Comtech Associates", description: "Practical IT, networking and cybersecurity insight for Pakistani organizations, from the team at Comtech Associates." },
   { path: "/contact-us", label: "Contact Us", title: "Contact Comtech Associates | IT Solutions Company in Pakistan", description: "Contact Comtech Associates in Karachi: call +92 21 3440 4440 or send your requirements – networking, cybersecurity, data center or IT services." },
@@ -48,7 +48,7 @@ const staticPages: SeoPage[] = [
   { path: "/partners/tp-link", label: "Partners › Tp Link", title: "TP-Link Partner in Pakistan | Comtech Associates", description: "Comtech Associates is an authorized TP-Link partner in Pakistan, delivering Omada, Deco and JetStream networking with expert support." },
   { path: "/partners/ubiquiti", label: "Partners › Ubiquiti", title: "Ubiquiti Partner in Pakistan | Comtech Associates", description: "Comtech Associates is an authorized Ubiquiti wireless networking partner in Pakistan: UniFi Wi-Fi, switching, surveillance and long-range links." },
   { path: "/privacy-policy", label: "Privacy Policy", title: "Privacy Policy | Comtech Associates", description: "How Comtech Associates collects, uses and protects your information when you use comtech.net.pk, and how to reach us about your data." },
-  { path: "/services", label: "Services", title: "IT Services in Pakistan | Comtech Associates", description: "Enterprise IT services in Pakistan: networking, managed cybersecurity, data center, managed IT, custom software and IT resourcing from one partner." },
+  { path: "/services", label: "Services", title: "IT Services in Pakistan | Comtech Associates", description: "Enterprise IT services in Pakistan: networking, managed cybersecurity, data center, managed IT and IT resourcing from one partner." },
   { path: "/services/network-support", label: "Services › Network Support", title: "Networking & IT Infrastructure | Comtech Associates", description: "Network design, deployment and 24/7 monitoring in Pakistan by Cisco-certified engineers – campus, branch and data center networks that stay up." },
   { path: "/terms-and-conditions", label: "Terms And Conditions", title: "Terms and Conditions | Comtech Associates", description: "The terms for using comtech.net.pk, the website of Comtech Associates, including content use, links, liability and how to contact us." },
 ];

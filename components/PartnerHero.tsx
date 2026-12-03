@@ -1,5 +1,4 @@
 "use client";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { Btn } from "@/components/Button";
@@ -54,14 +53,9 @@ export function PartnerHero({
             {...rise(2)}
             className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start"
           >
-            {/* inline colour: the global `a { color: inherit }` would override a utility class */}
-            <Link
-              href={href}
-              style={{ color: "#000" }}
-              className="inline-flex min-h-[46px] items-center justify-center rounded-[10px] bg-white px-6 py-2 text-center text-[16px] font-medium leading-tight transition hover:bg-white/90"
-            >
+            <Btn v="p" href={href}>
               {cta}
-            </Link>
+            </Btn>
             {secondary && (
               <Btn v="o" href="/services">
                 {secondary}

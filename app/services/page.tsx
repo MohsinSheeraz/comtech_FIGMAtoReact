@@ -39,7 +39,7 @@ const off = [
   ],
   [
     "IT & Managed Services",
-    "IT staff augmentation, custom software development, asset lifecycle management, and after-sales support, delivered as one accountable partner instead of three separate vendors. Certified engineers across Cisco, AWS, Azure, and DevOps disciplines support your team directly.",
+    "IT staff augmentation, asset lifecycle management, and after-sales support, delivered as one accountable partner instead of three separate vendors. Certified engineers across Cisco, AWS, Azure, and DevOps disciplines support your team directly.",
     "Explore IT & Managed Services",
     "/services/managed-it-services",
   ],
@@ -69,7 +69,7 @@ const steps: [string, string, string][] = [
 ];
 
 const checks = [
-  "One accountable partner across Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Software Development, instead of separate vendors who don't talk to each other.",
+  "One accountable partner across Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, and IT & Managed Services, instead of separate vendors who don't talk to each other.",
   "A Cisco Premier Partner with certified engineers across Fortinet, Kaspersky, AWS, Azure, and DevOps disciplines, not a generalist reseller.",
   "Physical presence in four Pakistani cities, so deployment and support don't depend on a single remote team.",
   "Ten years and 1000+ delivered projects, with a track record spanning every service Comtech Associates offers, not just one.",
@@ -78,7 +78,7 @@ const checks = [
 const faq = [
   [
     "What services does Comtech Associates offer?",
-    "Five connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Software Development. Each has its own dedicated page with full detail.",
+    "Four connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, and IT & Managed Services. Each has its own dedicated page with full detail.",
   ],
   [
     "Does Comtech Associates work with small and mid-size businesses, or only large enterprises?",
@@ -112,7 +112,7 @@ export default function Services() {
       <Hero
         className="p-40! mt-14!"
         title="Your Go To Enterprise IT Solutions"
-        text="Comtech Associates delivers five connected IT practices, Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Software Development, as one accountable partner across Karachi, Islamabad, Lahore, and Quetta."
+        text="Comtech Associates delivers four connected IT practices, Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, and IT & Managed Services, as one accountable partner across Karachi, Islamabad, Lahore, and Quetta."
         primary="Talk to an IT Consultant"
         secondary="Browse Industries"
         secondaryHref="/industries"
@@ -150,15 +150,14 @@ export default function Services() {
               <span className="bar mt-8!" />
               <p className="lead text-[24px] leading-[38px] tracking-tighter">
                 Comtech Associates is an enterprise IT solutions company built
-                around five practices that work together rather than in
+                around four practices that work together rather than in
                 isolation: Cybersecurity, Network &amp; IT Infrastructure, Data
-                Center &amp; Cloud Solutions, IT &amp; Managed Services, and
-                Software Development. Most
+                Center &amp; Cloud Solutions, and IT &amp; Managed Services. Most
                 businesses end up coordinating separate vendors for each of
-                these. Comtech Associates delivers all five as one accountable team, so a
-                networking decision accounts for the security layer, and a data
-                center migration accounts for the compliance requirements your
-                sector already carries.
+                these. Comtech Associates delivers all four as one accountable
+                team, so network decisions account for the security layer, and
+                data center migrations account for your sector&apos;s compliance
+                requirements.
               </p>
             </div>
             <img
@@ -201,25 +200,6 @@ export default function Services() {
                     </div>
                   </div>
                 ))}
-                <div
-                  className="card pad-outer bg-black/40!"
-                  style={{ gridColumn: "1 / -1" }}
-                >
-                  <div className="card svc svc-dark gborder-new bg-[#0f0826]!">
-                    <h3 className="h3 h3-lg">Software Development</h3>
-                    <p>
-                      Custom enterprise application development, legacy system
-                      modernization, API integrations, and internal tools, built
-                      and supported by the same team that manages your
-                      infrastructure, not a vendor who disappears after launch.
-                    </p>
-                    <div>
-                      <Btn href="/services/custom-software-development">
-                        Explore Software Development
-                      </Btn>
-                    </div>
-                  </div>
-                </div>
               </div>
 
               <SecHead
@@ -334,7 +314,7 @@ export default function Services() {
 
       <CtaPanel
         title="Ready to Solve Your IT Challenge?"
-        text="Whether it's one service or all five, a conversation with Comtech Associates' team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
+        text="Whether it's one service or all four, a conversation with Comtech Associates' team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
         label="Request an IT Assessment"
       />
     </main>

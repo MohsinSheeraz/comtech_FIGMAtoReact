@@ -118,12 +118,6 @@ const more = [
     "/services/cyber-security",
   ],
   [
-    "Software Development",
-    "Custom enterprise application development, legacy system modernization, API integrations, and internal tools, built and supported by the same team that manages your infrastructure, not a vendor who disappears after launch.",
-    "Explore Software Development",
-    "/services/custom-software-development",
-  ],
-  [
     "Data Center & Cloud Solutions",
     "End-to-end data center architecture, migration, and hybrid cloud connectivity, built on Cisco and HPE infrastructure. Covers Tier II to IV aligned design, disaster recovery, 24/7 NOC operations, and multi-cloud connectivity across AWS, Azure, and GCP.",
     "Explore Data Center & Cloud Solutions",
@@ -131,7 +125,7 @@ const more = [
   ],
   [
     "IT & Managed Services",
-    "IT staff augmentation, custom software development, asset lifecycle management, and after-sales support, delivered as one accountable partner instead of three separate vendors. Certified engineers across Cisco, AWS, Azure, and DevOps disciplines support your team directly.",
+    "IT staff augmentation, asset lifecycle management, and after-sales support, delivered as one accountable partner instead of three separate vendors. Certified engineers across Cisco, AWS, Azure, and DevOps disciplines support your team directly.",
     "Explore IT & Managed Services",
     "/services/managed-it-services",
   ],

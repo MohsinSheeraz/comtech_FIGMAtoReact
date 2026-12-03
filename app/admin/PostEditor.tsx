@@ -8,6 +8,7 @@ import Image from "next/image";
 import {
   slugify,
   headings,
+  faqFromBlocks,
   DEFAULT_SIZES,
   type Block,
   type TextSizes,
@@ -16,6 +17,7 @@ import {
   buildSchema,
   DEFAULT_SCHEMA,
   SCHEMA_TYPES,
+  parseSchemaInput,
   type PostSchema,
   type SchemaType,
 } from "@/lib/post-schema";
@@ -162,18 +164,24 @@ export function PostEditor({
     initial?.authors.length ? initial.authors : [""],
   );
   const [intro, setIntro] = useState(initial?.intro ?? "");
-  const [blocks, setBlocks] = useState<EBlock[]>(() =>
-    toEBlocks(initial?.blocks ?? []),
-  );
+  const [blocks, setBlocks] = useState<EBlock[]>(() => {
+    const contentBlocks: Block[] = initial?.blocks ?? [];
+    const legacyFaq = initial?.schema?.faq ?? [];
+    const hasInlineFaq = contentBlocks.some((block) => block.t === "faq");
+    const migratedBlocks =
+      !hasInlineFaq && legacyFaq.length
+        ? [...contentBlocks, { t: "faq" as const, items: legacyFaq }]
+        : contentBlocks;
+    return toEBlocks(migratedBlocks);
+  });
   const [sizes, setSizes] = useState<TextSizes>(
     initial?.sizes ?? DEFAULT_SIZES,
   );
   const [schemaCopied, setSchemaCopied] = useState(false);
+    const [schemaPaste, setSchemaPaste] = useState("");
+  const [schemaMsg, setSchemaMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [schemaType, setSchemaType] = useState<SchemaType>(
     (initial?.schema ?? DEFAULT_SCHEMA).type,
-  );
-  const [faq, setFaq] = useState<{ q: string; a: string }[]>(
-    (initial?.schema ?? DEFAULT_SCHEMA).faq,
   );
   const [tocOn, setTocOn] = useState(!!initial?.toc.length);
   const [slugTouched, setSlugTouched] = useState(false);
@@ -182,7 +190,9 @@ export function PostEditor({
   const [fileUrl, setFileUrl] = useState("");
   const [imgUrl, setImgUrl] = useState("");
   const [imgErr, setImgErr] = useState("");
-  const [thumbnailMode, setThumbnailMode] = useState<"upload" | "url">("upload");
+  const [thumbnailMode, setThumbnailMode] = useState<"upload" | "url">(
+    "upload",
+  );
   const [thumbnailFile, setThumbnailFile] = useState<File | null>(null);
   const [thumbnailFileUrl, setThumbnailFileUrl] = useState("");
   const [thumbnailUrl, setThumbnailUrl] = useState("");
@@ -347,7 +357,7 @@ export function PostEditor({
         .map((t) => t.trim())
         .filter(Boolean),
     },
-    { type: schemaType, faq: faq.filter((r) => r.q.trim() && r.a.trim()) },
+    { type: schemaType, faq: faqFromBlocks(body) },
   );
 
   // the schema as a <script> tag, ready to paste (e.g. into Google's Rich Results Test)
@@ -361,6 +371,49 @@ export function PostEditor({
     } catch {
       // clipboard blocked
     }
+  };
+  // paste a ready-made schema and fill the whole post from it
+  const applySchema = () => {
+    const r = parseSchemaInput(schemaPaste);
+    if ("error" in r) return setSchemaMsg({ ok: false, text: r.error });
+
+    if (!edit && r.slug) setSlugTouched(true);
+    setF((p) => {
+      const title = r.title ?? p.title;
+      return {
+        ...p,
+        title,
+        slug: edit ? p.slug : (r.slug ?? (slugTouched ? p.slug : slugify(title))),
+        category: r.category ?? p.category,
+        date: r.date ?? p.date,
+        excerpt: p.excerpt.trim() ? p.excerpt : (r.description ?? p.excerpt),
+        metaDescription: r.description ?? p.metaDescription,
+        metaTags: r.keywords ?? p.metaTags,
+      };
+    });
+    if (r.authors.length) setAuthors(r.authors);
+    if (r.type) setSchemaType(r.type);
+    if (r.image && /^https?:\/\//i.test(r.image) && !haveCover) {
+      setMode("url");
+      setImgUrl(r.image);
+    }
+    const importedBlocks: Block[] = [];
+    if (r.articleBody) {
+      const paras = r.articleBody.split(/\r?\n+/).map((s) => s.trim()).filter(Boolean);
+      if (paras.length) {
+        const rest = intro.trim() ? paras : paras.slice(1);
+        if (!intro.trim()) setIntro(paras[0]);
+        if (body.length === 0)
+          importedBlocks.push(...rest.map((text) => ({ t: "p" as const, text })));
+      }
+    }
+    if (r.faq.length) importedBlocks.push({ t: "faq", items: r.faq });
+    if (importedBlocks.length)
+      setBlocks((current) => [...current, ...toEBlocks(importedBlocks)]);
+    setSchemaMsg({
+      ok: true,
+      text: `Applied${r.faq.length ? ` with ${r.faq.length} FAQ${r.faq.length > 1 ? "s" : ""}` : ""}. Review the fields, then save.`,
+    });
   };
 
   const frameW = DEVICES.find((d) => d.id === device)!.w;
@@ -378,7 +431,7 @@ export function PostEditor({
       fd.append("blocks", JSON.stringify(fromEBlocks(body)));
       fd.append("sizes", JSON.stringify(sizes));
       fd.append("toc", JSON.stringify(toc));
-      fd.append("schema", JSON.stringify({ type: schemaType, faq }));
+      fd.append("schema", JSON.stringify({ type: schemaType }));
       if (edit) fd.append("currentImage", initial!.image);
       if (mode === "upload" && file) fd.append("imageFile", file);
       if (mode === "url" && urlOk) fd.append("imageUrl", imgUrl.trim());
@@ -421,7 +474,6 @@ export function PostEditor({
     setSlugTouched(false);
     setSizes(DEFAULT_SIZES);
     setSchemaType(DEFAULT_SCHEMA.type);
-    setFaq([]);
     // setShowToc(false);
     setTocOn(false);
     setFile(null);
@@ -794,7 +846,8 @@ export function PostEditor({
               />
             )}
             <p className="mt-2 text-[12px] leading-[18px] text-white/50">
-              This image appears on blog cards. If omitted, the post banner image is used.
+              This image appears on blog cards. If omitted, the post banner
+              image is used.
             </p>
             <label
               htmlFor="excerpt"
@@ -945,7 +998,34 @@ export function PostEditor({
             badge={schemaType === "none" ? "off" : "on"}
             open={!!openSec.schema}
             onToggle={() => toggle("schema")}
-          >
+          >            <label htmlFor="schema-paste" className={label}>
+              Paste a ready-made schema
+            </label>
+            <textarea
+              id="schema-paste"
+              rows={5}
+              className={`${field} font-mono text-[12px]`}
+              placeholder={'{ "@context": "https://schema.org", ... } or the full <script> tag'}
+              value={schemaPaste}
+              onChange={(e) => setSchemaPaste(e.target.value)}
+            />
+            <button
+              type="button"
+              onClick={applySchema}
+              disabled={!schemaPaste.trim()}
+              className="mt-2 rounded-xl bg-[#5522d6] px-4 py-2 text-[13px] text-white hover:bg-[#6a3be6] disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              Apply to post
+            </button>
+            {schemaMsg && (
+              <p role="status" className={`mt-2 text-[12px] ${schemaMsg.ok ? "text-emerald-300" : "text-red-300"}`}>
+                {schemaMsg.text}
+              </p>
+            )}
+            <div className="my-4 h-px bg-white/10" />
+
+
+
             <label htmlFor="schema-type" className={label}>
               Schema type
             </label>
@@ -962,73 +1042,12 @@ export function PostEditor({
               ))}
             </select>
             <p className="mt-1.5 text-[12px] leading-[18px] text-white/50">
-              Filled in for you from the title, meta description, cover,
-              authors, date, category and meta tags. Nothing to type here unless
-              you add FAQs.
+              Generated from the post details and content. Add FAQs as blocks
+              in the article to include them in the structured data.
             </p>
 
             {schemaType !== "none" && (
               <>
-                <p className="mt-4 text-[12px] text-white/60">FAQ (optional)</p>
-                <p className="mt-1 text-[12px] leading-[18px] text-white/50">
-                  Add only questions the article really answers.
-                </p>
-                <div className="mt-2 space-y-3">
-                  {faq.map((r, i) => (
-                    <div
-                      key={i}
-                      className="rounded-lg border border-white/10 p-3"
-                    >
-                      <div className="flex items-center gap-2">
-                        <input
-                          aria-label={`FAQ question ${i + 1}`}
-                          className={`${field} !mt-0`}
-                          placeholder="Question"
-                          value={r.q}
-                          onChange={(e) =>
-                            setFaq((p) =>
-                              p.map((x, j) =>
-                                j === i ? { ...x, q: e.target.value } : x,
-                              ),
-                            )
-                          }
-                        />
-                        <button
-                          type="button"
-                          aria-label={`Remove FAQ ${i + 1}`}
-                          onClick={() =>
-                            setFaq((p) => p.filter((_, j) => j !== i))
-                          }
-                          className="h-9 w-9 shrink-0 rounded-lg border border-white/15 text-white/70 hover:bg-white/10"
-                        >
-                          ✕
-                        </button>
-                      </div>
-                      <textarea
-                        aria-label={`FAQ answer ${i + 1}`}
-                        rows={3}
-                        className={field}
-                        placeholder="Answer"
-                        value={r.a}
-                        onChange={(e) =>
-                          setFaq((p) =>
-                            p.map((x, j) =>
-                              j === i ? { ...x, a: e.target.value } : x,
-                            ),
-                          )
-                        }
-                      />
-                    </div>
-                  ))}
-                </div>
-                <button
-                  type="button"
-                  onClick={() => setFaq((p) => [...p, { q: "", a: "" }])}
-                  className="mt-3 text-[13px] text-[#b79cff] hover:underline"
-                >
-                  + Add FAQ
-                </button>
-
                 <button
                   type="button"
                   onClick={copySchema}

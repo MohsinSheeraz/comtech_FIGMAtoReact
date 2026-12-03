@@ -1,10 +1,11 @@
-// text blocks keep the old { t, text } shape, so saved posts still load
+
 export type Block =
     | { t: "h1" | "h2" | "h3" | "p" | "quote"; text: string }
     | { t: "ul" | "ol"; items: string[] }
     | { t: "img"; src: string; alt?: string; caption?: string }
     | { t: "table"; rows: string[][] } // first row is the header
-    | { t: "hr" };
+    | { t: "hr" }
+    | { t: "faq"; items: { q: string; a: string }[] };
 export type TextSizes = { h1: number; h2: number; h3: number; p: number };
 
 export const DEFAULT_SIZES: TextSizes = { h1: 34, h2: 28, h3: 22, p: 18 };
@@ -29,6 +30,10 @@ export function squareRows(rows: string[][]): string[][] {
 // the text of every heading of one level, used for the Table of Contents
 export const headings = (blocks: Block[], t: "h2" | "h3" = "h2"): string[] =>
     blocks.flatMap((b) => (b.t === t ? [b.text] : []));
+
+// every complete question/answer from the FAQ blocks of a post
+export const faqFromBlocks = (blocks: Block[]) =>
+    blocks.flatMap((b) => (b.t === "faq" ? b.items.filter((i) => i.q.trim() && i.a.trim()) : []));
 
 // checks and trims blocks that came from the editor; empty ones are dropped
 export function normBlocks(x: unknown): Block[] {
@@ -73,6 +78,19 @@ export function normBlocks(x: unknown): Block[] {
             case "hr":
                 out.push({ t });
                 break;
+            case "faq": {
+                const items = Array.isArray(o.items)
+                    ? o.items
+                          .map((r) => ({
+                              q: str((r as { q?: unknown })?.q, 300),
+                              a: str((r as { a?: unknown })?.a, 2000),
+                          }))
+                          .filter((r) => r.q || r.a)
+                          .slice(0, 20)
+                    : [];
+                if (items.length) out.push({ t, items });
+                break;
+            }
         }
     }
     return out;

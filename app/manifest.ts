@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Comtech Associates",
     short_name: "Comtech Associates",
     description:
-      "IT solutions provider delivering networking, cybersecurity, data center, and software services across Pakistan.",
+      "IT solutions provider delivering networking, cybersecurity, data center, and managed IT services across Pakistan.",
     start_url: "/",
     display: "standalone",
     background_color: "#040404",

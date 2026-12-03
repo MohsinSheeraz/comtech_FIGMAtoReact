@@ -54,60 +54,73 @@ export function TestimonialCarousel() {
   };
   const t = items[i];
   return (
-    <div className="mt-8 sm:mt-12 md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] md:items-center md:gap-8 min-[1101px]:mt-20 min-[1101px]:grid-cols-[minmax(0,1fr)_minmax(0,636px)]">
-      <div className="min-w-0 max-w-[640px]">
-        <h2 className="h2">
-          We Provide Real Results,
-          <br />
-          Real Partnerships
+    <div className="mt-8 grid gap-8 sm:mt-12 md:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] md:items-stretch md:gap-10 min-[1101px]:mt-20 min-[1101px]:gap-16">
+      <div className="flex flex-col justify-center">
+        <p className="mb-4 text-xs font-semibold uppercase tracking-[.2em] text-[#b79cff]">
+          Customer stories
+        </p>
+        <h2 className="h2 max-w-[520px]">
+          We Provide Real Results, Real Partnerships
         </h2>
-        <span className="bar mt-10! mb-10!" />
+        <span className="bar mt-8! mb-0!" />
+        <p className="mt-6 max-w-[420px] text-[16px] leading-7 text-white/60 sm:text-[18px] sm:leading-8">
+          The strongest partnerships are built on results and support that last.
+        </p>
+        <p className="mt-8 text-sm font-medium tracking-wide text-white/45">
+          {String(i + 1).padStart(2, "0")}
+          <span className="mx-2 text-white/20">/</span>
+          {String(items.length).padStart(2, "0")}
+          <span className="ml-3 text-white/35">Customer testimonials</span>
+        </p>
+      </div>
+
+      <div className="relative flex min-h-[390px] flex-col justify-between overflow-hidden rounded-[30px] border border-white/10 bg-[linear-gradient(145deg,rgba(54,24,108,0.48),rgba(12,10,19,0.94)_55%)] p-6 shadow-[0_24px_80px_rgba(27,10,62,0.22)] sm:min-h-[420px] sm:rounded-[36px] sm:p-10 lg:p-12">
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-5 -top-20 select-none text-[280px] font-serif leading-none text-[#7950e2]/10"
+        >
+          “
+        </span>
         <div
           aria-live="polite"
-          className={`h-[270px] overflow-y-auto transition-opacity duration-200 sm:h-[290px] min-[1101px]:h-[320px] ${show ? "opacity-100" : "opacity-0"}`}
+          aria-atomic="true"
+          className={`relative flex flex-1 flex-col justify-center transition-opacity duration-200 ${show ? "opacity-100" : "opacity-0"}`}
         >
           <p className="mb-3 text-xs font-semibold uppercase tracking-[.16em] text-white/55">
             {t.type}
           </p>
-          <p className="text-[18px] leading-[28px] sm:text-[24px] sm:leading-[37px] tracking-[-.06em]">
+          <p className="max-w-[760px] text-[20px] leading-[1.65] tracking-[-.04em] sm:text-[24px] sm:leading-[1.6]">
             {t.quote}
           </p>
-          <div className="mt-8 text-[18px] leading-[26px] sm:text-[24px] sm:leading-[32px] tracking-[-.04em]">
-            {t.name}
-            <br />
-            {t.title}
+        </div>
+        <div className="relative mt-8 flex flex-wrap items-end justify-between gap-5 border-t border-white/10 pt-6 sm:mt-10 sm:pt-7">
+          <div className="min-w-0">
+            <p className="text-[19px] font-medium leading-7 tracking-tight text-white sm:text-[22px]">
+              {t.name}
+            </p>
+            <p className="mt-1 text-[14px] leading-6 text-white/55 sm:text-[16px]">
+              {t.title}
+            </p>
+          </div>
+          <div className="flex shrink-0 gap-2">
+            <button
+              type="button"
+              onClick={() => go(-1)}
+              aria-label="Previous testimonial"
+              className="grid size-11 cursor-pointer place-items-center rounded-full border border-white/15 bg-white/[0.04] text-white/75 transition hover:border-white/30 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7950e2]"
+            >
+              <Arrow dir="l" />
+            </button>
+            <button
+              type="button"
+              onClick={() => go(1)}
+              aria-label="Next testimonial"
+              className="grid size-11 cursor-pointer place-items-center rounded-full bg-gradient-to-b from-[#5724d8] to-[#7950e2] text-white shadow-[0_6px_24px_rgba(87,36,216,0.35)] transition hover:brightness-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              <Arrow dir="r" />
+            </button>
           </div>
         </div>
-        <div className="mt-6 flex justify-end gap-3">
-          <button
-            type="button"
-            onClick={() => go(-1)}
-            aria-label="Previous testimonial"
-            className="grid size-[44px] cursor-pointer place-items-center rounded-[4px] bg-[#1c1c1c] text-white/70 transition hover:bg-[#2a2a2a] hover:text-white"
-          >
-            <Arrow dir="l" />
-          </button>
-          <button
-            type="button"
-            onClick={() => go(1)}
-            aria-label="Next testimonial"
-            className="grid size-[44px] cursor-pointer place-items-center rounded-[4px] bg-gradient-to-b from-[#5724d8] to-[#7950e2] text-black transition hover:brightness-125"
-          >
-            <Arrow dir="r" />
-          </button>
-        </div>
-      </div>
-      <div className="relative mx-auto hidden aspect-square w-full max-w-[636px] md:block">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/globe-spin.webp"
-          alt=""
-          width={636}
-          height={619}
-          loading="lazy"
-          decoding="async"
-          className="h-full w-full object-contain"
-        />
       </div>
     </div>
   );

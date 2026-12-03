@@ -281,7 +281,7 @@ export const summit = {
   company: {
     label: "Why Comtech Associates",
     title: "The Company Behind The CEO",
-    text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, managed IT, and custom software development to banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 1000+ projects, and offices in Karachi, Islamabad, Lahore, and Quetta.",
+    text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, and managed IT services to banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 1000+ projects, and offices in Karachi, Islamabad, Lahore, and Quetta.",
     image: "/images/CiscoSummitCompany.png",
     imageCaption: "Enterprise networking. Security. Infrastructure.",
     delivers: [
@@ -289,7 +289,6 @@ export const summit = {
       "Cybersecurity",
       "Data Center & Cloud Solutions",
       "IT & Managed Services",
-      "Software Development",
     ],
     cards: [
       {

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { FaLinkedinIn } from "react-icons/fa";
 import CEOBG from "@/public/images/ceobg.png";
 
 export const CeoQuote = ({ title }: { title: string }) => (
@@ -33,6 +34,32 @@ export const CeoQuote = ({ title }: { title: string }) => (
 
         <div className="text-[18px] text-white">Muhammad Farooq Zaheer</div>
         <div className="mt-1 text-[15px] text-white/40">CEO, Comtech Associates</div>
+        <a
+          href="https://www.linkedin.com/in/farooqzaheer/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Connect with Muhammad Farooq Zaheer on LinkedIn"
+          className="group mt-5 inline-flex w-fit items-center gap-3 rounded-full border border-[#0A66C2]/45 bg-[#0A66C2]/10 p-1.5 pr-4 text-white shadow-[0_0_28px_rgba(10,102,194,0.12)] transition hover:border-[#0A66C2] hover:bg-[#0A66C2]/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0A66C2]"
+        >
+          <span className="grid size-9 place-items-center rounded-full bg-[#0A66C2] text-white transition group-hover:bg-[#0A66C2]">
+            <FaLinkedinIn size={17} aria-hidden="true" />
+          </span>
+          <span className="text-[14px] font-medium">Connect on LinkedIn</span>
+          <svg
+            aria-hidden="true"
+            className="ml-1 size-4 text-[#70b7f3] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+            viewBox="0 0 16 16"
+            fill="none"
+          >
+            <path
+              d="M4 12 12 4M5 4h7v7"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </a>
       </div>
 
       {/* RIGHT: quote mark sits behind the photo, offset up-left like in Figma */}

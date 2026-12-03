@@ -1,7 +1,6 @@
 const S1 = "Networking isn't a category we dabble in; it's where Comtech Associates was built. As a certified Cisco partner in Pakistan, we design and deploy the data network solutions and system integration that carry your business, from a single office LAN to a multi-city enterprise backbone.";
 const CYBER = "Cyberattacks in Pakistan aren't a someday problem; they're a Tuesday problem. As a managed security service provider and certified Cisco partner, we deliver round-the-clock, layered defense without the overhead of an in-house security team.";
 const DATA_CENTER = "Comtech Associates designs data center infrastructure around the one metric that actually matters: staying online. We handle design, migration, and the cloud infrastructure connectivity that ties it all together, including hybrid cloud environments for businesses that need both on-prem and cloud, not a forced choice between them.";
-const SOFTWARE = "Off-the-shelf tools eventually stop fitting how you actually work. As one of Pakistan's more established custom software development teams, we build the internal tools, platforms, and integrations that off-the-shelf software can't, and back it with the infrastructure to deploy and support what we build, end to end, under one roof.";
 const MANAGED_IT = "Most businesses juggle a staffing agency, a hardware reseller, and a break-fix vendor who don't talk to each other. Comtech Associates delivers IT services and IT staff augmentation as one accountable team, so certified engineers, managed hardware, and after-sales support all come from the same place.";
 
 export const services = [
@@ -51,21 +50,6 @@ export const services = [
   },
   {
     number: "04",
-    t: "Software Development",
-    href: "/services/custom-software-development",
-    summary: "Build custom software, integrations and business tools.",
-    p: SOFTWARE,
-    img: "Custom_Software_development",
-    bullets: [
-      "Custom enterprise application development",
-      "Legacy system modernization",
-      "API development & third-party integrations",
-      "Internal tools, dashboards & workflow automation",
-      "Ongoing maintenance & support",
-    ],
-  },
-  {
-    number: "05",
     t: "IT & Managed Services",
     href: "/services/managed-it-services",
     summary: "Keep IT operations, users and assets supported.",

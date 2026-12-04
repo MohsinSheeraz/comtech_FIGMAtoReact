@@ -46,10 +46,10 @@ const journey = [
 ];
 
 const credentials: [string][] = [
-  ["Networking Partner\nBadge"],
-  ["Security Partner\nBadge"],
-  ["Services Partner\nBadge"],
-  ["Cloud & AI Infrastructure\nPartner Badge"],
+  ["Networking Partner"],
+  ["Security Partner"],
+  ["Services Partner"],
+  ["Cloud & AI Infrastructure\nPartner"],
   ["Secure Enterprise \nInfrastructure"],
   ["SMB & Mid-Market\nBusiness Practice"],
   ["Extended Detection &\nResponse XDR Specialization"],
@@ -176,7 +176,7 @@ const faq = {
     ],
     [
       "What Cisco partner tier is Comtech Associates?",
-      "Comtech Associates is recognized as a Cisco Premier Partner (Premier Integrator), backed by seven confirmed Cisco credentials spanning registration, SMB and Mid-Market Business practice, Extended Detection and Response (XDR), Services, Security, Networking, and Cloud & AI Infrastructure.",
+      "Comtech Associates is recognized as a Cisco   (Premier Integrator), backed by seven confirmed Cisco credentials spanning registration, SMB and Mid-Market Business practice, Extended Detection and Response (XDR), Services, Security, Networking, and Cloud & AI Infrastructure.",
     ],
     [
       "Is Comtech Associates an authorized Cisco reseller, or something more?",
@@ -222,12 +222,11 @@ export default function Cisco() {
       <PartnerHero
         title={
           <>
-            Advancing Pakistan’s Digital Future{" "}
-            <br />
-            as a Cisco Premier Partner
+            Advancing Pakistan’s Digital Future <br />
+            as a Cisco Networking Partner
           </>
         }
-        text="Comtech Associates is a Cisco Premier Partner in Pakistan, designing, deploying, and supporting Cisco networking, security, and data center technology for banks, government, and enterprises."
+        text="Comtech Associates is a Cisco   in Pakistan, designing, deploying, and supporting Cisco networking, security, and data center technology for banks, government, and enterprises."
         cta="Request A Cisco Solutions Assessment"
       />
 
@@ -247,8 +246,7 @@ export default function Cisco() {
         <section className="pb-10 pt-10 lg:pb-0 lg:pt-[40px]!">
           <Container>
             <SectionHeading className="pt-20! pb-10!">
-              A Partnership That Grew Into{" "}
-              <br />
+              A Partnership That Grew Into <br />
               Something Real
             </SectionHeading>
             <div className="mx-auto mt-10 grid max-w-[1100px] gap-10 lg:mt-[60px] lg:max-w-[1320px] lg:grid-cols-[1fr_4px_1fr] lg:gap-[56px] pb-20!">
@@ -319,8 +317,7 @@ export default function Cisco() {
             <WhyCisco
               heading={
                 <SectionHeading>
-                  Why Cisco: A Technology Partner{" "}
-                  <br />
+                  Why Cisco: A Technology Partner <br />
                   With a Stated Purpose
                 </SectionHeading>
               }
@@ -360,8 +357,7 @@ export default function Cisco() {
         <section className="relative pb-16 pt-20 lg:pb-0 lg:pt-[150px]">
           <Container>
             <SectionHeading>
-              Why Businesses Choose Comtech Associates{" "}
-              <br />
+              Why Businesses Choose Comtech Associates <br />
               as Their Cisco Partner
             </SectionHeading>
             <SectionIntro intro={intro} className="mt-4 lg:mt-[28px]" />
@@ -407,14 +403,13 @@ export default function Cisco() {
                   }}
                 >
                   <h3 className="text-[28px] font-normal leading-[36px] text-white lg:text-[32px] lg:leading-[40px]">
-                    Premier Integrator{" "}
-                    <br />
+                    Premier Integrator <br />
                     Certified
                   </h3>
                   <Underline className="mt-6" />
                   <p className="mt-5 text-[17px] leading-[29px] text-white/85 lg:text-[18px] lg:leading-[31px]">
-                    Cisco&apos;s recognition of Comtech Associates&apos; technical delivery
-                    capability
+                    Cisco&apos;s recognition of Comtech Associates&apos;
+                    technical delivery capability
                   </p>
                   <Link
                     href="/contact-us"
@@ -501,12 +496,11 @@ export default function Cisco() {
         <section className="mt-20 py-20">
           <Container>
             <PinnedFaq
-            visual={<PartnerLockup layout="stack" />}
+              visual={<PartnerLockup layout="stack" />}
               head={
                 <>
                   <h2 className="text-3xl font-normal leading-tight text-white md:text-4xl lg:text-[40px]">
-                    Cisco Partnership,{" "}
-                    <br />
+                    Cisco Partnership, <br />
                     Straight Answers
                   </h2>
                   <p className="mt-6 max-w-[320px] text-xs leading-5 text-white/90 md:text-[13px]">

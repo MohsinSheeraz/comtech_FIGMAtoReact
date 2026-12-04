@@ -29,6 +29,10 @@ function PartnerCard({ p }: { p: Partner }) {
                 height={56}
                 className={`max-h-full object-contain ${p.logoSize === "wide" ? "max-w-[128px]" : "max-w-[82px]"}`}
               />
+            ) : p.logoText ? (
+              <span className="text-center text-[14px] font-semibold leading-tight text-[#111]">
+                {p.logoText}
+              </span>
             ) : (
               <span
                 aria-hidden

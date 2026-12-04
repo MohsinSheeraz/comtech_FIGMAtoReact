@@ -45,7 +45,7 @@ const services = [
 
 const procurement = [
   {
-    title: "Cisco Premier Partner",
+    title: "Cisco  ",
     text: "Seven confirmed Cisco credentials, including Networking, Security, Services, and Cloud and AI Infrastructure.",
   },
   {
@@ -127,7 +127,7 @@ const faq: [string, string][] = [
   ],
   [
     "Is Comtech Associates a recognized technology partner?",
-    "Yes. Comtech Associates is a Cisco Premier Partner and a Huawei Loyalty Partner, with Fortinet and other vendor partnerships across its 15 technology partners.",
+    "Yes. Comtech Associates is a Cisco   and a Huawei Loyalty Partner, with Fortinet and other vendor partnerships across its 15 technology partners.",
   ],
 ];
 

@@ -4,7 +4,7 @@
 export const hero = {
   title: (
     <>
-      Advancing Pakistan’s Digital Future<br />as a Cisco Premier Partner
+      Advancing Pakistan’s Digital Future<br />as a Cisco  
     </>
   ),
   text: "15 certified technology partnerships, one accountable team designing, deploying and supporting all of it.",

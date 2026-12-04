@@ -36,14 +36,14 @@ const legacyHomepageLogos: Logo[] = [
       </span>
     ),
   },
-  {
-    name: "Semtech",
-    mark: (
-      <span className="text-[22px] font-medium tracking-[.2em] text-white">
-        SEMTECH
-      </span>
-    ),
-  },
+  // {
+  //   name: "Semtech",
+  //   mark: (
+  //     <span className="text-[22px] font-medium tracking-[.2em] text-white">
+  //       SEMTECH
+  //     </span>
+  //   ),
+  // },
   {
     name: "Emerson",
     mark: (

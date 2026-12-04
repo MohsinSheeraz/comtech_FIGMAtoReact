@@ -105,7 +105,7 @@ const why = [
   },
   {
     title: "Premier Cisco, Fortinet-Ready",
-    text: "A Cisco Premier Partner with Fortinet deployments live in Pakistani banking.",
+    text: "A Cisco   with Fortinet deployments live in Pakistani banking.",
   },
   {
     title: "Security That Keeps Watching",

@@ -3,12 +3,12 @@ import { partnerTabs } from "@/lib/partner-catalog";
 export const COMTECH_LOGO =
   "/images/Comtech_Logo_Design/Png/Comtech_Logo_Design-05.webp";
 
-export type LockupPartner = { name: string; src?: string };
+export type LockupPartner = { name: string; src?: string; logoText?: string };
 
 const catalogLockups: Record<string, LockupPartner> = {};
 for (const { partners } of partnerTabs) {
-  for (const { slug, name, logo } of partners) {
-    catalogLockups[slug] = { name, src: logo };
+  for (const { slug, name, logo, logoText } of partners) {
+    catalogLockups[slug] = { name, src: logo, logoText };
   }
 }
 
@@ -27,7 +27,6 @@ export const LOCKUP_PARTNERS: Record<string, LockupPartner> = {
     name: "Grandstream",
     src: "/images/partner-logos/grandstream-official.png",
   },
-  polycom: { name: "Polycom" },
 };
 
 

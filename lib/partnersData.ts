@@ -3,7 +3,7 @@
 // `width` = display width in px at desktop (the images' natural size, matching Figma 1:1).
 
 export const hero = {
-  title: "Advancing Pakistan’s Digital Future as a Cisco Premier Partner",
+  title: "Advancing Pakistan’s Digital Future as a Cisco  ",
   text: "15 certified technology partnerships, one accountable team designing, deploying and supporting all of it.",
   primaryCta: { label: "Talk to an IT Consultant", href: "/contact-us" },
   secondaryCta: { label: "Explore our Services", href: "/services" },

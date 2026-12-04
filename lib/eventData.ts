@@ -293,7 +293,7 @@ export const summit = {
     cards: [
       {
         title: "Cisco Partnership",
-        text: "Cisco Premier Partner, with seven Cisco credentials: Registered, SMB and Mid-Market Business, Extended Detection and Response (XDR), Services, Security, Networking, and Cloud and AI Infrastructure.",
+        text: "Cisco  , with seven Cisco credentials: Registered, SMB and Mid-Market Business, Extended Detection and Response (XDR), Services, Security, Networking, and Cloud and AI Infrastructure.",
       },
       {
         title: "On The Stage With Cisco",

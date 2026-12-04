@@ -88,7 +88,7 @@ const why = [
   },
   {
     title: "Credentials You Can Check",
-    text: "A Cisco Premier Partner and Huawei Loyalty Partner.",
+    text: "A Cisco   and Huawei Loyalty Partner.",
   },
   {
     title: "Local in Four Cities",

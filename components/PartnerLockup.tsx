@@ -153,7 +153,7 @@ export function PartnerLockup({
       </motion.div>
 
       <motion.div variants={side(1)} className="lk-logo lk-logo-r">
-        {partner.src && (
+        {(partner.src || partner.logoText) && (
           <span className="lk-logo-plate">
             {partner.name === "Sangfor" ? (
               <span className="lk-sangfor-lockup">
@@ -161,9 +161,11 @@ export function PartnerLockup({
                 <img src={partner.src} alt="" />
                 <span>Sangfor</span>
               </span>
-            ) : (
+            ) : partner.src ? (
               /* eslint-disable-next-line @next/next/no-img-element */
               <img src={partner.src} alt={`${partner.name} logo`} />
+            ) : (
+              <span className="lk-logo-text">{partner.logoText}</span>
             )}
           </span>
         )}

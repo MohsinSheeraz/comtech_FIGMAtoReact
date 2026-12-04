@@ -27,7 +27,7 @@ const off = [
   ],
   [
     "Network & IT Infrastructure",
-    "Network design, deployment, and 24/7 monitoring for banks, hospitals, and enterprises that cannot afford downtime. Covers LAN/WAN architecture, SD-WAN, structured cabling, wireless networking, and network monitoring, delivered by a Cisco Premier Partner with certified engineers on staff.",
+    "Network design, deployment, and 24/7 monitoring for banks, hospitals, and enterprises that cannot afford downtime. Covers LAN/WAN architecture, SD-WAN, structured cabling, wireless networking, and network monitoring, delivered by a Cisco   with certified engineers on staff.",
     "Explore Network & IT Infrastructure",
     "/services/network-support",
   ],
@@ -70,7 +70,7 @@ const steps: [string, string, string][] = [
 
 const checks = [
   "One accountable partner across Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, and IT & Managed Services, instead of separate vendors who don't talk to each other.",
-  "A Cisco Premier Partner with certified engineers across Fortinet, Kaspersky, AWS, Azure, and DevOps disciplines, not a generalist reseller.",
+  "A Cisco   with certified engineers across Fortinet, Kaspersky, AWS, Azure, and DevOps disciplines, not a generalist reseller.",
   "Physical presence in four Pakistani cities, so deployment and support don't depend on a single remote team.",
   "Ten years and 1000+ delivered projects, with a track record spanning every service Comtech Associates offers, not just one.",
 ];
@@ -219,7 +219,7 @@ export default function Services() {
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
               Comtech Associates&apos; practice runs on 15 confirmed technology
-              partnerships, including Cisco, where Comtech Associates holds Premier Partner
+              partnerships, including Cisco, where Comtech Associates holds  
               status, alongside Fortinet, Kaspersky, Sangfor, Ubiquiti, TP-Link,
               D-Link, HPE, H3C, Broadcom, and Dell. Which partners apply depends
               on the service, each pillar page lists the specific subset

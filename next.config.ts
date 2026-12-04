@@ -17,6 +17,7 @@ const nextConfig: NextConfig = {
             { source: "/event", destination: "/events", permanent: true },
             { source: "/event/:path*", destination: "/events/:path*", permanent: true },
             { source: "/partners/dlink", destination: "/partners/d-link", permanent: true },
+            { source: "/partners/polycom", destination: "/partners/hp-poly", permanent: true },
             { source: "/industries/telecomunication", destination: "/industries/telecom", statusCode: 301 },
             { source: "/industries/telecommunication", destination: "/industries/telecom", statusCode: 301 },
             { source: "/services/cybersecurity", destination: "/services/cyber-security", permanent: true },

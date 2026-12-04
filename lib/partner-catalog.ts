@@ -1,7 +1,8 @@
 export type Partner = {
   slug: string;
   name: string;
-  logo: string;
+  logo?: string;
+  logoText?: string;
   logoSize?: "standard" | "wide";
   buttonText?: string;
   text: string;
@@ -132,12 +133,12 @@ export const partnerTabs: PartnerTab[] = [
         buttonText: "Explore Avaya Solutions",
       },
       {
-        slug: "polycom",
-        name: "Polycom",
-        logo: "/images/PolycomLogoTransparent.png",
+        slug: "hp-poly",
+        name: "HP Poly",
+        logoText: "HP Poly (formerly Polycom)",
         logoSize: "wide",
-        text: "Whether you're comparing Polycom video conferencing systems or looking for a Polycom Gold Partner in Pakistan, Comtech deploys Polycom RealPresence and broader unified communications solutions for businesses that need reliable meetings across multiple sites.",
-        buttonText: "Explore Polycom Solutions",
+        text: "Whether you're comparing HP Poly video conferencing systems or looking for an HP Poly partner in Pakistan, Comtech deploys Poly video conferencing and broader unified communications solutions for businesses that need reliable meetings across multiple sites.",
+        buttonText: "Explore HP Poly Solutions",
       },
       {
         slug: "grandstream",
@@ -152,5 +153,5 @@ export const partnerTabs: PartnerTab[] = [
 ];
 
 export const partnerLogos = partnerTabs.flatMap(({ partners }) =>
-  partners.map(({ name, logo }) => ({ name, src: logo })),
+  partners.flatMap(({ name, logo }) => (logo ? [{ name, src: logo }] : [])),
 );

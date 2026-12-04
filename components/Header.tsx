@@ -44,7 +44,7 @@ const nav: NavItem[] = [
       {
         label: "Cisco",
         href: "/partners/cisco",
-        desc: "Premier Partner: networking, security and data center.",
+        desc: "Networking Partner: networking, security and data center.",
       },
       {
         label: "Kaspersky",
@@ -87,8 +87,8 @@ const nav: NavItem[] = [
         desc: "ProLiant servers, Alletra storage and Aruba networking.",
       },
       {
-        label: "Polycom",
-        href: "/partners/polycom",
+        label: "HP Poly",
+        href: "/partners/hp-poly",
         desc: "HP Poly headsets and video conferencing.",
       },
       {

@@ -6,8 +6,8 @@ import {
 } from "@/components/PartnerDetail";
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/partners/polycom", {
-    alternates: { canonical: "https://comtech.net.pk/partners/polycom" },
+  return pageMetadata("/partners/hp-poly", {
+    alternates: { canonical: "https://comtech.net.pk/partners/hp-poly" },
   });
 }
 
@@ -167,6 +167,6 @@ const data: PartnerDetailData = {
   },
 };
 
-export default function Polycom() {
+export default function HPPoly() {
   return <PartnerDetail d={data} />;
 }

@@ -6,7 +6,6 @@ import { PageGlows } from "@/components/Glow";
 import { SecHead } from "@/components/SecHead";
 import { Stats } from "@/components/Stats";
 import { CtaPanel } from "@/components/CtaPanel";
-import { CeoQuote } from "@/components/CeoQuote";
 import { ServiceCard, StatementCard } from "@/components/ServiceCard";
 import { services } from "@/lib/services";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
@@ -23,6 +22,7 @@ import {
   FaShieldAlt,
 } from "react-icons/fa";
 import type { IconType } from "react-icons";
+// import { CeoQuote } from "@/components/CeoQuote";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/", {
@@ -446,9 +446,9 @@ export default function Home() {
         </div>
       </section>
 
-      <div>
+      {/* <div>
         <CeoQuote title="A Message from Our CEO" />
-      </div>
+      </div> */}
 
       <section id="partners" className="panel pan-b-new">
         <div className="wrap">

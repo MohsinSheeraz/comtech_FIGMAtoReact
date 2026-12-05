@@ -8,6 +8,7 @@ import { Glow, PageGlows } from "@/components/Glow";
 import { NumberedCards } from "@/components/NumberedCards";
 import { CardText, GlowCard } from "@/components/PartnersUI";
 import { Reveal } from "@/components/Reveal";
+import { SectionEyebrow } from "@/components/SectionEyebrow";
 import { SecHead } from "@/components/SecHead";
 import { summit as s } from "@/lib/eventData";
 
@@ -23,20 +24,6 @@ const frameBg =
 const H2 =
   "text-[34px] font-medium leading-[42px] tracking-tighter min-[1101px]:text-[46px] min-[1101px]:leading-[54px]";
 const P = "text-[18px] leading-[31px] tracking-tighter";
-
-const Label = ({
-  children,
-  center,
-}: {
-  children: string;
-  center?: boolean;
-}) => (
-  <div className={`mb-5 flex ${center ? "justify-center" : ""}`}>
-    <span className="inline-flex h-[34px] items-center rounded-full border border-white/20 px-4 text-[14px] tracking-normal">
-      {children}
-    </span>
-  </div>
-);
 
 export default function CiscoPartnerSummit() {
   return (
@@ -66,7 +53,7 @@ export default function CiscoPartnerSummit() {
         <Reveal as="section" id="about-event" className="wrap sec">
           <div className="grid items-start gap-8 min-[1101px]:grid-cols-2 min-[1101px]:gap-16">
             <div>
-              <Label>{s.about.label}</Label>
+              <SectionEyebrow className="mb-5">{s.about.label}</SectionEyebrow>
               <h2 className={H2}>{s.about.title}</h2>
             </div>
             <p className={P}>{s.about.text}</p>
@@ -107,7 +94,7 @@ export default function CiscoPartnerSummit() {
               </p>
             </div>
             <div>
-              <Label>{s.ceo.label}</Label>
+              <SectionEyebrow className="mb-5">{s.ceo.label}</SectionEyebrow>
               <h2 className={H2}>{s.ceo.title}</h2>
               <span className="bar mt-8!" />
               <p className={P}>{s.ceo.text}</p>
@@ -117,14 +104,18 @@ export default function CiscoPartnerSummit() {
 
         {/* Schedule */}
         <Reveal as="section" id="schedule" className="wrap sec scroll-mt-8">
-          <Label center>{s.schedule.label}</Label>
+          <SectionEyebrow center className="mb-5">
+            {s.schedule.label}
+          </SectionEyebrow>
           <SecHead title={s.schedule.title} sub={s.schedule.sub} />
           <EventSchedule days={s.schedule.days} />
         </Reveal>
 
         {/* Topics */}
         <Reveal as="section" id="conversations" className="wrap sec">
-          <Label center>{s.topics.label}</Label>
+          <SectionEyebrow center className="mb-5">
+            {s.topics.label}
+          </SectionEyebrow>
           <SecHead title={s.topics.title} sub={s.topics.sub} />
           <NumberedCards items={s.topics.items} />
         </Reveal>
@@ -144,7 +135,7 @@ export default function CiscoPartnerSummit() {
         <Reveal as="section" id="company" className="wrap sec mt-16!">
           <div className="grid items-center gap-10 min-[1101px]:grid-cols-2 min-[1101px]:gap-16">
             <div>
-              <Label>{s.company.label}</Label>
+              <SectionEyebrow className="mb-5">{s.company.label}</SectionEyebrow>
               <h2 className={H2}>{s.company.title}</h2>
               <span className="bar mt-8!" />
               <p className={P}>{s.company.text}</p>
@@ -188,14 +179,18 @@ export default function CiscoPartnerSummit() {
 
         <Reveal as="section" id="impact" className="wrap sec mt-10!">
           <div className="mx-auto max-w-[900px] text-center">
-            <Label center>{s.impact.label}</Label>
+            <SectionEyebrow center className="mb-5">
+              {s.impact.label}
+            </SectionEyebrow>
             <h2 className={H2}>{s.impact.title}</h2>
             <p className={`${P} mt-6`}>{s.impact.text}</p>
           </div>
         </Reveal>
 
         <Reveal as="section" id="awards" className="wrap sec">
-          <Label center>{s.awards.label}</Label>
+          <SectionEyebrow center className="mb-5">
+            {s.awards.label}
+          </SectionEyebrow>
           <SecHead title={s.awards.title} />
           <div className="awards">
             {s.awards.items.map(([y, t], i) => (

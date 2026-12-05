@@ -140,7 +140,7 @@ const related = [
   {
     title: "Network & IT Infrastructure",
     text: "Secure department, facility, and multi-site connectivity.",
-    href: "/services/network-support",
+    href: "/services/networking-it-infrastructure",
   },
   {
     title: "IT & Managed Services",

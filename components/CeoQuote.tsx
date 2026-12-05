@@ -1,8 +1,17 @@
 import Image from "next/image";
 import { FaLinkedinIn } from "react-icons/fa";
+import { Btn } from "@/components/Button";
 import CEOBG from "@/public/images/ceobg.png";
 
-export const CeoQuote = ({ title }: { title: string }) => (
+export const CeoQuote = ({
+  title,
+  showLeadershipLink = false,
+  wide = false,
+}: {
+  title: string;
+  showLeadershipLink?: boolean;
+  wide?: boolean;
+}) => (
   <section className="relative p-5">
     {/* purple glow: centered on the section's top-left corner, spills up behind the previous section */}
     <div
@@ -18,22 +27,31 @@ export const CeoQuote = ({ title }: { title: string }) => (
       }}
     />
 
-    <div className="relative mx-auto flex max-w-[1400px] flex-col items-center gap-10  py-16 md:min-h-[625px] md:flex-row md:items-center md:justify-between md:py-0 md:pl-[150px] md:pr-[127px]">
+    <div
+      className={`relative mx-auto flex flex-col items-center gap-10 py-16 ${
+        wide
+          ? "max-w-[1200px] min-[1200px]:min-h-[625px] min-[1200px]:flex-row min-[1200px]:items-center min-[1200px]:justify-center min-[1200px]:py-0"
+          : "max-w-[1400px] md:min-h-[625px] md:flex-row md:items-center md:justify-between md:py-0 md:pl-[150px] md:pr-[127px]"
+      }`}
+    >
       {/* LEFT: text column */}
-      <div className="">
+      <div className={wide ? "w-full max-w-[500px]" : ""}>
         <h2 className="text-[46px] font-medium leading-[54px] tracking-tight text-white">
           {title}
         </h2>
 
         <q className="mt-5 block text-[36px] italic leading-[39px] tracking-tighter text-white [quotes:none]">
-          &quot;We didn&apos;t start big; we started with belief. Every connection we built, every
-          solution we delivered, came from the idea that technology should empower people.&quot;
+          &quot;We didn&apos;t start big; we started with belief. Every
+          connection we built, every solution we delivered, came from the idea
+          that technology should empower people.&quot;
         </q>
 
         <span className="my-10 block h-[3px] w-[54px] rounded-full bg-[#5b2fd8]" />
 
         <div className="text-[18px] text-white">Muhammad Farooq Zaheer</div>
-        <div className="mt-1 text-[15px] text-white/40">CEO, Comtech Associates</div>
+        <div className="mt-1 text-[15px] text-white/40">
+          CEO, Comtech Associates
+        </div>
         <a
           href="https://www.linkedin.com/in/farooqzaheer/"
           target="_blank"
@@ -60,10 +78,21 @@ export const CeoQuote = ({ title }: { title: string }) => (
             />
           </svg>
         </a>
+        {showLeadershipLink && (
+          <div className="mt-4">
+            <Btn href="/leadership" v="p">
+              Meet Our Leadership
+            </Btn>
+          </div>
+        )}
       </div>
 
       {/* RIGHT: quote mark sits behind the photo, offset up-left like in Figma */}
-      <div className="relative h-[500px] w-[500] max-w-lful shrink-0">
+      <div
+        className={`relative h-[500px] max-w-full shrink-0 ${
+          wide ? "w-[620px]" : "w-[500px]"
+        }`}
+      >
         <Image
           src={CEOBG}
           alt=""
@@ -91,4 +120,3 @@ export const CeoQuote = ({ title }: { title: string }) => (
     </div>
   </section>
 );
-

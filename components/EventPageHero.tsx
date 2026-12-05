@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { SectionEyebrow } from "@/components/SectionEyebrow";
 
 export function EventPageHero({
   title,
@@ -49,9 +50,9 @@ export function EventPageHero({
       />
       <div className="wrap relative z-10 flex min-h-[650px] flex-col items-center justify-center py-20 text-center md:min-h-[780px]">
         {eyebrow && (
-          <p className="mb-6 rounded-full bg-[#2ab9e8] px-7 py-2 text-[14px] font-medium leading-6 tracking-normal text-[#04101c] sm:text-[16px]">
+          <SectionEyebrow variant="accent" className="mb-6">
             {eyebrow}
-          </p>
+          </SectionEyebrow>
         )}
         <h1
           className={`max-w-[1050px] text-[38px] font-semibold leading-[1.12] tracking-tight ${

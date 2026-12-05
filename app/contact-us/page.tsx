@@ -39,15 +39,15 @@ const socials = [
 const steps = [
   {
     title: "You tell us what’s going on",
-    text: "security concern, a network that’s outgrown itself, a migration on the horizon, or a staffing gap. No need to have it perfectly scoped, that’s what the first call is for.",
+    text: "A security concern, a network that has outgrown itself, a migration on the horizon or a staffing gap. It does not need to be fully scoped.",
   },
   {
     title: "We ask the right questions",
-    text: "before anyone recommends anything, we want to understand your environment, your constraints, and what “solved” actually looks like for you.",
+    text: "We want to understand your environment, your constraints and what a solved problem looks like to you.",
   },
   {
     title: "You get a straight answer",
-    text: "sometimes that means a proposal. Sometimes it means telling you honestly that what you’re describing doesn’t need everything you think it does.",
+    text: "Sometimes that is a proposal. Sometimes it is an honest view that you need less than you think.",
   },
 ];
 
@@ -60,15 +60,13 @@ export default function Contact() {
         <div className="wrap grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,754px)] lg:gap-[60px]">
           <div>
             <h1 className="text-[40px] font-medium leading-[48px] tracking-tighter md:text-[56px] md:leading-[66px] lg:text-[64px] lg:leading-[75px]">
-              Have Questions or Concerns?
-              <br />
-              Get In Touch Today!
+              Our Solutions Team Is Ready, Get in Touch Today!
             </h1>
             <p className="mt-8 max-w-[611px] text-[18px] leading-[31px] tracking-tighter lg:mt-[35px]">
-              Whether you’re dealing with a security gap, an unreliable network,
-              a data center migration, or need extra hands on your team, tell us
-              what you’re working on and we’ll get the right person on it, not a
-              generic ticket queue.
+              Whether you are closing a security gap, planning a data center
+              migration, modernizing a network or adding engineers to your team,
+              we can help you out. Let us connect you with the right specialist,
+              not a generic ticket queue.
             </p>
 
             <span className="bar mb-9! mt-9!" />
@@ -117,8 +115,8 @@ export default function Contact() {
             What Happens When You Reach Out
           </h2>
           <p className="mx-auto mt-4 max-w-[762px] text-center text-[16px] leading-7 tracking-tighter lg:mt-[22px] lg:text-[18px] lg:leading-[31px]">
-            No automated quote, no generic sales deck. Every conversation starts
-            with someone actually listening to what you’re dealing with.
+            Every conversation starts with someone listening to what you are
+            dealing with.
           </p>
 
           <div className="mt-12 grid gap-10 lg:mt-[70px] lg:grid-cols-[1fr_2px_1fr_2px_1fr] lg:gap-x-10">
@@ -145,9 +143,9 @@ export default function Contact() {
       </section>
 
       <CtaPanel
-        title="Let’s Build Something Together"
-        text="Reach out today, and our team will follow up to understand what you need before recommending anything."
-        label="Talk to Our Team"
+        title="Book Time With Our Team"
+        text="Pick a time and tell us what you are working on. We will listen first and recommend only what fits."
+        label="Book a Call with Our Team"
       />
     </main>
   );

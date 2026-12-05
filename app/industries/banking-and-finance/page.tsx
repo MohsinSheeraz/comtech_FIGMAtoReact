@@ -13,21 +13,23 @@ import { GlowCard, Underline } from "@/components/PartnersUI";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/industries/banking-and-finance", {
-    alternates: { canonical: "https://comtech.net.pk/industries/banking-and-finance" },
+    alternates: {
+      canonical: "https://comtech.net.pk/industries/banking-and-finance",
+    },
   });
 }
 
 const stats: [string, string][] = [
   ["1000+", "Projects Delivered"],
   ["10+ Years", "In Operation"],
-  ["2 Documented", "Bank Deployments"],
+  // ["2 Documented", "Bank Deployments"],
   ["24/7", "Security Operations"],
 ];
 
 const services = [
   {
-    title: "IT & Managed Services for Banks",
-    text: "Managed IT services for banks that keep core systems, branches, and back offices running, with a single team answering when something breaks. Bank IT support that doesn't depend on who happens to be on shift.",
+    title: "Managed IT Services for Banks",
+    text: "Managed IT services for banks keep core systems, branches and back offices running, with a single team responsible when something fails. Bank IT support that does not depend on who is on shift.",
     bullets: [
       "24/7 monitoring and incident response",
       "Bank IT solutions planning and IT consulting for banking operations",
@@ -67,60 +69,60 @@ const services = [
 const deployments = [
   {
     title: "Bank Islami",
-    text: "Cisco ACI data center deployment, paired with a disaster recovery network migration project, for a regulated financial institution.",
+    text: "Comtech Associates delivered a Cisco ACI data center deployment paired with a disaster recovery network migration.",
   },
   {
     title: "Karakoram Bank (KCBL)",
-    text: "Fortinet Secure SD-WAN deployed across branch locations, connecting branches on encrypted, centrally managed links.",
+    text: "Comtech Associates deployed Fortinet Secure SD-WAN across branch locations, linking sites over encrypted, centrally managed connections.",
   },
 ];
 
 const steps: [string, string, string][] = [
   [
     "01",
-    "We Assess",
-    "We map your network, systems, and security posture before anyone proposes a thing.",
+    "Assess",
+    "We map your network, systems and security posture before anything is proposed.",
   ],
   [
     "02",
-    "We Design",
-    "Architecture built around your uptime targets and the compliance requirements you answer to.",
+    "Design",
+    "Architecture built around your uptime targets and compliance requirements.",
   ],
   [
     "03",
-    "We Deploy",
-    "Staged rollouts planned around live banking operations, with recovery paths ready.",
+    "Deploy",
+    "Staged rollouts planned around live operations, with recovery paths ready.",
   ],
   [
     "04",
-    "We Support",
-    "Ongoing monitoring, managed IT, and security operations after go-live.",
+    "Support",
+    "Ongoing monitoring, managed IT and security operations after go-live.",
   ],
 ];
 
 const why = [
   {
     title: "One Team, Branch to Data Center",
-    text: "Networking, security, and data center under one accountable partner, not four vendors pointing at each other.",
+    text: "Networking, security, and data center under one accountable partner.",
   },
   {
-    title: "Premier Cisco, Fortinet-Ready",
-    text: "A Cisco   with Fortinet deployments live in Pakistani banking.",
+    title: "Multi-Vendor Platforms",
+    text: "Cisco, Fortinet, HPE, Dell and Huawei, selected to fit each banking workload.",
   },
   {
     title: "Security That Keeps Watching",
-    text: "A 24/7 SOC covering the environment after go-live, not just at handover.",
+    text: "A 24/7 SOC covering the environment after go-live.",
   },
   {
-    title: "Local Engineers in Four Cities",
-    text: "Karachi, Islamabad, Lahore, and Quetta, so branch networks get support close by.",
+    title: "Support Close to the Branch",
+    text: "Experienced engineers and managed support for multi-branch networks.",
   },
 ];
 
 const faq: [string, string][] = [
   [
     "What IT services does Comtech Associates provide for banks?",
-    "Managed IT, cybersecurity, data center and disaster recovery, and branch networking, delivered by one team. That covers everything from IT services for banks day to day support through to large infrastructure projects.",
+    "Managed IT, cybersecurity, data center and disaster recovery, and branch networking, delivered by one team, from day-to-day IT support to large infrastructure projects.",
   ],
   [
     "How does Comtech Associates approach cybersecurity in banking?",
@@ -143,7 +145,7 @@ const faq: [string, string][] = [
 const related = [
   {
     title: "Cybersecurity",
-    text: "Go deeper on managed security, SOC monitoring, and compliance-aligned protection.",
+    text: "Managed security, SOC monitoring and compliance-aligned protection.",
     href: "/services/cyber-security",
   },
   {
@@ -154,7 +156,7 @@ const related = [
   {
     title: "Network & IT Infrastructure",
     text: "Branch connectivity, switching, and wireless built for always-on operations.",
-    href: "/services/network-support",
+    href: "/services/networking-it-infrastructure",
   },
 ];
 
@@ -173,14 +175,14 @@ export default function BankingAndFinance() {
       <Hero
         logos={false}
         title={
-          <>
-            Banking IT That Doesn't Get
-            <br />a Maintenance Window
+          <>Mission-Critical IT for Banking, 
+          <br />
+          Without the Maintenance Window
           </>
         }
-        text="Comtech Associates delivers IT services for banking: networking, cybersecurity, data center, and managed IT support, built for institutions where uptime and compliance aren't optional."
+        text="Comtech Associates delivers IT services for banking: networking, cybersecurity, data center and managed IT support for institutions where uptime and compliance are not optional."
         primary="Request a Banking IT Assessment"
-        secondary="Explore our Services"
+        // secondary="Explore our Services"
       />
 
       <Stats items={stats} interactive />
@@ -219,7 +221,7 @@ export default function BankingAndFinance() {
 
         <section className="wrap sec mt-16!">
           <SecHead
-            title="Proven in Pakistani Banking"
+            title="Proven in Enterprise Banking"
             sub="Two documented bank deployments, delivered by Comtech Associates."
           />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
@@ -242,12 +244,12 @@ export default function BankingAndFinance() {
           <HowWeWork steps={steps} />
         </section>
 
-        {/* <section className="wrap sec mt-16!">
+        <section className="wrap sec mt-16!">
           <SecHead
             title="Built Around the Standards Banks Answer To"
             sub="Delivery practices are aligned to PCI DSS and ISO 27001 requirements, and applied to the frameworks your institution actually reports against."
           />
-        </section> */}
+        </section>
 
         <section className="wrap sec mt-16!">
           <SecHead
@@ -307,9 +309,9 @@ export default function BankingAndFinance() {
       </section>
 
       <CtaPanel
-        title="Ready to Strengthen Your Bank's IT Foundation?"
-        text="An assessment maps your network, security, and data center before anything is proposed."
-        label="Request a Banking IT Assessment"
+        title="Let’s Strengthen Your Bank’s IT Foundation"
+        text="Tell us about your branches, core systems and recovery targets, and we will map your network, security and data center before anything is proposed."
+        label="Discuss My Bank's Infrastructure"
       />
     </main>
   );

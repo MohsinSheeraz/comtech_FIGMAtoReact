@@ -134,7 +134,7 @@ const driveImages = [
 ];
 
 const serviceIcons: Record<string, IconType> = {
-  "/services/network-support": FaNetworkWired,
+  "/services/networking-it-infrastructure": FaNetworkWired,
   "/services/cyber-security": FaShieldAlt,
   "/services/data-center": FaCloud,
   "/services/managed-it-services": FaCogs,

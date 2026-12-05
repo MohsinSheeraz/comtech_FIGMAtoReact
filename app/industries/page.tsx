@@ -20,41 +20,38 @@ const stats: [string, string][] = [
   ["10+ Years", "In Operation"],
   ["1000+", "Projects Delivered"],
   ["6 Sectors", "Served"],
-  ["4 Cities", "Nationwide"],
+  ["24/7", "Security Operations Support"],
 ];
-
-// TODO: only /industries/education exists so far; the other slugs need their own pages.
 const sectors = [
   {
     title: "Banking & Financial Services",
     slug: "banking-and-finance",
-    text: "IT services for banking built for institutions where uptime and compliance aren’t optional. Bank IT support, cybersecurity, and bank data center infrastructure from one team.",
+    text: "Our services extend to mission-critical infrastructure, branch connectivity, and disaster recovery for institutions that prioritize uptime and compliance.",
   },
   {
     title: "Healthcare",
     slug: "healthcare",
-    text: "Healthcare IT services that protect patient data and keep critical care running. Healthcare cybersecurity and always-on infrastructure, built around compliance.",
+    text: "Always-on systems that protect patient data and support clinical operations, with servers, storage, HCI and disaster recovery.",
   },
   {
     title: "Government & Public Sector",
     slug: "government",
-    text: "IT services for government built for the scale and accountability the public sector demands. Managed IT services for government and standards-aligned government IT infrastructure.",
+    text: "Secure, standards-aligned infrastructure for the scale and accountability public sector work demands.",
   },
   {
     title: "Education",
     slug: "education",
-    text: "IT services for education that keep classrooms, labs, and administration running. IT support for education and campus-wide connectivity, from schools to universities.",
+    text: "Reliable campus-wide connectivity and IT support for classrooms, labs and administration.",
   },
   {
     title: "Telecommunications",
     slug: "telecom",
-    text: "Telecom IT services and infrastructure services for operators who can’t afford a dropped connection. Carrier-grade networking with 24/7 support.",
+    text: "We offer carrier-grade networking and infrastructure support for operators and ISPs.",
   },
   {
     title: "Enterprise",
     slug: "enterprise",
-    // the Figma copy ends at "and data center"; "infrastructure" added so it reads complete
-    text: "Enterprise IT services for large, multi-department organizations. Enterprise IT support, cybersecurity solutions, and data center infrastructure.",
+    text: "Multi-site networking, security and data center infrastructure under one accountable team.",
   },
 ];
 
@@ -85,6 +82,46 @@ const demands: [string, string][] = [
   ],
 ];
 
+const sectorBenefits: [string, string][] = [
+  [
+    "One Accountable Team",
+    "Networking, security, data center and managed IT coordinated by one partner.",
+  ],
+  [
+    "Multi-Vendor Expertise",
+    "Cisco, Fortinet, Huawei, HPE, Dell and other leading platforms.",
+  ],
+  [
+    "Compliance-Aligned Practices",
+    "Delivery built around the standards each sector answers to.",
+  ],
+  [
+    "Support After Go-Live",
+    "Maintenance, licensing, warranty and technical support.",
+  ],
+];
+
+const provenDeployments = [
+  {
+    title: "BankIslami",
+    category: "BANKING · DATA CENTER",
+    text: "Comtech Associates delivered a Cisco ACI data center deployment paired with a disaster recovery network migration.",
+    visual: "from-[#251544] via-[#121324] to-[#08090d]",
+  },
+  {
+    title: "Karakoram Bank (KCBL)",
+    category: "BANKING · SECURE SD-WAN",
+    text: "Comtech Associates deployed Fortinet Secure SD-WAN across branch locations, linking sites over encrypted, centrally managed connections.",
+    visual: "from-[#172247] via-[#111522] to-[#08090d]",
+  },
+  {
+    title: "University Campus",
+    category: "EDUCATION · CAMPUS NETWORK",
+    text: "Comtech Associates deployed Huawei switching and Wi-Fi 6 access points across a major university campus, delivering secure connectivity to more than 5,000 students and faculty.",
+    visual: "from-[#15302f] via-[#101b20] to-[#08090d]",
+  },
+];
+
 const why = [
   {
     title: "One Team, the Whole Stack",
@@ -107,20 +144,20 @@ const why = [
 // TODO: answers 2-4 were not in the design; drafted from existing site copy, replace with final copy.
 const faq: [string, string][] = [
   [
-    "Does Comtech Associates offer a different solution per industry, or one package for all?",
-    "Different starting points on the same engineering base. A bank's conversation begins with uptime and audit trails, a campus's with coverage and user density. The sector pages show where each one starts.",
+    "Which industries does Comtech serve?",
+    "Banking and finance, telecom, healthcare, government, education and large enterprises.",
   ],
   [
-    "Which compliance frameworks does Comtech Associates work to?",
-    "Delivery practices are aligned to ISO 27001, PCI DSS, HIPAA, and GDPR, applied according to what your sector requires.",
+    "Does Comtech have documented project experience in each sector?",
+    "We have documented deployments in banking and education. For other sectors we apply the same enterprise infrastructure disciplines, and sector pages say so plainly.",
   ],
   [
-    "Can Comtech Associates support an organization spread across several cities?",
-    "Yes. With offices in Karachi, Islamabad, Lahore, and Quetta, multi-site deployments get engineers close to each location.",
+    "Can you support multi-site organizations?",
+    "Yes. We deliver consistent design, security and support across every location.",
   ],
   [
-    "My industry isn't listed. Can Comtech Associates still help?",
-    "The seven sector pages cover where Comtech Associates has documented work. If yours is different, request an assessment and the team will tell you plainly whether it's a fit.",
+    "How do I start?",
+    "Talk to our solutions team. We begin with a review of your environment before anything is proposed.",
   ],
 ];
 
@@ -150,14 +187,13 @@ export default function Industries() {
         logos={false}
         title={
           <>
-            IT Built Around How Your Industry
+            Enterprise IT for Industries
             <br />
-            Actually Runs
+            Where Uptime Matters
           </>
         }
-        text="A bank can’t go offline. A campus can’t go quiet. Comtech Associates delivers IT services for six sectors across Pakistan, each built to its own definition of uptime."
-        primary="Request an Industry IT Assessment"
-        secondary="Explore our Services"
+        text="Comtech Associates successfully designs, secures and supports IT infrastructure for banking, healthcare, government, education, telecom and large enterprises."
+        primary="Talk to Our Solutions Team"
       />
 
       <Stats items={stats} interactive />
@@ -169,14 +205,8 @@ export default function Industries() {
       >
         <section className="wrap sec">
           <SecHead
-            title={
-              <>
-                Six Sectors. Six Different
-                <br />
-                Definitions of Downtime.
-              </>
-            }
-            sub="Six Sectors. Six Different Definitions of Downtime."
+            title={<>Sectors We Serve</>}
+            sub="Each sector page covers the services, standards and delivery approach for that industry. Whole cards are clickable."
           />
           <div className="grid gap-6 md:grid-cols-3 min-[1101px]:grid-cols-3 lg:gap-x-[33px] lg:gap-y-[28px]">
             {sectors.map((s) => (
@@ -236,6 +266,85 @@ export default function Industries() {
           </div>
         </section>
 
+        <section className="wrap sec mt-12!">
+          <SecHead
+            eyebrow="WHAT EVERY SECTOR GETS"
+            title="What Every Sector Gets"
+            className="mb-10!"
+          />
+          <div className="grid gap-4 md:grid-cols-2">
+            {sectorBenefits.map(([title, text], index) => (
+              <article
+                key={title}
+                className="group relative overflow-hidden rounded-[26px] border border-white/10 bg-[#0b0a0f]/85 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#7950e2]/60 sm:p-8"
+              >
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -right-10 -top-12 size-40 rounded-full bg-[#6739DD]/10 blur-3xl transition group-hover:bg-[#6739DD]/20"
+                />
+                <div className="relative flex items-start gap-5">
+                  <span className="grid size-11 shrink-0 place-items-center rounded-full border border-[#7950e2]/40 bg-[#6739DD]/10 text-[13px] font-medium tracking-wide text-[#c4adff]">
+                    0{index + 1}
+                  </span>
+                  <div>
+                    <h3 className="text-[21px] font-medium leading-[28px] tracking-tight text-white sm:text-[23px]">
+                      {title}
+                    </h3>
+                    <p className="mt-3 max-w-[560px] text-[16px] leading-[27px] text-white/70">
+                      {text}
+                    </p>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="wrap sec mt-12!">
+          <SecHead
+            eyebrow="PROVEN DELIVERY"
+            title="Proven Delivery"
+            sub="Featured deployments delivered by Comtech Associates."
+            className="mb-10!"
+          />
+          <div className="grid gap-5 lg:grid-cols-3">
+            {provenDeployments.map((deployment, index) => (
+              <a
+                key={deployment.title}
+                href="#"
+                aria-label={`View case study: ${deployment.title}`}
+                className="group flex h-full flex-col overflow-hidden rounded-[28px] border border-white/10 bg-[#09090d] transition duration-300 hover:-translate-y-1 hover:border-[#7950e2]/70 hover:shadow-[0_20px_60px_rgba(74,38,150,0.18)]"
+              >
+                <div
+                  aria-hidden="true"
+                  className={`relative flex h-[154px] items-end overflow-hidden bg-gradient-to-br ${deployment.visual} p-6`}
+                >
+                  <span className="absolute -right-3 -top-10 text-[150px] font-semibold leading-none tracking-tighter text-white/[0.045] transition-transform duration-500 group-hover:scale-105">
+                    0{index + 1}
+                  </span>
+                  <span className="absolute -right-8 -top-9 size-40 rounded-full border border-white/[0.08]" />
+                  <span className="absolute -right-1 top-8 size-24 rounded-full border border-white/[0.08]" />
+                  <span className="absolute inset-0 bg-[linear-gradient(135deg,transparent_42%,rgba(255,255,255,0.035)_42.2%,transparent_42.6%,transparent_58%,rgba(255,255,255,0.025)_58.2%,transparent_58.6%)]" />
+                  <span className="relative rounded-full border border-white/15 bg-black/25 px-3 py-1.5 text-[11px] font-medium tracking-[0.12em] text-white/75 backdrop-blur">
+                    {deployment.category}
+                  </span>
+                </div>
+                <div className="flex flex-1 flex-col p-6 sm:p-7">
+                  <h3 className="text-[23px] font-medium leading-[30px] tracking-tight text-white">
+                    {deployment.title}
+                  </h3>
+                  <p className="mt-3 flex-1 text-[16px] leading-[27px] text-white/70">
+                    {deployment.text}
+                  </p>
+                  <span className="mt-6 inline-flex items-center gap-2 text-[15px] font-medium text-[#c4adff] transition-colors group-hover:text-white">
+                    View Case Study <span aria-hidden="true">→</span>
+                  </span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+
         <section className="wrap sec mt-16!">
           <SecHead
             title="Why Regulated Sectors Choose Comtech Associates"
@@ -271,9 +380,9 @@ export default function Industries() {
       </div>
 
       <CtaPanel
-        title="Tell Us Your Sector. We’ll Tell You Where to Start."
-        text="An assessment maps your environment before anyone proposes a thing."
-        label="Request an IT Assessment"
+        title="Every Sector Has Its Own Requirements"
+        text="Tell us about your sector and priorities, and we will recommend the design and support model that fit how you operate."
+        label="Discuss My Sector's Needs"
       />
     </main>
   );

@@ -17,10 +17,9 @@ export function generateMetadata(): Promise<Metadata> {
 }
 
 const stats: [string, string][] = [
-  ["5,000+", "Students on One Comtech Associates-Built Campus Network"],
-  ["Wi-Fi 6", "Coverage"],
-  ["1000+", "Projects Delivered"],
-  ["4 Cities", "Nationwide"],
+  ["5,000+", "Students and faculty on one Comtech-built campus network"],
+  ["Wi-Fi 6", "Campus coverage"],
+  ["1000+", "Projects delivered"],
 ];
 
 const running: [React.ReactNode, string][] = [
@@ -121,12 +120,12 @@ export default function Education() {
         logos={false}
         title={
           <>
-            Campus IT That Works When
+            Campus IT That Performs When
             <br />
             Everyone Logs On at Once
           </>
         }
-        text="Comtech Associates delivers IT services for the education industry: campus-wide connectivity, cybersecurity, and managed IT support for schools, colleges, and universities."
+        text="Comtech Associates delivers IT services for the education sector: campus-wide connectivity, cybersecurity and managed IT support for schools, colleges and universities."
         primary="Request a Campus IT Assessment"
         secondary="Explore our Services"
       />

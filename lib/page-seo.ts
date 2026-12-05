@@ -48,15 +48,44 @@ export async function pageMetadata(path: string, extra: Metadata = {}): Promise<
     ? getSeoSlugPath(page.path, override?.slug || page.path.split("/").pop() || "")
     : path;
   const text = { ...(title && { title }), ...(description && { description }) };
+  const canonicalUrl = new URL(canonicalPath, "https://comtech.net.pk").toString();
+  const socialTitle = title || "Comtech Associates | IT Solutions Provider in Pakistan";
+  const socialDescription =
+    description?.trim() ||
+    "Comtech Associates delivers Cisco networking, cybersecurity, data center, and managed IT services across Pakistan, with 1000+ projects delivered.";
 
   return {
     ...extra,
     ...text,
     alternates: {
       ...extra.alternates,
-      canonical: new URL(canonicalPath, "https://comtech.net.pk").toString(),
+      canonical: canonicalUrl,
     },
-    ...(extra.openGraph && { openGraph: { ...extra.openGraph, ...text } }),
-    ...(extra.twitter && { twitter: { ...extra.twitter, ...text } }),
+    openGraph: {
+      type: "website",
+      siteName: "Comtech Associates",
+      locale: "en_PK",
+      title: socialTitle,
+      description: socialDescription,
+      url: canonicalUrl,
+      images: [
+        {
+          url: "/opengraph-image",
+          width: 1200,
+          height: 630,
+          alt: "Comtech Associates IT solutions across Pakistan",
+        },
+      ],
+      ...extra.openGraph,
+      ...text,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: socialTitle,
+      description: socialDescription,
+      images: ["/opengraph-image"],
+      ...extra.twitter,
+      ...text,
+    },
   };
 }

@@ -1,6 +1,8 @@
 import { Btn } from "@/components/Button";
 import { HeroLogos } from "@/components/HeroLogos";
 import { DeferredGlobe } from "@/components/three/DeferredGlobe";
+import type { ReactNode } from "react";
+
 const LAYOUT_CLASS = /^(?:[^:\s]+:)*!?(?:p|pt|pb|py|mt|h|min-h)-/;
 const safeClass = (c = "") =>
   c
@@ -10,10 +12,12 @@ const safeClass = (c = "") =>
 
 export const Hero = ({
   pill,
+  eyebrow,
   small,
   title,
   text,
   primary,
+  primaryHref = "/contact-us",
   secondary,
   secondaryHref = "/services",
   globe,
@@ -21,10 +25,12 @@ export const Hero = ({
   className,
 }: {
   pill?: string;
+  eyebrow?: ReactNode;
   small?: string;
-  title: React.ReactNode;
-  text?: React.ReactNode;
+  title: ReactNode;
+  text?: ReactNode;
   primary: string;
+  primaryHref?: string;
   secondary?: string;
   secondaryHref?: string;
   globe?: boolean;
@@ -35,17 +41,23 @@ export const Hero = ({
     className={`mx-auto wrap hero ${globe ? "g" : ""} ${safeClass(className)}`}
   >
     <span
-      className={`pill text-[16px] ${pill ? "" : "invisible"}`}
-      aria-hidden={pill ? undefined : true}
+      className={`pill text-[16px] ${(eyebrow ?? pill) ? "" : "invisible"}`}
+      aria-hidden={(eyebrow ?? pill) ? undefined : true}
     >
-      {pill ?? "\u00A0"}
+      {(eyebrow ?? pill) ?? "\u00A0"}
     </span>
-    <p
-      className={`sm text-[24px] font-light! ${small ? "" : "invisible"}`}
-      aria-hidden={small ? undefined : true}
-    >
-      {small ?? "\u00A0"}
-    </p>
+    {small ? (
+      <p className="sm text-[24px] font-light!">{small}</p>
+    ) : (eyebrow ?? pill) ? (
+      <span aria-hidden="true" className="block h-3" />
+    ) : (
+      <p
+        className="sm text-[24px] font-light! invisible"
+        aria-hidden="true"
+      >
+        {"\u00A0"}
+      </p>
+    )}
 
     <h1 className="text-[42px] leading-[49px] md:text-[64px] py-5 md:py-auto font-medium tracking-tighter md:leading-[75px]">
       {title}
@@ -56,7 +68,7 @@ export const Hero = ({
       </p>
     )}
     <div className="row" style={{ marginTop: globe ? 24 : 0 }}>
-      <Btn href="/contact-us">{primary}</Btn>
+      <Btn href={primaryHref}>{primary}</Btn>
       {secondary && (
         <Btn v="o" href={secondaryHref}>
           {secondary}

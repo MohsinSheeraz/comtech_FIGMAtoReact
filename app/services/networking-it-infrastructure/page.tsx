@@ -11,8 +11,10 @@ import { SecHead } from "@/components/SecHead";
 import { PinnedFaq } from "@/components/PinnedFaq";
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/services/network-support", {
-    alternates: { canonical: "https://comtech.net.pk/services/network-support" },
+  return pageMetadata("/services/networking-it-infrastructure", {
+    alternates: {
+      canonical: "https://comtech.net.pk/services/networking-it-infrastructure",
+    },
     keywords:
       "",
   });

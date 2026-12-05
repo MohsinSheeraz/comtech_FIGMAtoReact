@@ -129,7 +129,7 @@ const related = [
   {
     title: "Network & IT Infrastructure",
     text: "One secure network design across offices and branches.",
-    href: "/services/network-support",
+    href: "/services/networking-it-infrastructure",
   },
 ];
 

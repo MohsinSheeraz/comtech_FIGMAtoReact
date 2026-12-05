@@ -404,7 +404,7 @@ const baseServicePages: ServicePageData[] = [
       {
         title: "Networking & IT Infrastructure",
         text: "The network layer supporting the distributed teams and devices we support.",
-        href: "/services/network-support",
+        href: "/services/networking-it-infrastructure",
         linkLabel: "Explore Networking Solutions",
       },
       {

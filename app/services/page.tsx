@@ -29,7 +29,7 @@ const off = [
     "Network & IT Infrastructure",
     "Network design, deployment, and 24/7 monitoring for banks, hospitals, and enterprises that cannot afford downtime. Covers LAN/WAN architecture, SD-WAN, structured cabling, wireless networking, and network monitoring, delivered by a Cisco   with certified engineers on staff.",
     "Explore Network & IT Infrastructure",
-    "/services/network-support",
+    "/services/networking-it-infrastructure",
   ],
   [
     "Data Center & Cloud Solutions",

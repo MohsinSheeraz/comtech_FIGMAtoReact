@@ -11,7 +11,7 @@ type L = [string, string];
 
 const svc: L[] = [
   ["Cybersecurity", "/services/cyber-security"],
-  ["Network & IT Infrastructure", "/services/network-support"],
+  ["Network & IT Infrastructure", "/services/networking-it-infrastructure"],
   ["Data Center & Cloud Solutions", "/services/data-center"],
   ["IT & Managed Services", "/services/managed-it-services"],
 ];

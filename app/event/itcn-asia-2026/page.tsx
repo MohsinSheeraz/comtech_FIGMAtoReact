@@ -7,6 +7,7 @@ import { EventPageHero } from "@/components/EventPageHero";
 import { Glow, PageGlows } from "@/components/Glow";
 import { ProductShowcase } from "@/components/ProductShowcase";
 import { Reveal } from "@/components/Reveal";
+import { SectionEyebrow } from "@/components/SectionEyebrow";
 import { SecHead } from "@/components/SecHead";
 import { Stats } from "@/components/Stats";
 import { itcn as d } from "@/lib/itcnData";
@@ -23,20 +24,6 @@ const frameBg =
 const H2 =
   "text-[34px] font-medium leading-[42px] tracking-tighter min-[1101px]:text-[46px] min-[1101px]:leading-[54px]";
 const P = "text-[18px] leading-[31px] tracking-tighter";
-
-const Label = ({
-  children,
-  center,
-}: {
-  children: string;
-  center?: boolean;
-}) => (
-  <div className={`mb-5 flex ${center ? "justify-center" : ""}`}>
-    <span className="inline-flex h-[34px] items-center rounded-full border border-white/20 px-4 text-[14px] tracking-normal">
-      {children}
-    </span>
-  </div>
-);
 
 type Person = { name: string; role: string; image?: string };
 
@@ -92,7 +79,9 @@ function Team({
 }) {
   return (
     <Reveal as="section" className="wrap sec">
-      <Label center>{label}</Label>
+      <SectionEyebrow center className="mb-5">
+        {label}
+      </SectionEyebrow>
       <SecHead title={title} />
       <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3 min-[1101px]:grid-cols-5">
         {people.map((p) => (
@@ -123,7 +112,7 @@ export default function ItcnAsia() {
         <Reveal as="section" id="recap" className="wrap sec">
           <div className="grid items-start gap-8 min-[1101px]:grid-cols-2 min-[1101px]:gap-16">
             <div>
-              <Label>{d.why.label}</Label>
+              <SectionEyebrow className="mb-5">{d.why.label}</SectionEyebrow>
               <h2 className={H2}>{d.why.title}</h2>
             </div>
             <div className="flex flex-col gap-5">
@@ -138,7 +127,9 @@ export default function ItcnAsia() {
 
         {/* Find us */}
         <Reveal as="section" id="find-us" className="wrap sec">
-          <Label center>{d.find.label}</Label>
+          <SectionEyebrow center className="mb-5">
+            {d.find.label}
+          </SectionEyebrow>
           <SecHead title={d.find.title} />
           <div className="mx-auto max-w-[900px]">
             <div className="card rounded-[35px]! p-[18px]">
@@ -198,7 +189,9 @@ export default function ItcnAsia() {
         <Reveal as="section" id="solutions" className="wrap sec mt-16!">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
             <div className="max-w-[640px]">
-              <Label>{d.solutions.label}</Label>
+              <SectionEyebrow className="mb-5">
+                {d.solutions.label}
+              </SectionEyebrow>
               <h2 className={H2}>{d.solutions.title}</h2>
               <p className={`${P} mt-4`}>{d.solutions.sub}</p>
             </div>
@@ -250,7 +243,9 @@ export default function ItcnAsia() {
 
         {/* Why choose + awards */}
         <Reveal as="section" id="awards" className="wrap sec">
-          <Label center>{d.awards.label}</Label>
+          <SectionEyebrow center className="mb-5">
+            {d.awards.label}
+          </SectionEyebrow>
           <SecHead title={d.awards.title} />
           <Stats items={d.awards.stats} interactive />
           <div className="mt-6 grid gap-4 md:grid-cols-2">

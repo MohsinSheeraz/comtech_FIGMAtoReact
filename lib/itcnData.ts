@@ -76,7 +76,7 @@ export const itcn = {
         title: "Network & IT Infrastructure",
         text: "Enterprise-grade network infrastructure and vendor-backed deployments that scale with your business.",
         img: "/images/Hand_shake.webp",
-        href: "/services/network-support",
+        href: "/services/networking-it-infrastructure",
       },
       {
         title: "Data Center & Cloud Solutions",

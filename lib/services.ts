@@ -7,7 +7,7 @@ export const services = [
   {
     number: "01",
     t: "Network & IT Infrastructure",
-    href: "/services/network-support",
+    href: "/services/networking-it-infrastructure",
     summary: "Design, deploy and manage business networks.",
     p: S1,
     img: "Hand_shake",

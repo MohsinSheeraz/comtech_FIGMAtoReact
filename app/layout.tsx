@@ -96,13 +96,18 @@ export default async function RootLayout({
         <AnimGate />
         <ChunkReload />
         <PageTransition />{" "}
-        <HideInAdmin>
-          <Header posts={menuPosts} />
-        </HideInAdmin>
+        {/* .site-chrome lets a standalone landing page (e.g. GITEX) hide the site header/footer */}
+        <div className="site-chrome contents">
+          <HideInAdmin>
+            <Header posts={menuPosts} />
+          </HideInAdmin>
+        </div>
         {children}
-        <HideInAdmin>
-          <Footer />
-        </HideInAdmin>
+        <div className="site-chrome contents">
+          <HideInAdmin>
+            <Footer />
+          </HideInAdmin>
+        </div>
         <HideInAdmin>
           <WhatsAppButton />
         </HideInAdmin>

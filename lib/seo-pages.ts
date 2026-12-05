@@ -57,6 +57,14 @@ const staticPages: SeoPage[] = [
     aliases: ["/event/cisco-partner-summit-2026"],
   },
   {
+    path: "/events/gitex-global-2026",
+    label: "Events › GITEX Global 2026",
+    title: "Meet Comtech Associates at GITEX Global 2026 | Dubai",
+    description:
+      "Comtech Associates is attending GITEX Global 2026 in Dubai, 8–11 December. Book an executive meeting with CEO Muhammad Farooq Zaheer.",
+    aliases: ["/event/gitex-global-2026"],
+  },
+  {
     path: "/events/itcn-asia-2026",
     label: "Events › Itcn Asia 2026",
     title: "ITCN Asia 2026 Recap | Comtech Associates",

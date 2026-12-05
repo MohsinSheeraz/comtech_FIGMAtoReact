@@ -5,6 +5,19 @@ export const eventsHero = {
 
 export const events = [
   {
+    slug: "gitex-global-2026",
+    title: "GITEX Global 2026",
+    startDate: "2026-12-08",
+    endDate: "2026-12-11",
+    date: "8–11 December 2026",
+    location: "Dubai Exhibition Centre, Expo City Dubai",
+    excerpt:
+      "Meet Comtech Associates at GITEX Global 2026. Book an executive meeting with CEO Muhammad Farooq Zaheer to discuss infrastructure, security, and technology partnerships.",
+    image: "/images/gitex/gitex-stage.jpg",
+    imageAlt: "Keynote stage and audience at GITEX Global in Dubai",
+    pageHref: "/events/gitex-global-2026",
+  },
+  {
     slug: "cisco-partner-summit-2026",
     title: "Cisco Partner Summit 2026",
     startDate: "2026-10-26",

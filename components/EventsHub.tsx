@@ -77,6 +77,7 @@ function EventCard({
   event: EventItem;
   upcoming: boolean;
 }) {
+  const pageHref = "pageHref" in event ? event.pageHref : undefined;
   const content = (
     <>
       <div className="overflow-hidden rounded-[22px] bg-black/50">
@@ -85,6 +86,8 @@ function EventCard({
           alt={event.imageAlt}
           width={597}
           height={346}
+          loading={upcoming ? "eager" : "lazy"}
+          unoptimized={upcoming}
           className="aspect-[597/346] h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
         />
       </div>
@@ -106,12 +109,16 @@ function EventCard({
   const cardClass =
     "group block h-full rounded-[30px] border border-white/10 bg-black/35 p-3 transition duration-300 hover:-translate-y-1 hover:border-[#8b5cf6]/60 hover:bg-black/55";
 
-  return upcoming ? (
+  return upcoming && !pageHref ? (
     <article className={cardClass}>{content}</article>
   ) : (
     <Link
-      href={`/events/${event.slug}`}
-      aria-label={`Read the ${event.title} event recap`}
+      href={pageHref ?? `/events/${event.slug}`}
+      aria-label={
+        upcoming
+          ? `View the ${event.title} event page`
+          : `Read the ${event.title} event recap`
+      }
       className={cardClass}
     >
       <article>{content}</article>

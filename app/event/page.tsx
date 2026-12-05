@@ -23,7 +23,7 @@ export default function Events() {
       <PageGlows variant="inner" />
       <Hero
         logos={false}
-        eyebrow="EVENTS & HIGHLIGHTS"
+        // eyebrow="EVENTS & HIGHLIGHTS"
         title="Event Highlights"
         text="Comtech Associates takes part in leading technology conferences, vendor summits and partner events, bringing enterprise infrastructure conversations to the people who run it."
         primary="View Event Highlights"

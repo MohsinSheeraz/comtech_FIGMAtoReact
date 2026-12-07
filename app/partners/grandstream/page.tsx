@@ -25,7 +25,7 @@ const data: PartnerDetailData = {
         Wi-Fi 6, switching, routing and voice on one platform family. Comtech Associates is an <b className="font-bold">Authorized Grandstream Partner</b> delivering it across Pakistan.
       </>
     ),
-    cta: " Request a Grandstream Network Assessment ",
+    cta: " Request an Assessment ",
   },
   intro: {
     title: <>Genuine Grandstream. Certified deployment.</>,

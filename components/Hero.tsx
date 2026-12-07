@@ -29,7 +29,7 @@ export const Hero = ({
   small?: string;
   title: ReactNode;
   text?: ReactNode;
-  primary: string;
+  primary?: string;
   primaryHref?: string;
   secondary?: string;
   secondaryHref?: string;

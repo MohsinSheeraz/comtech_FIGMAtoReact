@@ -14,7 +14,7 @@ export function EventPageHero({
   buttonLabel,
 }: {
   title: ReactNode;
-  text: string;
+  text?: string;
   lead?: string;
   eyebrow?: string;
   image?: string;
@@ -68,9 +68,11 @@ export function EventPageHero({
             {lead}
           </p>
         )}
-        <p className="mt-5 max-w-[920px] text-[16px] leading-[27px] tracking-normal text-white/90 sm:text-[18px] sm:leading-[31px]">
-          {text}
-        </p>
+        {text && (
+          <p className="mt-5 max-w-[920px] text-[16px] leading-[27px] tracking-normal text-white/90 sm:text-[18px] sm:leading-[31px]">
+            {text}
+          </p>
+        )}
         <Link
           href={href}
           className="mt-8 inline-flex min-h-[46px] items-center justify-center rounded-[9px] bg-[#2ab9e8] px-6 py-3 text-[16px] font-medium tracking-normal text-[#04101c] transition-colors hover:bg-[#6bd6f5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"

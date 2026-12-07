@@ -41,7 +41,7 @@ const journey = [
   },
   {
     title: "Where We Are Now",
-    text: "Premier Integrator: architecting, deploying, and managing complex Cisco implementations across banking, government, and enterprise",
+    text: "Four-category partner: architecting, deploying, and managing Cisco networking, security, services, and cloud and AI infrastructure across banking, government, and enterprise",
   },
 ];
 
@@ -52,7 +52,10 @@ const credentials: [string][] = [
   ["Cloud & AI Infrastructure\nPartner"],
   ["Secure Enterprise \nInfrastructure"],
   ["SMB & Mid-Market\nBusiness Practice"],
-  ["Extended Detection &\nResponse XDR Specialization"],
+  ["9 CCNA Engineers"],
+  ["9 CCNP Engineers"],
+  ["1 Renewal Manager"],
+  ["1 Customer Success Manager"],
 ];
 
 // DeliverStage places these 6 at fixed Figma positions: 1 2 / 3 4 / 5 6
@@ -135,7 +138,7 @@ const whyComtech = [
   {
     number: "04",
     title: "A Proven Track Record",
-    text: "Certified as a Premier Integrator, with a growing footprint across Pakistan's banking and public sectors.",
+    text: "Partner in four Cisco categories, with a growing footprint across Pakistan's banking and public sectors.",
   },
 ];
 
@@ -172,11 +175,7 @@ const faq = {
   items: [
     [
       "Is Cisco technology secure and sustainable?",
-      "Cisco states that it builds products under its Secure Development Lifecycle and has committed to net zero greenhouse gas emissions by 2040 (Cisco Purpose Report 2021). Comtech Associates can walk you through the security features relevant to your deployment.",
-    ],
-    [
-      "What Cisco partner tier is Comtech Associates?",
-      "Comtech Associates is recognized as a Cisco   (Premier Integrator), backed by seven confirmed Cisco credentials spanning registration, SMB and Mid-Market Business practice, Extended Detection and Response (XDR), Services, Security, Networking, and Cloud & AI Infrastructure.",
+      "Comtech Associates is a Cisco partner in four categories: Networking, Security, Services, and Cloud &amp; AI Infrastructure. It also holds competencies in Extended Detection and Response (XDR), SMB and Mid-Market Business Practice, and Secure Enterprise Infrastructure.",
     ],
     [
       "Is Comtech Associates an authorized Cisco reseller, or something more?",
@@ -188,7 +187,7 @@ const faq = {
     ],
     [
       "Does Comtech Associates support Cisco deployments after installation?",
-      "Yes. Comtech Associates' Services partner badge covers ongoing support, not just initial deployment.",
+      "Yes. Comtech's Services partner badge covers ongoing support, not just initial deployment.",
     ],
   ] as [string, string][],
 };
@@ -229,8 +228,6 @@ export default function Cisco() {
         text="Comtech Associates is a Cisco   in Pakistan, designing, deploying, and supporting Cisco networking, security, and data center technology for banks, government, and enterprises."
         cta="Request A Cisco Solutions Assessment"
       />
-
-      {/* long purple panel #1: Partnership + Credentials + Portfolio (+ globe) */}
       <div className="relative isolate">
         <PurplePanel variant="top">
           <Image
@@ -238,7 +235,7 @@ export default function Cisco() {
             alt=""
             width={520}
             height={520}
-            className="absolute right-0 top-[1300px] hidden h-auto w-[520px] max-w-none opacity-50 lg:right-[-88px] lg:block"
+            className="absolute right-0 top-[1580px] hidden! h-auto w-[460px] max-w-none opacity-50 min-[1101px]:right-[-88px] min-[1101px]:block!"
           />
         </PurplePanel>
 
@@ -274,7 +271,7 @@ export default function Cisco() {
         {/* Seven Confirmed Cisco Credentials */}
         <section className="pb-10! pt-16 lg:pb-10 lg:pt-[130px]">
           <Container>
-            <SectionHeading>Seven Confirmed Cisco Credentials</SectionHeading>
+            <SectionHeading>Four Partner Categories, Three Competencies</SectionHeading>
             <div className="mx-auto mt-10 flex w-full max-w-[1100px] flex-wrap justify-center gap-6 lg:mt-[56px]">
               {credentials.map(([a], i) => (
                 <Badge key={a} a={a} isActive={i === 0} />
@@ -287,7 +284,7 @@ export default function Cisco() {
         <section className="pb-16 pt-[80px] lg:pb-[125px] lg:pt-[130px]">
           <Container className="pb-16!">
             <SectionHeading>The Cisco Portfolio We Deliver</SectionHeading>
-            <SectionIntro intro={intro} className="mt-4 lg:mt-[29px]" />
+            <SectionIntro intro={intro} className="mt-4 lg:mt-[29px] max-w-4xl!" />
           </Container>
 
           {/* mobile / tablet: simple stack */}
@@ -360,7 +357,7 @@ export default function Cisco() {
               Why Businesses Choose Comtech Associates <br />
               as Their Cisco Partner
             </SectionHeading>
-            <SectionIntro intro={intro} className="mt-4 lg:mt-[28px]" />
+            <SectionIntro intro={intro} className="mt-4 lg:mt-[28px] max-w-4xl!" />
 
             <div className="mt-10 grid gap-6 md:grid-cols-2 lg:mt-[59px] lg:gap-x-[46px] lg:gap-y-[48px]">
               {whyComtech.map((it) => (
@@ -403,13 +400,12 @@ export default function Cisco() {
                   }}
                 >
                   <h3 className="text-[28px] font-normal leading-[36px] text-white lg:text-[32px] lg:leading-[40px]">
-                    Premier Integrator <br />
-                    Certified
+                    Four Cisco <br />
+                    Partner Categories:
                   </h3>
                   <Underline className="mt-6" />
                   <p className="mt-5 text-[17px] leading-[29px] text-white/85 lg:text-[18px] lg:leading-[31px]">
-                    Cisco&apos;s recognition of Comtech Associates&apos;
-                    technical delivery capability
+                   Networking, Security, Services, and Cloud & AI Infrastructure
                   </p>
                   <Link
                     href="/contact-us"

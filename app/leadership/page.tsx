@@ -32,7 +32,7 @@ const people: Person[] = [
   {
     name: "Muhammad Farooq Zaheer",
     role: "CEO, Comtech Associates",
-    bio: "Leads Comtech Associates' strategic direction and overall business operations. Represented Comtech Associates at the 27th ITCN Asia in Lahore, showcasing enterprise Cisco solutions alongside Cisco teams, and has overseen milestone deployments including Bank Islami's Cisco ACI rollout and disaster recovery network migration.",
+    bio: "Leads Comtech Associates’ strategic direction and overall business operations. Represents Comtech at major vendor and industry events, including Cisco Partner Summit 2026, and has overseen milestone deployments including the BankIslami Cisco ACI rollout and disaster recovery network migration.",
     linkedin: "https://www.linkedin.com/in/farooqzaheer/",
     img: "/images/Muhammad_Farooq_Zaheer.webp",
     w: 699,
@@ -77,10 +77,14 @@ export default function Leadership() {
       <PageGlows variant="inner" />
       <Hero
         className="p-40! mt-14!"
-        title={<>Leadership at Comtech Associates<br />Associates</>}
-        text="Meet the team leading our mission to deliver reliable, secure, and scalable IT solutions across Pakistan."
-        primary="Talk to an IT Consultant"
-        secondary="Explore our Services"
+        title={
+          <>
+            Leadership at Comtech Associates
+          </>
+        }
+        text="Meet the team leading our mission to deliver secure, reliable and future-ready technology solutions for organizations worldwide."
+        primary="Request an IT Assessment"
+        secondary=""
       />
 
       <div
@@ -102,7 +106,9 @@ export default function Leadership() {
                     {p.role}
                   </p>
                   <span className="bar mt-8!" />
-                  <p className="max-w-[560px] text-[18px] leading-[31px] tracking-tighter">{p.bio}</p>
+                  <p className="max-w-[560px] text-[18px] leading-[31px] tracking-tighter">
+                    {p.bio}
+                  </p>
                   {p.linkedin && (
                     <a
                       href={p.linkedin}
@@ -130,16 +136,16 @@ export default function Leadership() {
                     className="absolute inset-x-0 bottom-0 mx-auto h-[92%] w-auto max-w-full object-contain object-bottom"
                   />
                 </div>
-              )
+              ),
             )}
           </div>
         </section>
       </div>
 
       <CtaPanel
-        title="Let's Build Something Together"
-        text="Whether it's one service or all four, a conversation with Comtech Associates' team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
-        label="Request an IT Assessment"
+        title="Work With the Team Behind Comtech"
+        text="Talk to our leadership team about your networking, security and infrastructure priorities. We will listen first and recommend only what fits."
+        label="Work With Our Team"
       />
     </main>
   );

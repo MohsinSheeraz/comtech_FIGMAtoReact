@@ -51,7 +51,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
       <section className="pb-10 pt-10 lg:pb-0 lg:pt-[60px]">
         <Container>
           <SectionHeading>{d.intro.title}</SectionHeading>
-          <div className="mx-auto mt-5 max-w-[1100px] space-y-2 text-center text-[16px] leading-7 text-white lg:mt-[29px] lg:text-[18px] lg:leading-[32px]">
+          <div className="mx-auto mt-5 max-w-4xl! space-y-2 text-center text-lg leading-7 text-white lg:mt-[29px] lg:text-[18px] lg:leading-[32px]">
             {d.intro.paragraphs.map((p) => (
               <p key={p}>{p}</p>
             ))}
@@ -122,7 +122,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
           <Container>
             <SectionHeading>{d.why.title}</SectionHeading>
-            <SectionIntro intro={WHY_INTRO} className="mt-4 lg:mt-[28px]" />
+            <SectionIntro intro={WHY_INTRO} className="mt-4 lg:mt-[28px] max-w-4xl!" />
             <div className="mt-10 lg:mt-[59px]">
               <NumberedCards items={d.why.items} />
             </div>
@@ -184,7 +184,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         </section>
       </div>
 
-      <CtaPanel title={d.cta.title} text={d.cta.text} label={d.cta.label} />
+      <CtaPanel title={d.cta.title} text={d.cta.text} label="Request a Grandstream Network Assessment" />
     </main>
   );
 }

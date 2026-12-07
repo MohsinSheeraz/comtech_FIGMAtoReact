@@ -1,17 +1,41 @@
 export const itcn = {
   hero: {
-    title: "Comtech Associates and Cisco at ITCN Asia 2026: event recap",
-    text: "Comtech Associates and Cisco presented enterprise technology solutions at the 28th ITCN Asia, held September 22–24, 2026, at Expo Centre Karachi.",
-    primary: "View Event Recap",
+    eyebrow: "EVENT HIGHLIGHTS | 22 TO 24 SEPTEMBER 2026",
+    title: "Comtech Associates at ITCN Asia 2026",
+    lead: "Comtech Associates took part in the 28th ITCN Asia at Expo Centre Karachi as Silver Sponsor with Cisco, presenting its networking, cybersecurity, data center and IT infrastructure solutions.",
+    primary: "View Event Gallery",
   },
 
   why: {
     label: "Event Recap",
-    title: "What Comtech Associates and Cisco presented",
-    paragraphs: [
-      "Comtech Associates is Pakistan’s enterprise networking, cybersecurity, and IT infrastructure partner, with 10+ years in operation, 1000+ projects delivered, and offices in Karachi, Islamabad, Lahore, and Quetta.",
-      "At ITCN Asia 2026, Comtech Associates and Cisco presented networking, cybersecurity, data center, and collaboration solutions for organisations across Pakistan. Their showcase included Cisco switching, firewalls, routing, Wi-Fi, collaboration devices, servers, IP phones, and Meraki products at Hall 04, booths D-119 to D-124 and D-133 to D-138.",
+    title: "What We Presented",
+    items: [
+      {
+        title: "Cybersecurity",
+        text: "Managed security operations and layered protection.",
+      },
+      {
+        title: "Network & IT Infrastructure",
+        text: "Enterprise networking built on leading vendor platforms.",
+      },
+      {
+        title: "Data Center & Cloud",
+        text: "Data center design, migration and hybrid cloud connectivity.",
+      },
+      {
+        title: "IT & Managed Services",
+        text: "Managed IT, staff augmentation and lifecycle support.",
+      },
     ],
+  },
+
+  showFloor: {
+    label: "The Event",
+    title: "The Show Floor",
+    sub: "Enterprise infrastructure, shown live.",
+    description:
+      "Across three days, Comtech Associates welcomed visitors to its booths in Hall 4. Our engineers presented networking, cybersecurity and data center solutions built for banks, telecom operators, healthcare providers and government bodies.",
+    partner: "Cisco joined us on the floor as our technology partner.",
   },
 
   find: {
@@ -39,13 +63,11 @@ export const itcn = {
 
   comtechTeam: {
     label: "Leadership",
-    title: "The Comtech Associates team at ITCN Asia",
+    title: "The Comtech Team",
     people: [
       { name: "Muhammad Farooq Zaheer", role: "CEO", image: "/images/FarooqZaheer_Small.webp" },
-      { name: "Abdul Rehman Zaheer", role: "Director", image: "/images/RehmanZaheer_Small.webp" },
       { name: "Rehan Shaikh", role: "Director Sales", image: "/images/RehanSheikh_Small.webp" },
-      { name: "Muhammad Irfan Ghauri", role: "Head of Solutions at Comtech Associates", image: "/images/Muhammad_Irfan.webp" },
-      { name: "Jibran Rufi", role: "CIO/Head of IT", image: "/images/Jifran_Rufi.webp" },
+      { name: "Abdul Rehman Zaheer", role: "Director", image: "/images/RehmanZaheer_Small.webp" },
     ],
   },
 
@@ -141,19 +163,17 @@ export const itcn = {
   },
 
   awards: {
-    label: "Comtech Associates Track Record",
-    title: "Experience behind the event showcase",
-    stats: [
-      ["10+", "Years in Operation"],
-      ["1000+", "Projects Delivered"],
-      ["4+", "Cities Nationwide"],
-      ["16+", "Technology Partners"],
-    ] as [string, string][],
+    title: "Recognized by Our Partners",
+    sub: "Cisco and Fortinet recognition, 2025 and 2026.",
     items: [
-      ["2024", "Cisco Partner Award"],
-      ["2025", "Cisco Individual Excellence Award"],
-      ["2025", "Cisco Partner Award"],
-      ["30+", "Vendor Awards Total"],
-    ] as [string, string][],
+      { title: "Cisco Beyond the Blueprint Award", year: "2026" },
+      { title: "Cisco Cloud & AI Partner of the Year", year: "2026" },
+      { title: "Cisco Public Sector Partner of the Year", year: "2026" },
+      { title: "Cisco Deal (Cloud & AI Award)", year: "2026" },
+      { title: "Cisco SMB & Mid-Market Partner of the Year", year: "2026" },
+      { title: "Cisco SMB Partner Award", year: "2025" },
+      { title: "Cisco Individual Excellence Award", year: "2025" },
+      { title: "Fortinet Select Champions Award", year: "2025" },
+    ],
   },
 };

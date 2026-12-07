@@ -66,10 +66,10 @@ const staticPages: SeoPage[] = [
   },
   {
     path: "/events/itcn-asia-2026",
-    label: "Events › Itcn Asia 2026",
-    title: "ITCN Asia 2026 Recap | Comtech Associates",
+    label: "Events › ITCN Asia 2026",
+    title: "ITCN Asia 2026 Highlights | Comtech Associates",
     description:
-      "A recap of Comtech Associates and Cisco’s showcase at the 28th ITCN Asia in Karachi, 22–24 September 2026.",
+      "Highlights from Comtech Associates at the 28th ITCN Asia, Expo Centre Karachi, 22 to 24 September 2026, as Silver Sponsor with Cisco.",
     aliases: ["/event/itcn-asia-2026"],
   },
   {
@@ -115,10 +115,17 @@ const staticPages: SeoPage[] = [
       "Healthcare IT services from Comtech Associates: cybersecurity, hospital IT infrastructure, data center and managed IT for patient data and clinical uptime.",
   },
   {
+    path: "/industries/telecom",
+    label: "Industries › Telecommunications",
+    title: "Telecom IT Services in Pakistan | Comtech Associates",
+    description:
+      "Telecom infrastructure services and IT solutions from Comtech Associates: access, transport, routing and data center for operators and ISPs.",
+  },
+  {
     path: "/leadership",
     label: "Leadership",
     title: "Leadership | Comtech Associates",
-    description: "",
+    description: "Meet the leadership team behind Comtech Associates, an enterprise networking,cybersecurity and IT infrastructure partner.",
   },
   {
     path: "/partners",
@@ -144,9 +151,9 @@ const staticPages: SeoPage[] = [
   {
     path: "/partners/cisco",
     label: "Partners › Cisco",
-    title: "Cisco   in Pakistan | Comtech Associates",
+    title: "Cisco Partner in Pakistan | Comtech Associates",
     description:
-      "Comtech Associates is a Cisco   in Pakistan, delivering enterprise networking, security, data center, and cloud infrastructure solutions.",
+      "Comtech Associates is a Cisco partner in Pakistan in four categories: networking, security, services, and cloud and AI infrastructure.",
   },
   {
     path: "/partners/dell",

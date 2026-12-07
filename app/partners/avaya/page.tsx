@@ -27,7 +27,7 @@ const data: PartnerDetailData = {
         organizations plan, deploy and support business communications.
       </>
     ),
-    cta: "Request an Avaya Communications Assessment",
+    cta: "Get in Touch with Our Partners",
   },
   intro: {
     title: (
@@ -38,7 +38,7 @@ const data: PartnerDetailData = {
       </>
     ),
     paragraphs: [
-      "Customers, staff and partners all expect to reach you, and to be heard clearly when they do. Comtech Associates helps organizations plan, deploy and support Avaya communications so calls, meetings and customer conversations just work.",
+      "Customers, staff and partners all expect to reach you, and to be heard clearly when they do. Comtech helps organizations plan, deploy and support Avaya communications so calls, meetings and customer conversations just work.",
       "Our certified engineers integrate Avaya into your existing IT environment and support it after go-live.",
     ],
     tagline: "Plan it. Deploy it. Keep it running.",
@@ -126,7 +126,7 @@ const data: PartnerDetailData = {
     stats: [
       { big: "Avaya Partner", small: "Authorized" },
       { big: "4", small: "Avaya solution areas we cover" },
-      { big: "4", small: "offices: Karachi, Islamabad, Lahore, Quetta" },
+      { big: "1000+", small: "projects delivered" },
     ],
   },
   faq: {

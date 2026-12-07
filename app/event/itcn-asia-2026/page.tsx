@@ -9,7 +9,6 @@ import { ProductShowcase } from "@/components/ProductShowcase";
 import { Reveal } from "@/components/Reveal";
 import { SectionEyebrow } from "@/components/SectionEyebrow";
 import { SecHead } from "@/components/SecHead";
-import { Stats } from "@/components/Stats";
 import { itcn as d } from "@/lib/itcnData";
 
 export function generateMetadata(): Promise<Metadata> {
@@ -83,7 +82,13 @@ function Team({
         {label}
       </SectionEyebrow>
       <SecHead title={title} />
-      <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3 min-[1101px]:grid-cols-5">
+      <div
+        className={`mx-auto grid w-full gap-6 ${
+          people.length > 3
+            ? "sm:grid-cols-2 md:grid-cols-3 min-[1101px]:grid-cols-5"
+            : "max-w-[900px] sm:grid-cols-2 md:grid-cols-3"
+        }`}
+      >
         {people.map((p) => (
           <PersonCard key={p.name} p={p} />
         ))}
@@ -98,30 +103,62 @@ export default function ItcnAsia() {
       <PageGlows variant="inner" />
       <EventPageHero
         compactTitle
-        title={d.hero.title}
-        text={d.hero.text}
-        href="#recap"
-        buttonLabel={d.hero.primary}
+        title="Comtech Associates at ITCN Asia 2026"
+        text="Comtech Associates took part in the 28th ITCN Asia at Expo Centre Karachi as Silver Sponsor with Cisco, presenting its networking, cybersecurity, data center and IT infrastructure solutions."
+        href="/events"
+        buttonLabel="View Event Gallery"
       />
 
       <div
         className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
         style={{ background: frameBg }}
       >
+        {/* The event */}
+        <Reveal as="section" id="show-floor" className="wrap sec">
+          <div className="card gborder-new rounded-[32px]! p-6! sm:p-10!">
+            <div className="flex flex-col items-center justify-center">
+              <div className="flex flex-col items-center justify-center">
+                <SectionEyebrow center className="mb-5">
+                  {d.showFloor.label}
+                </SectionEyebrow>
+                <h2 className={`${H2} text-center`}>{d.showFloor.title}</h2>
+                <h3 className="mx-auto mt-4 max-w-[760px] text-center text-[22px] font-medium leading-[30px] text-[#c6a9ff] sm:text-[26px] sm:leading-[34px]">
+                  {d.showFloor.sub}
+                </h3>
+              </div>
+              <div className="mx-auto mt-8 max-w-[980px] text-center">
+                <p className={`${P} text-white/85`}>
+                  {d.showFloor.description}
+                </p>
+                <p className="mt-7 text-[16px] font-medium leading-7 text-white sm:text-[18px]">
+                  {d.showFloor.partner}
+                </p>
+              </div>
+            </div>
+          </div>
+        </Reveal>
+
         {/* Event recap */}
         <Reveal as="section" id="recap" className="wrap sec">
-          <div className="grid items-start gap-8 min-[1101px]:grid-cols-2 min-[1101px]:gap-16">
-            <div>
-              <SectionEyebrow className="mb-5">{d.why.label}</SectionEyebrow>
-              <h2 className={H2}>{d.why.title}</h2>
-            </div>
-            <div className="flex flex-col gap-5">
-              {d.why.paragraphs.map((t) => (
-                <p key={t} className={P}>
-                  {t}
+          <SectionEyebrow center className="mb-5">
+            {d.why.label}
+          </SectionEyebrow>
+          <SecHead title={d.why.title} />
+          <div className="mx-auto grid max-w-[1180px] gap-5 sm:grid-cols-2">
+            {d.why.items.map((item) => (
+              <article
+                key={item.title}
+                className="card gborder-new flex h-full flex-col items-center justify-center rounded-[24px]! px-6 py-7 text-center sm:px-8"
+              >
+                <h3 className="text-[20px] font-semibold leading-7 text-[#bba3ff] sm:text-[22px]">
+                  {item.title}
+                </h3>
+                <span className="bar mt-4! mb-4!" />
+                <p className="max-w-[440px] text-[16px] leading-7 text-white/85 sm:text-[17px]">
+                  {item.text}
                 </p>
-              ))}
-            </div>
+              </article>
+            ))}
           </div>
         </Reveal>
 
@@ -171,7 +208,7 @@ export default function ItcnAsia() {
 
         <div id="leadership" className="scroll-mt-8">
           <Team {...d.comtechTeam} />
-          <Team {...d.ciscoTeam} />
+          {/* <Team {...d.ciscoTeam} /> */}
         </div>
       </div>
 
@@ -243,39 +280,30 @@ export default function ItcnAsia() {
 
         {/* Why choose + awards */}
         <Reveal as="section" id="awards" className="wrap sec">
-          <SectionEyebrow center className="mb-5">
-            {d.awards.label}
-          </SectionEyebrow>
-          <SecHead title={d.awards.title} />
-          <Stats items={d.awards.stats} interactive />
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
-            {d.awards.items.map(([a, b], i) => (
-              <div
-                key={i}
-                className={`card gborder-new interactive-award-card p-8 text-center ${i === 0 ? "is-active" : ""}`}
+          <SecHead title={d.awards.title} sub={d.awards.sub} />
+          <div className="mx-auto mt-8 grid max-w-[1180px] gap-4 sm:grid-cols-2">
+            {d.awards.items.map(({ title, year }) => (
+              <article
+                key={title}
+                className="card gborder-new flex min-h-[112px] flex-col items-center justify-center rounded-[22px]! px-5 py-5 text-center transition-colors hover:border-[#7950e2]/70 sm:px-8"
               >
-                <b className="block text-[46px] font-medium leading-[60px] tracking-tighter">
-                  {a}
-                </b>
-                <p className="mt-1 text-[18px] tracking-tighter">{b}</p>
-              </div>
+                <h3 className="text-[17px] font-semibold leading-6 text-[#bba3ff] sm:text-[19px]">
+                  {title}
+                </h3>
+                <p className="mt-1 text-[16px] leading-6 text-white/85">
+                  {year}
+                </p>
+              </article>
             ))}
           </div>
-          <Image
-            src="/images/ITCNAward.webp"
-            alt="Comtech Associates and Cisco at ITCN Asia 2026"
-            width={1200}
-            height={400}
-            className="mt-8 h-auto w-full rounded-[24px]"
-          />
         </Reveal>
       </div>
 
       <CtaPanel
-        title="Explore Comtech Associates’ solutions"
-        text="See how Comtech Associates supports enterprise networking, cybersecurity, data center, and managed IT needs."
-        label="Explore Services"
-        href="/services"
+        title="Continue the Conversation"
+        text="Discuss the networking, cybersecurity and data center solutions presented at ITCN Asia 2026 with our team."
+        label="Discuss What You Saw at ITCN"
+        href="/contact-us"
       />
     </main>
   );

@@ -12,57 +12,70 @@ import { NumberedCards } from "@/components/NumberedCards";
 import { GlowCard, Underline } from "@/components/PartnersUI";
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/industries/government", {
-    alternates: { canonical: "https://comtech.net.pk/industries/government" },
+  return pageMetadata("/industries/government-public-sector", {
+    alternates: {
+      canonical: "https://comtech.net.pk/industries/government-public-sector",
+    },
   });
 }
 
 const stats: [string, string][] = [
   ["1000+", "Projects Delivered"],
   ["10+ Years", "In Operation"],
-  ["4 Cities", "Nationwide"],
+  // ["4 Cities", "Nationwide"],
   ["24/7", "Security Operations"],
 ];
 
-const services = [
+const services: { title: string; text: string; bullets?: string[] }[] = [
   {
     title: "Government IT Infrastructure",
-    text: "Government IT infrastructure that scales across departments and locations: networks, wireless, servers, and the connections between sites. Built to standards, with the documentation a public body needs.",
+    text: "Government IT infrastructure that scales across departments and locations: networks, wireless, servers and the connections between sites, built to standards with complete handover documentation.",
+     bullets: [
+      "Wired and wireless networks for offices, campuses and field sites",
+      "Secure links between departments and regional offices",
+      "Standards-aligned design and complete handover documentation",
+    ],
   },
   {
     title: "Secure Communications and Data Protection",
     text: "Public bodies hold data citizens never agreed to lose. Comtech Associates builds secure communication and data management systems, with firewalls and advanced threat protection watched around the clock.",
+     bullets: [
+      "Next-generation firewalls, endpoint protection and email security",
+      "24/7 security operations monitoring",
+      "Data center security solutions for sensitive public records",
+    ],
   },
   {
-    title: "IT & Managed Services for Government Agencies",
-    text: "Government managed IT services free internal teams from routine operations. As a managed IT services provider for public entities, Comtech Associates runs helpdesk, desktop support, monitoring, and maintenance, with government IT maintenance services on a clear schedule.",
+    title: "Managed IT Services for Government Agencies",
+    text: "Government managed IT services free internal teams from routine operations: helpdesk, desktop support, monitoring and maintenance, with defined service levels.",
+      bullets: [
+      "Managed IT services for government departments, with defined service levels",
+      "Desktop support and asset lifecycle management",
+      "Structured government IT outsourcing services, scoped and reported in writing",
+    ],
   },
   {
     title: "IT Staff Augmentation for Government Projects",
-    text: "When a project needs skilled hands for a fixed period, Comtech Associates supplies IT engineers and technical specialists as part of a broader managed IT engagement. This is government IT staffing for technology work, not general recruitment.",
+    text: "When a project needs skilled engineers for a fixed period, Comtech Associates supplies technical specialists as part of a broader managed IT engagement.",
   },
 ];
 
 const procurement = [
   {
-    title: "Cisco  ",
+    title: "Cisco Partner",
     text: "Seven confirmed Cisco credentials, including Networking, Security, Services, and Cloud and AI Infrastructure.",
   },
   {
-    title: "Huawei Loyalty Partner",
-    text: "Recognized for consistent performance and reliability across deployments.",
+    title: "Huawei Authorized Partner",
+    text: "Enterprise networking and data center infrastructure.",
   },
   {
-    title: "Compliance-Aligned Delivery",
-    text: "Practices aligned to ISO 27001 and related standards.",
+    title: "Technology partnerships",
+    text: "15 technology partners, including Fortinet, HPE, Dell and H3C.",
   },
   {
-    title: "Regulated-Sector Delivery",
-    text: "Documented projects for banks, where uptime and audit trails are part of the job.",
-  },
-  {
-    title: "Four Offices",
-    text: "Karachi, Islamabad, Lahore, and Quetta, so federal and provincial work has local engineers.",
+    title: "Documented delivery",
+    text: "Enterprise projects for financial institutions, where uptime and audit trails are part of the job.",
   },
 ];
 
@@ -92,26 +105,26 @@ const steps: [string, string, string][] = [
 const why = [
   {
     title: "One Accountable Partner",
-    text: "Networking, security, and managed IT from a single team, so responsibility never gets split.",
+    text: "Networking, security and managed IT from a single team.",
   },
   {
     title: "Standards First",
-    text: "Design and delivery built to recognized standards rather than improvised on site.",
+    text: "Design and delivery built to recognized standards.",
   },
   {
     title: "A Paper Trail by Default",
-    text: "Assessments, specifications, and reports documented at every stage.",
+    text: "Assessments, specifications and reports documented at every stage.",
   },
   {
-    title: "Present Where You Operate",
-    text: "Engineers in four cities, close to both federal and regional offices.",
+    title: "Multi-Vendor Capability",
+    text: "Cisco, Huawei, Fortinet, HPE, Dell and H3C platforms matched to each requirement.",
   },
 ];
 
 const faq: [string, string][] = [
   [
     "What IT services does Comtech Associates provide for government agencies?",
-    "Infrastructure design and deployment, cybersecurity, managed IT, desktop support, and technical staff augmentation, delivered by one team.",
+    "Infrastructure design and deployment, cybersecurity, managed IT, desktop support and technical staff augmentation, delivered by one team.",
   ],
   [
     "Can Comtech Associates provide managed IT for a public entity with multiple departments?",
@@ -161,6 +174,7 @@ export default function Government() {
       <PageGlows variant="inner" />
       <Hero
         logos={false}
+        eyebrow="GOVERNMENT & PUBLIC SECTOR"
         title={
           <>
             Public Sector IT Built for
@@ -168,9 +182,9 @@ export default function Government() {
             Accountability at Scale
           </>
         }
-        text="Comtech Associates is a trusted IT solutions provider for the public sector: government IT infrastructure, security, and managed IT services for government agencies and public entities."
+        text="Comtech Associates delivers government IT infrastructure, security and managed IT services for government agencies and public entities, specified clearly, delivered to scope and documented at every stage."
         primary="Request a Public Sector IT Assessment"
-        secondary="Explore our Services"
+        // secondary="Explore our Services"
       />
       <Stats items={stats} interactive />
 
@@ -186,7 +200,11 @@ export default function Government() {
         </section> */}
 
         <section className="wrap sec mt-16!">
-          <SecHead title="What We Deliver for Government and Public Entities" />
+          <SecHead 
+          eyebrow="WHAT PUBLIC SECTOR IT HAS TO PROVE"
+          title="What Public Sector IT Has to Prove"
+          sub="Public systems answer to citizens, auditors and standards, not just users. Our IT services and consulting for government are built to be specified clearly, delivered on scope and documented end to end."
+          />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
             {services.map((service) => (
               <GlowCard key={service.title} className="h-full">
@@ -197,6 +215,16 @@ export default function Government() {
                 <p className="mt-[21px] text-[18px] leading-[31px] text-white">
                   {service.text}
                 </p>
+                  {service.bullets && (
+                  <ul className="mt-5 space-y-2 text-[17px] leading-[28px] text-white/90">
+                    {service.bullets.map((bullet) => (
+                      <li key={bullet} className="relative pl-5">
+                        <span className="absolute left-0 top-[10px] size-2 rounded-full bg-[#7C58E6]" />
+                        {bullet}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </GlowCard>
             ))}
           </div>
@@ -204,30 +232,21 @@ export default function Government() {
 
         <section className="wrap sec mt-16!">
           <SecHead
+            eyebrow="PROCUREMENT-READY"
             title="Procurement-Ready: What You Can Verify"
-            sub="Public sector buyers need credentials they can check. Comtech Associates' are specific."
+            sub="Public sector buyers need credentials they can check."
           />
-          <NumberedCards items={procurement.slice(0, 4)} />
-          <div className="mx-auto mt-6 max-w-[700px]">
-            <GlowCard className="h-full">
-              <h3 className="text-[26px] font-normal leading-[31px] text-white">
-                {procurement[4].title}
-              </h3>
-              <Underline className="mt-[20px]" />
-              <p className="mt-[21px] text-[18px] leading-[31px] text-white">
-                {procurement[4].text}
-              </p>
-            </GlowCard>
-          </div>
+          <NumberedCards items={procurement} />
         </section>
 
         <section className="wrap sec mt-16!">
-          <SecHead title="How We Work With Public Sector Teams" />
+          <SecHead eyebrow="OUR APPROACH" title="How We Work With Public Sector Teams" />
           <HowWeWork steps={steps} />
         </section>
 
         <section className="wrap sec mt-16!">
           <SecHead
+          eyebrow="WHY COMTECH"
             title="Why Public Entities Choose Comtech Associates"
             sub="Public sector IT should be predictable. Comtech Associates makes it that way."
           />
@@ -245,8 +264,6 @@ export default function Government() {
             head={
               <>
                 <h2 className={H2}>
-                  Government IT,
-                  <br />
                   Straight Answers
                 </h2>
                 <p className="mt-5">
@@ -285,8 +302,8 @@ export default function Government() {
 
       <CtaPanel
         title="Ready for Public Sector IT You Can Verify?"
-        text="A written assessment of your environment comes before any proposal."
-        label="Request a Public Sector IT Assessment"
+        text="Share your project scope and constraints, and we will respond with specifications and deliverables you can evaluate and approve."
+        label="Discuss a Public Sector Project"
       />
     </main>
   );

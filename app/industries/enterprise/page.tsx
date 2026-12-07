@@ -31,30 +31,30 @@ const services = [
   },
   {
     title: "Enterprise Networking",
-    text: "Enterprise networking services that keep every office, floor, and branch on the same design, from switching and wireless to secure links between sites. Built on Cisco, Huawei, and Fortinet.",
+    text: "Enterprise networking services that keep every office and branch on the same design, from switching, routing and wireless to secure SD-WAN links between sites, built on Cisco, Huawei, HPE Aruba, H3C and Fortinet.",
   },
   {
     title: "Enterprise Cybersecurity",
-    text: "Enterprise cyber security solutions applied the same way everywhere: firewalls, endpoint and email protection, and 24/7 monitoring, so a branch isn't the weak link. Cybersecurity for enterprises works when it covers every site, not just headquarters.",
+    text: "Enterprise cyber security solutions applied the same way everywhere: next-generation firewalls, endpoint and email protection, web filtering and 24/7 monitoring, so no branch is the weak link.",
   },
   {
     title: "Enterprise Data Center",
-    text: "Enterprise data center solutions for core systems: design, migration, and disaster recovery on Cisco and HPE, with enterprise data center security built in from the start.",
+    text: "Enterprise data center solutions for core systems: servers and storage, backup and disaster recovery, and migration on Cisco, HPE, Dell and Huawei platforms, with security built in from the start.",
   },
 ];
 
 const breaks = [
   {
     title: "Too Many Vendors",
-    text: "Four suppliers, four contracts, and nobody owning the gaps between them.",
+    text: "Several suppliers and contracts, with nobody owning the gaps between them.",
   },
   {
     title: "Inconsistent Sites",
-    text: "Head office is locked down. The regional branch isn't.",
+    text: "Headquarters is locked down while a regional branch is not.",
   },
   {
     title: "No Single View",
-    text: "Nobody can say what's running, where, or who is responsible when it stops.",
+    text: "No clear picture of what is running, where, or who is responsible when it stops.",
   },
 ];
 
@@ -87,12 +87,12 @@ const why = [
     text: "Every branch gets the security and support headquarters gets.",
   },
   {
-    title: "Credentials You Can Check",
-    text: "A Cisco   and Huawei Loyalty Partner.",
+    title: "Multi-Vendor Expertise",
+    text: "15 technology partners, with platforms chosen to fit each requirement.",
   },
   {
-    title: "Local in Four Cities",
-    text: "We offer services in Karachi, Islamabad, Lahore, and Quetta.",
+    title: "Support After Go-Live",
+    text: "Maintenance, licensing, warranty and technical support continue after deployment.",
   },
 ];
 
@@ -117,14 +117,14 @@ const faq: [string, string][] = [
 
 const related = [
   {
-    title: "Cybersecurity",
-    text: "Enterprise security controls, SOC monitoring, and incident protection.",
-    href: "/services/cyber-security",
-  },
-  {
     title: "Data Center & Cloud Solutions",
     text: "Core infrastructure, migration, and disaster recovery.",
     href: "/services/data-center",
+  },
+  {
+    title: "Cybersecurity",
+    text: "Enterprise security controls, SOC monitoring, and incident protection.",
+    href: "/services/cyber-security",
   },
   {
     title: "Network & IT Infrastructure",
@@ -145,6 +145,7 @@ export default function Enterprise() {
       <PageGlows variant="inner" />
       <Hero
         logos={false}
+        eyebrow="Enterprise"
         title={
           <>
             One Standard for Every Department,
@@ -152,11 +153,12 @@ export default function Enterprise() {
             Site, and System
           </>
         }
-        text="Comtech Associates delivers enterprise IT services for large, multi-site organizations: networking, security, and data center under one accountable team, with enterprise IT support that doesn't change from branch to branch."
-        primary="Request an Enterprise IT Assessment"
-        secondary="Explore our Services"
+        text="Comtech Associates delivers enterprise IT services for large, multi-site organizations:
+              networking, security and data center under one accountable team, with enterprise IT support that stays consistent from headquarters to every branch."
+        primary="Request an Enterprise IT Consultation"
+        // secondary="Explore our Services"
       />
-      <Stats items={stats} interactive />
+      {/* <Stats items={stats} interactive /> */}
 
       <div
         className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
@@ -165,7 +167,7 @@ export default function Enterprise() {
         <section className="wrap sec">
           <SecHead
             title="Where Enterprise IT Usually Breaks"
-            sub="Comtech Associates' job is to venture into all three areas and fix whatever is wrong!"
+            sub="Three problems appear again and again in large organizations."
           />
           <div className="grid gap-6 md:grid-cols-3 lg:gap-[28px]">
             {breaks.map((item) => (
@@ -199,8 +201,50 @@ export default function Enterprise() {
           </div>
         </section>
 
+        <section className="wrap sec my-28!">
+          <SecHead
+            eyebrow="Scale"
+            title="Scale We Have Already Run"
+            sub="250+ projects delivered over 10+ years, including large multi-site work for leading financial institutions."
+          />
+          <div className="two">
+            <div className="flex flex-col">
+              <h2 className="h2 text-[34px]! leading-[44px]! tracking-tighter!">
+                BankIslami
+              </h2>
+              <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
+                Comtech Associates delivered a Cisco ACI data center deployment
+                paired with a disaster recovery network migration.
+              </p>
+              {/* <div className="mt-auto">
+              <Btn v="o" href="/partners">
+                See All Technology Partnerships
+              </Btn>
+            </div> */}
+            </div>
+
+            <i />
+
+            <div className="flex flex-col min-[1101px]:ml-10">
+              <h2 className="h2 text-[34px]! leading-[44px]! tracking-tighter!">
+                Karakoram Bank (KCBL)
+              </h2>
+              <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
+                Comtech Associates deployed Fortinet Secure SD-WAN across branch
+                locations, linking sites over encrypted, centrally managed
+                connections.
+              </p>
+              {/* <div className="mt-auto">
+              <Btn v="o" href="/contact-us">
+                Connect With Us
+              </Btn>
+            </div> */}
+            </div>
+          </div>
+        </section>
+
         <section className="wrap sec mt-16!">
-          <SecHead title="How We Take Over the Mess" />
+          <SecHead title="How We Take Over Complex Environments" />
           <HowWeWork steps={steps} />
         </section>
 
@@ -219,11 +263,7 @@ export default function Enterprise() {
             items={faq}
             head={
               <>
-                <h2 className={H2}>
-                  Enterprise IT,
-                  <br />
-                  Straight Answers
-                </h2>
+                <h2 className={H2}>Straight Answers</h2>
                 <p className="mt-5">
                   Have questions? Our FAQ section has you covered with quick
                   answers to the most common inquiries.
@@ -260,8 +300,8 @@ export default function Enterprise() {
 
       <CtaPanel
         title="Ready to Put Your Whole IT Estate on One Standard?"
-        text="An assessment shows what you have, where it differs, and what to fix first."
-        label="Request an Enterprise IT Assessment"
+        text="Tell us how many sites and vendors you run today, and we will show where they differ and what to standardize first."
+        label="Standardize My IT Estate"
       />
     </main>
   );

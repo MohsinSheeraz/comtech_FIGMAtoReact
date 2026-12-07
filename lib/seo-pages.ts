@@ -98,21 +98,21 @@ const staticPages: SeoPage[] = [
     label: "Industries › Enterprise",
     title: "Enterprise IT Services in Pakistan | Comtech Associates",
     description:
-      "Enterprise IT services in Pakistan: networking, cybersecurity, data center and managed IT for large, multi-site organisations.",
+      "Comtech Associates provides enterprise IT services: networking, cybersecurity, data center and managed IT support for large, multi-site organizations.",
   },
   {
-    path: "/industries/government",
+    path: "/industries/government-public-sector",
     label: "Industries › Government",
     title: "IT Services for Government in Pakistan | Comtech Associates",
     description:
-      "IT services for government in Pakistan: secure infrastructure, cybersecurity and managed IT built for accountability at scale.",
+      "Comtech Associates provides IT services for government agencies and public entities: infrastructure, security and managed IT built for accountability at scale.",
   },
   {
     path: "/industries/healthcare",
     label: "Industries › Healthcare",
     title: "Healthcare IT Services in Pakistan | Comtech Associates",
     description:
-      "Healthcare IT services in Pakistan: cybersecurity, hospital infrastructure and managed IT that keep patient data private and systems running.",
+      "Healthcare IT services from Comtech Associates: cybersecurity, hospital IT infrastructure, data center and managed IT for patient data and clinical uptime.",
   },
   {
     path: "/leadership",

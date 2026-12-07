@@ -19,38 +19,61 @@ export function generateMetadata(): Promise<Metadata> {
 
 const stats: [string, string][] = [
   ["24/7", "Security Operations"],
-  ["HIPAA-Aligned", "Practices"],
   ["1000+", "Projects Delivered"],
-  ["4 Cities", "Nationwide"],
+  ["10+", "Years in Operation"],
+  // ["HIPAA-Aligned", "Practices"],
 ];
 
 const services = [
   {
     title: "Cybersecurity for Healthcare",
     text: "Cybersecurity for healthcare means protecting the records, devices, and connections clinicians rely on, without slowing them down. Comtech Associates builds healthcare IT security around the cyber security threats in healthcare that matter most, from ransomware to stolen patient records.",
-  },
-  {
-    title: "Managed IT for Healthcare",
-    text: "Managed IT services for healthcare take routine IT off clinical and administrative teams. As a managed service provider for healthcare, Comtech Associates handles helpdesk, desktop support, and monitoring, with IT support for medical staff who can't wait on hold.",
-  },
-  {
-    title: "Healthcare Data Center and Disaster Recovery",
-    text: "A healthcare data center needs a plan for the day something fails. Comtech Associates designs, migrates, and supports data center environments with disaster recovery built in, using Cisco and HPE.",
+    bullets: [
+      "Cybersecurity for hospitals: next-generation firewalls, endpoint protection and network segmentation",
+      "24/7 security operations monitoring",
+      "Security assessments aligned to HIPAA requirements for health information",
+    ],
   },
   {
     title: "Hospital and Clinic IT Infrastructure",
-    text: "Healthcare IT infrastructure has to work at every hour. Comtech Associates designs and supports networks, wireless, and servers for hospitals, multi-site clinics, and labs, so records, imaging, and scheduling stay reachable.",
+    text: "Healthcare IT infrastructure has to perform around the clock. Comtech designs and supports networks, wireless and servers for hospitals, multi-site clinics and laboratories, so records, imaging and scheduling stay available.",
+      bullets: [
+      "Reliable wired and wireless networks across wards and departments",
+      "Secure links between clinics, laboratories and head office",
+      "Hospital IT infrastructure monitoring and support",
+    ],
+  },
+  {
+    title: "Healthcare Data Center and Disaster Recovery",
+    text: "Clinical systems cannot afford extended downtime. Comtech designs, migrates and supports healthcare data center environments with disaster recovery built in, drawing on servers and storage, hyper-converged infrastructure, and backup and disaster recovery platforms from Cisco, HPE, Dell, Huawei and H3C.",
+     bullets: [
+      "Servers and storage for clinical, imaging and administrative workloads",
+      "Hyper-converged infrastructure (HCI) for consolidated, scalable deployments",
+      "Backup and disaster recovery planned and tested before it is needed",
+      "On-premises and hybrid cloud infrastructure",
+      "Migration with recovery paths ready first",
+
+    ],
+  },
+  {
+    title: "Managed IT for Healthcare",
+    text: "Managed IT services for healthcare take routine IT off clinical and administrative teams. As a managed service provider, Comtech handles helpdesk, desktop support and monitoring, with responsive IT support for medical staff.",
+     bullets: [
+      "Helpdesk and on-site support",
+      "Asset lifecycle management for workstations and devices",
+      "Monitoring, patching and reporting",
+    ],
   },
 ];
 
 const experience = [
   {
     title: "Disaster Recovery",
-    text: "A disaster recovery network migration alongside a Cisco ACI data center deployment for Bank Islami.",
+    text: "A Cisco ACI data center deployment with a disaster recovery network migration, delivered for a leading financial institution, applies directly to hospital continuity planning.",
   },
   {
     title: "Secure Multi-Site Networking",
-    text: "Fortinet Secure SD-WAN across branch locations for Karakoram Bank, the same model that connects clinics and hospital sites.",
+    text: "Fortinet Secure SD-WAN across branch locations for a leading bank is the same model that connects clinics and hospital sites.",
   },
 ];
 
@@ -83,18 +106,18 @@ const why = [
     text: "Delivery built around HIPAA and ISO 27001 requirements, matched to what your facility answers to.",
   },
   {
-    title: "Support That Picks Up",
-    text: "A 24/7 operations team and local engineers, not a ticket queue.",
+    title: "Multi-Vendor Infrastructure",
+    text: "Cisco, HPE, Dell, Huawei and H3C platforms, selected to fit each clinical workload.",
   },
   {
-    title: "Multi-Site Ready",
-    text: "Offices in Karachi, Islamabad, Lahore, and Quetta for hospital groups and clinic networks.",
+    title: "Support That Responds",
+    text: "A 24/7 operations team and experienced engineers, not a ticket queue.",
   },
 ];
 
 const faq: [string, string][] = [
   [
-    "What does a healthcare IT service provider actually do?",
+    "What does a healthcare IT service provider do?",
     "Comtech Associates secures patient data, keeps hospital and clinic systems available, and handles day to day IT support, so clinical and administrative teams can focus on patients.",
   ],
   [
@@ -110,8 +133,12 @@ const faq: [string, string][] = [
     "Comtech Associates designs, migrates, and supports data center infrastructure, on premises or hybrid. It is an integrator and does not operate colocation facilities.",
   ],
   [
-    "Do you support clinics and hospitals across several cities?",
-    "Yes. With offices in four cities, multi-site healthcare groups get local support and consistent security across every location.",
+    "Do you support multi-site hospital groups?",
+    "Yes. Multi-site healthcare groups receive consistent security and support across every location.",
+  ],
+  [
+    "Which vendors do you work with?",
+    "Cisco, HPE, Dell Technologies, Huawei, H3C, Fortinet and others, selected to match the workload.",
   ],
 ];
 
@@ -145,16 +172,17 @@ export default function Healthcare() {
       <PageGlows variant="inner" />
       <Hero
         logos={false}
+        eyebrow="HEALTHCARE"
         title={
           <>
-            Healthcare IT That Keeps
+            Healthcare IT That Protects Patient Data
             <br />
-            Records Private and Care Running
+            and Keeps Clinical Systems Online
           </>
         }
-        text="Comtech Associates is a healthcare IT service provider for hospitals, clinics, and diagnostic centers: healthcare cybersecurity, resilient infrastructure, and managed IT support, built around compliance."
-        primary="Request a Healthcare IT Assessment"
-        secondary="Explore our Services"
+        text="Comtech Associates delivers healthcare IT solutions and services for hospitals, clinics and diagnostic centres: cybersecurity, resilient infrastructure and managed IT support, built around clinical uptime and the privacy of patient data."
+        primary="Request a Healthcare IT Consultation"
+        // secondary="Explore our Services"
       />
       <Stats items={stats} interactive />
 
@@ -164,8 +192,9 @@ export default function Healthcare() {
       >
         <section className="wrap sec">
           <SecHead
-            title="Two Promises Every Healthcare System Has to Keep"
-            sub="Patients trust you with their records, and clinicians trust the systems to be there. Comtech Associates' healthcare IT solutions and services are built around both. We promise to maintain patient privacy and keep your systems running!"
+            eyebrow="TWO COMMITMENTS"
+            title="Two commitments every healthcare system has to keep"
+            sub="Patients trust you with their records, and clinicians trust the systems to be there."
           />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
             {services.map((service) => (
@@ -177,6 +206,13 @@ export default function Healthcare() {
                 <p className="mt-[21px] text-[18px] leading-[31px] text-white">
                   {service.text}
                 </p>
+                {service.bullets && (
+                  <ul className="mt-[21px] list-disc pl-5 text-[18px] leading-[31px] text-white">
+                    {service.bullets.map((bullet, index) => (
+                      <li key={index}>{bullet}</li>
+                    ))}
+                  </ul>
+                )}  
               </GlowCard>
             ))}
           </div>
@@ -184,8 +220,9 @@ export default function Healthcare() {
 
         <section className="wrap sec mt-16!">
           <SecHead
-            title="Experience Carried In From Always-On Sectors"
-            sub="Healthcare shares its hardest requirements with banking: continuity, privacy, and no tolerance for surprises. Comtech Associates has delivered both for regulated financial institutions."
+          eyebrow="CAPABILITY"
+            title="Enterprise Infrastructure Capability"
+            sub="Healthcare shares its hardest requirements with other regulated sectors: continuity, privacy and no tolerance for surprises. Comtech applies the same enterprise infrastructure disciplines to healthcare environments."
           />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
             {experience.map((item) => (
@@ -209,6 +246,7 @@ export default function Healthcare() {
 
         <section className="wrap sec mt-16!">
           <SecHead
+            eyebrow="WHY COMTECH ASSOCIATES"
             title="Why Healthcare Teams Choose Comtech Associates"
             sub="Clinical teams should never have to think about IT. We make sure they don't."
           />
@@ -226,8 +264,6 @@ export default function Healthcare() {
             head={
               <>
                 <h2 className={H2}>
-                  Healthcare IT,
-                  <br />
                   Straight Answers
                 </h2>
                 <p className="mt-5">
@@ -266,8 +302,8 @@ export default function Healthcare() {
 
       <CtaPanel
         title="Ready to Protect Your Patients' Data and Your Uptime?"
-        text="An assessment shows where your records are exposed and which systems would stop care if they failed."
-        label="Request a Healthcare IT Assessment"
+        text="Tell us which clinical systems cannot go down, and we will show where patient records are exposed and how to keep care running."
+        label="Protect My Clinical Systems"
       />
     </main>
   );

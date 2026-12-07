@@ -35,7 +35,7 @@ const sectors = [
   },
   {
     title: "Government & Public Sector",
-    slug: "government",
+    slug: "government-public-sector",
     text: "Secure, standards-aligned infrastructure for the scale and accountability public sector work demands.",
   },
   {

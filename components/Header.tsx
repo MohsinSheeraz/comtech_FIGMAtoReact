@@ -134,7 +134,7 @@ const nav: NavItem[] = [
       },
       {
         label: "Government & Public Sector",
-        href: "/industries/government",
+        href: "/industries/government-public-sector",
         desc: "IT built for accountability at scale.",
       },
       {

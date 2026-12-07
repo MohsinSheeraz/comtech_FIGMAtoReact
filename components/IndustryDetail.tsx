@@ -80,7 +80,7 @@ export const industryPages: IndustryPageData[] = [
     ctaText: "Start with a review of your clinical spaces, systems, and support needs. Comtech Associates can help identify practical next steps for healthcare IT.",
   },
   {
-    slug: "government",
+    slug: "government-public-sector",
     title: "Government IT Services & Infrastructure | Comtech Associates",
     description:
       "IT services for government and public sector organizations, including managed IT services for government, cybersecurity, and standards-aligned IT infrastructure.",

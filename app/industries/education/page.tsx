@@ -6,6 +6,7 @@ import { Hero } from "@/components/Hero";
 import { HowWeWork } from "@/components/HowWeWork";
 import { PageGlows } from "@/components/Glow";
 import { PinnedFaq } from "@/components/PinnedFaq";
+import { GlowCard, Underline } from "@/components/PartnersUI";
 import { SecHead } from "@/components/SecHead";
 import { Stats } from "@/components/Stats";
 import { NumberedCards } from "@/components/NumberedCards";
@@ -41,6 +42,59 @@ const running: [React.ReactNode, string][] = [
     </>,
     "Campuses are open by design, with thousands of personal devices on the same network. Cybersecurity solutions for education protect student records, research, and administration without locking the network down. That’s the real challenge behind higher education cybersecurity, and cyber security issues in higher education rarely look like a corporate office’s.",
   ],
+];
+
+const related = [
+  
+
+  {
+    title: "Cybersecurity",
+    text: "Protection for student records, research and administration.",
+    href: "/services/cyber-security",
+  },
+  {
+    title: "IT &amp; Managed Services",
+    text: "Desktop support, asset lifecycle and staff augmentation.",
+    href: "/services/it-managed-services",
+  },
+];
+
+const campusServices = [
+  {
+    eyebrow: "CONNECTIVITY",
+    title: "Wi-Fi That Reaches Every Block, Hostel and Lab",
+    text: "Comtech Associates designs campus networks by density, not just floor area, so a full lecture hall receives the same connection as an empty corridor.",
+    bullets: [
+      "Wi-Fi 6 access points and enterprise switching",
+      "Coverage and capacity planning before installation",
+      "Centralized management across the whole campus",
+    ],
+  },
+  {
+    eyebrow: "SECURITY",
+    title: "Cybersecurity for an Open Campus",
+    text: "Campuses are open by design, with thousands of personal devices on one network. Our cybersecurity solutions for education protect student records, research and administration using next-generation firewalls, endpoint protection and email security.",
+    bullets: [
+      "Network segmentation between students, staff and administration",
+      "Firewalls, endpoint protection and email filtering",
+      "24/7 security monitoring",
+    ],
+  },
+  {
+    eyebrow: "MANAGED IT",
+    title: "Outsourced IT for Colleges and Schools",
+    text: "Education managed IT takes the daily load off lean IT teams: outsourced IT services for colleges, and IT support for staff and students.",
+    bullets: [
+      "Helpdesk and on-site desktop support for labs and offices",
+      "Asset lifecycle management for lab and administration devices",
+      "IT staff augmentation to cover gaps or peak periods",
+    ],
+  },
+  {
+    eyebrow: "CAMPUS",
+    title: "Proven on a Real Campus",
+    text: "Comtech Associates deployed Huawei S-Series switching and AirEngine Wi-Fi 6 access points across a major university campus, delivering secure connectivity to more than 5,000 students and faculty.",
+  },
 ];
 
 const steps: [string, string, string][] = [
@@ -88,19 +142,19 @@ const why = [
 const faq: [string, string][] = [
   [
     "Can Comtech Associates run our IT as an outsourced service?",
-    "Yes. Comtech Associates provides managed IT, helpdesk, and on-site desktop support for institutions that want outsourced IT services instead of building a large in-house team. Many institutions keep a small team and add Comtech Associates for coverage.",
+    "Yes. Managed IT, helpdesk and on-site desktop support for institutions that want outsourced IT instead of a large in-house team.",
   ],
   [
     "Can one Wi-Fi network handle thousands of students?",
-    "Yes, when it is designed for density rather than floor area. Comtech Associates plans campus Wi-Fi around how many people connect in each space, and one live Comtech Associates-built campus network serves 5,000+ students.",
-  ],
-  [
-    "How do you secure a network that students bring their own devices to?",
-    "Campuses are open by design, so security is built to protect student records, research, and administration without locking the network down. We scope the details to your campus during the assessment.",
+    "It can when it is designed for density. Comtech’s Huawei deployment served more than 5,000 students and faculty across a university campus.",
   ],
   [
     "Do you work with schools as well as universities?",
-    "Yes. Schools get setups that are simple to run and hard to break, without needing a full-time IT team. Colleges and universities get campus-scale networks and cybersecurity built for an open, always-busy environment.",
+    "Yes. Schools receive simple, reliable networks and support. Colleges and universities receive campus-scale Wi-Fi, security and managed IT.",
+  ],
+  [
+    "How do you secure a network that students bring their own devices to?",
+    "By separating student, staff and administration traffic, protecting endpoints and email, and monitoring continuously.",
   ],
 ];
 
@@ -134,6 +188,7 @@ export default function Education() {
 
       <section className="wrap sec mt-16">
         <SecHead
+          eyebrow="SCHOOLS AND UNIVERSITIES"
           title="One Page, Two Kinds of Campus"
           sub="A school and a university don’t need the same IT. Comtech Associates builds for both."
         />
@@ -147,11 +202,11 @@ export default function Education() {
               Reliable classroom Wi-Fi, safe student networks, and IT services
               for schools that don’t need a full-time IT team on staff.
             </p>
-            <div className="mt-auto">
+            {/* <div className="mt-auto">
               <Btn v="o" href="/partners">
                 See All Technology Partnerships
               </Btn>
-            </div>
+            </div> */}
           </div>
 
           <i />
@@ -166,11 +221,11 @@ export default function Education() {
               cybersecurity for higher education built around an open,
               always-busy environment.
             </p>
-            <div className="mt-auto">
+            {/* <div className="mt-auto">
               <Btn v="o" href="/contact-us">
                 Connect With Us
               </Btn>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
@@ -180,6 +235,35 @@ export default function Education() {
         style={{ background: frameBg }}
       >
         <section className="wrap sec">
+          <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
+            {campusServices.map(({ eyebrow, title, text, bullets }) => (
+              <GlowCard key={eyebrow} className="h-full">
+                <span className="text-[13px] font-medium uppercase tracking-[0.12em] text-white/55">
+                  {eyebrow}
+                </span>
+                <h2 className="mt-2 text-[26px] font-normal leading-[31px] text-white">
+                  {title}
+                </h2>
+                <Underline className="mt-[20px]" />
+                <p className="mt-[21px] text-[18px] leading-[31px] text-white">
+                  {text}
+                </p>
+                {bullets && (
+                  <ul className="mt-5 space-y-2 text-[17px] leading-[28px] text-white/90">
+                    {bullets.map((bullet) => (
+                      <li key={bullet} className="relative pl-5">
+                        <span className="absolute left-0 top-[10px] size-2 rounded-full bg-[#7C58E6]" />
+                        {bullet}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </GlowCard>
+            ))}
+          </div>
+        </section>
+
+        {/* <section className="wrap sec">
           <SecHead title="What Keeps a Campus Running" />
           <div className="grid gap-5 min-[1101px]:grid-cols-3 min-[1101px]:gap-[2.4%]">
             {running.map(([t, p], i) => (
@@ -196,7 +280,7 @@ export default function Education() {
               </div>
             ))}
           </div>
-        </section>
+        </section> */}
 
         <section className="wrap sec">
           <SecHead title="How We Get Your Campus Connected" />
@@ -221,11 +305,7 @@ export default function Education() {
             items={faq}
             head={
               <>
-                <h2 className={H2}>
-                  Education IT, Straight
-                  <br />
-                  Answers
-                </h2>
+                <h2 className={H2}>Straight Answers</h2>
                 <p className="mt-5">
                   Have questions? Our FAQ section has you covered with quick
                   answers to the most common inquiries.
@@ -236,10 +316,34 @@ export default function Education() {
         </section>
       </div>
 
+      <section className="wrap sec">
+        <SecHead title="You Might Also Need" />
+        <div className="grid gap-6 md:grid-cols-3 lg:gap-[28px]">
+          {related.map((item) => (
+            <GlowCard key={item.title} className="h-full">
+              <div className="flex h-full flex-col">
+                <h3 className="text-[26px] font-normal leading-[31px] text-white">
+                  {item.title}
+                </h3>
+                <Underline className="mt-[20px]" />
+                <p className="mt-[21px] flex-1 text-[18px] leading-[31px] text-white">
+                  {item.text}
+                </p>
+                <div className="mt-7">
+                  <Btn v="o" href={item.href}>
+                    Read More
+                  </Btn>
+                </div>
+              </div>
+            </GlowCard>
+          ))}
+        </div>
+      </section>
+
       <CtaPanel
         title="Ready for a Campus That Just Works?"
-        text="A walk-through maps your buildings, users, and budget before anything is proposed."
-        label="Request a Campus IT Assessment"
+        text="Tell us about your campus, headcount and budget, and we will plan coverage and capacity before anything is installed."
+        label="Plan My Campus Network"
       />
     </main>
   );

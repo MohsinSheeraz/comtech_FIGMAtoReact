@@ -108,27 +108,27 @@ const fullIndustries: [string, string][] = [
 
 const driveImages = [
   {
-    src: "/images/whatDriveus1.webp",
+    src: "/images/whatDriveus1.png",
     alt: "Colleagues collaborating around a laptop",
   },
   {
-    src: "/images/whatDriveus2.webp",
+    src: "/images/whatDriveus2.png",
     alt: "Colleagues discussing a project around a laptop",
   },
   {
-    src: "/images/whatDriveus3.webp",
+    src: "/images/whatDriveus3.png",
     alt: "A team reviewing charts and business reports",
   },
   {
-    src: "/images/whatDriveus4.webp",
+    src: "/images/whatDriveus4.png",
     alt: "Colleagues planning together at a table",
   },
   {
-    src: "/images/whatDriveus5.webp",
+    src: "/images/whatDriveus5.png",
     alt: "A digital security lock protecting network equipment",
   },
   {
-    src: "/images/whatDriveus6.webp",
+    src: "/images/whatDriveus6.png",
     alt: "Colleagues working together at a computer",
   },
 ];

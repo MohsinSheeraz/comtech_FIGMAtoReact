@@ -9,6 +9,8 @@ import { Hero } from "@/components/Hero";
 import { HowWeWork } from "@/components/HowWeWork";
 import { SecHead } from "@/components/SecHead";
 import { PinnedFaq } from "@/components/PinnedFaq";
+import { Stats } from "@/components/Stats";
+import { CardText, GlowCard } from "@/components/PartnersUI";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/services/networking-it-infrastructure", {
@@ -22,113 +24,113 @@ export function generateMetadata(): Promise<Metadata> {
 
 const capabilities = [
   [
-    "LAN/WAN Design & Deployment",
-    "LAN/WAN setup and VLAN configuration architected around your actual traffic and user count, not a template scaled up or down to fit. Every deployment includes proper router and switch configuration from day one.",
+    "Enterprise Switching, Routing & Wireless",
+    "LAN and WAN design, including VLAN configuration.",
   ],
   [
     "SD-WAN",
-    "Centrally managed, secure connectivity between multiple offices or branches, replacing costly point-to-point links with something more resilient and far easier to monitor as you add locations.",
+    "Centrally managed, secure connectivity between offices and branches.",
   ],
   [
     "Structured Cabling",
-    "Certified cabling for new offices, data centers, or campus expansions, built to carry current and future network loads without a rebuild two years in because the initial install was undersized.",
+    "Cabling for new offices, data centers and campus expansions.",
   ],
   [
-    "Wireless Networking",
-    "Enterprise wireless design covering hospital, retail, and BPO environments, with coverage and device density both mapped before install, because a weak signal in the wrong spot has real operational cost.",
+    "Network Monitoring & Management",
+    "Monitoring that catches degradation before it becomes an outage.",
+  ],
+  [
+    "IP Telephony, Video & Surveillance",
+    "IP telephony and video conferencing integration, plus IP surveillance and CCTV networking.",
+  ],
+  [
+    "Industrial Networking",
+    "Connectivity and accessories for environments that require them.",
   ],
 ];
 
 const steps: [string, string, string][] = [
   [
     "01",
-    "We Assess",
-    "A site survey and current-state network audit establishes exactly what you have, what's working, and where the real bottlenecks are, before any design work begins.",
+    "Assess",
+    "A site survey and current-state audit.",
   ],
   [
     "02",
-    "We Design",
-    "The resulting architecture gets sized to your traffic, sites, and growth plan, not a template scaled up or down to fit.",
+    "Design",
+    "Architecture sized to your traffic, sites and growth plan.",
   ],
   [
     "03",
-    "We Deploy",
-    "Certified installation and configuration follows, sequenced to minimize planned downtime during cutover.",
+    "Deploy",
+    "Installation sequenced to minimize planned downtime.",
   ],
   [
     "04",
-    "We Manage",
-    "Ongoing monitoring, support, and capacity planning keep the network ahead of growth instead of catching up to it after problems appear.",
+    "Manage",
+    "Monitoring, support and capacity planning.",
   ],
 ];
 
 const trust = [
   [
-    <>
-      Certified Cisco <br /> Expertise
-    </>,
-    "A certified Cisco partner with engineers who hold active certifications, not a reseller offering third-party guesswork when something breaks.",
+    "Cisco Partner Across Four Categories",
+    "Networking, Security, Services, and Cloud and AI Infrastructure.",
   ],
   [
-    <>
-      Four Cities, <br /> One Team
-    </>,
-    "Physical presence in four cities, so deployment and support don't depend on a single remote team stretched across the whole country.",
+    "Multi-Vendor Expertise",
+    "Cisco, Huawei, HPE Aruba, H3C, Ubiquiti, TP-Link and D-Link, chosen to fit the environment.",
   ],
   [
-    <>
-      Security Built In <br /> From Day One
-    </>,
-    "Network design that accounts for the security and compliance layer from day one, not bolted on afterward once someone raises a concern.",
+    "Security Built In",
+    "Compliance and segmentation planned from day one.",
   ],
   [
-    <>
-      Decade in Mission <br /> Critical Networks
-    </>,
-    "Ten years of infrastructure delivery across banking, telecom, and healthcare environments where downtime has a real, measurable cost attached to it.",
+    "Support After Go-Live",
+    "Deployment, maintenance, licensing, warranty and technical support.",
   ],
 ];
 
 const faq: [string, string][] = [
   [
     "What causes network downtime, and how do you prevent it?",
-    "Most enterprise downtime traces back to hardware failure, misconfiguration, or capacity limits under peak load. Prevention comes down to redundant design, proactive monitoring, and planned capacity headroom, not reacting after an outage has already happened.",
+    "Common causes include hardware failure, configuration issues and capacity limits. Resilient design, monitoring and planned maintenance help reduce the risk and impact of outages.",
   ],
   [
-    "Do you support hardware we already have in place, like MikroTik, Juniper, or Aruba?",
-    "Yes. Most engagements begin with an audit of the equipment you already run, and we support and integrate mixed environments where it makes sense rather than forcing a full replacement.",
+    "Can you work with our existing network equipment?",
+    "Yes. We assess existing equipment and can integrate supported platforms into the proposed design where they remain fit for purpose.",
   ],
   [
-    "What is SD-WAN, and do I actually need it?",
-    "SD-WAN manages the connections between your offices, branches, and cloud services from one central controller instead of separate point-to-point links. It usually pays off once you run multiple locations or depend on cloud applications, and we'll tell you honestly if a simpler setup fits better.",
+    "What is SD-WAN, and when is it useful?",
+    "SD-WAN centrally manages connectivity between offices and branches. It can be useful for multi-site organizations that need consistent connectivity and centralized oversight.",
   ],
   [
-    "How much does structured cabling cost in Pakistan?",
-    "It depends on the size of the site, the cable category and certification standard, and the physical conditions of the building. We scope every project from a site survey, so the quote reflects your actual floor plan rather than a generic per-point estimate.",
+    "How much does structured cabling cost?",
+    "Cost depends on site size, cable specifications and existing infrastructure. We scope requirements after reviewing the site and project needs.",
   ],
   [
-    "Do you provide VoIP setup for call centers and BPOs?",
-    "Yes. We design and configure VoIP and IP telephony for call centers and BPOs, with the network built to stay reliable through every shift, including quality-of-service settings and redundancy for voice traffic.",
+    "Can you integrate IP telephony and video conferencing?",
+    "Yes. IP telephony and video conferencing can be integrated with the network design, including the connectivity and traffic requirements of the environment.",
   ],
 ];
 
 const more = [
   [
     "Cybersecurity",
-    "24/7 SOC monitoring, penetration testing, and compliance-aligned security for banks, telecoms, and enterprises across Pakistan. Covers managed security, VAPT, incident response, identity and access management, cloud security posture management, and compliance with frameworks like ISO 27001, PCI DSS, and the SBP Cybersecurity Framework.",
-    "Explore Cybersecurity Services",
+    "Security services to complement network design, access controls and segmentation.",
+    "Explore Cybersecurity",
     "/services/cyber-security",
   ],
   [
     "Data Center & Cloud Solutions",
-    "End-to-end data center architecture, migration, and hybrid cloud connectivity, built on Cisco and HPE infrastructure. Covers Tier II to IV aligned design, disaster recovery, 24/7 NOC operations, and multi-cloud connectivity across AWS, Azure, and GCP.",
+    "Data center, storage and cloud infrastructure connected to your enterprise network.",
     "Explore Data Center & Cloud Solutions",
     "/services/data-center",
   ],
   [
-    "IT & Managed Services",
-    "IT staff augmentation, asset lifecycle management, and after-sales support, delivered as one accountable partner instead of three separate vendors. Certified engineers across Cisco, AWS, Azure, and DevOps disciplines support your team directly.",
-    "Explore IT & Managed Services",
+    "Managed IT Services",
+    "Ongoing IT support and services to help keep your wider environment running.",
+    "Explore Managed IT Services",
     "/services/managed-it-services",
   ],
 ];
@@ -185,61 +187,50 @@ export default function Networking() {
         className="p-40! mt-14!"
         title={
           <>
-            When Your Network Goes Down,
+            Network &amp; IT Infrastructure
             <br />
-            So Does Your Business.
+            Built for Business Continuity
           </>
         }
         text={
           <>
-            As a certified Cisco partner, Comtech Associates designs, deploys, and monitors
-            the network infrastructure banks, hospitals, and manufacturers
-            depend on, 24/7.
-            <br />
-            We serve enterprises in four major cities, backed by certified
-            engineers, not a reseller who ships hardware and disappears.
+            Comtech Associates designs, deploys and supports enterprise
+            networking and IT infrastructure, from switching and wireless to
+            SD-WAN, cabling, monitoring and integrated communications.
           </>
         }
-        primary="Get a Professional Consult Today"
+        primary="Discuss Your Network Requirements"
         secondary="Explore Cybersecurity"
         secondaryHref="/services/cyber-security"
       />
 
-      {/* capabilities: outer cards peek in from the edges and sit higher, like Figma */}
-      <section className="sec relative p-4! md:p-10!">
+      <Stats
+        className="mt-8"
+        items={[
+          ["10+ Years", "Network Experience"],
+          ["1000+", "Projects Delivered"],
+          ["15", "Technology Partners"],
+        ]}
+        interactive
+      />
+
+      <section className="sec relative">
         <div className="wrap">
           <SecHead
             title={
               <>
-                Everything Your Network Needs <br /> End to End
+                Network Capabilities, <br /> End to End
               </>
             }
-            sub="We don't sell network components. We build and manage the network itself, as one connected system, so nothing gets left as someone else's problem."
+            sub="From core infrastructure to the services that run on it, each component is planned to work as part of a connected network."
           />
         </div>
-        <div className="mx-auto w-full max-w-[1764px]! px-auto! sm:px-5! min-[1101px]:w-[94%] min-[1101px]:px-0">
-          {/* mobile: swipeable row. desktop: 4 equal cards, outer two sit higher like Figma */}
-          <div className="flex snap-x gap-5 overflow-x-auto [scrollbar-width:none] min-[1101px]:grid min-[1101px]:grid-cols-4 min-[1101px]:items-start min-[1101px]:gap-[2.4%] min-[1101px]:overflow-visible">
-            {capabilities.map(([t, p], i) => (
-              <div
-                key={t}
-                className={`card pad-outer min-w-[90%] snap-center bg-[#080808]! p-4!  min-[1101px]:min-w-0 ${
-                  i === 0 || i === capabilities.length - 1
-                    ? "min-[1280px]:-translate-y-[42%]"
-                    : ""
-                }`}
-              >
-                <div className="card svc svc-dark gborder-new h-full bg-[#0f0826]! p-4! sm:p-8!">
-                  <h3 className="h3 h3-lg text-[26px]! leading-[38px]! tracking-tighter!">
-                    {t}
-                  </h3>
-                  <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-                    {p}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
+        <div className="wrap grid gap-6 md:grid-cols-2 min-[1101px]:grid-cols-3">
+          {capabilities.map(([title, text]) => (
+            <GlowCard key={title} className="h-full">
+              <CardText title={title} text={text} />
+            </GlowCard>
+          ))}
         </div>
       </section>
 
@@ -259,14 +250,11 @@ export default function Networking() {
             </h2>
             <div>
               <p className={P}>
-                The hardest part of enterprise IT usually isn&apos;t any single
-                system, it&apos;s getting all of them to work as one. Our system
-                integration practice connects your networking, security, and
-                infrastructure layers into a single environment instead of a
-                patchwork of point solutions that don&apos;t talk to each other.
-                For businesses in Karachi specifically, our system integration
-                team works on-site, not remotely, when a project needs hands on
-                the ground.
+                Our system integration practice connects networking, security
+                and infrastructure into a coordinated environment. We work
+                across Cisco, Huawei, HPE Aruba, H3C, Ubiquiti, TP-Link and
+                D-Link platforms, selecting and integrating solutions around
+                the requirements of each deployment.
               </p>
               <div className="mt-8">
                 <Btn href="/contact-us">Connect With Us</Btn>
@@ -303,12 +291,9 @@ export default function Networking() {
               Not Just Certified Boxes
             </h2>
             <p className={`${P} mt-5`}>
-              Our networking practice runs on Cisco, a certified Cisco partner
-              relationship, alongside Ubiquiti, TP-Link, D-Link, and HPE
-              hardware. That range matters in practice: the right hardware gets
-              chosen for your environment, not whatever a single-vendor
-              relationship happens to stock. Comtech Associates maintains 15 confirmed
-              technology partnerships across our full-service portfolio.
+              Our engineers work with Cisco, Huawei, HPE Aruba, H3C, Ubiquiti,
+              TP-Link and D-Link solutions. Platform selection is based on
+              technical requirements and the existing environment.
             </p>
           </div>
         </section>
@@ -321,13 +306,11 @@ export default function Networking() {
           >
             <p>
               Network segmentation and access controls are designed to support
-              the compliance requirements your sector already carries, not
-              treated as a separate concern from the network itself. For
-              businesses in payments or healthcare, that means PCI DSS-aligned
-              segmentation and HIPAA-aware access controls from the design stage
-              onward, not retrofitted after an audit finding. See our
-              Cybersecurity page for the full compliance picture across our
-              practice.
+              applicable security and compliance requirements, rather than
+              being treated as a separate concern from the network itself.
+              Requirements differ by sector and organization; our
+              Cybersecurity practice can help address the broader security
+              picture.
             </p>
           </Feature>
 
@@ -338,18 +321,15 @@ export default function Networking() {
             imageAlt="Two professionals reviewing a tablet outside an office building"
           >
             <p>
-              We design hospital network infrastructure where a dropped
-              connection can delay patient care, campus network solutions that
-              keep every classroom and lab connected, and retail network
-              infrastructure that stays consistent whether you have one
-              storefront or fifty.
+              Network environments have different availability, coverage and
+              device-density requirements. We plan infrastructure for
+              organizations across healthcare, education, retail, banking,
+              telecommunications and the public sector.
             </p>
             <p>
-              For network support for BPO operations and contact centers, we
-              handle VoIP setup for call centers that need to stay reliable
-              through every shift. Our clients span Banking &amp; Financial
-              Services, Telecommunications, Healthcare, Government &amp; Public
-              Sector, Education, and Retail &amp; E-commerce.
+              The design can also account for BPO and contact-center
+              requirements, including IP telephony, video conferencing and
+              networked surveillance.
             </p>
           </Feature>
 
@@ -359,18 +339,10 @@ export default function Networking() {
             imageAlt="An hourglass beside a laptop during a work discussion"
           >
             <p>
-              Comtech Associates implemented a Fortinet Secure SD-WAN solution for
-              Karakoram Bank (KCBL), a leading financial institution in
-              Gilgit-Baltistan, delivering advanced connectivity that improved
-              speed, reliability, and security across every branch as part of
-              the bank&apos;s digital transformation.
-            </p>
-            <p>
-              For Karwan-e-Hayat, we built a complete network infrastructure
-              from a bare facility: structured cabling, networking racks,
-              backbone connectivity, D-Link access points, and core and
-              supporting switches, delivering reliable, faster, and secure
-              connectivity backed by ongoing after-sales support.
+              Comtech Associates implemented a Fortinet Secure SD-WAN solution
+              for Karakoram Bank (KCBL), supporting connectivity, reliability
+              and security across its branches as part of the bank&apos;s
+              digital transformation.
             </p>
             <div className="mt-6">
               <Btn href="/contact-us">Get in Touch Today</Btn>
@@ -384,22 +356,11 @@ export default function Networking() {
             <br />
             With Their Network
           </h2>
-          <div className="mx-auto mt-14 grid grid-cols-1 items-stretch gap-10 min-[700px]:grid-cols-2 min-[1101px]:grid-cols-4 min-[1101px]:gap-0">
-            {trust.map(([t, p], i) => (
-              <div
-                key={i}
-                className={`flex h-full flex-col justify-center min-[1101px]:p-8 ${i ? "min-[1101px]:border-l-[3px] min-[1101px]:border-[#6b43e2] min-[1101px]:pl-9" : ""}`}
-              >
-                {" "}
-                <h3 className="max-w-[260px] text-[28px] font-medium leading-[36px] tracking-tighter">
-                  {" "}
-                  {t}{" "}
-                </h3>{" "}
-                <p className="mt-4 text-[16px] leading-[26px] tracking-tighter">
-                  {" "}
-                  {p}{" "}
-                </p>{" "}
-              </div>
+          <div className="mt-14 grid gap-6 md:grid-cols-2 min-[1101px]:grid-cols-4">
+            {trust.map(([title, text]) => (
+              <GlowCard key={title} className="h-full">
+                <CardText title={title} text={text} />
+              </GlowCard>
             ))}
           </div>
         </section>
@@ -433,34 +394,24 @@ export default function Networking() {
       <section className="wrap sec mt-16">
         <SecHead
           title="You Might Also Need"
-          sub="Each service below has its own dedicated page with the full breakdown of sub-services, process, and technical detail. This is the short version."
+          sub="Explore related services that support a connected, secure and well-managed IT environment."
         />
-        <div className="g2">
-          {more.map(([t, p, b, href]) => (
-            <div
-              className="card pad-outer flex h-full bg-[#080808]! p-4!"
-              key={t}
-            >
-              <div className="card svc svc-dark gborder-new flex h-full w-full flex-col bg-[#0f0826]!">
-                <h3 className="h3 h3-lg text-[26px]! leading-[75px]! tracking-tighter!">
-                  {t}
-                </h3>
-                <p className="-mt-4! mb-3! text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-                  {p}
-                </p>
-                <div className="mt-auto">
-                  <Btn href={href}>{b}</Btn>
-                </div>
+        <div className="grid gap-6 md:grid-cols-3 min-[1101px]:grid-cols-3">
+          {more.map(([title, text, label, href]) => (
+            <GlowCard key={title} className="flex h-full flex-col">
+              <CardText title={title} text={text} />
+              <div className="pt-8">
+                <Btn href={href}>{label}</Btn>
               </div>
-            </div>
+            </GlowCard>
           ))}
         </div>
       </section>
 
       <CtaPanel
-        title="Let's Build a Network That Never Lets You Down"
-        text="Whether you're outgrowing your current setup or building a new office from scratch, a conversation with our network team is the place to start."
-        label="Get a Free Network Consultation"
+        title="Plan Your Network and IT Infrastructure"
+        text="Tell us about your sites, existing systems and infrastructure goals. Our team can help you identify the right next steps."
+        label="Discuss Your Requirements"
       />
     </main>
   );

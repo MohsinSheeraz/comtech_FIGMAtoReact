@@ -37,26 +37,9 @@ const data: PartnerDetailData = {
     tagline: "Planned properly. Installed cleanly. Supported after.",
   },
   audience: {
-    title: "Built for spaces that depend on reliable wireless.",
-    sub: "Ubiquiti suits more than offices.",
-    items: [
-      {
-        title: "Businesses",
-        text: "Reliable Wi-Fi, routing and security for offices and branches.",
-      },
-      {
-        title: "Campuses",
-        text: "Coverage and capacity for students, staff and buildings spread across a site.",
-      },
-      {
-        title: "Hospitality",
-        text: "Guest Wi-Fi and back-of-house connectivity that works across every floor.",
-      },
-      {
-        title: "Smart environments",
-        text: "Connected cameras, door access and voice on one managed system.",
-      },
-    ],
+    title: "",
+    sub: "",
+    items: [],
   },
   layers: {
     title: (
@@ -95,32 +78,54 @@ const data: PartnerDetailData = {
     ],
   },
   why: {
-    title: (
-      <>
-        Why organizations choose Comtech Associates for Ubiquiti.
-        {/* <br />
-        not just installed. */}
-      </>
-    ),
-    items: [
-      {
-        title: "Authorized partner",
-        text: "Genuine Ubiquiti products, supplied by an authorized wireless networking partner.",
-      },
-      {
-        title: "Design first",
-        text: "We plan coverage and capacity before a single device goes up",
-      },
-      {
-        title: "Installed and supported",
-        text: "Deployment, installation and technical support from the same team.",
-      },
-      {
-        title: "Seen to be believed",
-        text: "We show Ubiquiti at national IT exhibitions so you can try it first.",
-      },
-    ],
+    title: "",
+    items: [],
   },
+  beforeFaq: [
+    {
+      title: "Wherever people connect, we can cover it.",
+      sub: "Four kinds of space, four kinds of brief.",
+      items: [
+        {
+          title: "Businesses",
+          text: "Reliable Wi-Fi, routing and security for offices and branches.",
+        },
+        {
+          title: "Campuses",
+          text: "Coverage and capacity for students, staff and buildings spread across a site.",
+        },
+        {
+          title: "Hospitality",
+          text: "Guest Wi-Fi and back-of-house connectivity that works across every floor.",
+        },
+        {
+          title: "Smart environments",
+          text: "Connected cameras, door access and voice on one managed system.",
+        },
+      ],
+    },
+    {
+      title: "Planning is what separates a good install from a patchy one.",
+      items: [
+        {
+          title: "Genuine hardware",
+          text: "Supplied through an authorized Ubiquiti partner.",
+        },
+        {
+          title: "Coverage planned first",
+          text: "We map coverage and capacity before a device is mounted.",
+        },
+        {
+          title: "Installed by the designers",
+          text: "The team that plans your network is the team that installs it.",
+        },
+        {
+          title: "Seen at the shows",
+          text: "We demonstrate Ubiquiti at national IT exhibitions.",
+        },
+      ],
+    },
+  ],
   status: {
     title: "Ubiquiti, at a glance.",
     sub: "The facts behind the partnership.",

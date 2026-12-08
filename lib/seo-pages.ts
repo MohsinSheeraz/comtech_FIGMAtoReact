@@ -15,9 +15,9 @@ const staticPages: SeoPage[] = [
   {
     path: "/",
     label: "Home",
-    title: "Comtech Associates | IT Solutions Provider in Pakistan",
+    title: "Enterprise IT Solutions Partner | Comtech Associates",
     description:
-      "Cisco networking, cybersecurity, data center, and managed IT services across Pakistan. 1000+ projects delivered by Comtech Associates.",
+      "Comtech Associates delivers enterprise networking, cybersecurity, AI data center and managed IT solutions through leading technology partnerships.",
   },
   {
     path: "/about-us",
@@ -61,7 +61,7 @@ const staticPages: SeoPage[] = [
     label: "Events › GITEX Global 2026",
     title: "Meet Comtech Associates at GITEX Global 2026 | Dubai",
     description:
-      "Comtech Associates is attending GITEX Global 2026 in Dubai, 8–11 December. Book an executive meeting with CEO Muhammad Farooq Zaheer.",
+      "Comtech Associates is attending GITEX Global 2026 in Dubai, 8 to 11 December. Book a meeting with CEO Muhammad Farooq Zaheer.",
     aliases: ["/event/gitex-global-2026"],
   },
   {
@@ -130,9 +130,9 @@ const staticPages: SeoPage[] = [
   {
     path: "/partners",
     label: "Partners",
-    title: "Technology Partners in Pakistan | Comtech Associates",
+    title: "Technology Partners | Comtech Associates",
     description:
-      "Comtech Associates partners with Cisco, HPE, Dell, Huawei, Kaspersky and more to supply, deploy and support enterprise technology across Pakistan.",
+      "Comtech Associates works with 15 leading technology partners across networking, cybersecurity, data center and communications.",
   },
   {
     path: "/partners/avaya",
@@ -240,7 +240,7 @@ const staticPages: SeoPage[] = [
     label: "Partners › Ubiquiti",
     title: "Ubiquiti Partner in Pakistan | Comtech Associates",
     description:
-      "Comtech Associates is an authorized Ubiquiti wireless networking partner in Pakistan: UniFi Wi-Fi, switching, surveillance and long-range links.",
+      "UniFi, EdgeMAX and airMAX wireless networks in Pakistan, designed and installed by Comtech Associates, an authorized Ubiquiti partner.",
   },
   {
     path: "/privacy-policy",
@@ -252,17 +252,50 @@ const staticPages: SeoPage[] = [
   {
     path: "/services",
     label: "Services",
-    title: "IT Services in Pakistan | Comtech Associates",
+    title: "Enterprise IT Services | Comtech Associates",
     description:
-      "Enterprise IT services in Pakistan: networking, managed cybersecurity, data center, managed IT and IT resourcing from one partner.",
+      "Networking, cybersecurity, data center, managed IT and unified communications from Comtech Associates, an enterprise IT solutions partner.",
   },
   {
     path: "/services/networking-it-infrastructure",
-    aliases: ["/services/network-support"],
+    aliases: [
+      "/services/network-support",
+      "/services/network-it-infrastructure",
+    ],
     label: "Services › Network & IT Infrastructure",
-    title: "Networking & IT Infrastructure | Comtech Associates",
+    title: "Network & IT Infrastructure in Pakistan | Comtech",
     description:
-      "Network design, deployment and 24/7 monitoring in Pakistan by Cisco-certified engineers – campus, branch and data center networks that stay up.",
+      "Enterprise switching, routing, wireless, SD-WAN and structured cabling, designed, deployed and managed by Comtech Associates on Cisco, Huawei and H3C.",
+  },
+  {
+    path: "/services/cyber-security",
+    label: "Services › Cybersecurity",
+    title: "Cybersecurity Services in Pakistan | Comtech Associates",
+    description:
+      "Managed cybersecurity from Comtech Associates: next-generation firewalls, endpoint protection, email security, threat detection and 24/7 security operations.",
+  },
+  {
+    path: "/services/data-center",
+    aliases: ["/services/data-center-cloud"],
+    label: "Services › Data Center & Cloud Solutions",
+    title: "Data Center & Cloud Solutions in Pakistan | Comtech",
+    description:
+      "Data center design, migration, hyper-converged infrastructure and disaster recovery from Comtech Associates, on Cisco, HPE, Dell, Huawei, H3C and VMware.",
+  },
+  {
+    path: "/services/managed-it-services",
+    aliases: ["/services/it-managed-services"],
+    label: "Services › IT & Managed Services",
+    title: "IT & Managed Services in Pakistan | Comtech Associates",
+    description:
+      "IT staff augmentation, asset lifecycle management, desktop support, licensing, warranty and after-sales support from Comtech Associates.",
+  },
+  {
+    path: "/services/unified-communications",
+    label: "Services › Unified Communications",
+    title: "Unified Communications in Pakistan | Comtech Associates",
+    description:
+      "IP telephony, video conferencing and collaboration solutions from Comtech Associates, built on Cisco, Avaya, Poly and Grandstream.",
   },
   {
     path: "/terms-and-conditions",

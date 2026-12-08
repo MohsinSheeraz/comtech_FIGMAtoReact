@@ -306,13 +306,6 @@ function GitexAwards() {
           ))}
         </div>
 
-        {/* sponsor ribbon */}
-        <p className="gx-display relative mt-[60px] flex min-h-[67px] flex-wrap items-center justify-center gap-x-[12px] gap-y-1 overflow-hidden rounded-full border border-white/70 px-6 py-3 text-center text-[16px] font-bold tracking-[0.03em] md:text-[20px]">
-          <Image src="/images/gitex/sponsor-ribbon.png" alt="" fill sizes="1090px" className="-z-[1] object-fill" />
-          <span>{awards.ribbon[0]}</span>
-          <span aria-hidden="true" className="hidden text-[14px] md:inline">|</span>
-          <span>{awards.ribbon[1]}</span>
-        </p>
       </div>
     </section>
   );
@@ -345,18 +338,22 @@ function GitexLeaders() {
                 <p className="mt-[6px] text-[16px] font-medium text-white">{p.role}</p>
               </div>
             </div>
-            <p className="mt-[29px] text-[16px] leading-[23px] tracking-[0.01em] text-[#7a7f8a]">{p.bio}</p>
-            <a
-              href={`https://www.${p.linkedin}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-[14px] inline-flex items-center gap-[12px] text-[14px] text-[#333] transition-colors hover:text-[#0a66c2]"
-            >
-              <span className="grid size-[32px] place-items-center rounded-full bg-[#0a66c2] text-white">
-                <FaLinkedinIn aria-hidden="true" size={16} />
-              </span>
-              {p.linkedin}
-            </a>
+            <div className="mt-[20px] rounded-[14px] border border-slate-200 bg-white px-[18px] py-[18px] shadow-[0_8px_24px_rgba(8,15,40,0.08)] sm:px-[22px]">
+              <p className="text-[15px] leading-[24px] text-[#344054]!">{p.bio}</p>
+              {p.linkedin && (
+                <a
+                  href={`https://www.${p.linkedin}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-[14px] inline-flex max-w-full items-center gap-[12px] break-all text-[14px] font-medium text-[#080f28]! transition-colors hover:text-[#0a66c2]!"
+                >
+                  <span className="grid size-[32px] shrink-0 place-items-center rounded-full bg-[#0a66c2] text-white">
+                    <FaLinkedinIn aria-hidden="true" size={16} />
+                  </span>
+                  {p.linkedin}
+                </a>
+              )}
+            </div>
           </li>
         ))}
       </ul>
@@ -372,7 +369,7 @@ export function GitexBooking() {
       <div className="mt-[14px] flex flex-col gap-[10px] text-[15px] leading-[23px] md:text-[16px]">
         <p className="max-w-[380px]">A one-to-one discussion with Muhammad Farooq Zaheer, CEO of Comtech Associates.</p>
         <p>Add your priorities when booking so that we can prepare.</p>
-        <p>A calendar invitation and confirmation email follow, with the meeting location.</p>
+        <p>Our team will confirm availability and send the meeting details by email.</p>
       </div>
       <div className="my-[25px] h-px bg-white/25" />
       <h3 className="gx-display text-[24px] font-extrabold leading-[32px]">Other Ways to Reach Us</h3>

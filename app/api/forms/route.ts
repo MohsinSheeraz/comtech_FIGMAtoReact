@@ -95,6 +95,7 @@ function parseSubmission(
     const email = readText(fields, "email", 254, true);
     const organization = readText(fields, "org", 200);
     const role = readText(fields, "role", 120);
+    const country = readText(fields, "country", 120, true);
     const phone = readText(fields, "phone", 40);
     const format = readText(fields, "format", 120);
     const when = readText(fields, "when", 300);
@@ -107,6 +108,7 @@ function parseSubmission(
       email === null ||
       organization === null ||
       role === null ||
+      country === null ||
       phone === null ||
       format === null ||
       when === null ||
@@ -126,6 +128,7 @@ function parseSubmission(
         `Name: ${name}`,
         `Organization: ${organization || "(not provided)"}`,
         `Role: ${role || "(not provided)"}`,
+        `Country: ${country}`,
         `Email: ${email}`,
         `Phone: ${phone || "(not provided)"}`,
         `Preferred format: ${format || "(not provided)"}`,

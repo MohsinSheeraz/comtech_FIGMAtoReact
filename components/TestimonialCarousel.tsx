@@ -5,21 +5,21 @@ const items = [
   {
     type: "Customer testimonial",
     quote:
-      "“Comtech Associates' Cisco ACI deployment gave our data center the speed and simplicity we needed. The centralized visibility and control have made a real difference in how confidently we can scale.”",
+      "“Comtech's Cisco ACI deployment gave our data center the speed and simplicity we needed. The centralized visibility and control have made a real difference in how confidently we can scale.”",
     name: "Bank Islami",
     title: "Unleashing the Power of Cisco ACI",
   },
   {
     type: "Customer testimonial",
     quote:
-      "“Comtech Associates' SD-WAN rollout has strengthened connectivity across every branch and made our digital transformation feel achievable, not just aspirational.”",
+      "“Comtech's SD-WAN rollout has strengthened connectivity across every branch and made our digital transformation feel achievable, not just aspirational.”",
     name: "Karakoram Bank",
     title: "Fortinet Secure SD-WAN Deployment",
   },
   {
     type: "Customer testimonial",
     quote:
-      "“Comtech Associates didn't just build our network and leave. They've stayed with us since, keeping everything running smoothly. That kind of after-sales support is rare.”",
+      "“Comtech didn't just build our network and leave. They've stayed with us since, keeping everything running smoothly. That kind of after-sales support is rare.”",
     name: "Karwan-e-Hayat",
     title: "Complete Network Infrastructure Deployment",
   },
@@ -75,12 +75,6 @@ export function TestimonialCarousel() {
       </div>
 
       <div className="relative flex min-h-[390px] flex-col justify-between overflow-hidden rounded-[30px] border border-white/10 bg-[linear-gradient(145deg,rgba(54,24,108,0.48),rgba(12,10,19,0.94)_55%)] p-6 shadow-[0_24px_80px_rgba(27,10,62,0.22)] sm:min-h-[420px] sm:rounded-[36px] sm:p-10 lg:p-12">
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-5 -top-20 select-none text-[280px] font-serif leading-none text-[#7950e2]/10"
-        >
-          “
-        </span>
         <div
           aria-live="polite"
           aria-atomic="true"

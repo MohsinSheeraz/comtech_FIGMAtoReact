@@ -79,7 +79,7 @@ export const faq = {
   items: [
     {
       q: "What services does Comtech Associates offer?",
-      a: "Four connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, and IT & Managed Services. Each has its own dedicated page with full detail.",
+      a: "Five connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Unified Communications. Each has its own dedicated page with full detail.",
     },
     // Answers below were not in the design — PLACEHOLDER copy, replace.
     {
@@ -93,6 +93,6 @@ export const faq = {
 
 export const cta = {
   title: "Ready to Solve Your IT Challenge?",
-  text: "Whether it’s one service or all four, a conversation with Comtech Associates’ team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we’ll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed.",
+  text: "Whether it’s one service or all five, a conversation with Comtech Associates’ team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, a staffing shortfall, or a communications upgrade, and we’ll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed.",
   button: { label: "Request an IT Assessment", href: "/contact-us" },
 };

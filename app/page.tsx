@@ -18,6 +18,7 @@ import { pageMetadata } from "@/lib/page-seo";
 import {
   FaCloud,
   FaCogs,
+  FaHeadset,
   FaNetworkWired,
   FaShieldAlt,
 } from "react-icons/fa";
@@ -50,28 +51,28 @@ export function generateMetadata(): Promise<Metadata> {
 
 const why: [string, string][] = [
   [
-    "One Partner, Not Five Vendors",
-    "Networking, security, and infrastructure work together under one accountable team, not across vendors who point fingers when something breaks.",
+    "One Point of Accountability",
+    "Networking, security, data center and support are coordinated by one team, so there is a single owner for the outcome.",
   ],
   [
-    "Compliance-Aligned by Design",
-    "Our security and infrastructure practices align with ISO 27001, PCI DSS, HIPAA, and GDPR standards, built for regulated industries like banking and healthcare.",
+    "Multi-Vendor Expertise",
+    "We design across the platforms our partners provide and choose the right fit for each requirement.",
   ],
   [
-    "We Stay After Go-Live",
-    "Deployment is the beginning, not the finish line. Our after-sales support, extended warranty programs, and managed services keep us involved after launch.",
+    "Designed for Regulated Environments",
+    "Our practices support compliance requirements in banking, healthcare, telecom and government.",
   ],
   [
-    "Built for Pakistan's Business Reality",
-    "Over a decade of experience with enterprise IT across Karachi, Islamabad, Lahore, and Quetta.",
+    "Support After Go-Live",
+    "Maintenance, licensing, warranty and technical support continue after deployment.",
   ],
   [
-    "A 24/7 Security Operations Center",
-    "Round-the-clock monitoring and threat response, so security doesn't clock out when your office does.",
+    "Security Operations Support",
+    "Round-the-clock monitoring and response for organizations that need coverage beyond business hours.",
   ],
   [
-    "A Decade of Proof 1000+",
-    "Projects delivered across banking, telecom, healthcare, government, and industry for clients who can't afford infrastructure failure.",
+    "Proven Delivery",
+    "More than 1,000 projects delivered across banking, telecom, healthcare, government and enterprise.",
   ],
   [
     "Certified Where It Counts",
@@ -82,27 +83,27 @@ const why: [string, string][] = [
 const fullIndustries: [string, string][] = [
   [
     "Banking & Financial Services",
-    "Network, security, and infrastructure services built for institutions where uptime and compliance aren't optional.",
+    "Mission-critical infrastructure, secure branch connectivity and disaster recovery.",
   ],
   [
     "Telecommunications",
-    "Carrier-grade networking and infrastructure support for operators who can't afford a dropped connection.",
+    "Carrier-grade networking and infrastructure support.",
   ],
   [
     "Healthcare",
-    "Compliant, always-on systems that protect patient data and keep critical care operations running without interruption.",
+    "Always-on systems that protect patient data and support clinical operations.",
   ],
   [
     "Government & Public Sector",
-    "Secure, standards-aligned infrastructure built for the scale and accountability public sector operations demand.",
+    "Secure, standards-aligned infrastructure for public services.",
   ],
   [
     "Education",
-    "Reliable, campus-wide connectivity and IT support that keeps classrooms, labs, and administration running smoothly.",
+    "Campus-wide connectivity, secure access and managed IT.",
   ],
   [
-    "Retail & E-commerce",
-    "Connected, secure infrastructure across multiple locations, so operations stay consistent.",
+    "Enterprise",
+    "Multi-site infrastructure and lifecycle support for large organizations.",
   ],
 ];
 
@@ -138,29 +139,87 @@ const serviceIcons: Record<string, IconType> = {
   "/services/cyber-security": FaShieldAlt,
   "/services/data-center": FaCloud,
   "/services/managed-it-services": FaCogs,
+  "/services/unified-communications": FaHeadset,
 };
+
+const homeServiceCopy: Record<string, { summary: string; p: string }> = {
+  "/services/networking-it-infrastructure": {
+    summary: "Enterprise switching, routing, wireless and SD-WAN.",
+    p: "Enterprise switching, routing, wireless and SD-WAN, planned, deployed and supported on Cisco, Huawei, HPE Aruba, H3C and other leading platforms.",
+  },
+  "/services/cyber-security": {
+    summary: "Firewalls, endpoint protection and 24x7 threat monitoring.",
+    p: "Next-generation firewalls, endpoint protection, email security, web filtering and threat detection, with 24x7 monitoring from our security operations team.",
+  },
+  "/services/data-center": {
+    summary: "Servers, storage, backup and hybrid cloud solutions.",
+    p: "Servers and storage, hyper-converged infrastructure, backup and disaster recovery, and hybrid cloud, with power and cooling planned alongside.",
+  },
+  "/services/managed-it-services": {
+    summary: "Managed IT, staffing, lifecycle and support services.",
+    p: "Managed IT, staff augmentation, asset lifecycle management, desktop support, and deployment, maintenance, licensing and warranty support.",
+  },
+};
+
+const homeServices = services.map((service) => ({
+  ...service,
+  ...(homeServiceCopy[service.href] ?? {}),
+}));
+
+function ResourcesCard({ className = "" }: { className?: string }) {
+  return (
+    <article
+      className={`card gborder-new flex w-full max-w-[560px] flex-col items-start p-5! sm:p-6! ${className}`}
+    >
+      <span className="grid size-12 place-items-center rounded-2xl bg-[#7950e2]/15 text-[#b79cff]">
+        <svg
+          viewBox="0 0 24 24"
+          className="size-6"
+          fill="none"
+          stroke="currentColor"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth="1.6"
+          aria-hidden="true"
+        >
+          <path d="M5 5.5h8a4 4 0 0 1 4 4v9H9a4 4 0 0 0-4-4z" />
+          <path d="M17 18.5h2v-9a4 4 0 0 0-4-4h-2M8 9h5M8 12h5" />
+        </svg>
+      </span>
+      <p className="mt-4 text-[11px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
+        Resource Hub
+      </p>
+      <h3 className="mt-1 text-[22px] font-medium leading-tight tracking-tight text-white">
+        Resources
+      </h3>
+      <p className="mt-2 text-[15px] leading-[24px] text-white/75">
+        Case studies, technical insights, industry updates and event highlights.
+      </p>
+      <div className="mt-auto pt-6">
+        <Btn href="/blog">Visit the Resource Hub</Btn>
+      </div>
+    </article>
+  );
+}
 
 export default function Home() {
   return (
     <main>
       <PageGlows />
       <Hero
-        pill="15 Technology Partners"
-        small="Pakistan's Trusted IT Solutions Provider for"
-        title={
-          <>
-            Networking, Cybersecurity, AI
-            <br />
-            &amp; Data Centers
-          </>
-        }
-        text=""
-        primary="Connect with Us"
-        secondary="Explore our Services"
+        eyebrow="ENTERPRISE IT SOLUTIONS"
+        title="Your Go-To Enterprise IT Solutions Partner"
+        text="Comtech Associates brings together leading technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions for organizations across Pakistan. From consulting and procurement to implementation, integration and ongoing support, we help enterprises build secure, reliable and future-ready IT environments through one trusted partner."
+        primary="Talk to Our Solutions Team"
+        secondary="Meet Our Technology Partners"
+        secondaryHref="#partners"
         globe
       />
 
       <section className="wrap mt-8!">
+        <p className="mb-3 text-center text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
+          At a Glance
+        </p>
         <h2 className="h2-lead mb-5 text-center text-[34px] font-medium leading-[42px] tracking-tighter sm:text-[46px] sm:leading-[54px]">
           A Decade of Building Pakistan&apos;s Digital Backbone
         </h2>
@@ -170,24 +229,26 @@ export default function Home() {
       <section className="wrap sec">
         <div className="split">
           <div className="card big">
+            <p className="mb-5 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
+              Who We Are
+            </p>
             <h2 className="h2 tracking-tighter!">
-              We’re Not Just an IT Vendor
+              An Infrastructure Partner,
             </h2>
             <h2 className="h2 -mt-2 gt tracking-tighter!">
-              We’re Your Infrastructure Partner
+              Not a Box Supplier
             </h2>
             <span className="bar" />
             <p className="text-[18px]! leading-[31px]! tracking-tighter!">
-              Every business today runs on its network, the invisible layer of
-              switches, servers, firewalls, and connections that decide whether
-              your operations move at the speed of your ambition or grind to a
-              halt at the worst possible moment. Comtech Associates has spent
-              over a decade building that layer for some of Pakistan&apos;s most
-              demanding organizations. We are a full-spectrum IT solutions
-              company specializing in enterprise networking, system
-              integration, managed cybersecurity, and IT infrastructure,
-              engineered as one connected ecosystem built around how your
-              business operates.
+              Every enterprise runs on its infrastructure: the switches,
+              servers, firewalls and connections that decide whether operations
+              keep pace or stall. Comtech Associates has spent more than a
+              decade designing, deploying and supporting that infrastructure
+              for banks, telecom operators, healthcare providers, government
+              bodies and large enterprises. Our scope covers enterprise
+              networking, cybersecurity, data center and cloud, IT and managed
+              services, and unified communications, delivered as one coordinated
+              capability rather than isolated projects.
             </p>
             <div className="row" style={{ marginTop: 30 }}>
               <Btn href="/contact-us">Connect with Us</Btn>
@@ -198,8 +259,8 @@ export default function Home() {
           </div>
           <div className="side">
             <div className="purple flex items-center justify-center p-10! text-3xl! md:px-13! md:py-16! md:text-auto!">
-              IT infrastructure isn&apos;t four separate problems; it&apos;s one
-              system.
+              Listen before recommending. Understand before proposing. Solve
+              before selling.
             </div>
             <Image
               src="/images/Hand_shake_two.webp"
@@ -215,15 +276,19 @@ export default function Home() {
       <section className="wrap sec md:hidden">
         <div className="mx-auto max-w-[1050px]">
           <div className="mb-6 text-center">
-            <h2 className="text-[30px] font-medium leading-[38px] tracking-tighter sm:text-[40px] sm:leading-[48px]">
+            <p className="mb-3 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
               What We Do
+            </p>
+            <h2 className="text-[30px] font-medium leading-[38px] tracking-tighter sm:text-[40px] sm:leading-[48px]">
+              Five capabilities. One accountable partner.
             </h2>
             <p className="mx-auto mt-3 max-w-[720px] text-[16px] leading-[26px] tracking-tight text-white/75 sm:text-[18px] sm:leading-[29px]">
-              Four connected services to keep your organization running.
+              Each capability is designed to work with the others, so your
+              network, security, data center and operations stay aligned.
             </p>
           </div>
           <div className="grid gap-3 sm:grid-cols-2">
-            {services.map((service) => {
+            {homeServices.map((service) => {
               const Icon = serviceIcons[service.href];
               return (
                 <article
@@ -257,6 +322,9 @@ export default function Home() {
           </div>
           <div className="mt-4">
             <StatementCard />
+          </div>
+          <div className="mt-6 flex justify-center">
+            <ResourcesCard />
           </div>
         </div>
       </section>
@@ -303,19 +371,23 @@ export default function Home() {
       <section className="panel pan-a mb-40! hidden md:block">
         <div className="wrap">
           <SecHead
-            title="What We Do"
-            sub="We work across four connected disciplines because modern IT infrastructure is one integrated system, not separate problems."
+            eyebrow="WHAT WE DO"
+            title="Five capabilities. One accountable partner."
+            sub="Each capability is designed to work with the others, so your network, security, data center and operations stay aligned."
             cta
           />
           <div className="g3">
-            {services.map((service) => (
+            {homeServices.map((service) => (
               <ServiceCard
                 className="gborder-new bg-transparent!"
                 key={service.t}
                 {...service}
               />
             ))}
-            <StatementCard className="col-span-2" />
+            <div className="flex h-full flex-col gap-6">
+              <StatementCard />
+              <ResourcesCard />
+            </div>
           </div>
           <SecHead
             className="mt-16 min-[1101px]:mt-40"
@@ -327,7 +399,7 @@ export default function Home() {
             {driveImages.map(({ src, alt }, index) => (
               <div
                 key={src}
-                className={`w-[20.83%] shrink-0 transition-transform duration-300 ease-out hover:-translate-y-3 ${index ? "-ml-[5%]" : ""} ${index === 0 || index === 5 ? "translate-y-6" : index === 1 || index === 4 ? "translate-y-2" : ""}`}
+                className={`relative z-0 w-[20.83%] shrink-0 origin-center transition-transform duration-300 ease-out hover:z-30 hover:-translate-y-5 ${index ? "-ml-[5%]" : ""} ${index === 0 || index === 5 ? "translate-y-6" : index === 1 || index === 4 ? "translate-y-2" : ""}`}
               >
                 <Image
                   className="h-auto w-full"
@@ -382,11 +454,16 @@ export default function Home() {
           head={
             <>
               <Reveal
+                as="p"
+                className="mb-5 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]"
+              >
+                WHY COMTECH
+              </Reveal>
+              <Reveal
                 as="h2"
                 className="h2 text-[46px]! leading-[54px]! tracking-tighter!"
               >
-                Why Businesses Choose Comtech Associates as Their Enterprise IT Solutions
-                Provider
+                Why enterprises choose Comtech Associates.
               </Reveal>
               <Btn v="p" href="/contact-us">
                 Get in touch
@@ -419,19 +496,18 @@ export default function Home() {
         />
       </div>
 
-      <section className="wrap sec mt-40">
+      <section className="wrap sec mt-12!">
         <SecHead
-          className="cta-spaced"
+          className="cta-spaced mb-4!"
+          eyebrow="INDUSTRIES"
           title={
             <>
-              Trusted Across Pakistan&apos;s Most Regulated &amp;
-              <br />
-              Demanding Sectors
+              Infrastructure for sectors where uptime matters.
             </>
           }
           cta
         />
-        <div className="card ind">
+        <div className="card ind mt-0!">
           <div className="g3">
             {fullIndustries.map(([title, text], index) => (
               <div
@@ -452,9 +528,11 @@ export default function Home() {
 
       <section id="partners" className="panel pan-b-new">
         <div className="wrap">
-          <h2 className="h2 text-center">
-            Backed by the Brands the World Trusts
-          </h2>
+          <SecHead
+            eyebrow="TECHNOLOGY PARTNERS"
+            title="Meet Our Technology Partners"
+            sub="Comtech Associates works with leading global technology providers across networking, security, data center and communications. Our Cisco partnership spans networking, security, services, cloud and AI infrastructure; Comtech Associates is also a Fortinet Advanced Partner."
+          />
         </div>
         <PartnerSlider />
         <div className="wrap">
@@ -463,9 +541,9 @@ export default function Home() {
       </section>
 
       <CtaPanel
-        title="Ready to Strengthen Your IT Infrastructure?"
-        text="Talk with Comtech Associates about networking, cybersecurity, or infrastructure support for your organisation."
-        label="Get in Touch"
+        title="Let’s Build the Right Technology Solution"
+        text="Tell us what you need to run, and our solutions team will recommend the right design, platforms and support model."
+        label="Request a Consultation"
       />
     </main>
   );

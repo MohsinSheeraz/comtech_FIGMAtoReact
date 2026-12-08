@@ -62,4 +62,19 @@ export const services = [
       "After-sales support; deployment, maintenance & extended warranty",
     ],
   },
+  {
+    number: "05",
+    t: "Unified Communications & Collaboration",
+    href: "/services/unified-communications",
+    summary: "Connect teams through integrated voice, video and collaboration.",
+    p: "Comtech Associates designs, deploys and supports IP telephony, video conferencing and collaboration platforms from Cisco, Avaya, Poly and Grandstream, integrated with your network and security.",
+    img: "ITCNProductPhones",
+    bullets: [
+      "Enterprise IP telephony and PBX systems",
+      "Video conferencing, headsets and collaboration devices",
+      "Unified voice, messaging, meetings and presence",
+      "Contact center solutions for high call volumes",
+      "Network and security integration, licensing, support and warranty",
+    ],
+  },
 ];

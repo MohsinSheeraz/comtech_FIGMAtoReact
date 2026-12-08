@@ -27,7 +27,7 @@ export default function Events() {
         title="Event Highlights"
         text="Comtech Associates takes part in leading technology conferences, vendor summits and partner events, bringing enterprise infrastructure conversations to the people who run it."
         primary="View Event Highlights"
-        primaryHref="#event-tabs"
+        primaryHref="#featured-events"
       />
 
       <EventsHub today={today} />

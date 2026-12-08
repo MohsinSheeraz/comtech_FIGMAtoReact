@@ -10,6 +10,8 @@ import { SecHead } from "@/components/SecHead";
 import { HowWeWork } from "@/components/HowWeWork";
 import { PinnedFaq } from "@/components/PinnedFaq";
 import ComtechRightChoice_SectionImage from "@/public/images/Comtech_RightChoiceIMG.webp";
+import { SectionEyebrow } from "@/components/SectionEyebrow";
+import { GlowCard } from "@/components/PartnersUI";
 // import { DeferredGlobe } from "@/components/three/DeferredGlobe";
 
 export function generateMetadata(): Promise<Metadata> {
@@ -18,28 +20,29 @@ export function generateMetadata(): Promise<Metadata> {
   });
 }
 
+// Software Development is discontinued for this client; keep it out of all public pages and navigation.
 const off = [
   [
     "Cybersecurity",
-    "24/7 SOC monitoring, penetration testing, and compliance-aligned security for banks, telecoms, and enterprises across Pakistan. Covers managed security, VAPT, incident response, identity and access management, cloud security posture management, and compliance with frameworks like ISO 27001, PCI DSS, and the SBP Cybersecurity Framework.",
+    "Next-generation firewalls, endpoint protection, email security, threat detection, managed security, VAPT, incident response and identity and access management.",
     "Explore Cybersecurity Services",
     "/services/cyber-security",
   ],
   [
     "Network & IT Infrastructure",
-    "Network design, deployment, and 24/7 monitoring for banks, hospitals, and enterprises that cannot afford downtime. Covers LAN/WAN architecture, SD-WAN, structured cabling, wireless networking, and network monitoring, delivered by a Cisco   with certified engineers on staff.",
+    "Enterprise switching, routing, wireless, SD-WAN and structured cabling, designed, deployed and monitored on Cisco, Huawei, HPE Aruba, H3C and other leading platforms.",
     "Explore Network & IT Infrastructure",
     "/services/networking-it-infrastructure",
   ],
   [
     "Data Center & Cloud Solutions",
-    "End-to-end data center architecture, migration, and hybrid cloud connectivity, built on Cisco and HPE infrastructure. Covers Tier II to IV aligned design, disaster recovery, 24/7 NOC operations, and multi-cloud connectivity across AWS, Azure, and GCP.",
+    "Servers and storage, hyper-converged infrastructure, backup and disaster recovery, power management, and hybrid and multi-cloud connectivity across leading platforms.",
     "Explore Data Center & Cloud Solutions",
     "/services/data-center",
   ],
   [
     "IT & Managed Services",
-    "IT staff augmentation, asset lifecycle management, and after-sales support, delivered as one accountable partner instead of three separate vendors. Certified engineers across Cisco, AWS, Azure, and DevOps disciplines support your team directly.",
+    "Managed IT, staff augmentation, asset lifecycle management, desktop support, deployment, maintenance, licensing, warranty and technical support.",
     "Explore IT & Managed Services",
     "/services/managed-it-services",
   ],
@@ -69,16 +72,28 @@ const steps: [string, string, string][] = [
 ];
 
 const checks = [
-  "One accountable partner across Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, and IT & Managed Services, instead of separate vendors who don't talk to each other.",
-  "A Cisco   with certified engineers across Fortinet, Kaspersky, AWS, Azure, and DevOps disciplines, not a generalist reseller.",
-  "Physical presence in four Pakistani cities, so deployment and support don't depend on a single remote team.",
-  "Ten years and 1000+ delivered projects, with a track record spanning every service Comtech Associates offers, not just one.",
+  [
+    "One Accountable Partner",
+    "Networking, security, data center, managed IT and communications under one team.",
+  ],
+  [
+    "Multi-Vendor Expertise",
+    "Cisco, Fortinet, Huawei, HPE, Dell and other platforms selected to fit each requirement.",
+  ],
+  [
+    "Experienced Technical Professionals",
+    "Implementation expertise and ongoing support from engineers who work across our partner platforms.",
+  ],
+  [
+    "Proven Delivery",
+    "More than 10 years in operation and 1000+ projects across banking, telecom, healthcare, government and enterprise.",
+  ],
 ];
 
 const faq = [
   [
     "What services does Comtech Associates offer?",
-    "Four connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, and IT & Managed Services. Each has its own dedicated page with full detail.",
+    "Networking and IT infrastructure, cybersecurity, data center and cloud, IT and managed services, and unified communications. Each has a dedicated page with more detail.",
   ],
   [
     "Does Comtech Associates work with small and mid-size businesses, or only large enterprises?",
@@ -86,7 +101,7 @@ const faq = [
   ],
   [
     "Does Comtech Associates serve clients outside Karachi?",
-    "Yes. Comtech Associates has offices in Karachi, Islamabad, Lahore, and Quetta, so deployment and support don't depend on a single remote team.",
+    "Yes. Comtech Associates supports organizations across Pakistan and beyond through its partner network and remote support.",
   ],
   [
     "How do I get started with Comtech Associates?",
@@ -111,9 +126,10 @@ export default function Services() {
       <PageGlows variant="inner" />
       <Hero
         className="p-40! mt-14!"
-        title="Your Go To Enterprise IT Solutions"
-        text="Comtech Associates delivers four connected IT practices, Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, and IT & Managed Services, as one accountable partner across Karachi, Islamabad, Lahore, and Quetta."
-        primary="Talk to an IT Consultant"
+        eyebrow="Enterprise IT Services"
+        title="Your Go-To Enterprise IT Solutions Partner"
+        text="Comtech Associates brings together technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions, from consulting and procurement to implementation, integration and ongoing support."
+        primary="Talk to Our Solutions Team"
         secondary="Browse Industries"
         secondaryHref="/industries"
       />
@@ -144,20 +160,20 @@ export default function Services() {
 
           <section className="wrap sec about-who">
             <div>
+              <SectionEyebrow className="mb-5">WHAT WE PROVIDE</SectionEyebrow>
               <h2 className="h2 text-[46px] leading-[54px] tracking-tighter">
-                What Services Does <br /> Comtech Associates Provide?
+                What services does <br /> Comtech Associates offer?
               </h2>
               <span className="bar mt-8!" />
               <p className="lead text-[24px] leading-[38px] tracking-tighter">
                 Comtech Associates is an enterprise IT solutions company built
-                around four practices that work together rather than in
-                isolation: Cybersecurity, Network &amp; IT Infrastructure, Data
-                Center &amp; Cloud Solutions, and IT &amp; Managed Services. Most
-                businesses end up coordinating separate vendors for each of
-                these. Comtech Associates delivers all four as one accountable
-                team, so network decisions account for the security layer, and
-                data center migrations account for your sector&apos;s compliance
-                requirements.
+                around five practices that work together rather than in
+                isolation: Network &amp; IT Infrastructure, Cybersecurity, Data
+                Center &amp; Cloud Solutions, IT &amp; Managed Services, and
+                Unified Communications. Each solution accounts for your
+                industry&apos;s security and compliance requirements. With one
+                team handling design, deployment and support, you have a single
+                accountable partner instead of multiple, unrelated vendors.
               </p>
             </div>
             <img
@@ -174,8 +190,9 @@ export default function Services() {
           <section className="wrap sec">
             <div>
               <SecHead
-                title="What We Have to Offer"
-                sub="Each service below has its own dedicated page with the full breakdown of sub-services, process, and technical detail. This is the short version."
+                eyebrow="OUR SERVICES"
+                title="Five capabilities. One accountable partner."
+                sub="Explore our service pages for sub-services, delivery approach and technical details, or visit the Resource Hub for case studies and updates."
               />
               <div className="g2">
                 {off.map(([t, p, b, href], index) => (
@@ -186,26 +203,75 @@ export default function Services() {
                     <div
                       className={`card svc svc-dark gborder-new service-offer-card flex h-full w-full flex-col ${index === 0 ? "is-active" : ""}`}
                     >
-                      <h3 className="h3 h3-lg text-[26px]! leading-[75px]! tracking-tighter!">
+                      <h3 className="h3 h3-lg text-[26px]! leading-[36px]! tracking-tighter!">
                         {t}
                       </h3>
 
-                      <p className="-mt-4! mb-3! text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
+                      <p className="mt-4! mb-6! text-[18px]! leading-[29px]! font-normal! tracking-tighter!">
                         {p}
                       </p>
 
                       <div className="mt-auto">
-                        <Btn href={href}>{b}</Btn>
+                        <Btn
+                          href={href}
+                          className="max-w-full !h-auto min-h-[46px] !whitespace-normal py-2 text-center leading-5"
+                        >
+                          {b}
+                        </Btn>
                       </div>
                     </div>
                   </div>
                 ))}
               </div>
 
+              <div className="mt-10 grid items-stretch gap-6 md:grid-cols-2">
+                <GlowCard className="h-full">
+                  <div className="flex h-full flex-col">
+                    <SectionEyebrow className="mb-4">RESOURCES</SectionEyebrow>
+                    <h3 className="text-[26px] font-medium leading-[34px] tracking-tight text-white sm:text-[30px]">
+                      Insights from the Comtech team
+                    </h3>
+                    <p className="mt-3 text-[17px] leading-[28px] text-white/85">
+                      Case studies, technical insights, industry updates and
+                      event highlights.
+                    </p>
+                    <div className="mt-auto pt-6">
+                      <Btn href="/blog">Visit the Resource Hub</Btn>
+                    </div>
+                  </div>
+                </GlowCard>
+
+                <GlowCard className="h-full">
+                  <div className="flex h-full flex-col">
+                    <SectionEyebrow className="mb-5">
+                      UNIFIED COMMUNICATIONS &amp; COLLABORATION
+                    </SectionEyebrow>
+                    <h3 className="text-[26px] font-medium leading-[34px] tracking-tight text-white sm:text-[30px] sm:leading-[38px]">
+                      Communications that work with your network
+                    </h3>
+                    <p className="mt-4 max-w-[900px] text-[18px] leading-[30px] text-white/85">
+                      IP telephony, video conferencing and collaboration
+                      platforms from Cisco, Avaya, Poly and Grandstream,
+                      integrated with your network and security. Includes
+                      licensing, support and turnkey deployment.
+                    </p>
+                    <div className="mt-auto pt-6">
+                      <Btn
+                        href="/services/unified-communications"
+                        className="max-w-full !h-auto min-h-[46px] !whitespace-normal py-2 text-center leading-5"
+                      >
+                        Explore Unified Communications
+                      </Btn>
+                    </div>
+                  </div>
+                </GlowCard>
+              </div>
+
               <SecHead
                 className="mt-40"
-                title="How We Work"
-                sub="Every engagement, regardless of which service or combination of services is involved, follows the same four-stage process."
+                eyebrow="HOW WE WORK"
+                title="One method, whatever the scope."
+                sub="Every engagement follows the same four stages: assess, design, deploy and manage."
               />
               <HowWeWork steps={steps} />
             </div>
@@ -214,35 +280,34 @@ export default function Services() {
 
         <section className="wrap sec two flex items-stretch">
           <div className="flex flex-col">
+            <SectionEyebrow className="mb-5">TECHNOLOGY PARTNERS</SectionEyebrow>
             <h2 className="h2 text-[46px]! leading-[55px]! tracking-tighter!">
-              Built on Enterprise Grade Technology
+              Built on enterprise-grade technology
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              Comtech Associates&apos; practice runs on 15 confirmed technology
-              partnerships, including Cisco, where Comtech Associates holds  
-              status, alongside Fortinet, Kaspersky, Sangfor, Ubiquiti, TP-Link,
-              D-Link, HPE, H3C, Broadcom, and Dell. Which partners apply depends
-              on the service, each pillar page lists the specific subset
-              it&apos;s built on.
+              Comtech Associates works alongside 15 leading technology
+              partners: Cisco, Fortinet, Huawei, HPE, H3C, Dell Technologies,
+              Broadcom, Kaspersky, Sangfor, Avaya, Poly, Grandstream, D-Link,
+              TP-Link and Ubiquiti. Each service page identifies the platforms
+              relevant to that solution.
             </p>
             <div className="mt-auto">
-              <Btn href="/partners">See All Technology Partnerships</Btn>
+              <Btn href="/partners">Meet Our Technology Partners</Btn>
             </div>
           </div>
 
           <i />
 
           <div className="flex flex-col ml-10">
+            <SectionEyebrow className="mb-5">COMPLIANCE</SectionEyebrow>
             <h2 className="h2 text-[46px]! leading-[55px]! tracking-tighter! ">
-              Compliance You Can <br /> Count On
+              Designed for regulated environments
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              Comtech Associates&apos; services are built around the compliance frameworks
-              Pakistani enterprises are actually held to, not a generic
-              international checklist: ISO 27001, PCI DSS, HIPAA, and GDPR where
-              relevant, plus Pakistan-specific requirements including the SBP
-              Cybersecurity Framework and PECA 2024/25. Data center work aligns
-              to Tier II to IV standards.
+              Our delivery practices account for the frameworks regulated
+              organizations report against, including the SBP Cybersecurity
+              Framework and PECA for Pakistani institutions. International
+              standards are applied where relevant.
             </p>
             <div className="mt-auto">
               <Btn href="/contact-us">Connect With Us</Btn>
@@ -253,18 +318,13 @@ export default function Services() {
 
       <section className="wrap sec">
         <SecHead
-          title={
-            <>
-              Here Are Some Notable Industries
-              <br />
-              That We Work With
-            </>
-          }
+          eyebrow="INDUSTRIES"
+          title="Industries we serve"
         />
         <div className="chips">
-          {industries.map((c) => (
-            <div className="chip gborder-new" key={c}>
-              {c}
+          {industries.map((industry) => (
+            <div className="chip gborder-new" key={industry}>
+              {industry}
             </div>
           ))}
         </div>
@@ -273,10 +333,15 @@ export default function Services() {
       <section className="wrap sec max-w-[1764px]! p-5 sm:p-20! mt-20! testing">
         <div className="why">
           <div>
-            <h2 className="h2">Here’s Why Comtech Associates Is The Right Choice</h2>
+            <SectionEyebrow className="mb-5">WHY COMTECH</SectionEyebrow>
+            <h2 className="h2">Why enterprises choose Comtech Associates</h2>
             <div className="check">
-              {checks.map((c) => (
-                <p key={c}>{c}</p>
+              {checks.map(([title, text]) => (
+                <p key={title}>
+                  <span>
+                    <strong>{title}:</strong> {text}
+                  </span>
+                </p>
               ))}
             </div>
             <Btn href="/contact-us">Connect With Us</Btn>
@@ -297,10 +362,9 @@ export default function Services() {
           items={faq as [string, string][]}
           head={
             <>
+              <SectionEyebrow className="mb-5">FAQ</SectionEyebrow>
               <h2 className="h2">
-                Frequently
-                <br />
-                Asked Questions
+                Frequently asked questions
               </h2>
               <p style={{ margin: "20px 0 30px" }}>
                 Have questions? Our FAQ section has you covered with quick
@@ -313,9 +377,9 @@ export default function Services() {
       </section>
 
       <CtaPanel
-        title="Ready to Solve Your IT Challenge?"
-        text="Whether it's one service or all four, a conversation with Comtech Associates' team is the place to start. Tell us what you're dealing with, a security gap, an unreliable network, a data center migration, or a staffing shortfall, and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed."
-        label="Request an IT Assessment"
+        title="Map Your IT Roadmap With One Accountable Partner"
+        text="Tell us what you need to run, and our team will outline the design, platforms and support model that fit, from network to security to day-to-day operations."
+        label="Plan My IT Roadmap"
       />
     </main>
   );

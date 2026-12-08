@@ -1,137 +1,32 @@
-import type { ReactNode } from "react";
-import { partnerLogos } from "@/lib/partner-catalog";
+import { partnerTabs } from "@/lib/partner-catalog";
 
-type Logo = { name: string; src?: string; mark?: ReactNode };
-const legacyHomepageLogos: Logo[] = [
-  {
-    name: "Grandstream",
-    mark: (
-      <span className="text-[13px] font-medium tracking-[.3em] text-white">
-        GRANDSTREAM
-      </span>
-    ),
-  },
-  {
-    name: "Symantec",
-    mark: (
-      <span className="flex items-center gap-1 text-[26px] font-medium text-white">
-        <i className="size-9 rounded-full border-[5px] border-[#fdc015]" />
-        Symantec.
-      </span>
-    ),
-  },
-  {
-    name: "HP",
-    mark: (
-      <span className="grid size-[56px] place-items-center rounded-full bg-[#0096d6] text-[30px] leading-none font-bold italic text-white">
-        hp
-      </span>
-    ),
-  },
-  {
-    name: "Lenovo",
-    mark: (
-      <span className="text-[46px] leading-none font-bold tracking-[-.04em] text-white">
-        Lenovo
-      </span>
-    ),
-  },
-  // {
-  //   name: "Semtech",
-  //   mark: (
-  //     <span className="text-[22px] font-medium tracking-[.2em] text-white">
-  //       SEMTECH
-  //     </span>
-  //   ),
-  // },
-  {
-    name: "Emerson",
-    mark: (
-      <span className="text-[22px] font-bold tracking-[.02em] text-white">
-        EMERSON
-      </span>
-    ),
-  },
-];
-
-const whiteWordmark = (
-  name: string,
-  iconSrc: string,
-  wordmark: string,
-  iconSize: string,
-): Logo => ({
-  name,
-  mark: (
-    <span className="flex items-center gap-2">
-      <img
-        src={iconSrc}
-        alt=""
-        className={`${iconSize} shrink-0 object-contain`}
-      />
-      <span className="text-[18px] font-semibold tracking-tight text-white sm:text-[20px]">
-        {wordmark}
-      </span>
-    </span>
-  ),
-});
-
-const homepageLogoOverrides: Record<string, Logo> = {
-  Fortinet: {
-    name: "Fortinet",
-    src: "/images/partner-logos/fortinet-marquee.png",
-  },
-  Huawei: whiteWordmark(
-    "Huawei",
-    "/images/huaweiLogo.png",
-    "HUAWEI",
-    "h-[48px] w-[48px] sm:h-[58px] sm:w-[58px]",
-  ),
-  Ubiquiti: whiteWordmark(
-    "Ubiquiti",
-    "/images/uniquitiLogo.png",
-    "Ubiquiti",
-    "h-[48px] w-[48px] sm:h-[58px] sm:w-[58px]",
-  ),
-  Sangfor: whiteWordmark(
-    "Sangfor",
-    "/images/partner-logos/sangfor-transparent.png",
-    "Sangfor",
-    "h-[38px] w-[38px] sm:h-[44px] sm:w-[44px]",
-  ),
-  "TP-Link": whiteWordmark(
-    "TP-Link",
-    "/images/tplinkLogo.png",
-    "tp-link",
-    "h-[38px] w-[38px] sm:h-[44px] sm:w-[44px]",
-  ),
+type Logo = { name: string; src: string };
+const supplementalLogoSources: Record<string, string> = {
+  "HP Poly": "/images/PolycomLogoTransparent.png",
 };
-
-const logos: Logo[] = [
-  ...partnerLogos.slice(0, 1),
-  ...legacyHomepageLogos,
-  ...partnerLogos.slice(1),
-].map((logo) => homepageLogoOverrides[logo.name] ?? logo);
+const logos: Logo[] = partnerTabs.flatMap(({ partners }) =>
+  partners.map(({ name, logo }) => {
+    const src = logo ?? supplementalLogoSources[name];
+    if (!src) throw new Error(`Missing official partner logo for ${name}`);
+    return { name, src };
+  }),
+);
 const Card = ({ l }: { l: Logo }) => (
-  <div className="partner-card group/card relative flex h-[84px] w-[170px] sm:h-[113px] sm:w-[240px] shrink-0 items-center justify-center rounded-[28px] sm:rounded-[40px] border border-[#5b3bd1]/80 bg-gradient-to-b from-[#05010d] to-[#0b0722] cursor-pointer gborder-new">
+  <div className="partner-card group/card relative flex h-[108px] w-[170px] shrink-0 flex-col items-center justify-center rounded-[28px] border border-[#5b3bd1]/80 bg-gradient-to-b from-[#05010d] to-[#0b0722] sm:h-[132px] sm:w-[240px] sm:rounded-[40px] gborder-new">
     <span aria-hidden className="partner-halo" />
     <span aria-hidden className="partner-wave" />
     <span aria-hidden className="partner-wave partner-wave-2" />
     <span aria-hidden className="partner-wave partner-wave-3" />
-    <span className="relative z-10 flex items-center justify-center">
-      {l.src ? (
-        /* eslint-disable-next-line @next/next/no-img-element */
-        <img
-          src={l.src}
-          alt={`${l.name} logo`}
-          className={
-            l.name === "Fortinet"
-              ? "h-[38px] w-[150px] object-contain sm:h-[42px] sm:w-[210px]"
-              : "h-[54px] w-[130px] object-contain sm:h-[72px] sm:w-[180px]"
-          }
-        />
-      ) : (
-        l.mark
-      )}
+    <span className="relative z-10 flex h-[58px] w-[145px] items-center justify-center sm:h-[74px] sm:w-[190px]">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={l.src}
+        alt={`${l.name} logo`}
+        className="max-h-full max-w-full object-contain"
+      />
+    </span>
+    <span className="relative z-10 mt-1 text-[10px] leading-none text-white/60 sm:text-[11px]">
+      Technology Partner
     </span>
   </div>
 );

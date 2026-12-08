@@ -23,6 +23,11 @@ export type PartnerDetailData = {
   audience: { title: ReactNode; sub?: string; items: Card[] };
   layers: { title: ReactNode; sub: string; items: Card[] }; // EVEN number of cards
   why: { title: ReactNode; items: Card[] }; // 4 cards (numbered 01-04)
+  beforeFaq?: {
+    title: ReactNode;
+    sub?: string;
+    items: Card[];
+  }[];
   status: {
     title: string;
     sub: string;
@@ -90,24 +95,26 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         />
 
         {/* audience */}
-        <section className="pb-10 pt-16 lg:pb-0 lg:pt-[110px]">
-          <Container>
-            <SectionHeading>{d.audience.title}</SectionHeading>
-            {d.audience.sub && (
-              <SectionIntro
-                intro={d.audience.sub}
-                className="mt-4 lg:mt-[24px]"
-              />
-            )}
-            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:mt-[56px] lg:grid-cols-4 lg:gap-[28px]">
-              {d.audience.items.map((c) => (
-                <GlowCard key={c.title} className="h-full">
-                  <CardText title={c.title} text={c.text} />
-                </GlowCard>
-              ))}
-            </div>
-          </Container>
-        </section>
+        {d.audience.items.length > 0 && (
+          <section className="pb-10 pt-16 lg:pb-0 lg:pt-[110px]">
+            <Container>
+              <SectionHeading>{d.audience.title}</SectionHeading>
+              {d.audience.sub && (
+                <SectionIntro
+                  intro={d.audience.sub}
+                  className="mt-4 lg:mt-[24px]"
+                />
+              )}
+              <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:mt-[56px] lg:grid-cols-4 lg:gap-[28px]">
+                {d.audience.items.map((c) => (
+                  <GlowCard key={c.title} className="h-full">
+                    <CardText title={c.title} text={c.text} />
+                  </GlowCard>
+                ))}
+              </div>
+            </Container>
+          </section>
+        )}
 
         {/* solution cards with the dashed snake */}
         <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
@@ -119,15 +126,17 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         </section>
 
         {/* why Comtech Associates (numbered 01-04) */}
-        <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
-          <Container>
-            <SectionHeading>{d.why.title}</SectionHeading>
-            <SectionIntro intro={WHY_INTRO} className="mt-4 lg:mt-[28px] max-w-4xl!" />
-            <div className="mt-10 lg:mt-[59px]">
-              <NumberedCards items={d.why.items} />
-            </div>
-          </Container>
-        </section>
+        {d.why.items.length > 0 && (
+          <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
+            <Container>
+              <SectionHeading>{d.why.title}</SectionHeading>
+              <SectionIntro intro={WHY_INTRO} className="mt-4 lg:mt-[28px] max-w-4xl!" />
+              <div className="mt-10 lg:mt-[59px]">
+                <NumberedCards items={d.why.items} />
+              </div>
+            </Container>
+          </section>
+        )}
 
         {/* authorized and local */}
         <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
@@ -162,6 +171,33 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
             </div>
           </Container>
         </section>
+
+        {d.beforeFaq?.map((section) => (
+          <section
+            key={String(section.title)}
+            className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]"
+          >
+            <Container>
+              <div className="text-center">
+                <h2 className="text-[36px] font-medium leading-[1.15] text-white md:text-[44px] lg:text-[48px]">
+                  {section.title}
+                </h2>
+                {section.sub && (
+                  <p className="mt-3 text-[16px] leading-7 text-white lg:text-[18px]">
+                    {section.sub}
+                  </p>
+                )}
+              </div>
+              <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:mt-[56px] lg:gap-x-[46px] lg:gap-y-[48px]">
+                {section.items.map((item) => (
+                  <GlowCard key={item.title} className="h-full">
+                    <CardText title={item.title} text={item.text} />
+                  </GlowCard>
+                ))}
+              </div>
+            </Container>
+          </section>
+        ))}
 
         {/* FAQ */}
         <section className="mt-16 py-16 lg:mt-20 lg:py-20">

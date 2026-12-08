@@ -17,6 +17,7 @@ const rules: FormFieldRule[] = [
   { name: "name", label: "full name", required: true },
   { name: "role", label: "job title", required: true },
   { name: "org", label: "company", required: true },
+  { name: "country", label: "country", required: true },
   { name: "email", label: "work email", required: true, type: "email" },
   { name: "phone", label: "phone or WhatsApp number", required: true },
 ];
@@ -73,7 +74,14 @@ export function GitexBookingForm({ aside }: { aside: ReactNode }) {
       placeholder={placeholder}
       className="gx-input"
       autoComplete={
-        { name: "name", role: "organization-title", org: "organization", email: "email", phone: "tel" }[name]
+        {
+          name: "name",
+          role: "organization-title",
+          org: "organization",
+          country: "country-name",
+          email: "email",
+          phone: "tel",
+        }[name]
       }
       aria-invalid={Boolean(errors[name])}
       aria-describedby={errors[name] ? `${id}-error` : undefined}
@@ -197,7 +205,7 @@ export function GitexBookingForm({ aside }: { aside: ReactNode }) {
 
         <div className="grid gap-x-[21px] gap-y-[26px] sm:grid-cols-2">
           <div className="sm:col-span-2">
-            <Field label="Full name" htmlFor="gx-name" error={errors.name}>
+            <Field label="Full name*" htmlFor="gx-name" error={errors.name}>
               {input("name", "gx-name", "Your full name")}
             </Field>
           </div>
@@ -207,12 +215,17 @@ export function GitexBookingForm({ aside }: { aside: ReactNode }) {
           <Field label="Company*" htmlFor="gx-org" error={errors.org}>
             {input("org", "gx-org", "Organization name")}
           </Field>
+          <Field label="Country*" htmlFor="gx-country" error={errors.country}>
+            {input("country", "gx-country", "Your country")}
+          </Field>
           <Field label="Work email*" htmlFor="gx-email" error={errors.email}>
             {input("email", "gx-email", "you@organization.com", "email")}
           </Field>
-          <Field label="Phone or WhatsApp* (with country code)" htmlFor="gx-phone" error={errors.phone}>
-            {input("phone", "gx-phone", "Include country code", "tel")}
-          </Field>
+          <div className="sm:col-span-2">
+            <Field label="Phone or WhatsApp* (with country code)" htmlFor="gx-phone" error={errors.phone}>
+              {input("phone", "gx-phone", "Include country code", "tel")}
+            </Field>
+          </div>
 
           <fieldset className="sm:col-span-2">
             <legend className="mb-[14px] text-[16px] font-medium leading-[24px]">
@@ -229,11 +242,11 @@ export function GitexBookingForm({ aside }: { aside: ReactNode }) {
           </fieldset>
 
           <div className="sm:col-span-2">
-            <Field label="Message" htmlFor="gx-message">
+            <Field label="Anything we should know? (optional)" htmlFor="gx-message">
               <textarea
                 id="gx-message"
                 name="message"
-                placeholder="Anything we should know? (optional)"
+                placeholder="Share any context or priorities"
                 className="gx-input h-[130px] resize-none py-[14px]"
               />
             </Field>
@@ -251,7 +264,7 @@ export function GitexBookingForm({ aside }: { aside: ReactNode }) {
         </div>
         {sent && (
           <p role="status" className="mt-4 text-[15px] text-white/90">
-            Thank you. Your meeting request has been received; a confirmation with the meeting location follows by email.
+            Thank you. Your meeting request has been sent to our team. We’ll confirm availability and share the meeting details by email.
           </p>
         )}
         {status && (
@@ -262,7 +275,7 @@ export function GitexBookingForm({ aside }: { aside: ReactNode }) {
 
         <div className="mt-[28px] h-px bg-white/15" />
         <p className="mt-[28px] text-[13px] leading-[20px] text-white/80">
-          To change your meeting time, use the link in your confirmation email or contact {d.email}.
+          To change your preferred meeting time, contact {d.email}.
         </p>
       </form>
     </div>

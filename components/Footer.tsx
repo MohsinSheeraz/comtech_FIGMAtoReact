@@ -14,6 +14,7 @@ const svc: L[] = [
   ["Network & IT Infrastructure", "/services/networking-it-infrastructure"],
   ["Data Center & Cloud Solutions", "/services/data-center"],
   ["IT & Managed Services", "/services/managed-it-services"],
+  ["Unified Communications", "/services/unified-communications"],
 ];
 const ql: L[] = [
   ["Home", "/"],
@@ -75,11 +76,10 @@ export function Footer() {
               className="h-auto w-[180px]"
             />
             <p className="mt-5 max-w-[420px]! text-[18px] leading-[28px]">
-              Comtech Associates is a certified Cisco partner delivering
-              networking, cybersecurity, data center, and managed IT solutions
-              to enterprises across Pakistan. With over 10 years in operation
-              and offices in Karachi, Islamabad, Lahore, and Quetta, we build
-              the infrastructure businesses depend on to run.
+              Comtech Associates is an enterprise IT solutions partner
+              delivering networking, cybersecurity, data center, managed IT and
+              unified communications solutions through leading technology
+              partnerships. Karachi, Pakistan.
             </p>
             <div className="mt-6">
               <h4 className="fh mb-5!">
@@ -120,13 +120,13 @@ export function Footer() {
             <div className="mt-2 flex flex-row items-start gap-x-5">
               <img src="/images/layer1.png" height="17px" width="20" alt="" />
               <a
-                href="https://maps.app.goo.gl/uj3JGdZnYY3v2LVf9"
+                href="https://maps.app.goo.gl/ELojrgG1SsurYn6b8"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="-mt-2 hover:underline"
               >
-                The Hive 3rd Floor, NASTP Faisal Cantonment Main shahrah e
-                faisal, Karachi.
+                B-12, Marine Faisal 10/A, Block-6, PECHS, Shahrah-e-Faisal,
+                Karachi, Pakistan
               </a>
             </div>
           </div>

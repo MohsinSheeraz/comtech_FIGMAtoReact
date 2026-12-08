@@ -50,16 +50,18 @@ export const gitexPartnerLogos = [
   { src: "/images/ciscoLogo.png", alt: "Cisco" },
   { src: "/images/partner-logos/fortinet-marquee.png", alt: "Fortinet" },
   { src: "/images/partner-logos/huawei-official.png", alt: "Huawei" },
-  { src: "/images/partner-logos/dell.svg", alt: "Dell" },
   { src: "/images/partner-logos/hpe-wordmark.svg", alt: "HPE" },
-  { src: "/images/partner-logos/kaspersky.svg", alt: "Kaspersky" },
-  { src: "/images/partner-logos/avaya.svg", alt: "Avaya" },
-  { src: "/images/partner-logos/broadcom-official.png", alt: "Broadcom" },
   { src: "/images/partner-logos/h3c-official.png", alt: "H3C" },
+  { src: "/images/partner-logos/dell.svg", alt: "Dell Technologies" },
+  { src: "/images/partner-logos/broadcom-official.png", alt: "Broadcom / VMware" },
+  { src: "/images/partner-logos/kaspersky.svg", alt: "Kaspersky" },
   { src: "/images/partner-logos/sangfor-transparent.png", alt: "Sangfor" },
+  { src: "/images/partner-logos/avaya.svg", alt: "Avaya" },
+  { src: "/images/PolycomLogoTransparent.png", alt: "Poly" },
   { src: "/images/partner-logos/grandstream-official.png", alt: "Grandstream" },
   { src: "/images/partner-logos/tp-link-official.svg", alt: "TP-Link" },
   { src: "/images/partner-logos/dlink-official.svg", alt: "D-Link" },
+  { src: "/images/uniquitiLogo.png", alt: "Ubiquiti" },
 ];
 
 export const gitexExpect = {
@@ -95,50 +97,49 @@ export const gitexValue = {
     },
     {
       title: "Informed Perspective",
-      text: "An experienced view of your technology roadmap from a team",
+      text: "An experienced view of your technology roadmap from a team that delivers and supports enterprise infrastructure.",
     },
     {
-      title: "Executive-Level Access",
-      text: "Direct discussion with the CEO, with clear ownership of any follow-up.",
+      title: "Cisco Ecosystem Insight",
+      text: "Context on Cisco’s direction and partner ecosystem from a partner that attended Cisco Partner Summit 2026.",
     },
     {
-      title: "Executive-Level Access",
-      text: "Direct discussion with the CEO, with clear ownership of any follow-up.",
+      title: "Continuity After the Event",
+      text: "A named point of contact at Comtech Associates, and a defined path from discussion to delivery.",
     },
   ],
 };
 
 export const gitexAwards = {
-  eyebrow: "RECOGNIZED BY CISCO AND INDUSTRY",
+  eyebrow: "RECOGNIZED BY CISCO AND FORTINET",
   title: "Awards and Recognition",
-  text: "Comtech Associates has received recognition from Cisco and the industry since 2024, including Partner of the Year honors and multiple awards across key technology areas.",
+  text: "Comtech Associates has received recognition from Cisco and Fortinet since 2024, including five Cisco awards in 2026, as well as One Cisco Partner of the Year at Cisco Partner Summit 2026 in Vancouver.",
   featured: {
-    year: "2024",
+    year: "2026",
     title: ["One Cisco Partner of the Year", "(MEA-TRC theatre)"],
-    place: ["Cisco Partner Summit 2024,", "Vancouver, Canada"],
+    place: ["Cisco Partner Summit 2026,", "Vancouver, Canada"],
   },
   lists: [
     {
-      title: "Five Awards at the Ingram Micro Gulf x Cisco Awards Night",
+      title: "Five awards at the Ingram Micro Gulf x Cisco Awards Night",
       items: [
-        "Cisco Boards and Ecosystem Award",
-        "Cisco Growth and Partner of the Year",
+        "Cisco Beyond the Blueprint Award",
+        "Cisco Cloud & AI Partner of the Year",
         "Cisco Public Sector Partner of the Year",
-        "Cisco Data Center & AI Award",
-        "Cisco SMB & VSB: Vertical Partner of the Year",
+        "Cisco Deal (Cloud & AI Award)",
+        "Cisco SMB & Mid-Market Partner of the Year",
       ],
     },
     {
-      title: "Additional Honors(2025 & 2024)",
+      title: "2025 and 2024",
       items: [
-        "Cisco SASE Partner Award (2025)",
-        "Cisco the Most Excellence Award (2024)",
-        "Partner in AI-Driven Innovation (2024)",
-        "Cisco GVE Emerging Partner of the Year (2024)",
+        "Cisco SMB Partner Award (2025)",
+        "Cisco Individual Excellence Award (2025)",
+        "Fortinet Select Champions Award (2025)",
+        "Cisco SMB Emerging Partner of the Year (2024)",
       ],
     },
   ],
-  ribbon: ["Silver Sponsor with Cisco, ITCN Asia 2025", "Cisco Partner Summit, 22 to 24 September"],
 };
 
 const bio =
@@ -164,7 +165,7 @@ export const gitexLeaders = {
       role: "Director Sales, Pakistan & UAE",
       image: "/images/gitex/leader-rehan-shaikh.png",
       photo: { left: "-31.6%", top: "-4.2%", width: "163%" },
-      bio,
+      bio: "Leads sales and client relationships across Pakistan and the UAE, including the Karakoram Bank SD-WAN engagement.",
       linkedin: "linkedin.com/in/rehanshaikh02",
     },
     {
@@ -172,8 +173,7 @@ export const gitexLeaders = {
       role: "Director",
       image: "/images/gitex/leader-abdul-rehman-zaheer.png",
       photo: { left: "-30.4%", top: "-19.7%", width: "164%" },
-      bio,
-      linkedin: "linkedin.com/in/farooqzaheer",
+      bio: "Supports strategic operations and growth, aligning day-to-day execution with the company’s long-term direction.",
     },
   ],
 };
@@ -181,7 +181,7 @@ export const gitexLeaders = {
 export const gitexBooking = {
   eyebrow: "BOOK A MEETING",
   title: "Schedule a Meeting With Our CEO",
-  text: "Select a time between 8 and 11 December. A confirmation with the meeting location follows by email.",
+  text: "Select a preferred time between 8 and 11 December. Our team will confirm availability and the meeting location by email.",
   days: [
     { day: 8, weekday: "Tuesday" },
     { day: 9, weekday: "Wednesday" },
@@ -190,7 +190,7 @@ export const gitexBooking = {
   ],
   times: ["10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00"],
   topics: [
-    "Networking & Infrastructure",
+    "Network & Infrastructure Modernization",
     "Cybersecurity",
     "Data Center & Cloud",
     "Unified Communications",

@@ -15,7 +15,8 @@ const details = {
   email: "info@comtech.net.pk",
   phone: "+92 213 4404440",
   address:
-    "The Hive 3rd Floor, NASTP Faisal Cantonment Main shahrah e faisal, Karachi.",
+    "B-12, Marine Faisal 10/A, Block-6, PECHS, Shahrah-e-Faisal, Karachi, Pakistan",
+  addressHref: "https://maps.app.goo.gl/ELojrgG1SsurYn6b8",
 };
 
 const socials = [
@@ -80,7 +81,7 @@ export default function Contact() {
               </p>
               <p className="max-w-[611px]">
                 <a
-                  href="https://maps.app.goo.gl/uj3JGdZnYY3v2LVf9"
+                  href={details.addressHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:underline"

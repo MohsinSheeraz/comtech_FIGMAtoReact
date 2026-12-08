@@ -35,6 +35,11 @@ const nav: NavItem[] = [
         href: "/services/managed-it-services",
         desc: "Helpdesk, desktop support and asset lifecycle from one accountable team.",
       },
+      {
+        label: "Unified Communications",
+        href: "/services/unified-communications",
+        desc: "IP telephony, video conferencing and collaboration platforms.",
+      },
     ],
   },
   {

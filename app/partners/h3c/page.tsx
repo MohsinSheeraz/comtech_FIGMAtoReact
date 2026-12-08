@@ -113,8 +113,8 @@ const data: PartnerDetailData = {
         text: "Genuine H3C products through an authorized channel.",
       },
       {
-        title: "Local team",
-        text: "Offices in Karachi, Islamabad, Lahore and Quetta.",
+        title: "Experienced team",
+        text: "Implementation expertise and ongoing technical support.",
       },
       {
         title: "Planned before quoted",

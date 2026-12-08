@@ -1,6 +1,7 @@
 import { cache } from "react";
 import type { Metadata } from "next";
 import { getDb } from "@/lib/mongodb";
+import { DEFAULT_OG_IMAGE_URL } from "@/lib/og-image";
 import { getSeoPage, getSeoSlugPath } from "@/lib/seo-pages";
 
 export const SEO_COLLECTION = "page_seo";
@@ -70,7 +71,7 @@ export async function pageMetadata(path: string, extra: Metadata = {}): Promise<
       url: canonicalUrl,
       images: [
         {
-          url: "/opengraph-image",
+          url: DEFAULT_OG_IMAGE_URL,
           width: 1200,
           height: 630,
           alt: "Comtech Associates IT solutions across Pakistan",
@@ -83,7 +84,7 @@ export async function pageMetadata(path: string, extra: Metadata = {}): Promise<
       card: "summary_large_image",
       title: socialTitle,
       description: socialDescription,
-      images: ["/opengraph-image"],
+      images: [DEFAULT_OG_IMAGE_URL],
       ...extra.twitter,
       ...text,
     },

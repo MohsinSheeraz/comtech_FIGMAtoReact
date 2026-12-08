@@ -15,6 +15,7 @@ import { AnimGate } from "@/components/AnimGate";
 import { ChunkReload } from "@/components/ChunkReload";
 import { PageTransition } from "@/components/PageTransition";
 import { getPostsPage } from "@/lib/posts";
+import { DEFAULT_OG_IMAGE_URL } from "@/lib/og-image";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://comtech.net.pk"),
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
     url: "/",
     images: [
       {
-        url: "/opengraph-image",
+        url: DEFAULT_OG_IMAGE_URL,
         width: 1200,
         height: 630,
         alt: "Comtech Associates IT solutions across Pakistan",
@@ -41,7 +42,7 @@ export const metadata: Metadata = {
     title: "Comtech Associates | IT Solutions Provider in Pakistan",
     description:
       "Comtech Associates delivers Cisco networking, cybersecurity, data center, and managed IT services across Pakistan, with 1000+ projects delivered.",
-    images: ["/opengraph-image"],
+    images: [DEFAULT_OG_IMAGE_URL],
   },
   // Staging builds (NOINDEX=1) are kept out of search engines.
   ...(process.env.NOINDEX === "1" ? { robots: { index: false, follow: false } } : {}),

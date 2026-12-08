@@ -15,6 +15,7 @@ import { PinnedStory } from "@/components/Pinnedstory";
 import { Reveal } from "@/components/Reveal";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/page-seo";
+import { DEFAULT_OG_IMAGE_URL } from "@/lib/og-image";
 import {
   FaCloud,
   FaCogs,
@@ -35,7 +36,7 @@ export function generateMetadata(): Promise<Metadata> {
       url: "https://comtech.net.pk/",
       images: [
         {
-          url: "/opengraph-image",
+          url: DEFAULT_OG_IMAGE_URL,
           width: 1200,
           height: 630,
           alt: "Comtech Associates IT solutions across Pakistan",
@@ -44,7 +45,7 @@ export function generateMetadata(): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      images: ["/opengraph-image"],
+      images: [DEFAULT_OG_IMAGE_URL],
     },
   });
 }

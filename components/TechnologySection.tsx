@@ -1,150 +1,42 @@
 import { TechLines } from "./TechLines";
 import { DeferredGlobe } from "@/components/three/DeferredGlobe";
 
-type Item = { t: string; s: string; w: string };
+type Item = { t: string; s: string };
 
-// widths are % of the stage (measured from Figma: 1062px cards row)
+// order matches the client design: top to bottom
 const left: Item[] = [
-  {
-    t: "Networking",
-    s: "Campus & Branch Networks",
-    w: "min-[1101px]:w-[20.8cqw]",
-  },
-  {
-    t: "Computing / AI-Data Center",
-    s: "UCS, Intersight & Hybrid Cloud.",
-    w: "min-[1101px]:w-[29.9cqw]",
-  },
-  {
-    t: "Cybersecurity",
-    s: "Firewalls, Zero Trust & Endpoint Security.",
-    w: "min-[1101px]:w-[25.4cqw]",
-  },
-];
-const center: Item[] = [
-  {
-    t: "Collaboration",
-    s: "Webex, Conferencing & Contact Center.",
-    w: "min-[1101px]:w-[24cqw]",
-  },
-  {
-    t: "Cisco Wireless",
-    s: "Access Points & Centralized Management",
-    w: "min-[1101px]:w-[25.7cqw]",
-  },
+  { t: "Networking", s: "Campus & Branch Networks" },
+  { t: "Computing / Data Center", s: "UCS, Intersight & Hybrid Cloud." },
+  { t: "Cybersecurity", s: "Firewalls, Zero Trust & Endpoint Security." },
+  { t: "Collaboration", s: "Webex, Conferencing & Contact Center." },
 ];
 const right: Item[] = [
-  {
-    t: "Cisco IP Telephony",
-    s: "VoIP & IP Phones.",
-    w: "min-[1101px]:w-[20.9cqw]",
-  },
-  {
-    t: "Professional Services",
-    s: "Consulting, Support & Implementation.",
-    w: "min-[1101px]:w-[25.4cqw]",
-  },
-  {
-    t: "Cisco Meraki",
-    s: "Cloud Networking & Security.",
-    w: "min-[1101px]:w-[19cqw]",
-  },
+  { t: "Cisco IP Telephony", s: "VoIP & IP Phones." },
+  { t: "Professional Services", s: "Consulting, Support & Implementation." },
+  { t: "Cisco Meraki", s: "Cloud Networking & Security." },
+  { t: "Cisco Wireless", s: "Access Points & Centralized Management" },
 ];
 
-function TechCard({
-  t,
-  s,
-  w,
-  tone,
-  className = "",
-}: Item & { tone: "side" | "center"; className?: string }) {
+// Desktop sizes are in cqw so they match the line coordinates in TechLines.tsx:
+// card 25cqw x 6.9cqw, gap 5cqw, inset 3.6cqw from each edge.
+// the middle two cards bow outward (2.1cqw) to follow the ( ) lines in TechLines
+const shiftL = ["", "min-[1101px]:-translate-x-[2.1cqw]", "min-[1101px]:-translate-x-[2.1cqw]", ""];
+const shiftR = ["", "min-[1101px]:translate-x-[2.1cqw]", "min-[1101px]:translate-x-[2.1cqw]", ""];
+
+function TechCard({ t, s, className = "" }: Item & { className?: string }) {
   return (
     <div
-      className={`flex w-full flex-col items-center justify-center rounded-xl gborder-new bg-[#0a0a0c] px-4 py-4 text-center min-[1101px]:rounded-[0.95cqw] min-[1101px]:px-0 min-[1101px]:py-[1.55cqw] ${w} ${className} ${
-        tone === "side" ? "gborder-new" : "gborder-new"
-      }`}
+      className={`gborder-new flex w-full flex-col items-center justify-center rounded-xl bg-[#0a0a0c] px-4 py-4 text-center min-[1101px]:h-[6.9cqw] min-[1101px]:w-[25cqw] min-[1101px]:rounded-[0.95cqw] min-[1101px]:px-[1cqw] min-[1101px]:py-0 ${className}`}
     >
-      <h3 className="text-[18px] font-medium leading-tight tracking-normal text-white min-[1101px]:whitespace-nowrap min-[1101px]:text-[1.88cqw]">
+      <h3 className="text-[18px] font-medium leading-tight tracking-normal text-white min-[1101px]:whitespace-nowrap min-[1101px]:text-[1.6cqw]">
         {t}
       </h3>
-      <p className="mt-1 text-[13px] leading-snug tracking-normal text-white/80 min-[1101px]:mt-[0.4cqw] min-[1101px]:whitespace-nowrap min-[1101px]:text-[1.22cqw]">
+      <p className="mt-1 text-[13px] leading-snug tracking-normal text-white/80 min-[1101px]:mt-[0.3cqw] min-[1101px]:text-[1.05cqw]">
         {s}
       </p>
     </div>
   );
 }
-
-// coordinates are in the stage's own space (1262 x 570), same ratio as the 1062:480 stage
-const lines = [
-  // fan toward the upper-left cards
-  {
-    d: "M 372 262 C 330 200 250 120 150 40",
-    dur: 9,
-    sway: 11,
-    delay: 0,
-    dx: 6,
-    dy: -5,
-  },
-  {
-    d: "M 378 268 C 350 195 300 145 255 118",
-    dur: 7,
-    sway: 13,
-    delay: -3,
-    dx: 4,
-    dy: -4,
-  },
-  {
-    d: "M 374 258 C 300 215 225 155 185 100",
-    dur: 10,
-    sway: 12,
-    delay: -6,
-    dx: 5,
-    dy: -3,
-  },
-  // fan toward the lower-left cards
-  {
-    d: "M 372 272 C 335 345 285 425 200 505",
-    dur: 11,
-    sway: 10,
-    delay: -2,
-    dx: -5,
-    dy: 5,
-  },
-  {
-    d: "M 378 276 C 352 340 332 405 300 474",
-    dur: 8,
-    sway: 14,
-    delay: -5,
-    dx: -4,
-    dy: 4,
-  },
-  {
-    d: "M 372 282 C 300 330 232 382 168 432",
-    dur: 12,
-    sway: 12,
-    delay: -8,
-    dx: -6,
-    dy: 3,
-  },
-  // long line crossing the sphere
-  {
-    d: "M 379 265 C 480 250 580 270 660 305 S 860 385 919 400",
-    dur: 13,
-    sway: 15,
-    delay: -4,
-    dx: 0,
-    dy: 6,
-  },
-  // right-side tail
-  {
-    d: "M 690 340 C 770 352 850 380 925 408",
-    dur: 9,
-    sway: 11,
-    delay: -7,
-    dx: 4,
-    dy: 5,
-  },
-];
 
 export function TechnologySection() {
   return (
@@ -161,10 +53,10 @@ export function TechnologySection() {
         </p>
       </div>
 
-      {/* stage = width of the cards row in Figma; every size inside scales from it */}
+      {/* stage = 1262 x 570 in TechLines; every size inside scales from it */}
       <div className="@container relative mx-auto mt-10 w-full max-w-[1300px] min-[1101px]:mt-4 min-[1101px]:aspect-[1062/480]">
         {/* sphere */}
-        <div className="pointer-events-none absolute inset-0 min-[1101px]:inset-auto min-[1101px]:left-[51.7%] min-[1101px]:top-0 min-[1101px]:h-full min-[1101px]:w-[81%] min-[1101px]:-translate-x-1/2">
+<div className="pointer-events-none absolute inset-0 min-[1101px]:inset-auto min-[1101px]:left-[50%] min-[1101px]:top-0 min-[1101px]:h-full min-[1101px]:w-[81%] min-[1101px]:-translate-x-1/2">
           <DeferredGlobe
             fallbackSrc="/images/sphere-rotation-poster.webp"
             animatedSrc="/images/sphere-rotation-lite.webp"
@@ -176,17 +68,18 @@ export function TechnologySection() {
 
         <TechLines />
 
+        {/* mobile / tablet: swipe row */}
         <div className="relative z-10 min-[1101px]:hidden">
           <div
             aria-label="Cisco technology solutions"
             className="flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
-            {[...left, ...center, ...right].map((card) => (
+            {[...left, ...right].map((card) => (
               <div
                 key={card.t}
                 className="h-[112px] w-[82%] max-w-[360px] shrink-0 snap-center"
               >
-                <TechCard {...card} tone="side" className="h-full" />
+                <TechCard {...card} className="h-full" />
               </div>
             ))}
           </div>
@@ -195,25 +88,16 @@ export function TechnologySection() {
           </p>
         </div>
 
-        <div className="relative z-10 hidden flex-col gap-4 min-[1101px]:contents">
-          {/* LEFT: hugs left edge */}
-          <div className="flex flex-col items-center gap-4 min-[1101px]:absolute min-[1101px]:left-0 min-[1101px]:top-1/2 min-[1101px]:-translate-y-1/2 min-[1101px]:items-start min-[1101px]:gap-[3.8cqw]">
-            {left.map((c) => (
-              <TechCard key={c.t} {...c} tone="side" />
+        {/* desktop: two stacks of 4, vertically centred, inset 3.8cqw */}
+        <div className="relative z-10 hidden min-[1101px]:contents">
+          <div className="absolute left-[3.6cqw] top-1/2 flex -translate-y-1/2 flex-col gap-[5cqw]">
+            {left.map((c, i) => (
+              <TechCard key={c.t} {...c} className={shiftL[i]} />
             ))}
           </div>
-
-          {/* CENTER: over the sphere */}
-          <div className="flex flex-col items-center gap-4 min-[1101px]:absolute min-[1101px]:left-1/2 min-[1101px]:top-1/2 min-[1101px]:-translate-x-1/2 min-[1101px]:-translate-y-1/2 min-[1101px]:gap-[4.9cqw]">
-            {center.map((c) => (
-              <TechCard key={c.t} {...c} tone="center" />
-            ))}
-          </div>
-
-          {/* RIGHT: hugs right edge */}
-          <div className="flex flex-col items-center gap-4 min-[1101px]:absolute min-[1101px]:right-0 min-[1101px]:top-1/2 min-[1101px]:-translate-y-1/2 min-[1101px]:items-end min-[1101px]:gap-[3.8cqw]">
-            {right.map((c) => (
-              <TechCard key={c.t} {...c} tone="side" />
+          <div className="absolute right-[3.6cqw] top-1/2 flex -translate-y-1/2 flex-col gap-[5cqw]">
+            {right.map((c, i) => (
+              <TechCard key={c.t} {...c} className={shiftR[i]} />
             ))}
           </div>
         </div>

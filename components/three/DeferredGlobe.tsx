@@ -17,7 +17,7 @@ export function DeferredGlobe({
   priority = false,
   intro = false,
 }: {
-  fallbackSrc: string;
+  fallbackSrc?: string;
   animatedSrc?: string;
   animateWhen?: "idle" | "visible";
   animateRevealMs?: number;
@@ -35,14 +35,16 @@ export function DeferredGlobe({
       className={`${styles.container} ${intro ? styles.intro : ""} ${className ?? ""}`}
       style={style}
     >
-      <Image
-        src={fallbackSrc}
-        alt=""
-        fill
-        sizes={sizes}
-        priority={priority}
-        className={styles.fallback}
-      />
+      {fallbackSrc && (
+        <Image
+          src={fallbackSrc}
+          alt=""
+          fill
+          sizes={sizes}
+          priority={priority}
+          className={styles.fallback}
+        />
+      )}
       {animatedSrc && (
         <AnimatedLayer src={animatedSrc} when={animateWhen} revealAfterMs={animateRevealMs} />
       )}

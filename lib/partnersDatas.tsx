@@ -79,7 +79,7 @@ export const faq = {
   items: [
     {
       q: "What services does Comtech Associates offer?",
-      a: "Five connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, IT & Managed Services, and Unified Communications. Each has its own dedicated page with full detail.",
+      a: "Four connected practices: Cybersecurity, Network & IT Infrastructure, Data Center & Cloud Solutions, and IT & Managed Services. Each has its own dedicated page with full detail.",
     },
     // Answers below were not in the design — PLACEHOLDER copy, replace.
     {

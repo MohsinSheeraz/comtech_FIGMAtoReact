@@ -139,7 +139,7 @@ const staticPages: SeoPage[] = [
     label: "Partners › Avaya",
     title: "Avaya Partner in Pakistan | Comtech Associates",
     description:
-      "Avaya IP telephony, unified communications and contact center solutions in Pakistan from Comtech Associates, an authorized Avaya partner.",
+      "Avaya IP telephony and contact center solutions in Pakistan from Comtech Associates, an authorized Avaya partner.",
   },
   {
     path: "/partners/broadcom",
@@ -254,7 +254,7 @@ const staticPages: SeoPage[] = [
     label: "Services",
     title: "Enterprise IT Services | Comtech Associates",
     description:
-      "Networking, cybersecurity, data center, managed IT and unified communications from Comtech Associates, an enterprise IT solutions partner.",
+      "Networking, cybersecurity, data center and managed IT solutions from Comtech Associates, an enterprise IT solutions partner.",
   },
   {
     path: "/services/networking-it-infrastructure",
@@ -289,13 +289,6 @@ const staticPages: SeoPage[] = [
     title: "IT & Managed Services in Pakistan | Comtech Associates",
     description:
       "IT staff augmentation, asset lifecycle management, desktop support, licensing, warranty and after-sales support from Comtech Associates.",
-  },
-  {
-    path: "/services/unified-communications",
-    label: "Services › Unified Communications",
-    title: "Unified Communications in Pakistan | Comtech Associates",
-    description:
-      "IP telephony, video conferencing and collaboration solutions from Comtech Associates, built on Cisco, Avaya, Poly and Grandstream.",
   },
   {
     path: "/terms-and-conditions",

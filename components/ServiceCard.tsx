@@ -51,14 +51,21 @@ export const ServiceCard = ({
 );
 
 export const StatementCard = ({ className = "" }: { className?: string }) => (
-  <article className={`h-137 p-10! gap-12! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center ${className}`}>
+  <article className={`h-96 p-10! gap-5! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center ${className}`}>
     <LiquidBg />
     <h2 className="h2 relative z-10">
-      We work across five connected disciplines because modern IT
-      infrastructure isn&apos;t five separate problems; it&apos;s one system.
+      We bring four connected disciplines together because modern IT
+      infrastructure works as one system, not four separate problems. Our
+      network, security, data center and IT operations are designed to work
+      together.
     </h2>
     <div className="relative z-10">
-      <Btn href="/contact-us">Connect with Us</Btn>
+      <Btn
+        className="bg-white! text-gray-700! hover:bg-[var(--g)]! hover:text-white!"
+        href="/contact-us"
+      >
+        Connect with Us
+      </Btn>
     </div>
   </article>
 );

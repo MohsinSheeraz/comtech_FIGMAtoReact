@@ -93,7 +93,7 @@ const checks = [
 const faq = [
   [
     "What services does Comtech Associates offer?",
-    "Networking and IT infrastructure, cybersecurity, data center and cloud, IT and managed services, and unified communications. Each has a dedicated page with more detail.",
+    "Networking and IT infrastructure, cybersecurity, data center and cloud, and IT and managed services. Each has a dedicated page with more detail.",
   ],
   [
     "Does Comtech Associates work with small and mid-size businesses, or only large enterprises?",
@@ -167,13 +167,13 @@ export default function Services() {
               <span className="bar mt-8!" />
               <p className="lead text-[24px] leading-[38px] tracking-tighter">
                 Comtech Associates is an enterprise IT solutions company built
-                around five practices that work together rather than in
+                around four practices that work together rather than in
                 isolation: Network &amp; IT Infrastructure, Cybersecurity, Data
-                Center &amp; Cloud Solutions, IT &amp; Managed Services, and
-                Unified Communications. Each solution accounts for your
-                industry&apos;s security and compliance requirements. With one
-                team handling design, deployment and support, you have a single
-                accountable partner instead of multiple, unrelated vendors.
+                Center &amp; Cloud Solutions, and IT &amp; Managed Services.
+                Each solution accounts for your industry&apos;s security and
+                compliance requirements. With one team handling design,
+                deployment and support, you have a single accountable partner
+                instead of multiple, unrelated vendors.
               </p>
             </div>
             <img
@@ -191,7 +191,7 @@ export default function Services() {
             <div>
               <SecHead
                 eyebrow="OUR SERVICES"
-                title="Five capabilities. One accountable partner."
+                title="Four capabilities. One accountable partner."
                 sub="Explore our service pages for sub-services, delivery approach and technical details, or visit the Resource Hub for case studies and updates."
               />
               <div className="g2">
@@ -223,49 +223,25 @@ export default function Services() {
                   </div>
                 ))}
               </div>
-
-              <div className="mt-10 grid items-stretch gap-6 md:grid-cols-2">
-                <GlowCard className="h-full">
-                  <div className="flex h-full flex-col">
-                    <SectionEyebrow className="mb-4">RESOURCES</SectionEyebrow>
-                    <h3 className="text-[26px] font-medium leading-[34px] tracking-tight text-white sm:text-[30px]">
-                      Insights from the Comtech team
-                    </h3>
-                    <p className="mt-3 text-[17px] leading-[28px] text-white/85">
-                      Case studies, technical insights, industry updates and
-                      event highlights.
-                    </p>
-                    <div className="mt-auto pt-6">
-                      <Btn href="/blog">Visit the Resource Hub</Btn>
-                    </div>
+              <section className="wrap mt-50! mb-20!">
+                <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[#5724d8]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(87,36,216,0.12)] sm:p-10 flex flex-col items-center text-center!">
+                  <p className="mb-4 text-[12px] font-semibold uppercase tracking-[.18em] text-[#c2a4ff]">
+                    RESOURCES
+                  </p>
+                  <h2 className="text-[36px] font-medium leading-[1.08] tracking-[-.045em] text-white sm:text-[48px] sm:leading-[1.08]">
+                    Insights from the Comtech team
+                  </h2>
+                  <p className="mt-5 max-w-[650px] text-[16px] leading-[28px] text-white/70 sm:text-[18px] sm:leading-[30px]">
+                    Case studies, technical insights, industry updates and event
+                    highlights.
+                  </p>
+                  <div className="mt-8">
+                    <Btn v="p" href="/about-us">
+                      Discover Comtech Associates
+                    </Btn>
                   </div>
-                </GlowCard>
-
-                <GlowCard className="h-full">
-                  <div className="flex h-full flex-col">
-                    <SectionEyebrow className="mb-5">
-                      UNIFIED COMMUNICATIONS &amp; COLLABORATION
-                    </SectionEyebrow>
-                    <h3 className="text-[26px] font-medium leading-[34px] tracking-tight text-white sm:text-[30px] sm:leading-[38px]">
-                      Communications that work with your network
-                    </h3>
-                    <p className="mt-4 max-w-[900px] text-[18px] leading-[30px] text-white/85">
-                      IP telephony, video conferencing and collaboration
-                      platforms from Cisco, Avaya, Poly and Grandstream,
-                      integrated with your network and security. Includes
-                      licensing, support and turnkey deployment.
-                    </p>
-                    <div className="mt-auto pt-6">
-                      <Btn
-                        href="/services/unified-communications"
-                        className="max-w-full !h-auto min-h-[46px] !whitespace-normal py-2 text-center leading-5"
-                      >
-                        Explore Unified Communications
-                      </Btn>
-                    </div>
-                  </div>
-                </GlowCard>
-              </div>
+                </div>
+              </section>
 
               <SecHead
                 className="mt-40"
@@ -280,16 +256,18 @@ export default function Services() {
 
         <section className="wrap sec two flex items-stretch">
           <div className="flex flex-col">
-            <SectionEyebrow className="mb-5">TECHNOLOGY PARTNERS</SectionEyebrow>
+            <SectionEyebrow className="mb-5">
+              TECHNOLOGY PARTNERS
+            </SectionEyebrow>
             <h2 className="h2 text-[46px]! leading-[55px]! tracking-tighter!">
               Built on enterprise-grade technology
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              Comtech Associates works alongside 15 leading technology
-              partners: Cisco, Fortinet, Huawei, HPE, H3C, Dell Technologies,
-              Broadcom, Kaspersky, Sangfor, Avaya, Poly, Grandstream, D-Link,
-              TP-Link and Ubiquiti. Each service page identifies the platforms
-              relevant to that solution.
+              Comtech Associates works alongside 15 leading technology partners:
+              Cisco, Fortinet, Huawei, HPE, H3C, Dell Technologies, Broadcom,
+              Kaspersky, Sangfor, Avaya, Poly, Grandstream, D-Link, TP-Link and
+              Ubiquiti. Each service page identifies the platforms relevant to
+              that solution.
             </p>
             <div className="mt-auto">
               <Btn href="/partners">Meet Our Technology Partners</Btn>
@@ -317,10 +295,7 @@ export default function Services() {
       </div>
 
       <section className="wrap sec">
-        <SecHead
-          eyebrow="INDUSTRIES"
-          title="Industries we serve"
-        />
+        <SecHead eyebrow="INDUSTRIES" title="Industries we serve" />
         <div className="chips">
           {industries.map((industry) => (
             <div className="chip gborder-new" key={industry}>
@@ -363,9 +338,7 @@ export default function Services() {
           head={
             <>
               <SectionEyebrow className="mb-5">FAQ</SectionEyebrow>
-              <h2 className="h2">
-                Frequently asked questions
-              </h2>
+              <h2 className="h2">Frequently asked questions</h2>
               <p style={{ margin: "20px 0 30px" }}>
                 Have questions? Our FAQ section has you covered with quick
                 answers to the most common inquiries.

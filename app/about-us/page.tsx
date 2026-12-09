@@ -155,7 +155,7 @@ export default function About() {
         <section className="wrap sec mt-24!">
           <SecHead
             title="What We Do"
-            sub="We work across five connected disciplines because modern IT infrastructure isn't five separate problems; it's one system."
+            sub="We work across four connected disciplines because modern IT infrastructure isn't four separate problems; it's one system."
           />
           <div className="g3">
             {services.map((c) => (

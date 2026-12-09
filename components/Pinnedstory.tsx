@@ -163,10 +163,10 @@ export function PinnedStory({ glow, head, cards, media }: Props) {
                   </button>
                 ))}
               </div>
-              <span className="why-count">
+              <div className="why-count flex! justify-between!">
                 {String(active + 1).padStart(2, "0")} /{" "}
                 {String(count).padStart(2, "0")}
-              </span>
+              </div>
             </div>
           </div>
         </div>

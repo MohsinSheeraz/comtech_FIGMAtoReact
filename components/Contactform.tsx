@@ -24,7 +24,6 @@ const services = [
   "Cybersecurity",
   "Data Center & Cloud Solutions",
   "IT & Managed Services",
-  "Unified Communications",
   "Other",
 ];
 

@@ -120,36 +120,6 @@ export const partnerTabs: PartnerTab[] = [
       },
     ],
   },
-  {
-    id: "comms",
-    label: "Unified Communications & Collaboration Partners",
-    partners: [
-      {
-        slug: "avaya",
-        name: "Avaya",
-        logo: "/images/partner-logos/avaya-official.svg",
-        logoSize: "wide",
-        text: "Authorized Partner. Enterprise IP telephony, unified communications and contact center solutions.",
-        buttonText: "Explore Avaya Solutions",
-      },
-      {
-        slug: "hp-poly",
-        name: "HP Poly",
-        logoText: "HP Poly (formerly Polycom)",
-        logoSize: "wide",
-        text: "Authorized Partner. Enterprise headsets, video conferencing and collaboration devices.",
-        buttonText: "Explore HP Poly Solutions",
-      },
-      {
-        slug: "grandstream",
-        name: "Grandstream",
-        logo: "/images/GrandstreamColorTransparent.png",
-        logoSize: "wide",
-        text: "Authorized Partner. IP PBX, VoIP telephony, networking, wireless and unified communications.",
-        buttonText: "Explore Grandstream Solutions",
-      },
-    ],
-  },
 ];
 
 export const partnerLogos = partnerTabs.flatMap(({ partners }) =>

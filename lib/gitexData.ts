@@ -193,7 +193,6 @@ export const gitexBooking = {
     "Network & Infrastructure Modernization",
     "Cybersecurity",
     "Data Center & Cloud",
-    "Unified Communications",
     "Managed IT",
     "Technology Partnership",
     "Other",

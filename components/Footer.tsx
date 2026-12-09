@@ -14,7 +14,6 @@ const svc: L[] = [
   ["Network & IT Infrastructure", "/services/networking-it-infrastructure"],
   ["Data Center & Cloud Solutions", "/services/data-center"],
   ["IT & Managed Services", "/services/managed-it-services"],
-  ["Unified Communications", "/services/unified-communications"],
 ];
 const ql: L[] = [
   ["Home", "/"],
@@ -77,9 +76,9 @@ export function Footer() {
             />
             <p className="mt-5 max-w-[420px]! text-[18px] leading-[28px]">
               Comtech Associates is an enterprise IT solutions partner
-              delivering networking, cybersecurity, data center, managed IT and
-              unified communications solutions through leading technology
-              partnerships. Karachi, Pakistan.
+              delivering networking, cybersecurity, data center and managed IT
+              solutions through leading technology partnerships. Karachi,
+              Pakistan.
             </p>
             <div className="mt-6">
               <h4 className="fh mb-5!">

@@ -35,11 +35,6 @@ const nav: NavItem[] = [
         href: "/services/managed-it-services",
         desc: "Helpdesk, desktop support and asset lifecycle from one accountable team.",
       },
-      {
-        label: "Unified Communications",
-        href: "/services/unified-communications",
-        desc: "IP telephony, video conferencing and collaboration platforms.",
-      },
     ],
   },
   {
@@ -59,7 +54,7 @@ const nav: NavItem[] = [
       {
         label: "Avaya",
         href: "/partners/avaya",
-        desc: "IP telephony, unified communications and contact center.",
+        desc: "IP telephony and contact center solutions.",
       },
       {
         label: "Huawei",

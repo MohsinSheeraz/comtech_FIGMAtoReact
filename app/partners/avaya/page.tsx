@@ -80,8 +80,8 @@ const data: PartnerDetailData = {
         text: "Enterprise-grade VoIP calling for offices and branches.",
       },
       {
-        title: "Unified Communications",
-        text: "Voice, video and messaging brought together on one platform.",
+        title: "Collaboration",
+        text: "Tools for voice, video and messaging across teams.",
       },
       {
         title: "Contact Center",
@@ -145,7 +145,7 @@ const data: PartnerDetailData = {
       ],
       [
         "What can Avaya replace in our phone setup?",
-        "Avaya covers IP telephony, unified communications, contact center and cloud communications. Exact product lines are confirmed during scoping.",
+        "Avaya covers IP telephony, contact center and cloud communications. Exact product lines are confirmed during scoping.",
       ],
       [
         "Will it work with our existing network?",

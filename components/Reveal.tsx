@@ -2,8 +2,7 @@
 import { motion, useReducedMotion } from "motion/react";
 import type { ReactNode } from "react";
 
-/* One easing + one duration for the whole site = the "everything feels the same smooth" look
-   of the reference. Use sparingly: hero is NOT revealed (page fade handles it), only a few sections. */
+
 export const EASE = [0.22, 1, 0.36, 1] as const;
 
 const tags = {
@@ -21,8 +20,7 @@ type Props = {
   children: ReactNode;
 };
 
-/* Polymorphic on purpose: swap <section className="x"> for <Reveal as="section" className="x">
-   and no extra wrapper div appears, so your existing CSS selectors keep working. */
+
 export function Reveal({ as = "div", delay = 0, y = 28, duration = 0.8, className, id, children }: Props) {
   const reduce = useReducedMotion();
   const Tag = tags[as] as typeof motion.div;

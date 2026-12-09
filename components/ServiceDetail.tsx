@@ -551,152 +551,6 @@ const baseServicePages: ServicePageData[] = [
       },
     ],
   },
-  {
-    slug: "unified-communications",
-    title: "Unified Communications in Pakistan | Comtech Associates",
-    description:
-      "IP telephony, video conferencing and collaboration solutions from Comtech Associates, built on Cisco, Avaya, Poly and Grandstream.",
-    keyword: "unified communications",
-    heroEyebrow: "Unified Communications & Collaboration",
-    heroTitle: "Enterprise Communications That Work as One",
-    heroText:
-      "Comtech Associates designs, deploys and supports IP telephony, video conferencing and collaboration platforms from Cisco, Avaya, Poly and Grandstream, integrated with your network and security.",
-    ctaLabel: "Talk to Our Communications Team",
-    stats: [
-      ["4", "Communications Platforms"],
-      ["10+", "Years In Operation"],
-      ["1000+", "Projects Delivered"],
-    ],
-    overviewTitle: "Communications Built on Your Network",
-    overviewIntro:
-      "Voice, video and collaboration depend on a network designed for them. We plan both together.",
-    overviewCards: [
-      {
-        title: "IP Telephony",
-        text: "Enterprise IP telephony and PBX systems for single offices through multi-branch contact centers, on Avaya, Cisco and Grandstream platforms.",
-      },
-      {
-        title: "Video Conferencing",
-        text: "Meeting-room video systems, headsets and collaboration devices from Poly and Cisco for reliable meetings across sites.",
-      },
-      {
-        title: "Unified Communications",
-        text: "Voice, messaging, meetings and presence brought together on one platform for hybrid teams.",
-      },
-      {
-        title: "Contact Center",
-        text: "Contact center solutions for organizations with high call volumes and strict uptime needs.",
-      },
-      {
-        title: "Network and Security Integration",
-        text: "QoS, wireless and segmentation designed so calls and meetings stay clear and secure.",
-      },
-      {
-        title: "Licensing, Support and Warranty",
-        text: "Licensing, deployment, maintenance, warranty and technical support for the platforms we deploy.",
-      },
-    ],
-    capabilities: [],
-    partnerCards: [
-      {
-        title: "Cisco",
-        text: "Collaboration solutions within the Cisco portfolio.",
-        href: "/partners/cisco",
-      },
-      {
-        title: "Avaya",
-        text: "Enterprise IP telephony, unified communications and contact center solutions.",
-        href: "/partners/avaya",
-      },
-      {
-        title: "Poly",
-        text: "Enterprise headsets, video conferencing and collaboration devices.",
-        href: "/partners/hp-poly",
-      },
-      {
-        title: "Grandstream",
-        text: "IP PBX, VoIP telephony, networking, wireless and unified communications.",
-        href: "/partners/grandstream",
-      },
-    ],
-    stepsTitle: "How We Deliver Communications",
-    reasonsTitle: "Why Organizations Choose Comtech",
-    faqTitle: "Straight Answers",
-    steps: [
-      ["01", "Assess", "Call volumes, sites, devices and network readiness."],
-      ["02", "Design", "Platform and network design matched to your teams."],
-      [
-        "03",
-        "Deploy",
-        "Installation and migration sequenced around live operations.",
-      ],
-      [
-        "04",
-        "Support",
-        "Maintenance, licensing, warranty and technical support.",
-      ],
-    ],
-    reasons: [
-      {
-        title: "One Accountable Team",
-        text: "Network, security and communications from a single partner.",
-      },
-      {
-        title: "Multi-Vendor Design",
-        text: "We recommend the platform that fits, not the one on top of a price list.",
-      },
-      {
-        title: "Experienced Technical Professionals",
-        text: "Implementation expertise and ongoing customer support.",
-      },
-      {
-        title: "Support After Go-Live",
-        text: "Maintenance and warranty continue after deployment.",
-      },
-    ],
-    faq: [
-      [
-        "Can you integrate telephony with our existing network?",
-        "Yes. We assess your network first so voice and video quality are protected.",
-      ],
-      [
-        "Do you support contact centers?",
-        "Yes. We design telephony infrastructure for the call volume and uptime that contact centers need.",
-      ],
-      [
-        "Which vendors do you work with?",
-        "Cisco, Avaya, Poly and Grandstream, among our technology partners.",
-      ],
-      [
-        "Do you support what we already run?",
-        "Yes. We assess existing platforms before proposing any change.",
-      ],
-    ],
-    relatedServices: [
-      {
-        title: "Network & IT Infrastructure",
-        text: "The network layer that carries voice and video.",
-        href: "/services/networking-it-infrastructure",
-        linkLabel: "Explore Network & IT Infrastructure",
-      },
-      {
-        title: "Cybersecurity",
-        text: "Secure access and protection for communications platforms.",
-        href: "/services/cyber-security",
-        linkLabel: "Explore Cybersecurity",
-      },
-      {
-        title: "IT & Managed Services",
-        text: "Licensing, support and lifecycle management.",
-        href: "/services/managed-it-services",
-        linkLabel: "Explore IT & Managed Services",
-      },
-    ],
-    finalCtaLabel: "Plan My Communications Upgrade",
-    ctaTitle: "Plan Communications That Work as One",
-    ctaText:
-      "Tell us how your teams call, meet and collaborate today, and we will recommend the platform and support model that fit.",
-  },
 ];
 
 const getBaseServicePage = (slug: string): ServicePageData => {
@@ -710,13 +564,11 @@ const getBaseServicePage = (slug: string): ServicePageData => {
 const cyberSecurityPage = getBaseServicePage("cyber-security");
 const dataCenterPage = getBaseServicePage("data-center");
 const managedItPage = getBaseServicePage("managed-it-services");
-const unifiedCommunicationsPage = getBaseServicePage("unified-communications");
 
 export const servicePages: ServicePageData[] = [
   cyberSecurityPage,
   dataCenterPage,
   managedItPage,
-  unifiedCommunicationsPage,
 ];
 
 export function ServiceDetail({ service }: { service: ServicePageData }) {

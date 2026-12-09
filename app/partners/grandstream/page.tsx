@@ -81,8 +81,8 @@ const data: PartnerDetailData = {
         text: "Layer 2+ and Layer 3 managed switches with PoE support.",
       },
       {
-        title: "Unified Communications",
-        text: "Voice, video and data in one platform for better collaboration and lower communication costs.",
+        title: "Voice and Data",
+        text: "Voice, video and data technologies for connected workplaces.",
       },
       {
         title: "Cloud Management",
@@ -149,7 +149,7 @@ const data: PartnerDetailData = {
       ],
       [
         "Does Grandstream cover calling as well as Wi-Fi?",
-        "Yes. The unified communications range brings voice, video and data into one platform.",
+        "Yes. The available voice and collaboration range brings voice, video and data into one platform.",
       ],
       [
         "Can it handle a busy environment?",

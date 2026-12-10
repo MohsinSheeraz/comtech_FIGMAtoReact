@@ -9,6 +9,10 @@ import { PinnedFaq } from "@/components/PinnedFaq";
 import { CtaPanel } from "@/components/CtaPanel";
 import { PartnerHero } from "@/components/PartnerHero";
 import { PartnerLockup } from "@/components/PartnerLockup";
+import {
+  CiscoCredentials,
+  type CredentialsData,
+} from "@/components/CiscoCredentials";
 
 import {
   BORDER_GRADIENT,
@@ -45,6 +49,7 @@ const journey = [
   },
 ];
 
+/* OLD credentials (kept for reference, replaced by the version below)
 const credentials: [string][] = [
   ["Networking Partner"],
   ["Security Partner"],
@@ -57,6 +62,101 @@ const credentials: [string][] = [
   ["1 Renewal Manager"],
   ["1 Customer Success Manager"],
 ];
+*/
+
+// Each certificate has a PNG for the viewer and a PDF for download.
+const CERT = "/images/certificates/cisco";
+
+const credentials2nd: CredentialsData = {
+  eyebrow: "VERIFIED BY CISCO",
+  title: "Cisco credentials, verifiable on Partner Locator",
+  registered: {
+    id: "registered",
+    title: "Cisco Registered Partner",
+    meta: "Valid to Apr 2027",
+    badge: "Cisco Registered Partner, Pakistan · valid to Apr 2027",
+    certTitle: "Cisco Registered Partner",
+    validUntil: "April 16, 2027",
+    image: `${CERT}/registered.png`,
+    pdf: `${CERT}/registered.pdf`,
+  },
+  categoriesLabel: "Partner categories",
+  categories: [
+    {
+      id: "networking",
+      title: "Networking",
+      meta: "Valid to Jul 2027",
+      certTitle: "Cisco Networking Partner",
+      validUntil: "July 31, 2027",
+      image: `${CERT}/networking.png`,
+      pdf: `${CERT}/networking.pdf`,
+      icon: "network",
+    },
+    {
+      id: "security",
+      title: "Security",
+      meta: "Valid to Jul 2027",
+      certTitle: "Cisco Security Partner",
+      validUntil: "July 31, 2027",
+      image: `${CERT}/security.png`,
+      pdf: `${CERT}/security.pdf`,
+      icon: "security",
+    },
+    {
+      id: "services",
+      title: "Services",
+      meta: "Valid to Jul 2027",
+      certTitle: "Cisco Services Partner",
+      validUntil: "July 31, 2027",
+      image: `${CERT}/services.png`,
+      pdf: `${CERT}/services.pdf`,
+      icon: "services",
+    },
+    {
+      id: "cloud-ai",
+      title: "Cloud and AI Infrastructure",
+      meta: "Valid to Jul 2027",
+      certTitle: "Cisco Cloud and AI Infrastructure Partner",
+      validUntil: "July 31, 2027",
+      image: `${CERT}/cloud-ai.png`,
+      pdf: `${CERT}/cloud-ai.pdf`,
+      icon: "cloud",
+    },
+  ],
+  competenciesLabel: "Competencies and business practice",
+  competencies: [
+    {
+      id: "xdr",
+      title: "Extended Detection and Response",
+      meta: "Competency · valid to May 2027",
+      certTitle: "Extended Detection and Response Competency",
+      validUntil: "May 21, 2027",
+      image: `${CERT}/xdr.png`,
+      pdf: `${CERT}/xdr.pdf`,
+    },
+    {
+      id: "secure-enterprise",
+      title: "Secure Enterprise Infrastructure",
+      meta: "Competency · valid to May 2027",
+      certTitle: "Secure Enterprise Infrastructure Competency",
+      validUntil: "May 21, 2027",
+      image: `${CERT}/secure-enterprise.png`,
+      pdf: `${CERT}/secure-enterprise.pdf`,
+    },
+    {
+      id: "smb-midmarket",
+      title: "SMB and Mid-Market",
+      meta: "Business practice · valid to Apr 2027",
+      certTitle: "SMB and Mid-Market Business Practice",
+      validUntil: "April 17, 2027",
+      image: `${CERT}/smb-midmarket.png`,
+      pdf: `${CERT}/smb-midmarket.pdf`,
+    },
+  ],
+  hint: "Click to view the original certificate.",
+  locatorLabel: "Verify on Cisco Partner Locator",
+  locatorHref: "https://www.cisco.com/go/partnerlocator",
+};
 
 // DeliverStage places these 6 at fixed Figma positions: 1 2 / 3 4 / 5 6
 const portfolio = [
@@ -194,6 +294,7 @@ const faq = {
 
 /* ---------- small local pieces ---------- */
 
+/* OLD Badge (replaced by CiscoCredentials)
 function Badge({ a, isActive }: { a: string; isActive: boolean }) {
   return (
     <div
@@ -213,6 +314,7 @@ function Badge({ a, isActive }: { a: string; isActive: boolean }) {
     </div>
   );
 }
+*/
 
 export default function Cisco() {
   return (
@@ -228,16 +330,10 @@ export default function Cisco() {
         text="Comtech Associates is a Cisco   in Pakistan, designing, deploying, and supporting Cisco networking, security, and data center technology for banks, government, and enterprises."
         cta="Request A Cisco Solutions Assessment"
       />
+
+      {/* ===== Purple panel block: journey + portfolio (the globe lives here) ===== */}
       <div className="relative isolate">
-        <PurplePanel variant="top">
-          <Image
-            src="/images/globe-spin.webp"
-            alt=""
-            width={520}
-            height={520}
-            className="absolute right-0 top-[1580px] hidden! h-auto w-[460px] max-w-none opacity-50 min-[1101px]:right-[-88px] min-[1101px]:block!"
-          />
-        </PurplePanel>
+        <PurplePanel variant="top" />
 
         {/* A Partnership That Grew Into Something Real */}
         <section className="pb-10 pt-10 lg:pb-0 lg:pt-[40px]!">
@@ -268,18 +364,6 @@ export default function Cisco() {
           </Container>
         </section>
 
-        {/* Seven Confirmed Cisco Credentials */}
-        <section className="pb-10! pt-16 lg:pb-10 lg:pt-[130px]">
-          <Container>
-            <SectionHeading>Four Partner Categories, Three Competencies</SectionHeading>
-            <div className="mx-auto mt-10 flex w-full max-w-[1100px] flex-wrap justify-center gap-6 lg:mt-[56px]">
-              {credentials.map(([a], i) => (
-                <Badge key={a} a={a} isActive={i === 0} />
-              ))}
-            </div>
-          </Container>
-        </section>
-
         {/* The Cisco Portfolio We Deliver */}
         <section className="pb-16 pt-[80px] lg:pb-[125px] lg:pt-[130px]">
           <Container className="pb-16!">
@@ -300,10 +384,55 @@ export default function Cisco() {
           </Container>
 
           {/* desktop: positioned stage with scroll-drawn dashed connectors */}
-          <div className="mt-[55px] hidden px-8 lg:block xl:px-0">
+          <div className="relative mt-[55px] hidden px-8 lg:block xl:px-0">
+            {/* Keep the full globe visible outside the stage's bounds. */}
+            <div
+              aria-hidden
+              className="pointer-events-none absolute inset-y-0 left-[5.104%] -z-10 w-[91.875%] overflow-visible"
+            >
+              <Image
+                src="/images/globe-spin.webp"
+                alt=""
+                width={520}
+                height={520}
+                className="absolute -right-10 -top-40 h-auto w-[460px] max-w-none opacity-50"
+              />
+            </div>
+
             <DeliverStage cards={portfolio} />
           </div>
         </section>
+      </div>
+
+      {/* ===== Cisco credentials: now sits BELOW the globe / purple panel block ===== */}
+      <div className="relative isolate">
+        {/* soft glow so the verified-credentials panel pops */}
+        <div
+          aria-hidden
+          className="pointer-events-none absolute left-1/2 top-[8%] -z-10 hidden h-[700px] w-[1100px] -translate-x-1/2 lg:block"
+          style={{
+            background:
+              "radial-gradient(closest-side, rgba(87,36,216,0.35), rgba(87,36,216,0) 100%)",
+          }}
+        />
+        <section className="mt-20 pb-10 pt-16 lg:pb-10 lg:pt-[40px]">
+          <Container>
+            <CiscoCredentials data={credentials2nd} />
+          </Container>
+        </section>
+
+        {/* OLD section: Four Partner Categories, Three Competencies
+        <section className="pb-10! pt-16 lg:pb-10 lg:pt-[130px]">
+          <Container>
+            <SectionHeading>Four Partner Categories, Three Competencies</SectionHeading>
+            <div className="mx-auto mt-10 flex w-full max-w-[1100px] flex-wrap justify-center gap-6 lg:mt-[56px]">
+              {credentials.map(([a], i) => (
+                <Badge key={a} a={a} isActive={i === 0} />
+              ))}
+            </div>
+          </Container>
+        </section>
+        */}
       </div>
 
       {/* Why Cisco scroll stage */}

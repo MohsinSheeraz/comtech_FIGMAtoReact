@@ -13,6 +13,7 @@ import { HideInAdmin } from "@/components/HideInAdmin";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { AnimGate } from "@/components/AnimGate";
 import { ChunkReload } from "@/components/ChunkReload";
+import { ScrollScaleReveal } from "@/components/ScrollScaleReveal";
 import { PageTransition } from "@/components/PageTransition";
 import { getPostsPage } from "@/lib/posts";
 import { DEFAULT_OG_IMAGE_URL } from "@/lib/og-image";
@@ -96,6 +97,7 @@ export default async function RootLayout({
         <SmoothScroll />{" "}
         <AnimGate />
         <ChunkReload />
+        <ScrollScaleReveal />
         <PageTransition />{" "}
         {/* .site-chrome lets a standalone landing page (e.g. GITEX) hide the site header/footer */}
         <div className="site-chrome contents">

@@ -18,7 +18,7 @@ import { pageMetadata } from "@/lib/page-seo";
 import { DEFAULT_OG_IMAGE_URL } from "@/lib/og-image";
 import { FaCloud, FaCogs, FaNetworkWired, FaShieldAlt } from "react-icons/fa";
 import type { IconType } from "react-icons";
-// import { CeoQuote } from "@/components/CeoQuote";
+import { CeoQuote } from "@/components/CeoQuote";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/", {
@@ -534,9 +534,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* <div>
+      <div>
         <CeoQuote title="A Message from Our CEO" />
-      </div> */}
+      </div>
 
       <section id="partners" className="panel pan-b-new">
         <div className="wrap">

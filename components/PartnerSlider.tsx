@@ -12,7 +12,7 @@ const logos: Logo[] = partnerTabs.flatMap(({ partners }) =>
   }),
 );
 const Card = ({ l }: { l: Logo }) => (
-  <div className="partner-card group/card relative flex h-[108px] w-[170px] shrink-0 flex-col items-center justify-center rounded-[28px] border border-[#5b3bd1]/80 bg-gradient-to-b from-[#05010d] to-[#0b0722] sm:h-[132px] sm:w-[240px] sm:rounded-[40px] gborder-new">
+  <div className="partner-card group/card relative flex h-[108px] w-[170px] shrink-0 flex-col items-center justify-center rounded-[28px] border border-[#5b3bd1]/80 bg-gray-800/50 sm:h-[132px] sm:w-[240px] sm:rounded-[40px] gborder-new cursor-pointer">
     <span aria-hidden className="partner-halo" />
     <span aria-hidden className="partner-wave" />
     <span aria-hidden className="partner-wave partner-wave-2" />

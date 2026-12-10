@@ -51,7 +51,7 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "tp-link",
         name: "TP-Link",
-        logo: "/images/partner-logos/tp-link-official.svg",
+        logo: "/images/TPLINK_Logo_Large.webp",
         text: "Business networking with Omada SDN, wireless access points, switches and routers.",
         buttonText: "Explore TP-Link Solutions",
       },
@@ -71,7 +71,7 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "fortinet",
         name: "Fortinet",
-        logo: "/images/fortinetLogo.png",
+        logo: "/images/partner-logos/fortinet-marquee.png",
         logoSize: "wide",
         text: "Fortinet Advanced Partner. Next-generation firewalls, network security, SD-WAN, SASE and secure access.",
         buttonText: "Explore Fortinet Solutions",
@@ -100,7 +100,7 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "hpe",
         name: "HPE",
-        logo: "/images/partner-logos/hpe.svg",
+        logo: "/images/partner-logos/hpe-wordmark.svg",
         text: "Authorized Partner. ProLiant servers, Alletra storage and GreenLake hybrid cloud infrastructure.",
         buttonText: "Explore HPE Solutions",
       },

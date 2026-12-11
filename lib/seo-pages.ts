@@ -73,6 +73,34 @@ const staticPages: SeoPage[] = [
     aliases: ["/event/itcn-asia-2026"],
   },
   {
+    path: "/case-study",
+    label: "Case Studies",
+    title: "Enterprise IT Case Studies | Comtech Associates",
+    description:
+      "See how Comtech Associates delivers enterprise networking, SD-WAN and data center projects for banks and large organizations.",
+  },
+  {
+    path: "/case-study/bankislami",
+    label: "Case Studies › BankIslami ACI",
+    title: "BankIslami Disaster Recovery on Cisco ACI Case Study | Comtech Associates",
+    description:
+      "Comtech Associates rebuilt BankIslami’s disaster recovery network on Cisco ACI and proved it in a live DR drill.",
+  },
+  {
+    path: "/case-study/samba-bank",
+    label: "Case Studies › Samba Bank SD-WAN",
+    title: "Samba Bank Pan-Pakistan SD-WAN Case Study | Comtech Associates",
+    description:
+      "Comtech Associates connected Samba Bank’s ATMs across Pakistan on a centrally managed SD-WAN.",
+  },
+  {
+    path: "/case-study/karwan-e-hayat",
+    label: "Case Studies › Karwan-e-Hayat Network",
+    title: "Karwan-e-Hayat Network Infrastructure Case Study | Comtech Associates",
+    description:
+      "Comtech Associates built a complete network for Karwan-e-Hayat from an empty facility and continues to support it.",
+  },
+  {
     path: "/industries",
     label: "Industries",
     title: "Industries We Serve in Pakistan | Comtech Associates",

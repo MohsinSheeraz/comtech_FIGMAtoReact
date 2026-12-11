@@ -8,7 +8,7 @@ import { Stats } from "@/components/Stats";
 import { CtaPanel } from "@/components/CtaPanel";
 import { ServiceCard, StatementCard } from "@/components/ServiceCard";
 import { services } from "@/lib/services";
-import { TestimonialCarousel } from "@/components/TestimonialCarousel";
+// import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 import { PartnerSlider } from "@/components/PartnerSlider";
 import { TechnologySection } from "@/components/TechnologySection";
 import { PinnedStory } from "@/components/Pinnedstory";
@@ -75,28 +75,70 @@ const why: [string, string][] = [
   ],
 ];
 
-const fullIndustries: [string, string][] = [
+const fullIndustries: [string, string, string, string][] = [
   [
     "Banking & Financial Services",
     "Mission-critical infrastructure, secure branch connectivity and disaster recovery.",
+    "Learn More",
+    "/industries/banking",
   ],
   [
     "Telecommunications",
     "Carrier-grade networking and infrastructure support.",
+    "Learn More",
+    "/industries/telecom",
   ],
   [
     "Healthcare",
     "Always-on systems that protect patient data and support clinical operations.",
+    "Learn More",
+    "/industries/healthcare",
   ],
   [
     "Government & Public Sector",
     "Secure, standards-aligned infrastructure for public services.",
+    "Learn More",
+    "/industries/government-public-sector",
   ],
-  ["Education", "Campus-wide connectivity, secure access and managed IT."],
+  [
+    "Education",
+    "Campus-wide connectivity, secure access and managed IT.",
+    "Learn More",
+    "/industries/education",
+  ],
   [
     "Enterprise",
     "Multi-site infrastructure and lifecycle support for large organizations.",
+    "Learn More",
+    "/industries/enterprise",
   ],
+];
+
+const ourClients: [string, string, string, string][] = [
+  [
+    "BankIslami Pakistan Limited",
+    "Cisco ACI Fabric for the Disaster Recovery Network",
+    "Comtech Associates deployed and operationalized a Cisco ACI fabric for the bank’s disaster recovery network, migrating Layer 2 and Layer 3 connectivity for the DR site’s servers, chassis and service devices. A full DR drill run on Cisco ACI confirmed the new infrastructure was ready.",
+    "View Case Study",
+  ],
+  [
+    "Samba Bank",
+    "Pan-Pakistan SD-WAN for a Distributed ATM Network",
+    "Comtech Associates delivered an SD-WAN connecting Samba Bank’s ATMs at Aramco petrol pumps across the country. The bank manages a geographically distributed ATM estate with consistent connectivity, stronger performance and centralized control.",
+    "View Case Study",
+  ],
+  [
+    "Karwan-e-Hayat",
+    "A Complete Network, Built From the Ground Up",
+    "Comtech Associates built the full network infrastructure for Karwan-e-Hayat, taking a bare facility to a working, supported network, and continues to provide after-sales support.",
+    "View Case Study",
+  ],
+  // [
+  //   "More Client Success Stories",
+  //   "Explore Our Wider Client Portfolio",
+  //   "From campus Wi-Fi and firewall security to Cisco services and managed support, see how Comtech Associates supports organizations across sectors.",
+  //   "Explore All Case Studies",
+  // ],
 ];
 
 const driveImages = [
@@ -184,16 +226,11 @@ function ResourcesCard({ className = "" }: { className?: string }) {
         Resources
       </h3>
       <p className="mt-5 max-w-[800px] text-[17px] leading-[28px] text-white/75 sm:text-[18px] sm:leading-[30px]">
-        Explore practical case studies, technical insights, industry updates
-        and event highlights from the Comtech team. Find useful perspectives on
-        the technologies and decisions shaping secure, reliable IT environments.
-        Browse proven approaches from real projects, keep up with changes across
-        the industry, and discover how organizations are building resilient
-        infrastructure for what comes next.
+        Case studies, technical insights, industry updates and event highlights.
       </p>
-      {/* <div className="mt-auto pt-6">
-        <Btn href="/blog">Visit the Resource Hub</Btn>
-      </div> */}
+      <div className="mt-auto pt-6">
+        <Btn href="/case-study">Explore All Case Studies</Btn>
+      </div>
     </article>
   );
 }
@@ -205,10 +242,10 @@ export default function Home() {
       <Hero
         eyebrow="ENTERPRISE IT SOLUTIONS"
         title="Your Go-To Enterprise IT Solutions Partner"
-        text="Comtech Associates brings together leading technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions for organizations across Pakistan. From consulting and procurement to implementation, integration and ongoing support, we help enterprises build secure, reliable and future-ready IT environments through one trusted partner."
+        text="Comtech Associates brings together leading technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions for organizations worldwide. From consulting and procurement to implementation, integration and ongoing support, we help enterprises build secure, reliable and future-ready IT environments through one trusted partner."
         primary="Talk to Our Solutions Team"
         secondary="Meet Our Technology Partners"
-        secondaryHref="#partners"
+        secondaryHref="/partners"
         globe
       />
 
@@ -228,9 +265,12 @@ export default function Home() {
             <p className="mb-5 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
               Who We Are
             </p>
-            <h2 className="h2 tracking-tighter! leading-13!">An Infrastructure Partner,
-              <br /> 
-              <span className="-mt-2 gt tracking-tighter! ">Not a Box Supplier</span>
+            <h2 className="h2 tracking-tighter! leading-13!">
+              An enterprise infrastructure partner,
+              <br />
+              <span className="-mt-2 gt tracking-tighter! ">
+                accountable from design to support.
+              </span>
             </h2>
             <span className="bar mt-2!" />
             <p className="text-[18px]! leading-[31px]! tracking-tighter!">
@@ -244,6 +284,11 @@ export default function Home() {
               delivered as one coordinated capability rather than isolated
               projects.
             </p>
+            <p className="text-[18px]! leading-[31px]! tracking-tighter! font-bold">
+              Listen before recommending. Understand before proposing. Solve
+              before selling.
+            </p>
+
             <div className="row" style={{ marginTop: 30 }}>
               <Btn href="/contact-us">Connect with Us</Btn>
               <Btn v="o" href="/services">
@@ -274,7 +319,7 @@ export default function Home() {
               What We Do
             </p>
             <h2 className="text-[30px] font-medium leading-[38px] tracking-tighter sm:text-[40px] sm:leading-[48px]">
-              Four capabilities. One accountable partner.
+              Five capabilities. One accountable partner.
             </h2>
             <p className="mx-auto mt-3 max-w-[720px] text-[16px] leading-[26px] tracking-tight text-white/75 sm:text-[18px] sm:leading-[29px]">
               Each capability is designed to work with the others, so your
@@ -315,7 +360,7 @@ export default function Home() {
             })}
           </div>
           <div className="mt-4">
-            <StatementCard />
+            <StatementCard  />
           </div>
           <div className="mt-6 flex justify-center">
             <ResourcesCard />
@@ -437,13 +482,13 @@ export default function Home() {
             Unified Communications &amp; Collaboration
           </h2>
           <p className="mt-5 max-w-[650px] text-[16px] leading-[28px] text-white/70 sm:text-[18px] sm:leading-[30px]">
-            IP telephony, video conferencing and collaboration platforms
-            from Cisco, Avaya, Poly and Grandstream, integrated with your
-            network and security for a more connected workplace.
+            IP telephony, video conferencing and collaboration platforms from
+            Cisco, Avaya, Poly and Grandstream, integrated with your network and
+            security for a more connected workplace.
           </p>
           <div className="mt-8">
             <Btn v="p" href="/partners">
-              Explore More
+              Explore Unified Communications
             </Btn>
           </div>
         </div>
@@ -511,6 +556,42 @@ export default function Home() {
           }
         />
       </div>
+      <section className="wrap sec mt-12!">
+        <SecHead
+          className="mb-4!"
+          eyebrow="OUR CLIENTS"
+          title={
+            <>Infrastructure Delivered for Organizations That Depend on It</>
+          }
+          sub="Comtech Associates designs, deploys and supports the networks and data center infrastructure that banks and enterprises run on. These are three of the projects we are proud to have delivered."
+        />
+        <div className="card mx-auto mt-20">
+          <div className="grid grid-cols-2 gap-5 p-5 mx-auto">
+            {ourClients.map(([title, subtitle, text, cta], index) => (
+              <div
+                className={`gborder-new card flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""}`}
+                key={title}
+              >
+                <h3 className="h3">{title}</h3>
+                {subtitle && (
+                  <p className="mt-2 text-[18px] leading-[28px] tracking-tighter text-white/90">
+                    {subtitle}
+                  </p>
+                )}
+                <p className="mt-4 text-[18px] leading-[27px] tracking-tighter text-white/75">
+                  {text}
+                </p>
+                {cta && (
+                  <div className="mt-auto pt-8">
+                    <Btn href="/contact-us">{cta}</Btn>
+                  </div>
+                )}
+              </div>
+            ))}
+            <StatementCard className="col-span-1" heading="More Client Success Stories" subheading="Explore Our Wider Client Portfolio" description="From campus Wi-Fi and firewall security to Cisco services and managed support, see how Comtech Associates supports organizations across sectors." ctaLabel="Explore All Case Studies" ctaHref="/case-study"  />
+          </div>
+        </div>
+      </section>
 
       <section className="wrap sec mt-12!">
         <SecHead
@@ -521,20 +602,21 @@ export default function Home() {
         />
         <div className="card mt-0!">
           <div className="g3 p-5">
-            {fullIndustries.map(([title, text], index) => (
+            {fullIndustries.map(([title, text, cta, href], index) => (
               <div
                 className={`gborder-new card p-12 ${index === 0 ? "f" : ""}`}
                 key={title}
               >
                 <h3 className="h3">{title}</h3>
                 <p>{text}</p>
+                <Btn className="mt-5 py-1! px-3!" href={href}>{cta}</Btn>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <div>
+      <div className="mb-20 my-10">
         <CeoQuote title="A Message from Our CEO" />
       </div>
 
@@ -547,9 +629,9 @@ export default function Home() {
           />
         </div>
         <PartnerSlider />
-        <div className="wrap">
+        {/* <div className="wrap">
           <TestimonialCarousel />
-        </div>
+        </div> */}
       </section>
 
       <CtaPanel

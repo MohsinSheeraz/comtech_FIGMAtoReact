@@ -75,10 +75,7 @@ export function Footer() {
               className="h-auto w-[180px]"
             />
             <p className="mt-5 max-w-[420px]! text-[18px] leading-[28px]">
-              Comtech Associates is an enterprise IT solutions partner
-              delivering networking, cybersecurity, data center and managed IT
-              solutions through leading technology partnerships. Karachi,
-              Pakistan.
+              Comtech Associates is an enterprise IT solutions partner delivering networking, cybersecurity, data center, managed IT and unified communications solutions through leading technology partnerships. Karachi, Pakistan.
             </p>
             <div className="mt-6">
               <h4 className="fh mb-5!">

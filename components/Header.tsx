@@ -166,6 +166,11 @@ const nav: NavItem[] = [
         desc: "IT and security insight from our team.",
       },
       {
+        label: "Case Studies",
+        href: "/case-study",
+        desc: "Comtech Associates delivers enterprise networking for banks and large organizations.",
+      },
+      {
         label: "Events",
         href: "/events",
         desc: "Summits and expos where we meet partners.",

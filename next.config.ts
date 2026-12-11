@@ -33,6 +33,8 @@ const nextConfig: NextConfig = {
             { source: "/services/it-resourcing", destination: "/services/managed-it-services", permanent: true },
             { source: "/services/it-asset-lifecycle", destination: "/services/managed-it-services", permanent: true },
             { source: "/services/desktop-support", destination: "/services/managed-it-services", permanent: true },
+            { source: "/case-studies", destination: "/case-study", permanent: true },
+            { source: "/case-studies/:path*", destination: "/case-study/:path*", permanent: true },
             { source: "/index", destination: "/", permanent: true },
             { source: "/favicon.ico", destination: "/icon", permanent: true },
         ];

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { ReactNode } from "react";
 import { Btn } from "./Button";
 import { LiquidBg } from "@/components/LiquidBg";
 
@@ -50,21 +51,45 @@ export const ServiceCard = ({
   </article>
 );
 
-export const StatementCard = ({ className = "" }: { className?: string }) => (
+type StatementCardProps = {
+  className?: string;
+  heading?: ReactNode;
+  subheading?: ReactNode;
+  description?: ReactNode;
+  ctaHref?: string;
+  ctaLabel?: ReactNode;
+};
+
+const DEFAULT_STATEMENT =
+  "We bring four connected disciplines together because modern IT infrastructure works as one system, not four separate problems. Our network, security, data center and IT operations are designed to work together.";
+
+export const StatementCard = ({
+  className = "",
+  heading = DEFAULT_STATEMENT,
+  subheading,
+  description,
+  ctaHref = "/contact-us",
+  ctaLabel = "Connect with Us",
+}: StatementCardProps) => (
   <article className={`h-96 p-10! gap-5! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center ${className}`}>
     <LiquidBg />
-    <h2 className="h2 relative z-10">
-      We bring four connected disciplines together because modern IT
-      infrastructure works as one system, not four separate problems. Our
-      network, security, data center and IT operations are designed to work
-      together.
-    </h2>
-    <div className="relative z-10">
+    <h2 className="h2 relative z-10">{heading}</h2>
+    {subheading && (
+      <p className="relative z-10 flex-none! -mt-2 text-[18px]! leading-[28px]! font-medium! text-white/90">
+        {subheading}
+      </p>
+    )}
+    {description && (
+      <p className="relative z-10 flex-none! max-w-[520px] text-[16px]! leading-[26px]! text-white/75">
+        {description}
+      </p>
+    )}
+    <div className="relative z-10 mt-auto">
       <Btn
         className="bg-white! text-gray-700! hover:bg-[var(--g)]! hover:text-white!"
-        href="/contact-us"
+        href={ctaHref}
       >
-        Connect with Us
+        {ctaLabel}
       </Btn>
     </div>
   </article>

@@ -1,25 +1,33 @@
 "use client";
 import { useState } from "react";
+import { Btn } from "./Button";
 
 const items = [
   {
     type: "Customer testimonial",
     quote:
-      "“Comtech's Cisco ACI deployment gave our data center the speed and simplicity we needed. The centralized visibility and control have made a real difference in how confidently we can scale.”",
+      "“Comtech Associates delivered a Cisco ACI data center deployment with a disaster recovery network migration for BankIslami.”",
     name: "Bank Islami",
     title: "Unleashing the Power of Cisco ACI",
   },
   {
     type: "Customer testimonial",
     quote:
-      "“Comtech's SD-WAN rollout has strengthened connectivity across every branch and made our digital transformation feel achievable, not just aspirational.”",
+      "“Comtech Associates deployed Fortinet Secure SD-WAN for Karakoram Bank (KCBL), linking branch locations over encrypted connections.”",
     name: "Karakoram Bank",
     title: "Fortinet Secure SD-WAN Deployment",
   },
   {
     type: "Customer testimonial",
     quote:
-      "“Comtech didn't just build our network and leave. They've stayed with us since, keeping everything running smoothly. That kind of after-sales support is rare.”",
+      "“Customer challenge: data center infrastructure required modernization and improved operational visibility.”",
+    name: "Karwan-e-Hayat",
+    title: "Complete Network Infrastructure Deployment",
+  },
+  {
+    type: "Customer testimonial",
+    quote:
+      "“Technology solution: Cisco Application Centric Infrastructure (ACI) deployment with a disaster recovery network migration.”",
     name: "Karwan-e-Hayat",
     title: "Complete Network Infrastructure Deployment",
   },
@@ -72,6 +80,8 @@ export function TestimonialCarousel() {
           {String(items.length).padStart(2, "0")}
           <span className="ml-3 text-white/35">Customer testimonials</span>
         </p>
+
+        <Btn className="mt-5 w-auto lg:w-1/3 text-center" href="/case-study">View Case Study </Btn>
       </div>
 
       <div className="relative flex min-h-[390px] flex-col justify-between overflow-hidden rounded-[30px] border border-white/10 bg-[linear-gradient(145deg,rgba(54,24,108,0.48),rgba(12,10,19,0.94)_55%)] p-6 shadow-[0_24px_80px_rgba(27,10,62,0.22)] sm:min-h-[420px] sm:rounded-[36px] sm:p-10 lg:p-12">
@@ -80,9 +90,9 @@ export function TestimonialCarousel() {
           aria-atomic="true"
           className={`relative flex flex-1 flex-col justify-center transition-opacity duration-200 ${show ? "opacity-100" : "opacity-0"}`}
         >
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[.16em] text-white/55">
+          {/* <p className="mb-3 text-xs font-semibold uppercase tracking-[.16em] text-white/55">
             {t.type}
-          </p>
+          </p> */}
           <p className="max-w-[760px] text-[20px] leading-[1.65] tracking-[-.04em] sm:text-[24px] sm:leading-[1.6]">
             {t.quote}
           </p>

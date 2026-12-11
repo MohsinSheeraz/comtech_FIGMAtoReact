@@ -75,9 +75,9 @@ export default function About() {
               Technology Partnerships That Work as One
             </h2>
             <p className="mx-auto mt-3 max-w-[900px] text-[16px] leading-[26px] tracking-tight text-white/85 sm:text-[18px] sm:leading-[29px]">
-              15 leading technology partners, one accountable team. Comtech
-              Associates designs, deploys, and supports the combined solution,
-              so your network, security, data center, and communications work
+              Fifteen leading technology partners, one accountable team. Comtech
+              Associates designs, deploys and supports the combined solution, so
+              your network, security, data center and communications work
               together.
             </p>
             <Btn href="/partners" v="o" className="mt-5">
@@ -119,9 +119,9 @@ export default function About() {
               15 technology partners in total.
               <br />
               <br />
-              We deliver cybersecurity, networking, data center, managed IT and
-              software development as one connected practice: we design it,
-              secure it and support it for as long as our clients need us.
+              We deliver cybersecurity, networking, data center, and managed IT
+              as one connected practice: we design it, secure it and support it
+              for as long as our clients need us.
               <br />
               <br />
               Listen before recommending. Understand before proposing. Solve
@@ -157,7 +157,7 @@ export default function About() {
             title="What We Do"
             sub="We work across four connected disciplines because modern IT infrastructure isn't four separate problems; it's one system."
           />
-          <div className="g3">
+          <div className="grid grid-cols-3 gap-5">
             {services.map((c) => (
               <ServiceCard
                 className="gborder-new bg-transparent!"
@@ -165,12 +165,12 @@ export default function About() {
                 {...c}
               />
             ))}
-            <StatementCard className="col-span-full" />
+            <StatementCard className="col-span-2" />
           </div>
         </section>
       </div>
 
-      <div className="relative overflow-x-clip">
+      <div className="relative overflow-x-clip mt-40">
         <Glow className="bottom-[8%] -left-[150px] size-[600px]" />
         <CeoQuote title="The Faces Behind The Work" showLeadershipLink wide />
       </div>

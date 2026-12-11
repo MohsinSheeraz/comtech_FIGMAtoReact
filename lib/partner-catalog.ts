@@ -2,6 +2,7 @@ export type Partner = {
   slug: string;
   name: string;
   logo?: string;
+  cardLogo?: string;
   logoText?: string;
   logoSize?: "standard" | "wide";
   buttonText?: string;
@@ -72,6 +73,7 @@ export const partnerTabs: PartnerTab[] = [
         slug: "fortinet",
         name: "Fortinet",
         logo: "/images/partner-logos/fortinet-marquee.png",
+        cardLogo: "/images/fortinetLogo.png",
         logoSize: "wide",
         text: "Fortinet Advanced Partner. Next-generation firewalls, network security, SD-WAN, SASE and secure access.",
         buttonText: "Explore Fortinet Solutions",

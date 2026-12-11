@@ -21,9 +21,9 @@ function PartnerCard({ p }: { p: Partner }) {
         >
 
           <span className="absolute left-[23px] top-0 flex h-[78px] w-[150px] -translate-y-1/2 items-center justify-center rounded-2xl border border-[#e5e7eb] bg-[#f7f7f5] px-4 py-3">
-            {p.logo ? (
+            {p.cardLogo ?? p.logo ? (
               <Image
-                src={p.logo}
+                src={(p.cardLogo ?? p.logo)!}
                 alt={`${p.name} logo`}
                 width={140}
                 height={56}

@@ -21,6 +21,12 @@ export type PartnerDetailData = {
   hero: { title: ReactNode; text: ReactNode; cta: string };
   intro: { title: ReactNode; paragraphs: string[]; tagline: string };
   audience: { title: ReactNode; sub?: string; items: Card[] };
+  comparisonTable?: {
+    subtitle: string;
+    leftHeader: string;
+    rightHeader: string;
+    rows: [string, string][];
+  };
   layers: { title: ReactNode; sub: string; items: Card[] }; // EVEN number of cards
   why: { title: ReactNode; items: Card[] }; // 4 cards (numbered 01-04)
   beforeFaq?: {
@@ -61,9 +67,11 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
               <p key={p}>{p}</p>
             ))}
           </div>
-          <p className="mt-6 text-center text-[18px] font-bold leading-[32px] text-white lg:mt-[34px] lg:text-[20px]">
-            {d.intro.tagline}
-          </p>
+          {d.intro.tagline && (
+            <p className="mt-6 text-center text-[18px] font-bold leading-[32px] text-white lg:mt-[34px] lg:text-[20px]">
+              {d.intro.tagline}
+            </p>
+          )}
         </Container>
       </section>
 
@@ -95,7 +103,44 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         />
 
         {/* audience */}
-        {d.audience.items.length > 0 && (
+        {d.comparisonTable ? (
+          <section className="pb-10 pt-10 lg:pb-0 lg:pt-[60px]">
+            <Container>
+              <p className="mb-6 italic text-[15px] leading-6 text-white/70 md:text-[17px]">
+                {d.comparisonTable.subtitle}
+              </p>
+              <div className="overflow-x-auto rounded-[24px] border border-[#2a2a2a] bg-[#080808] p-[10px]">
+                <table className="w-full min-w-[720px] table-fixed border-collapse overflow-hidden rounded-[16px] text-left">
+                  <thead>
+                    <tr>
+                      <th className="h-[52px] w-[38%] bg-[#242424] px-[10px] text-[15px] font-bold leading-5 text-white md:px-[14px] md:text-[16px]">
+                        {d.comparisonTable.leftHeader}
+                      </th>
+                      <th className="h-[52px] w-[62%] bg-gradient-to-r from-[#4b2bb2] to-[#2e1d74] px-[10px] text-[15px] font-bold leading-5 text-white md:px-[14px] md:text-[16px]">
+                        {d.comparisonTable.rightHeader}
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {d.comparisonTable.rows.map(([left, right], index) => (
+                      <tr
+                        key={left}
+                        className={index % 2 === 0 ? "bg-[#111111]" : "bg-[#0c0c0c]"}
+                      >
+                        <td className="border-t border-[#252525] px-[10px] py-[12px] text-[14px] leading-[24px] text-white/70 md:px-[14px] md:text-[16px] md:leading-[26px]">
+                          {left}
+                        </td>
+                        <td className="border-t border-[#252525] px-[10px] py-[12px] text-[14px] leading-[24px] text-[#b9a9ef] md:px-[14px] md:text-[16px] md:leading-[26px]">
+                          {right}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </Container>
+          </section>
+        ) : d.audience.items.length > 0 && (
           <section className="pb-10 pt-16 lg:pb-0 lg:pt-[110px]">
             <Container>
               <SectionHeading>{d.audience.title}</SectionHeading>
@@ -220,7 +265,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         </section>
       </div>
 
-      <CtaPanel title={d.cta.title} text={d.cta.text} label="Request a Grandstream Network Assessment" />
+      <CtaPanel title={d.cta.title} text={d.cta.text} label={d.cta.label} />
     </main>
   );
 }

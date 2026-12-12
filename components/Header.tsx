@@ -430,7 +430,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
       </div>
 
       <div className="hdr-cta flex items-center gap-3" onMouseEnter={hideNow}>
-        <Btn v="o" href="/admin">
+        <Btn v="o" href="/admin" className="support-login">
           Support Login
         </Btn>
         <Btn v="p" href="/contact-us">
@@ -510,7 +510,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
             ),
           )}
           <div className="mnav-cta">
-            <Btn v="o" href="/admin">
+            <Btn v="o" href="/admin" className="support-login">
               Support Login
             </Btn>
             <Btn v="p" href="/contact-us">

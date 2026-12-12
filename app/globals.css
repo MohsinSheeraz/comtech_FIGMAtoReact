@@ -2877,3 +2877,11 @@ button.btn.p::after {
 @media (prefers-reduced-motion: reduce) {
   [style*="credIn"], .\[animation\:credIn_\.45s_ease_both\] { animation: none !important; }
 }
+
+/* Support Login (outlined) turns purple on hover, like the main buttons */
+a.btn.o.support-login:hover,
+a.btn.o.support-login:focus-visible {
+  background: #5522d6;
+  border-color: #7b55e0;
+  color: #fff;
+}

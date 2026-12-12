@@ -3,6 +3,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { squareRows, type Block, type TextSizes } from "@/lib/post-code";
 import { blockGap, textProps } from "@/components/PostBlock";
+import { parsePaste } from "@/lib/paste-blocks";
 
 export type EBlock = Block & { id: string };
 
@@ -306,6 +307,26 @@ export function BlockEditor({
     // paste a table or a picture into a text block; plain text is handled by onText
     const onPasteText = (e: React.ClipboardEvent, i: number) => {
         const pic = [...e.clipboardData.files].find((f) => f.type.startsWith("image/"));
+        // a copied article: headings, paragraphs, lists, quotes, tables and pictures keep their shape
+        const doc = pic ? null : parsePaste(e.clipboardData);
+        if (doc) {
+            e.preventDefault();
+            const urls: [string, string][] = [];
+            const made = toEBlocks(doc).map((b) => {
+                if (b.t === "img" && /^https?:\/\//i.test(b.src)) {
+                    urls.push([b.id, b.src]);
+                    return { ...b, src: "" } as EBlock;
+                }
+                return b;
+            });
+            const cur = latest.current[i];
+            const blank = "text" in cur && !cur.text.trim();
+            const next = [...latest.current];
+            next.splice(blank ? i : i + 1, blank ? 1 : 0, ...made);
+            onChange(next);
+            urls.forEach(([id, u]) => void fill(id, u));
+            return;
+        }
         const rows = pic ? null : tableFromClipboard(e.clipboardData);
         if (!pic && !rows) return;
         e.preventDefault();

@@ -7,6 +7,7 @@ import { DeliverStage } from "@/components/DeliverStage";
 import { WhyCisco } from "@/components/WhyCisco";
 import { PinnedFaq } from "@/components/PinnedFaq";
 import { CtaPanel } from "@/components/CtaPanel";
+import { Btn } from "@/components/Button";
 import { PartnerHero } from "@/components/PartnerHero";
 import { PartnerLockup } from "@/components/PartnerLockup";
 import {
@@ -232,6 +233,18 @@ const whyCisco = [
     title: "Skills Pipeline",
     text: "Through Cisco Networking Academy, Cisco reported 3.09 million learners in fiscal 2021 and more than 15 million participants since 1997, across 180 countries. A deep talent pool helps organizations hire people trained on Cisco technology.",
   },
+];
+
+const ccnpPros: [string, string, string][] = [
+  ["CCNP ENTERPRISE", "Jibran Rufi", "Valid through January 2029"],
+  ["CCNP ENTERPRISE", "Shariq Ali Farooq", "Valid through December 2028"],
+  ["CCNP SECURITY", "Ali Zain", "Valid through May 2029"],
+  ["CCNP SECURITY", "Daniyal Khan", "Valid through April 2029"],
+  ["CCNP SECURITY", "Jibran Rufi", "Valid through April 2029"],
+  ["CCNP SECURITY", "Misbah Khan", "Valid through April 2029"],
+  ["CCNP SECURITY", "Muhammad Irfan Ghauri", "Valid through May 2029"],
+  ["CCNP SECURITY", "Muhammad Rehan Zaheer", "Valid through May 2029"],
+  ["CCNP SECURITY", "Shariq Ali Farooq", "Valid through May 2029"],
 ];
 
 const whyComtech = [
@@ -525,6 +538,49 @@ export default function Cisco() {
                   </p>
                 </GlowCard>
               ))}
+            </div>
+          </Container>
+        </section>
+
+        {/* CCNP Certified Professionals */}
+        <section className="relative pb-0 pt-20 lg:pt-[150px]">
+          <Container>
+            <SectionHeading>CCNP Certified Professionals</SectionHeading>
+            <SectionIntro
+              intro="Professional-level Cisco expertise in enterprise networking and security, held in-house."
+              className="mt-4 lg:mt-[24px]"
+            />
+            <SectionIntro
+              intro="CCNP is the professional tier of Cisco’s certification path. It validates the skills to design, deploy and troubleshoot complex enterprise networks and security environments. Seven Comtech Associates professionals hold nine active CCNP certifications across Enterprise and Security, so the team that plans your environment is qualified to build and support it."
+              className="mt-4 max-w-4xl! lg:mt-[16px]"
+            />
+
+            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:mt-[56px] lg:grid-cols-4 lg:gap-[28px]">
+              {ccnpPros.map(([track, name, valid], i) => (
+                <GlowCard key={`${name}-${i}`} className="h-full">
+                  <div className="flex h-full flex-col items-center text-center">
+                    <p className="text-[12px] font-semibold uppercase tracking-[.16em] text-[#c2a4ff]">
+                      {track}
+                    </p>
+                    <h3 className="mt-4 text-[22px] font-medium leading-[28px] text-white">
+                      {name}
+                    </h3>
+                    <p className="mt-3 text-[15px] leading-6 text-white/70">
+                      {valid}
+                    </p>
+                  </div>
+                </GlowCard>
+              ))}
+            </div>
+
+            <p className="mt-10 text-center text-[16px] leading-7 text-white lg:text-[18px]">
+              Every certification shown here is issued by Cisco and can be
+              verified with Cisco.
+            </p>
+            <div className="mt-6 flex justify-center">
+              <Btn v="p" href="/contact-us">
+                Speak With Our Cisco Team
+              </Btn>
             </div>
           </Container>
         </section>

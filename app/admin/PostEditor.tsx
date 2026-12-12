@@ -29,6 +29,7 @@ import {
   toEBlocks,
   type EBlock,
 } from "@/app/admin/BlockEditor";
+import { parsePaste } from "@/lib/paste-blocks";
 
 type Result = { ok: true; slug: string } | { ok: false; error: string } | null;
 type Device = "desktop" | "tablet" | "mobile";
@@ -265,6 +266,28 @@ export function PostEditor({
         ...(k === "title" && !slugTouched && !edit ? { slug: slugify(v) } : {}),
       }));
     };
+
+  /* pasting a whole article into the title or intro box: the first heading becomes the title,
+     the first paragraph the intro, everything after it goes into the body blocks */
+  const pasteArticle = (e: React.ClipboardEvent) => {
+    const doc = parsePaste(e.clipboardData);
+    if (!doc || doc.length < 2) return;
+    e.preventDefault();
+    let rest = doc.filter((b) => b.t !== "img"); // pictures are added from inside the body editor
+    if (!f.title.trim()) {
+      const hi = rest.findIndex((b) => b.t === "h1" || b.t === "h2" || b.t === "h3");
+      if (hi === 0 && "text" in rest[0]) {
+        const t = rest[0].text;
+        rest = rest.slice(1);
+        set("title")({ target: { value: t } } as React.ChangeEvent<HTMLTextAreaElement>);
+      }
+    }
+    if (!intro.trim() && rest.length && rest[0].t === "p") {
+      setIntro(rest[0].text);
+      rest = rest.slice(1);
+    }
+    if (rest.length) setBlocks((cur) => [...cur, ...toEBlocks(rest)]);
+  };
 
   const pick = (e: React.ChangeEvent<HTMLInputElement>) => {
     const x = e.target.files?.[0] ?? null;
@@ -1127,6 +1150,7 @@ export function PostEditor({
                     <article className="leadership-border rounded-[30px] p-6 sm:p-10">
                       <AutoText
                         aria-label="Post title"
+                        onPaste={pasteArticle}
                         value={f.title}
                         placeholder="Post title"
                         onChange={(e) =>
@@ -1141,6 +1165,7 @@ export function PostEditor({
                       />
                       <AutoText
                         aria-label="Intro paragraph"
+                        onPaste={pasteArticle}
                         value={intro}
                         placeholder="Intro paragraph…"
                         onChange={(e) =>

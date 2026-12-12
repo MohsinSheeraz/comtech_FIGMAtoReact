@@ -63,7 +63,7 @@ const services: { title: string; text: string; bullets?: string[] }[] = [
 const procurement = [
   {
     title: "Cisco Partner",
-    text: "Seven confirmed Cisco credentials, including Networking, Security, Services, and Cloud and AI Infrastructure.",
+    text: "Networking, Security, Services, and Cloud and AI Infrastructure categories.",
   },
   {
     title: "Huawei Authorized Partner",
@@ -83,7 +83,7 @@ const steps: [string, string, string][] = [
   [
     "01",
     "We Scope",
-    "A written assessment of your environment, requirements, and constraints.",
+    "A written assessment of your environment, requirements and constraints.",
   ],
   [
     "02",
@@ -140,24 +140,24 @@ const faq: [string, string][] = [
   ],
   [
     "Is Comtech Associates a recognized technology partner?",
-    "Yes. Comtech Associates is a Cisco   and a Huawei Loyalty Partner, with Fortinet and other vendor partnerships across its 15 technology partners.",
+    "Yes. Comtech Associates works with 15 technology partners, including Cisco, Huawei and Fortinet. See the Technology Partners page for each partnership.",
   ],
 ];
 
 const related = [
   {
     title: "Cybersecurity",
-    text: "Managed security, SOC monitoring, and protection for public-sector systems.",
+    text: "Managed security and SOC monitoring for sensitive public data.",
     href: "/services/cyber-security",
   },
   {
     title: "Network & IT Infrastructure",
-    text: "Secure department, facility, and multi-site connectivity.",
+    text: "Department, campus and multi-site connectivity.",
     href: "/services/networking-it-infrastructure",
   },
   {
     title: "IT & Managed Services",
-    text: "Helpdesk, desktop support, monitoring, and ongoing operations.",
+    text: "Helpdesk, desktop support, asset lifecycle and staff augmentation.",
     href: "/services/managed-it-services",
   },
 ];
@@ -183,7 +183,7 @@ export default function Government() {
           </>
         }
         text="Comtech Associates delivers government IT infrastructure, security and managed IT services for government agencies and public entities, specified clearly, delivered to scope and documented at every stage."
-        primary="Request a Public Sector IT Assessment"
+        primary="Request a Public Sector IT Consultation"
         // secondary="Explore our Services"
       />
       <Stats items={stats} interactive />

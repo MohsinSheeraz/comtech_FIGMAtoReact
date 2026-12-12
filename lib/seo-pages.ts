@@ -17,7 +17,7 @@ const staticPages: SeoPage[] = [
     label: "Home",
     title: "Enterprise IT Solutions Partner | Comtech Associates",
     description:
-      "Comtech Associates delivers enterprise networking, cybersecurity, AI data center and managed IT solutions through leading technology partnerships.",
+      "Comtech Associates delivers enterprise networking, cybersecurity, data center and managed IT solutions through leading technology partnerships.",
   },
   {
     path: "/about-us",
@@ -43,7 +43,7 @@ const staticPages: SeoPage[] = [
   {
     path: "/events",
     label: "Events",
-    title: "Events &amp; Highlights | Comtech Associates",
+    title: "Events & Highlights | Comtech Associates",
     description:
       "Event highlights from Comtech Associates: ITCN Asia, Cisco Partner Summit and partner events with leading technology providers.",
     aliases: ["/event"],
@@ -51,9 +51,9 @@ const staticPages: SeoPage[] = [
   {
     path: "/events/cisco-partner-summit-2026",
     label: "Events › Cisco Partner Summit 2026",
-    title: "Cisco Partner Summit 2026 Recap | Comtech Associates",
+    title: "Cisco Partner Summit 2026 Highlights | Comtech",
     description:
-      "A recap of Comtech Associates CEO Farooq Zaheer’s participation in Cisco Partner Summit 2026 in Vancouver, 26–28 October.",
+      "Highlights from Cisco Partner Summit 2026 in Vancouver, where Comtech Associates CEO Farooq Zaheer joined Cisco’s global partner community.",
     aliases: ["/event/cisco-partner-summit-2026"],
   },
   {
@@ -153,12 +153,26 @@ const staticPages: SeoPage[] = [
     path: "/leadership",
     label: "Leadership",
     title: "Leadership | Comtech Associates",
-    description: "Meet the leadership team behind Comtech Associates, an enterprise networking,cybersecurity and IT infrastructure partner.",
+    description: "Meet the leadership team behind Comtech Associates, an enterprise networking, cybersecurity and IT infrastructure partner.",
+  },
+  {
+    path: "/awards",
+    label: "Awards",
+    title: "Awards and Recognition | Comtech Associates",
+    description:
+      "Comtech Associates has received recognition from Cisco and Fortinet since 2024, including One Cisco Partner of the Year at Cisco Partner Summit 2026.",
+  },
+  {
+    path: "/careers",
+    label: "Careers",
+    title: "Careers | Comtech Associates",
+    description:
+      "Build your future with Comtech Associates. Explore open roles in enterprise networking, cybersecurity and IT infrastructure.",
   },
   {
     path: "/partners",
     label: "Partners",
-    title: "Technology Partners | Comtech Associates",
+    title: "Technology Partners in Pakistan | Comtech Associates",
     description:
       "Comtech Associates works with 15 leading technology partners across networking, cybersecurity, data center and communications.",
   },
@@ -167,7 +181,7 @@ const staticPages: SeoPage[] = [
     label: "Partners › Avaya",
     title: "Avaya Partner in Pakistan | Comtech Associates",
     description:
-      "Avaya IP telephony and contact center solutions in Pakistan from Comtech Associates, an authorized Avaya partner.",
+      "Avaya IP telephony, unified communications and contact center solutions in Pakistan from Comtech Associates, an authorized Avaya partner.",
   },
   {
     path: "/partners/broadcom",
@@ -195,7 +209,7 @@ const staticPages: SeoPage[] = [
     label: "Partners › Dlink",
     title: "D-Link Partner in Pakistan | Comtech Associates",
     description:
-      "Comtech Associates is an authorized D-Link partner in Pakistan, supplying switches, Wi-Fi, IP cameras and storage with design and after-sales support.",
+      "Genuine D-Link switches, access points, IP cameras and NAS in Pakistan, with design and after-sales support from Comtech Associates.",
     aliases: ["/partners/dlink"],
   },
   {
@@ -231,22 +245,22 @@ const staticPages: SeoPage[] = [
     label: "Partners › Huawei",
     title: "Huawei Partner in Pakistan | Comtech Associates",
     description:
-      "Comtech Associates is an authorized Huawei partner in Pakistan, delivering Wi-Fi 6 networks, data center, security and enterprise connectivity.",
+      "Huawei Wi-Fi 6, data center, security and GPON solutions in Pakistan, deployed and supported by Comtech Associates, an authorized Huawei partner.",
   },
   {
     path: "/partners/kaspersky",
     label: "Partners › Kaspersky",
     title: "Kaspersky Partner | Comtech Associates",
     description:
-      "Comtech Associates is an Authorized Kaspersky Partner, deploying and managing Kaspersky protection from the endpoint to the plant floor.",
+      "Kaspersky endpoint, EDR, mail, cloud and industrial security in Pakistan, deployed and managed by Comtech Associates, an authorized partner.",
   },
   {
     path: "/partners/hp-poly",
     label: "Partners › HP Poly",
     title:
-      "HP Poly (formerly Polycom) Partner in Pakistan | Comtech Associates",
+      "Polycom (HP Poly) Partner in Pakistan | Comtech",
     description:
-      "HP Poly headsets, video conferencing and conference phones in Pakistan, installed and supported by Comtech Associates.",
+      "Polycom (HP Poly) headsets, video conferencing and conference phones in Pakistan, installed and supported by Comtech Associates.",
     aliases: ["/partners/polycom"],
   },
   {
@@ -261,7 +275,7 @@ const staticPages: SeoPage[] = [
     label: "Partners › Tp Link",
     title: "TP-Link Partner in Pakistan | Comtech Associates",
     description:
-      "Comtech Associates is an authorized TP-Link partner in Pakistan, delivering Omada, Deco and JetStream networking with expert support.",
+      "Omada, Deco and JetStream networking in Pakistan, with Wi-Fi audits and installation from Comtech Associates, an authorized TP-Link partner.",
   },
   {
     path: "/partners/ubiquiti",
@@ -280,7 +294,7 @@ const staticPages: SeoPage[] = [
   {
     path: "/services",
     label: "Services",
-    title: "Enterprise IT Services | Comtech Associates",
+    title: "Enterprise IT Services in Pakistan | Comtech Associates",
     description:
       "Networking, cybersecurity, data center and managed IT solutions from Comtech Associates, an enterprise IT solutions partner.",
   },
@@ -317,6 +331,13 @@ const staticPages: SeoPage[] = [
     title: "IT & Managed Services in Pakistan | Comtech Associates",
     description:
       "IT staff augmentation, asset lifecycle management, desktop support, licensing, warranty and after-sales support from Comtech Associates.",
+  },
+  {
+    path: "/services/licensing-support-turnkey",
+    label: "Services › Licensing, Support & Turnkey Deployment",
+    title: "IT Licensing, Support & Turnkey Deployment | Comtech",
+    description:
+      "Enterprise IT licensing, warranty, technical support and turnkey deployment from Comtech Associates, from procurement to ongoing support.",
   },
   {
     path: "/terms-and-conditions",

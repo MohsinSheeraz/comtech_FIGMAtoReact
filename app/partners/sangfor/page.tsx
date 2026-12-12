@@ -28,7 +28,7 @@ const data: PartnerDetailData = {
         full stack in Pakistan.
       </>
     ),
-    cta: " Request a Sangfor Security Assessment",
+    cta: "Request a Sangfor Security Assessment",
   },
   intro: {
     title: <>Integrated protection for distributed businesses.</>,
@@ -125,7 +125,7 @@ const data: PartnerDetailData = {
   },
   status: {
     title: "Authorized, integrated, across five sectors.",
-    sub: "Three facts at a glance",
+    sub: "Three facts at a glance.",
     stats: [
       { big: "Authorized", small: "Sangfor Partner" },
       { big: "5", small: "Sangfor solution families we deliver" },
@@ -163,7 +163,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Secure today. Lead tomorrow?",
+    title: "Secure today. Lead tomorrow.",
     text: "Request an assessment, and we’ll show you how Sangfor can modernize legacy systems, move you to the cloud and harden your endpoints.",
     label: "Request a Sangfor Security Assessment",
   },

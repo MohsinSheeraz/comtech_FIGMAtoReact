@@ -63,7 +63,7 @@ export const itcn = {
 
   comtechTeam: {
     label: "Leadership",
-    title: "The Comtech Team",
+    title: "The Comtech Associates Team",
     people: [
       { name: "Muhammad Farooq Zaheer", role: "CEO", image: "/images/FarooqZaheer_Small.webp" },
       { name: "Rehan Shaikh", role: "Director Sales", image: "/images/RehanSheikh_Small.webp" },

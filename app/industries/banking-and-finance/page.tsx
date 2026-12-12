@@ -33,7 +33,7 @@ const services = [
     bullets: [
       "24/7 monitoring and incident response",
       "Bank IT solutions planning and IT consulting for banking operations",
-      "Asset lifecycle management and after-sales support",
+      "Asset lifecycle management, licensing and after-sales support",
     ],
   },
   {
@@ -41,14 +41,15 @@ const services = [
     text: "Cybersecurity for banks is a daily discipline, not an annual audit. Comtech Associates builds and runs banking cyber security around the threats financial institutions actually face, with information security for banks designed in from the start.",
     bullets: [
       "Next-generation firewalls and Fortinet-based network protection",
-      "24/7 Security Operations Center monitoring",
+      "24/7 security operations monitoring",
       "Cybersecurity solutions for banks, from endpoint to email to the network edge",
       "Security assessments and compliance-aligned hardening",
+      "Designs that support applicable State Bank of Pakistan (SBP) information security and resilience requirements",
     ],
   },
   {
     title: "Bank Data Center and Disaster Recovery",
-    text: "A bank data center has to be fast, resilient, and recoverable. Comtech Associates designs, migrates, and supports data center environments on Cisco and HPE, with disaster recovery planned before it's needed.",
+    text: "A bank data center has to be fast, resilient and recoverable. Comtech Associates designs, migrates and supports data center environments on Cisco, HPE, Dell and Huawei platforms, with backup and disaster recovery planned before it is needed.",
     bullets: [
       "Cisco ACI data center design and deployment",
       "Disaster recovery network migration",
@@ -60,7 +61,7 @@ const services = [
     text: "Every branch should behave like part of one network. Comtech Associates connects branches over encrypted, centrally managed links.",
     bullets: [
       "Fortinet Secure SD-WAN across branch locations",
-      "Branch switching, wireless, and banking IT systems integration",
+      "Branch switching, wireless and banking IT systems integration",
       "Centralized visibility across every site",
     ],
   },
@@ -126,7 +127,7 @@ const faq: [string, string][] = [
   ],
   [
     "How does Comtech Associates approach cybersecurity in banking?",
-    "As an ongoing operation: firewalls and endpoint protection, 24/7 SOC monitoring, and security assessments, designed around cybersecurity in banking threats and compliance needs.",
+    "As an ongoing operation: firewalls and endpoint protection, 24/7 monitoring and security assessments, designed around banking threats and compliance needs.",
   ],
   [
     "Can Comtech Associates migrate a bank data center without disrupting operations?",
@@ -181,7 +182,7 @@ export default function BankingAndFinance() {
           </>
         }
         text="Comtech Associates delivers IT services for banking: networking, cybersecurity, data center and managed IT support for institutions where uptime and compliance are not optional."
-        primary="Request a Banking IT Assessment"
+        primary="Request a Banking IT Consultation"
         // secondary="Explore our Services"
       />
 
@@ -222,7 +223,7 @@ export default function BankingAndFinance() {
         <section className="wrap sec mt-16!">
           <SecHead
             title="Proven in Enterprise Banking"
-            sub="Two documented bank deployments, delivered by Comtech Associates."
+            sub="Featured mission-critical infrastructure deployments delivered by Comtech Associates for leading financial institutions."
           />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
             {deployments.map((deployment) => (
@@ -240,14 +241,14 @@ export default function BankingAndFinance() {
         </section>
 
         <section className="wrap sec mt-16!">
-          <SecHead title="How We Get Your Bank Secure and Stable" />
+          <SecHead title="How We Keep Your Bank Secure and Stable" />
           <HowWeWork steps={steps} />
         </section>
 
         <section className="wrap sec mt-16!">
           <SecHead
             title="Built Around the Standards Banks Answer To"
-            sub="Delivery practices are aligned to PCI DSS and ISO 27001 requirements, and applied to the frameworks your institution actually reports against."
+            sub="Delivery practices are aligned to PCI DSS requirements and applied to the frameworks your institution reports against."
           />
         </section>
 

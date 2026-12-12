@@ -16,7 +16,13 @@ import { Reveal } from "@/components/Reveal";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/page-seo";
 import { DEFAULT_OG_IMAGE_URL } from "@/lib/og-image";
-import { FaCloud, FaCogs, FaNetworkWired, FaShieldAlt } from "react-icons/fa";
+import {
+  FaCloud,
+  FaCogs,
+  FaKey,
+  FaNetworkWired,
+  FaShieldAlt,
+} from "react-icons/fa";
 import type { IconType } from "react-icons";
 import { CeoQuote } from "@/components/CeoQuote";
 
@@ -173,6 +179,7 @@ const serviceIcons: Record<string, IconType> = {
   "/services/cyber-security": FaShieldAlt,
   "/services/data-center": FaCloud,
   "/services/managed-it-services": FaCogs,
+  "/services/licensing-support-turnkey": FaKey,
 };
 
 const homeServiceCopy: Record<string, { summary: string; p: string }> = {
@@ -191,6 +198,10 @@ const homeServiceCopy: Record<string, { summary: string; p: string }> = {
   "/services/managed-it-services": {
     summary: "Managed IT, staffing, lifecycle and support services.",
     p: "Managed IT, staff augmentation, asset lifecycle management, desktop support, and deployment, maintenance, licensing and warranty support.",
+  },
+  "/services/licensing-support-turnkey": {
+    summary: "Licensing, warranty and turnkey deployment.",
+    p: "Enterprise licensing, warranty and technical support, and turnkey deployments that work from day one and stay supported.",
   },
 };
 
@@ -360,7 +371,7 @@ export default function Home() {
             })}
           </div>
           <div className="mt-4">
-            <StatementCard  />
+            <StatementCard />
           </div>
           <div className="mt-6 flex justify-center">
             <ResourcesCard />
@@ -423,7 +434,7 @@ export default function Home() {
                 {...service}
               />
             ))}
-            <div className="flex h-full flex-col gap-6 col-span-2">
+            <div className="flex h-full flex-col gap-6 ">
               <StatementCard />
               <ResourcesCard />
             </div>
@@ -484,13 +495,8 @@ export default function Home() {
           <p className="mt-5 max-w-[650px] text-[16px] leading-[28px] text-white/70 sm:text-[18px] sm:leading-[30px]">
             IP telephony, video conferencing and collaboration platforms from
             Cisco, Avaya, Poly and Grandstream, integrated with your network and
-            security for a more connected workplace.
+            security.
           </p>
-          <div className="mt-8">
-            <Btn v="p" href="/partners">
-              Explore Unified Communications
-            </Btn>
-          </div>
         </div>
       </section>
 
@@ -588,7 +594,14 @@ export default function Home() {
                 )}
               </div>
             ))}
-            <StatementCard className="col-span-1" heading="More Client Success Stories" subheading="Explore Our Wider Client Portfolio" description="From campus Wi-Fi and firewall security to Cisco services and managed support, see how Comtech Associates supports organizations across sectors." ctaLabel="Explore All Case Studies" ctaHref="/case-study"  />
+            <StatementCard
+              className="col-span-1"
+              heading="More Client Success Stories"
+              subheading="Explore Our Wider Client Portfolio"
+              description="From campus Wi-Fi and firewall security to Cisco services and managed support, see how Comtech Associates supports organizations across sectors."
+              ctaLabel="Explore All Case Studies"
+              ctaHref="/case-study"
+            />
           </div>
         </div>
       </section>
@@ -609,7 +622,9 @@ export default function Home() {
               >
                 <h3 className="h3">{title}</h3>
                 <p>{text}</p>
-                <Btn className="mt-5 py-1! px-3!" href={href}>{cta}</Btn>
+                <Btn className="mt-5 py-1! px-3!" href={href}>
+                  {cta}
+                </Btn>
               </div>
             ))}
           </div>

@@ -22,7 +22,7 @@ const data: PartnerDetailData = {
     ),
     text: (
       <>
-        H3C technology for Pakistan’s enterprises, planned and supported by Comtech Associates, an <b className="font-bold">Authorized Grandstream Partner</b>
+        H3C technology for Pakistan’s enterprises, planned and supported by Comtech Associates, an <b className="font-bold">Authorized H3C Partner</b>.
       </>
        
     ),
@@ -159,7 +159,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Talk to us about H3C",
+    title: "Talk to us about H3C.",
     text: "Request an assessment and we’ll show you where H3C fits in your network.",
     label: "Request an H3C Network Assessment",
   },

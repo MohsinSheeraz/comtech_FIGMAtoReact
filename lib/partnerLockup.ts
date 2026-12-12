@@ -1,7 +1,7 @@
 import { partnerTabs } from "@/lib/partner-catalog";
 
 export const COMTECH_LOGO =
-  "/images/Comtech_Logo_Design/Png/Comtech_Logo_Design-05.webp";
+  "/images/Comtech_Logo.png";
 
 export type LockupPartner = { name: string; src?: string; logoText?: string };
 
@@ -21,6 +21,14 @@ export const LOCKUP_PARTNERS: Record<string, LockupPartner> = {
   hpe: {
     name: "HPE",
     src: "/images/partner-logos/hpe-wordmark.svg",
+  },
+  avaya: {
+    name: "Avaya",
+    src: "/images/partner-logos/avaya-official.svg",
+  },
+  "hp-poly": {
+    name: "HP Poly",
+    src: "/images/PolycomLogoTransparent.png",
   },
   dlink: catalogLockups["d-link"],
   broadcom: {

@@ -40,6 +40,10 @@ const data: PartnerDetailData = {
   },
   audience: {
     title: "Different organizations, different threats.",
+    image: {
+      src: "/images/KasperskymiddlesectionImage.png",
+      alt: "Comtech Associates and Kaspersky exhibition booth",
+    },
     sub: "Kaspersky also offers security awareness training, threat intelligence and cloud security.",
     items: [
       {
@@ -131,6 +135,14 @@ const data: PartnerDetailData = {
       },
     ],
   },
+  beforeFaq: [
+    {
+      title: "In the room at Kaspersky Partner Summit 2025.",
+      items: [
+        { title: "Track record", text: "Comtech Associates attended the Kaspersky Partner Summit 2025 and has delivered enterprise Kaspersky deployments." },
+      ],
+    },
+  ],
   status: {
     title: "Eight products, one authorized partner.",
     sub: "Status, range and recent activity.",

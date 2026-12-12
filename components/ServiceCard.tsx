@@ -71,9 +71,11 @@ export const StatementCard = ({
   ctaHref = "/contact-us",
   ctaLabel = "Connect with Us",
 }: StatementCardProps) => (
-  <article className={`h-96 p-10! gap-5! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center ${className}`}>
+  <article
+    className={`h-96 p-10! gap-5! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center ${className}`}
+  >
     <LiquidBg />
-    <h2 className="h2 relative z-10">{heading}</h2>
+    <h2 className="text-2xl relative z-10">{heading}</h2>
     {subheading && (
       <p className="relative z-10 flex-none! -mt-2 text-[18px]! leading-[28px]! font-medium! text-white/90">
         {subheading}

@@ -24,8 +24,8 @@ export function generateMetadata(): Promise<Metadata> {
 const off = [
   [
     "Cybersecurity",
-    "Next-generation firewalls, endpoint protection, email security, threat detection, managed security, VAPT, incident response and identity and access management.",
-    "Explore Cybersecurity Services",
+    "Next-generation firewalls, endpoint protection and antivirus, email security, web filtering and threat detection, with managed security, VAPT, incident response and identity and access management.",
+    "Explore Cybersecurity",
     "/services/cyber-security",
   ],
   [
@@ -36,8 +36,8 @@ const off = [
   ],
   [
     "Data Center & Cloud Solutions",
-    "Servers and storage, hyper-converged infrastructure, backup and disaster recovery, power management, and hybrid and multi-cloud connectivity across leading platforms.",
-    "Explore Data Center & Cloud Solutions",
+    "Servers and storage, hyper-converged infrastructure, backup and disaster recovery, UPS and power management, and hybrid and multi-cloud connectivity, built on Cisco, HPE, Dell and Huawei platforms.",
+    "Explore Data Center & Cloud",
     "/services/data-center",
   ],
   [
@@ -46,75 +46,67 @@ const off = [
     "Explore IT & Managed Services",
     "/services/managed-it-services",
   ],
+  [
+    "Licensing, Support & Turnkey Deployment",
+    "Enterprise licensing, warranty and extended support, maintenance and technical support, and turnkey deployment from design to handover.",
+    "Explore Licensing & Turnkey Deployment",
+    "/services/licensing-support-turnkey",
+  ],
 ];
 
 const steps: [string, string, string][] = [
-  [
-    "01",
-    "Assess",
-    "A baseline audit of your current environment, whether that's security posture, network health, infrastructure, or IT operations.",
-  ],
-  [
-    "02",
-    "Design",
-    "An architecture or plan mapped to your actual requirements and your sector's regulatory obligations, not a generic template.",
-  ],
-  [
-    "03",
-    "Deploy",
-    "Implementation sequenced to minimize disruption to operations already in progress.",
-  ],
-  [
-    "04",
-    "Manage",
-    "Ongoing monitoring, support, and optimization once the initial engagement is complete.",
-  ],
+  ["01", "Discover & Assess", "A baseline review of your network, security, infrastructure and IT operations."],
+  ["02", "Consult & Design", "Architecture mapped to your requirements and your sector’s regulatory obligations."],
+  ["03", "Deploy & Integrate", "Implementation and integration sequenced to minimize disruption to live operations."],
+  ["04", "Validate & Handover", "Acceptance testing, documentation and formal handover."],
+  ["05", "Manage & Optimize", "Ongoing monitoring, support, lifecycle management and optimization."],
 ];
 
 const checks = [
   [
     "One Accountable Partner",
-    "Networking, security, data center, managed IT and communications under one team.",
+    "Networking, security, data center and managed IT under one team.",
   ],
   [
     "Multi-Vendor Expertise",
-    "Cisco, Fortinet, Huawei, HPE, Dell and other platforms selected to fit each requirement.",
+    "Cisco, Fortinet, Huawei, HPE, Dell and more, chosen to fit each requirement.",
   ],
   [
     "Experienced Technical Professionals",
-    "Implementation expertise and ongoing support from engineers who work across our partner platforms.",
+    "Implementation expertise and ongoing customer support from engineers who work across our partner platforms.",
   ],
   [
     "Proven Delivery",
-    "More than 10 years in operation and 1000+ projects across banking, telecom, healthcare, government and enterprise.",
+    "10+ years in operation and 1000+ projects delivered across banking, telecom, healthcare, government and enterprise.",
   ],
 ];
 
 const faq = [
   [
     "What services does Comtech Associates offer?",
-    "Networking and IT infrastructure, cybersecurity, data center and cloud, and IT and managed services. Each has a dedicated page with more detail.",
+    "Networking and IT infrastructure, cybersecurity, data center and cloud, IT and managed services, and unified communications. Each has its own page.",
   ],
   [
-    "Does Comtech Associates work with small and mid-size businesses, or only large enterprises?",
-    "Yes. Engagements range from a single office LAN to a multi-city enterprise backbone, and most conversations start with a short assessment of your current environment to size the right solution.",
+    "Do you work with mid-size organizations, or only large enterprises?",
+    "Engagements are scoped to what an organization needs, from a single placement to a full infrastructure build-out.",
   ],
   [
-    "Does Comtech Associates serve clients outside Karachi?",
+    "Do you serve clients outside Karachi?",
     "Yes. Comtech Associates supports organizations across Pakistan and beyond through its partner network and remote support.",
   ],
   [
-    "How do I get started with Comtech Associates?",
-    "Start with a conversation. Tell us what you're dealing with and we'll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations begin with a short assessment of your current environment.",
+    "How do I get started?",
+    "Talk to our solutions team. Most engagements begin with a review of your current environment before anything is proposed.",
   ],
 ];
 
 const industries = [
   "Banking & Finance",
   "Healthcare",
-  "Public Sector & Government",
+  "Government & Public Sector",
   "Telecom",
   "Education",
+  "Enterprise",
 ];
 
 const frameBg =
@@ -128,8 +120,9 @@ export default function Services() {
         className="p-40! mt-14!"
         eyebrow="Enterprise IT Services"
         title="Your Go-To Enterprise IT Solutions Partner"
-        text="Comtech Associates brings together technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions, from consulting and procurement to implementation, integration and ongoing support."
-        primary="Talk to Our Solutions Team"
+        text="Comtech Associates brings together leading technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions for organizations worldwide, from consulting and procurement to implementation, integration and ongoing support."
+        primary="See How We Work"
+        primaryHref="#how-we-work"
         secondary="Browse Industries"
         secondaryHref="/industries"
       />
@@ -162,18 +155,11 @@ export default function Services() {
             <div>
               <SectionEyebrow className="mb-5">WHAT WE PROVIDE</SectionEyebrow>
               <h2 className="h2 text-[46px] leading-[54px] tracking-tighter">
-                What services does <br /> Comtech Associates offer?
+                What services does <br /> Comtech Associates provide?
               </h2>
               <span className="bar mt-8!" />
               <p className="lead text-[24px] leading-[38px] tracking-tighter">
-                Comtech Associates is an enterprise IT solutions company built
-                around four practices that work together rather than in
-                isolation: Network &amp; IT Infrastructure, Cybersecurity, Data
-                Center &amp; Cloud Solutions, and IT &amp; Managed Services.
-                Each solution accounts for your industry&apos;s security and
-                compliance requirements. With one team handling design,
-                deployment and support, you have a single accountable partner
-                instead of multiple, unrelated vendors.
+                Comtech Associates is an enterprise IT solutions company. Our capabilities in networking, cybersecurity, data center and cloud, IT and managed services are planned together, so a networking decision accounts for the security layer and a data center migration accounts for the compliance requirements of your sector. Because one team owns the design, deployment and support, you deal with a single accountable partner rather than a chain of separate vendors.
               </p>
             </div>
             <img
@@ -191,8 +177,8 @@ export default function Services() {
             <div>
               <SecHead
                 eyebrow="OUR SERVICES"
-                title="Four capabilities. One accountable partner."
-                sub="Explore our service pages for sub-services, delivery approach and technical details, or visit the Resource Hub for case studies and updates."
+                title="Five capabilities. One accountable partner."
+                sub="Each service has a dedicated page with the full breakdown of sub-services, process and technical detail."
               />
               <div className="g2">
                 {off.map(([t, p, b, href], index) => (
@@ -225,29 +211,26 @@ export default function Services() {
               </div>
               <section className="wrap mt-50! mb-20!">
                 <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[#5724d8]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(87,36,216,0.12)] sm:p-10 flex flex-col items-center text-center!">
-                  <p className="mb-4 text-[12px] font-semibold uppercase tracking-[.18em] text-[#c2a4ff]">
-                    RESOURCES
-                  </p>
                   <h2 className="text-[36px] font-medium leading-[1.08] tracking-[-.045em] text-white sm:text-[48px] sm:leading-[1.08]">
-                    Insights from the Comtech team
+                    Unified Communications &amp; Collaboration
                   </h2>
                   <p className="mt-5 max-w-[650px] text-[16px] leading-[28px] text-white/70 sm:text-[18px] sm:leading-[30px]">
-                    Case studies, technical insights, industry updates and event
-                    highlights.
+                    IP telephony, video conferencing and collaboration platforms from Cisco, Avaya, Poly and Grandstream, integrated with your network and security. Licensing, support and turnkey deployment are included.
                   </p>
                   <div className="mt-8">
-                    <Btn v="p" href="/about-us">
-                      Discover Comtech Associates
+                    <Btn v="p" href="/partners">
+                      Explore Unified Communications
                     </Btn>
                   </div>
                 </div>
               </section>
 
+              <span id="how-we-work" className="block scroll-mt-28" />
               <SecHead
                 className="mt-40"
                 eyebrow="HOW WE WORK"
                 title="One method, whatever the scope."
-                sub="Every engagement follows the same four stages: assess, design, deploy and manage."
+                sub="Every engagement follows the same five stages."
               />
               <HowWeWork steps={steps} />
             </div>
@@ -263,14 +246,10 @@ export default function Services() {
               Built on enterprise-grade technology
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              Comtech Associates works alongside 15 leading technology partners:
-              Cisco, Fortinet, Huawei, HPE, H3C, Dell Technologies, Broadcom,
-              Kaspersky, Sangfor, Avaya, Poly, Grandstream, D-Link, TP-Link and
-              Ubiquiti. Each service page identifies the platforms relevant to
-              that solution.
+              Comtech Associates works with 15 leading technology partners, including Cisco, Fortinet, Huawei, HPE, H3C, Dell Technologies, Broadcom / VMware, Kaspersky, Sangfor, Avaya, Poly, Grandstream, D-Link, TP-Link and Ubiquiti. Each service page lists the platforms it is built on.
             </p>
             <div className="mt-auto">
-              <Btn href="/partners">Meet Our Technology Partners</Btn>
+              <Btn href="/partners">View Partner Solutions</Btn>
             </div>
           </div>
 
@@ -282,10 +261,7 @@ export default function Services() {
               Designed for regulated environments
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              Our delivery practices account for the frameworks regulated
-              organizations report against, including the SBP Cybersecurity
-              Framework and PECA for Pakistani institutions. International
-              standards are applied where relevant.
+              Our delivery practices are built around the frameworks regulated organizations report against, including the SBP Cybersecurity Framework and PECA for Pakistani institutions, with international standards applied where relevant.
             </p>
             <div className="mt-auto">
               <Btn href="/contact-us">Connect With Us</Btn>

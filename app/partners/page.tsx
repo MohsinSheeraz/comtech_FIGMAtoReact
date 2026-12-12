@@ -43,7 +43,7 @@ const whychoose = [
 
 const why = {
   heading: "Why Our Technology Partnerships Matter",
-  text: "Our valuable partnerships give our engineers access to vendor technical resources, product roadmaps and escalation support. That means solutions designed on current platforms, with an experienced team behind them during and after deployment. Every recommendation is guided by your business needs, backed by technical expertise, and focused on delivering long-term value rather than short-term wins.",
+  text: "Each partnership gives our engineers access to vendor technical resources, product roadmaps and escalation support. That means solutions designed on current platforms, with an experienced team behind them during and after deployment. Listen before recommending. Understand before proposing. Solve before selling.",
   alt: "Business professionals shaking hands in front of a global network overlay",
 };
 
@@ -53,14 +53,14 @@ const intro = {
 };
 
 const cta = {
-  title: "Ready to Solve Your IT Challenge?",
-  text: "Whether it’s one service or all five, a conversation with Comtech Associates’ team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, a staffing shortfall, or a communications upgrade, and we’ll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed.",
-  label: "Request an IT Assessment",
+  title: "Choose the Right Platform for Your Environment",
+  text: "Tell us what you are building, and we will recommend the partner and platform that fit, then design, deploy and support them as one solution.",
+  label: "Discuss My Technology Stack",
 };
 
 
 const status = {
-  title: "Partner Highlights",
+  title: "Partnership Highlights",
   sub: "",
   stats: [
     { big: "15", small: "technology partners" },
@@ -85,12 +85,11 @@ export default function Partners() {
         }
         text={
           <>
-            Comtech Associates has been operating alongside 15 leading global technology providers, with
-            <br />
-            one team designing, deploying and supporting the combined solution.
+            Comtech Associates works with 15 leading global technology providers, with one team designing, deploying and supporting the combined solution.
           </>
         }
-        primary="Talk to Our Solutions Team"
+        primary="Find the Right Partner Solution"
+        primaryHref="#partner-solutions"
         // secondary="Explore our Services"
       />
 
@@ -118,7 +117,7 @@ export default function Partners() {
 
             <div className="w-full rounded-[40px] border border-[#262626] bg-[#080808] p-5 lg:h-[393px] lg:w-[640px] lg:shrink-0">
               <Image
-                src="/images/PartnerMainFirstImage.webp"
+                src="/images/PartnerMainFirstImage.png"
                 alt={why.alt}
                 width={600}
                 height={346}
@@ -134,12 +133,13 @@ export default function Partners() {
               Here’s all the partners of Comtech Associates
             </SectionHeading>
             <SectionIntro intro={intro} className="mt-4 lg:mt-[29px]" />
+            <div id="partner-solutions" className="scroll-mt-28" />
             <PartnersTabs />
           </div>
         </section>
          <section className="wrap sec">
           <SecHead
-            title="Why Choose Comtech Associates"
+            title="Why Choose Comtech Associates?"
             sub="One accountable team for the full technology lifecycle."
           />
           <NumberedCards items={whychoose} />

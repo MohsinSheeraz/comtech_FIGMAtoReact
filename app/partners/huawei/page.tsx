@@ -22,11 +22,7 @@ const data: PartnerDetailData = {
     ),
     text: (
       <>
-        Comtech Associates is an{" "}
-        <b className="font-bold">Authorized Huawei Partner</b>, designing and
-        deploying Huawei smart networking, data center, security and
-        connectivity solutions for campuses, enterprises, government and
-        telecom.
+        From smart campus Wi-Fi to the telecom backbone, Comtech Associates designs and deploys Huawei technology as an Authorized Huawei Partner for campuses, enterprises, government and operators.
       </>
     ),
     cta: "Request a Huawei Solutions Assessment",
@@ -39,13 +35,13 @@ const data: PartnerDetailData = {
     ),
     paragraphs: [
       "Huawei, founded in 1987, operates in more than 170 countries across networking, cloud, AI and telecommunications. Comtech Associates brings that technology to Pakistan and fits it to local conditions: infrastructure limits, fast-growing demand and tight budgets.",
-      "Regular technical training and post-deployment support keep every Huawei deploymentrunning the way it was designed.",
+      "Regular technical training and post-deployment support keep every Huawei deployment running the way it was designed.",
     ],
     tagline: "Authorized by Huawei, and committed to consistent performance and long-term partnership.",
   },
   audience: {
-    title: "What we deliver with Huawei..",
-    sub: "Four solution areas, one accountable partner.",
+    title: "Four ways Huawei powers a connected Pakistan.",
+    sub: "From the campus Wi-Fi to the telecom backbone.",
     items: [
       {
         title: "Smart Networking",
@@ -66,14 +62,8 @@ const data: PartnerDetailData = {
     ],
   },
   layers: {
-    title: (
-      <>
-       Built for the sectors{" "}
-        <br />
-        that keep Pakistan moving.
-      </>
-    ),
-    sub: "Huawei solutions, matched to the way each sector works.",
+    title: "Four sectors, four very different networks.",
+    sub: "Huawei fits each one differently.",
     items: [
       {
         title: "Education",
@@ -94,73 +84,44 @@ const data: PartnerDetailData = {
     ],
   },
   why: {
-    title: (
-      <>
-        Why organizations choose{" "}
-        <br />
-        Comtech Associates for Huawei.
-      </>
-    ),
+    title: "We make Huawei fit Pakistan, not the other way round.",
     items: [
-      {
-        title: "Built for Pakistan",
-        text: "We adapt Huawei solutions to local infrastructure limits, rising demand and cost constraints.",
-      },
-      {
-        title: "Trained and supported",
-        text: "Regular technical training and post-deployment support, not just a handover.",
-      },
-      {
-        title: "One team, start to finish",
-        text: "Consultation, deployment and support from the same partner.",
-      },
-      {
-        title: "Proven on campus",
-        text: "Huawei switches and access points live on a university campus serving over 5,000 students.",
-      },
+      { title: "Fitted to local conditions", text: "Infrastructure limits, rising demand and tight budgets shape every design." },
+      { title: "Trained, then supported", text: "Regular technical training, followed by post-deployment support." },
+      { title: "One accountable team", text: "The people who advise you are the people who deploy." },
+      { title: "A live campus to point to", text: "S-Series switches and AirEngine access points serving 5,000+ students." },
     ],
   },
+  beforeFaq: [
+    {
+      title: "A campus that runs on Huawei.",
+      items: [
+        { title: "On the ground", text: "Comtech Associates deployed Huawei S-Series switches and AirEngine access points at a major university campus, serving more than 5,000 students." },
+      ],
+    },
+  ],
   status: {
-    title: "Huawei, at a glance.",
-    sub: "The facts behind the partnership.",
+    title: "Status, scope and scale.",
+    sub: "Three facts that frame the relationship.",
     stats: [
       { big: "Authorized", small: "Huawei Partner" },
-      { big: "4", small: "Huawei solution areas we cover" },
+      { big: "4", small: "Huawei solution areas we deliver" },
       { big: "5,000+", small: "students on a Huawei campus network" },
     ],
   },
   faq: {
-    title: (
-      <>
-        Huawei,{" "}
-        <br />
-        straight answers.
-      </>
-    ),
-    // TODO: answers 2-4 are drafted from the page copy (not in the design), replace with final copy
+    title: "What people ask before choosing Huawei.",
     items: [
-      [
-        "What Huawei status does Comtech Associates hold?",
-        "Comtech Associates is an Authorized Huawei Partner, committed to consistent performance and long-term partnership.",
-      ],
-      [
-        "Which Huawei products does Comtech Associates deploy?",
-        "AirEngine Wi-Fi 6 and S-Series switches, FusionServer, OceanStor and FusionCompute, USG firewalls, and GPON, optical and enterprise routing products.",
-    ],
-      [
-        "Will it work with our existing network?",
-        "Yes. Post-deployment support and regular technical training are part of how Comtech Associates delivers Huawei solutions.",
-      ],
-      [
-        "Can Huawei suit a campus network?",
-        "Yes. Comtech Associates has deployed Huawei switches and access points on a university campus serving over 5,000 students.",
-      ],
+      ["Is Huawei Wi-Fi 6 right for a university?", "It has been deployed that way. Comtech Associates installed AirEngine access points and S-Series switches on a campus serving over 5,000 students."],
+      ["What does Huawei offer beyond networking?", "FusionServer, OceanStor storage and FusionCompute for hybrid cloud and disaster recovery, plus USG firewalls for threat protection."],
+      ["We are a telecom or ISP. Is there a fit?", "Yes. GPON, optical transmission and enterprise routing support broadband backbones and future 5G readiness."],
+      ["How does Comtech Associates keep a Huawei network healthy?", "Through regular technical training and post-deployment support, so the design keeps performing after go-live."],
     ],
   },
   // TODO: the design says the project story is still pending from the client; swap in the real story when supplied
   cta: {
-    title: "Ready to put Huawei to work?",
-    text: "Tell us about your network, and we’ll show you what a Huawei design could look like.",
+    title: "Let’s design your Huawei network.",
+    text: "Tell us about your campus, enterprise or backbone, and we’ll sketch what a Huawei build could look like.",
     label: "Request a Huawei Solutions Assessment",
   },
 };

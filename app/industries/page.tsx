@@ -26,7 +26,7 @@ const sectors = [
   {
     title: "Banking & Financial Services",
     slug: "banking-and-finance",
-    text: "Our services extend to mission-critical infrastructure, branch connectivity, and disaster recovery for institutions that prioritize uptime and compliance.",
+    text: "Mission-critical infrastructure, branch connectivity and disaster recovery for institutions where uptime and compliance are not optional.",
   },
   {
     title: "Healthcare",
@@ -51,7 +51,7 @@ const sectors = [
   {
     title: "Enterprise",
     slug: "enterprise",
-    text: "Multi-site networking, security and data center infrastructure under one accountable team.",
+    text: "Multi-site networking, security and data center under one accountable team.",
   },
 ];
 
@@ -144,11 +144,11 @@ const why = [
 // TODO: answers 2-4 were not in the design; drafted from existing site copy, replace with final copy.
 const faq: [string, string][] = [
   [
-    "Which industries does Comtech serve?",
+    "Which industries does Comtech Associates serve?",
     "Banking and finance, telecom, healthcare, government, education and large enterprises.",
   ],
   [
-    "Does Comtech have documented project experience in each sector?",
+    "Does Comtech Associates have documented project experience in each sector?",
     "We have documented deployments in banking and education. For other sectors we apply the same enterprise infrastructure disciplines, and sector pages say so plainly.",
   ],
   [
@@ -192,8 +192,9 @@ export default function Industries() {
             Where Uptime Matters
           </>
         }
-        text="Comtech Associates successfully designs, secures and supports IT infrastructure for banking, healthcare, government, education, telecom and large enterprises."
-        primary="Talk to Our Solutions Team"
+        text="Comtech Associates designs, secures and supports IT infrastructure for banking, healthcare, government, education, telecom and large enterprises."
+        primary="Find Your Sector"
+        primaryHref="#sectors"
       />
 
       <Stats items={stats} interactive />
@@ -203,7 +204,7 @@ export default function Industries() {
         className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
         style={{ background: frameBg }}
       >
-        <section className="wrap sec">
+        <section id="sectors" className="wrap sec scroll-mt-28">
           <SecHead
             title={<>Sectors We Serve</>}
             sub="Each sector page covers the services, standards and delivery approach for that industry. Whole cards are clickable."

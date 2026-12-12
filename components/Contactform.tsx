@@ -24,6 +24,7 @@ const services = [
   "Cybersecurity",
   "Data Center & Cloud Solutions",
   "IT & Managed Services",
+  "Unified Communications",
   "Other",
 ];
 
@@ -440,7 +441,7 @@ export function ContactForm() {
             className="btn p cursor-pointer"
             disabled={sending}
           >
-            {sending ? "Sending..." : "Send Message"}
+            {sending ? "Sending..." : "Submit My Enquiry"}
           </button>
           <FormPrivacyNotice />
         </div>

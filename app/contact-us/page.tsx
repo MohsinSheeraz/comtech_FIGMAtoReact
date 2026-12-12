@@ -13,13 +13,18 @@ export function generateMetadata(): Promise<Metadata> {
 
 const details = {
   email: "info@comtech.net.pk",
-  phone: "+92 213 4404440",
+  phone: "+92 21 3440 4440",
   address:
-    "B-12, Marine Faisal 10/A, Block-6, PECHS, Shahrah-e-Faisal, Karachi, Pakistan",
-  addressHref: "https://maps.app.goo.gl/ELojrgG1SsurYn6b8",
+    "The Hive, 3rd Floor, NASTP, Faisal Cantonment, Main Shahrah-e-Faisal, Karachi",
+  addressHref: "https://maps.app.goo.gl/9Fgj1dndq3DPC2sP7",
 };
 
 const socials = [
+  {
+    label: "LinkedIn",
+    Icon: FaLinkedinIn,
+    href: "https://www.linkedin.com/company/comtechassociates/",
+  },
   {
     label: "Facebook",
     Icon: FaFacebookF,
@@ -30,16 +35,11 @@ const socials = [
     Icon: FaInstagram,
     href: "https://www.instagram.com/comtech_associate",
   },
-  {
-    label: "LinkedIn",
-    Icon: FaLinkedinIn,
-    href: "https://www.linkedin.com/company/comtechassociates/",
-  },
 ];
 
 const steps = [
   {
-    title: "You tell us what’s going on",
+    title: "You tell us what is going on",
     text: "A security concern, a network that has outgrown itself, a migration on the horizon or a staffing gap. It does not need to be fully scoped.",
   },
   {
@@ -61,13 +61,12 @@ export default function Contact() {
         <div className="wrap grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,754px)] lg:gap-[60px]">
           <div>
             <h1 className="text-[40px] font-medium leading-[48px] tracking-tighter md:text-[56px] md:leading-[66px] lg:text-[64px] lg:leading-[75px]">
-              Our Solutions Team Is Ready, Get in Touch Today!
+              Talk to Our Solutions Team
             </h1>
             <p className="mt-8 max-w-[611px] text-[18px] leading-[31px] tracking-tighter lg:mt-[35px]">
               Whether you are closing a security gap, planning a data center
               migration, modernizing a network or adding engineers to your team,
-              we can help you out. Let us connect you with the right specialist,
-              not a generic ticket queue.
+              tell us what you are working on. We will connect you with the right specialist, not a generic ticket queue.
             </p>
 
             <span className="bar mb-9! mt-9!" />

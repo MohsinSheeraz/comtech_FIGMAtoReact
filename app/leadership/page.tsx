@@ -32,7 +32,7 @@ const people: Person[] = [
   {
     name: "Muhammad Farooq Zaheer",
     role: "CEO, Comtech Associates",
-    bio: "Leads Comtech Associates’ strategic direction and overall business operations. Represents Comtech at major vendor and industry events, including Cisco Partner Summit 2026, and has overseen milestone deployments including the BankIslami Cisco ACI rollout and disaster recovery network migration.",
+    bio: "Leads Comtech Associates’ strategic direction and overall business operations. Represents Comtech Associates at major vendor and industry events, including Cisco Partner Summit 2026, and has overseen milestone deployments including the BankIslami Cisco ACI rollout and disaster recovery network migration.",
     linkedin: "https://www.linkedin.com/in/farooqzaheer/",
     img: "/images/Muhammad_Farooq_Zaheer.webp",
     w: 699,
@@ -43,7 +43,7 @@ const people: Person[] = [
   {
     name: "Rehan Shaikh",
     role: "Director Sales, Pakistan & UAE",
-    bio: "Drives sales growth, business development, and customer relationships across Pakistan and the UAE. Represents Comtech Associates at major industry events, including ITCN Asia, and leads the sales relationships behind engagements such as Karakoram Bank's SD-WAN deployment.",
+    bio: "Drives sales growth, business development and customer relationships across Pakistan and the UAE. Represents Comtech Associates at major industry events, including ITCN Asia, and leads the sales relationships behind engagements such as the Karakoram Bank SD-WAN deployment.",
     linkedin: "https://www.linkedin.com/in/rehanshaikh02/",
     img: "/images/Rehan_Shaikh.webp",
     w: 1024,
@@ -143,7 +143,7 @@ export default function Leadership() {
       </div>
 
       <CtaPanel
-        title="Work With the Team Behind Comtech"
+        title="Work With the Team Behind Comtech Associates"
         text="Talk to our leadership team about your networking, security and infrastructure priorities. We will listen first and recommend only what fits."
         label="Work With Our Team"
       />

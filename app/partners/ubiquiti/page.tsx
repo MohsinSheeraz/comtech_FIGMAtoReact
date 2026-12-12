@@ -22,8 +22,7 @@ const data: PartnerDetailData = {
     ),
     text: (
       <>
-        Comtech Associates is an <b className="font-bold">Authorized Ubiquiti Wireless Networking Partner</b> in Pakistan, designing, deploying and supporting UniFi, EdgeMAX and airMAX networks for businesses, campuses, hospitality and smart environments.
-        
+        Good Wi-Fi is planned, not hoped for. Comtech Associates, an Authorized Ubiquiti Partner, designs, installs and supports UniFi, EdgeMAX and airMAX networks for businesses, campuses, hospitality and smart spaces.
       </>
     ),
     cta: "Request a Ubiquiti Site Assessment",
@@ -44,12 +43,12 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        What we deliver with Ubiquiti.
+        One ecosystem, from the access point to the door lock.
         {/* <br />
         on one design. */}
       </>
     ),
-    sub: "Six practices, one ecosystem.",
+    sub: "Six practices, all built on Ubiquiti.",
     items: [
       {
         title: "UniFi Wi-Fi",
@@ -127,8 +126,8 @@ const data: PartnerDetailData = {
     },
   ],
   status: {
-    title: "Ubiquiti, at a glance.",
-    sub: "The facts behind the partnership.",
+    title: "Ten product lines, one wireless partner.",
+    sub: "Counted from the products we deliver.",
     stats: [
       { big: "Authorized", small: "Ubiquiti wireless networking partner" },
       { big: "10", small: "Ubiquiti product lines we deliver" },
@@ -139,35 +138,17 @@ const data: PartnerDetailData = {
     ],
   },
   faq: {
-    title: (
-      <>
-        Ubiquiti,{" "}
-        <br />
-        straight answers.
-      </>
-    ),
+    title: "Wireless questions, answered.",
     items: [
-      [
-        "Is Comtech Associates an authorized Ubiquiti partner?",
-        "Yes. Comtech Associates is an Authorized Ubiquiti Wireless Networking Partner in Pakistan.",
-      ],
-      [
-        "Which Ubiquiti products does Comtech Associates deliver?",
-        "UniFi access points, controllers, switches, cloud gateways, Protect, Access and Talk, plus EdgeMAX, airMAX, airFiber, AirVision and LTU systems.",
-      ],
-      [
-        "Can Ubiquiti cover large or outdoor sites?",
-        "Yes. airMAX, airFiber and LTU systems are built for long-distance and point-to-point links, and UniFi access points cover campuses and venues.",
-      ],
-      [
-        "Does Comtech Associates support Ubiquiti networks after installation?",
-        "Yes. Design, deployment, installation and technical support are all part of the service.",
-      ],
+      ["Can Ubiquiti link two buildings?", "Yes. airMAX, airFiber and LTU systems are built for long-distance and point-to-point links."],
+      ["Can cameras and door access share the same system?", "UniFi Protect covers IP surveillance with motion detection and UniFi Access covers door control, alongside UniFi networking."],
+      ["How is a UniFi network managed?", "UniFi controllers provide cloud-based, centralized management, and cloud gateways add firewall, VPN and deep packet inspection."],
+      ["Who installs and supports it?", "Comtech Associates handles design, deployment, installation and technical support."],
     ],
   },
   cta: {
-    title: "Ready to plan your Ubiquiti network?",
-    text: "Book a site assessment and we’ll show you the coverage, capacity and equipment you actually need.",
+    title: "Let’s map your coverage.",
+    text: "Book a site assessment and we’ll show you the access points, switches and links your space really needs.",
     label: "Request a Ubiquiti Site Assessment",
   },
 };

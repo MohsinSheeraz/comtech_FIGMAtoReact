@@ -69,7 +69,8 @@ const CERT = "/images/certificates/cisco";
 
 const credentials2nd: CredentialsData = {
   eyebrow: "VERIFIED BY CISCO",
-  title: "Cisco credentials, verifiable on Partner Locator",
+  title: "Official Cisco Partner in Pakistan",
+  sub: "Comtech Associates holds the following Cisco partner status and competencies. Every credential is verifiable on Cisco Partner Locator.",
   registered: {
     id: "registered",
     title: "Cisco Registered Partner",
@@ -80,10 +81,36 @@ const credentials2nd: CredentialsData = {
     image: `${CERT}/registered.png`,
     pdf: `${CERT}/registered.pdf`,
   },
-  categoriesLabel: "Partner categories",
+  categoriesLabel: "Partner status",
   categories: [
     {
+      id: "cloud-ai",
+      label: "Cisco Cloud and AI Infrastructure Partner",
+      desc: "Comtech Associates is recognized for its capabilities in delivering Cisco cloud and AI infrastructure solutions. This recognition reflects our commitment to helping businesses build scalable, high-performance IT environments.",
+      title: "Cloud and AI Infrastructure",
+      meta: "Valid to Jul 2027",
+      certTitle: "Cisco Cloud and AI Infrastructure Partner",
+      validUntil: "July 31, 2027",
+      image: `${CERT}/cloud-ai.png`,
+      pdf: `${CERT}/cloud-ai.pdf`,
+      icon: "cloud",
+    },
+    {
+      id: "services",
+      label: "Cisco Services Partner",
+      desc: "This recognition reflects our expertise in delivering Cisco services that support reliable IT operations, infrastructure optimization, and ongoing technical support.",
+      title: "Services",
+      meta: "Valid to Jul 2027",
+      certTitle: "Cisco Services Partner",
+      validUntil: "July 31, 2027",
+      image: `${CERT}/services.png`,
+      pdf: `${CERT}/services.pdf`,
+      icon: "services",
+    },
+    {
       id: "networking",
+      label: "Cisco Networking Partner",
+      desc: "Our Cisco Networking Partner recognition highlights our capabilities in delivering reliable, secure, and scalable networking solutions that meet evolving business needs.",
       title: "Networking",
       meta: "Valid to Jul 2027",
       certTitle: "Cisco Networking Partner",
@@ -94,6 +121,8 @@ const credentials2nd: CredentialsData = {
     },
     {
       id: "security",
+      label: "Cisco Security Partner",
+      desc: "This recognition reflects our commitment to strengthening business security through Cisco solutions that help protect networks, systems, and data against evolving cyber threats.",
       title: "Security",
       meta: "Valid to Jul 2027",
       certTitle: "Cisco Security Partner",
@@ -102,31 +131,13 @@ const credentials2nd: CredentialsData = {
       pdf: `${CERT}/security.pdf`,
       icon: "security",
     },
-    {
-      id: "services",
-      title: "Services",
-      meta: "Valid to Jul 2027",
-      certTitle: "Cisco Services Partner",
-      validUntil: "July 31, 2027",
-      image: `${CERT}/services.png`,
-      pdf: `${CERT}/services.pdf`,
-      icon: "services",
-    },
-    {
-      id: "cloud-ai",
-      title: "Cloud and AI Infrastructure",
-      meta: "Valid to Jul 2027",
-      certTitle: "Cisco Cloud and AI Infrastructure Partner",
-      validUntil: "July 31, 2027",
-      image: `${CERT}/cloud-ai.png`,
-      pdf: `${CERT}/cloud-ai.pdf`,
-      icon: "cloud",
-    },
   ],
-  competenciesLabel: "Competencies and business practice",
+  competenciesLabel: "Competencies",
   competencies: [
     {
       id: "xdr",
+      label: "Extended Detection and Response (XDR)",
+      desc: "Comtech Associates helps businesses strengthen cybersecurity with Cisco XDR solutions that detect, investigate, and respond to threats across their IT environments.",
       title: "Extended Detection and Response",
       meta: "Competency · valid to May 2027",
       certTitle: "Extended Detection and Response Competency",
@@ -136,6 +147,8 @@ const credentials2nd: CredentialsData = {
     },
     {
       id: "secure-enterprise",
+      label: "Secure Enterprise Infrastructure",
+      desc: "Comtech Associates delivers secure enterprise infrastructure solutions to help businesses protect critical systems, strengthen network security, and maintain reliable IT operations.",
       title: "Secure Enterprise Infrastructure",
       meta: "Competency · valid to May 2027",
       certTitle: "Secure Enterprise Infrastructure Competency",
@@ -145,6 +158,8 @@ const credentials2nd: CredentialsData = {
     },
     {
       id: "smb-midmarket",
+      label: "SMB and Mid-Market Business Practice",
+      desc: "Comtech Associates provides Cisco solutions tailored to small and medium-sized businesses, helping them build secure, reliable, and scalable IT infrastructure.",
       title: "SMB and Mid-Market",
       meta: "Business practice · valid to Apr 2027",
       certTitle: "SMB and Mid-Market Business Practice",
@@ -153,7 +168,7 @@ const credentials2nd: CredentialsData = {
       pdf: `${CERT}/smb-midmarket.pdf`,
     },
   ],
-  hint: "Click to view the original certificate.",
+  hint: "Click any option to see its details.",
   locatorLabel: "Verify on Cisco Partner Locator",
   locatorHref: "https://www.cisco.com/go/partnerlocator",
 };
@@ -275,11 +290,15 @@ const faq = {
   items: [
     [
       "Is Cisco technology secure and sustainable?",
-      "Comtech Associates is a Cisco partner in four categories: Networking, Security, Services, and Cloud &amp; AI Infrastructure. It also holds competencies in Extended Detection and Response (XDR), SMB and Mid-Market Business Practice, and Secure Enterprise Infrastructure.",
+      "Cisco states that it builds its products under a Secure Development Lifecycle and publishes sustainability commitments. Comtech Associates can walk you through the security features relevant to your deployment.",
     ],
     [
-      "Is Comtech Associates an authorized Cisco reseller, or something more?",
-      "More. Comtech Associates consults, architects, deploys, and supports Cisco environments end to end, the definition of an integrator rather than a reseller.",
+      "What Cisco partner status does Comtech Associates hold?",
+      "Comtech Associates is a Cisco partner in four categories: Networking, Security, Services, and Cloud & AI Infrastructure. It also holds competencies in Extended Detection and Response (XDR), SMB and Mid-Market Business Practice, and Secure Enterprise Infrastructure.",
+    ],
+    [
+      "What is Comtech Associates’ role with Cisco?",
+      "Comtech Associates is a Cisco partner across Networking, Security, Services, and Cloud and AI Infrastructure. We consult, architect, deploy and support Cisco environments end to end.",
     ],
     [
       "Which Cisco products does Comtech Associates deploy?",
@@ -287,7 +306,7 @@ const faq = {
     ],
     [
       "Does Comtech Associates support Cisco deployments after installation?",
-      "Yes. Comtech's Services partner badge covers ongoing support, not just initial deployment.",
+      "Yes. Comtech Associates’ Services partner badge covers ongoing support, not just initial deployment.",
     ],
   ] as [string, string][],
 };
@@ -327,8 +346,8 @@ export default function Cisco() {
             as a Cisco Networking Partner
           </>
         }
-        text="Comtech Associates is a Cisco   in Pakistan, designing, deploying, and supporting Cisco networking, security, and data center technology for banks, government, and enterprises."
-        cta="Request A Cisco Solutions Assessment"
+        text="Comtech Associates is a Cisco partner in four categories (Networking, Security, Services, and Cloud & AI Infrastructure), designing, deploying, and supporting Cisco networking, security, and data center technology for banks, government, and enterprises."
+        cta="Request a Cisco Solutions Assessment"
       />
 
       {/* ===== Purple panel block: journey + portfolio (the globe lives here) ===== */}

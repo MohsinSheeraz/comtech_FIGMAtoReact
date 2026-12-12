@@ -14,6 +14,7 @@ const svc: L[] = [
   ["Network & IT Infrastructure", "/services/networking-it-infrastructure"],
   ["Data Center & Cloud Solutions", "/services/data-center"],
   ["IT & Managed Services", "/services/managed-it-services"],
+  ["Licensing, Support & Turnkey Deployment", "/services/licensing-support-turnkey"],
 ];
 const ql: L[] = [
   ["Home", "/"],
@@ -68,10 +69,10 @@ export function Footer() {
         <div className="foot-cols foot-main border-t border-white/10">
           <div className="col-span-full min-[1201px]:col-auto">
             <Image
-              src="/images/Comtech_Logo_Design/Png/Comtech_Logo_Design-05.webp"
+              src="/images/Comtech_Logo.png"
               alt="Comtech Associates"
-              width={180}
-              height={56}
+              width={213}
+              height={64}
               className="h-auto w-[180px]"
             />
             <p className="mt-5 max-w-[420px]! text-[18px] leading-[28px]">
@@ -111,18 +112,17 @@ export function Footer() {
             </div>
             <div className="flex flex-row items-center gap-x-5 mb-4!">
               <img src="/images/Vector.png" height="17px" width="20" alt="" />
-              <a href="tel:+922134404440">+92 213 4404440</a>
+              <a href="tel:+922134404440">+92 21 3440 4440</a>
             </div>
             <div className="mt-2 flex flex-row items-start gap-x-5">
               <img src="/images/layer1.png" height="17px" width="20" alt="" />
               <a
-                href="https://maps.app.goo.gl/ELojrgG1SsurYn6b8"
+                href="https://maps.app.goo.gl/9Fgj1dndq3DPC2sP7"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="-mt-2 hover:underline"
               >
-                B-12, Marine Faisal 10/A, Block-6, PECHS, Shahrah-e-Faisal,
-                Karachi, Pakistan
+                The Hive, 3rd Floor, NASTP, Faisal Cantonment, Main Shahrah-e-Faisal, Karachi
               </a>
             </div>
           </div>

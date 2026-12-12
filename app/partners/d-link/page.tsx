@@ -22,8 +22,7 @@ const data: PartnerDetailData = {
     ),
     text: (
       <>
-       Comtech Associates is an <b className="font-bold">authorized D-Link partner</b> in Pakistan, supplying D-Link switches, wireless, surveillance and storage with consultation, design, deployment and after-sales support.
-        
+        Switches, access points, cameras and storage, supplied genuine and supported properly. Comtech Associates, an Authorized D-Link Partner, serves organizations across Pakistan.
       </>
     ),
     cta: "Request a D-Link Network Assessment",
@@ -37,8 +36,8 @@ const data: PartnerDetailData = {
     tagline: "Secure office networks. Campus Wi-Fi. Smart surveillance.",
   },
   audience: {
-    title: "Built for the places that cannot afford downtime.",
-    sub: "Sectors we deploy D-Link into.",
+    title: "Hospitals, campuses, ministries and plants.",
+    sub: "Four sectors that rely on a stable network.",
     items: [
       {
         title: "Education",
@@ -59,14 +58,8 @@ const data: PartnerDetailData = {
     ],
   },
   layers: {
-    title: (
-      <>
-       What we deliver with D-Link.
-        {/* <br />
-        and the boardroom. */}
-      </>
-    ),
-    sub: "From the core switch to the camera on the wall.",
+    title: "Six products that cover a network end to end.",
+    sub: "Core, edge, camera and cabling.",
     items: [
       {
         title: "Switches",
@@ -95,36 +88,37 @@ const data: PartnerDetailData = {
     ],
   },
   why: {
-    title: (
-      <>
-        Why organizations choose Comtech Associates for D-Link.
-
-        {/* <br />
-        not just installed. */}
-      </>
-    ),
+    title: "Genuine kit, certified people, and help on both sides of the sale.",
     items: [
       {
         title: "Genuine and warrantied",
-        text: "Every product is genuine, performance tested and manufacturer backed.",
+        text: "Every product is genuine, performance tested and backed by manufacturer warranty.",
       },
       {
-        title: "Certified experts",
-        text: "Consultation, setup and support from certified technical people.",
+        title: "Certified technical experts",
+        text: "Consultation, setup and support from people who know the range.",
       },
       {
-        title: "Before and after the sale",
-        text: "Help with planning, deployment and everything that follows.",
+        title: "Help before and after",
+        text: "Pre-sales planning and post-sales assistance, in one relationship.",
       },
       {
-        title: "Delivered across Pakistan",
-        text: "A supply network built for fast availability and delivery nationwide.",
+        title: "Quick to reach you",
+        text: "A supply network built for rapid availability across Pakistan.",
       },
     ],
   },
+  beforeFaq: [
+    {
+      title: "Karwan-e-Hayat: a hospital network built on D-Link.",
+      items: [
+        { title: "Case file", text: "Comtech Associates built the network infrastructure for Karwan-e-Hayat using D-Link hardware." },
+      ],
+    },
+  ],
   status: {
-    title: "D-Link, at a glance.",
-    sub: "The facts behind the partnership.",
+    title: "What you can rely on.",
+    sub: "Three assurances behind every order.",
     stats: [
       { big: "Authorized", small: "D-Link partner" },
       { big: "100%", small: "genuine, performance-tested products" },
@@ -135,34 +129,16 @@ const data: PartnerDetailData = {
     ],
   },
   faq: {
-    title: (
-      <>
-        D-Link,{" "}
-        <br />
-       straight answers.
-      </>
-    ),
+    title: "Buying D-Link? Read this first.",
     items: [
-      [
-        "Is Comtech Associates an authorized D-Link partner?",
-        "Yes. Comtech Associates supplies D-Link networking products with consultation, technical expertise and after-sales support.",
-      ],
-      [
-        "Which D-Link products does Comtech Associates deliver?",
-        "Switches, routers and access points, CCTV and IP cameras, NAS storage, and network accessories such as patch panels and media converters.",
-      ],
-      [
-        "Are the products genuine?",
-        "Yes. Comtech Associates states that every D-Link product it delivers is genuine, performance tested and backed by manufacturer warranties.",
-      ],
-      [
-        "Does Comtech Associates help with design and installation?",
-        "Yes. Certified professionals handle consultation, network design, deployment and maintenance.",
-      ],
+      ["How do we know the products are genuine?", "Comtech Associates states that every D-Link product it delivers is genuine, performance tested and backed by manufacturer warranties."],
+      ["What can D-Link do beyond switches?", "Routers and access points for indoor and outdoor Wi-Fi, CCTV and IP cameras, NAS storage, and network accessories."],
+      ["Can you handle the cabling too?", "Yes. Structured cabling is part of what Comtech Associates delivers alongside D-Link equipment."],
+      ["Who plans the network?", "Comtech Associates’ certified professionals handle consultation, network design, deployment and maintenance, working with D-Link’s regional support teams."],
     ],
   },
   cta: {
-    title: "Ready to upgrade your network?",
+    title: "Upgrade the network you depend on.",
     text: "Tell us what you run today and we’ll show you what a D-Link design could do for it.",
     label: "Request a D-Link Network Assessment",
   },

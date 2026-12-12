@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Meetings That Feel Like Everyone{" "}
         <br />
-        Is in the Room.
+        is in the Room.
       </>
     ),
     text: (
@@ -161,7 +161,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Make every meeting count?",
+    title: "Make every meeting count.",
     text: "Request an assessment and we’ll review your rooms, platforms and devices.",
     label: "Request a Poly Collaboration Assessment",
   },

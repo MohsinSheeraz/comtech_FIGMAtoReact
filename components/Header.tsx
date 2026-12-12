@@ -35,6 +35,11 @@ const nav: NavItem[] = [
         href: "/services/managed-it-services",
         desc: "Helpdesk, desktop support and asset lifecycle from one accountable team.",
       },
+      {
+        label: "Licensing, Support & Turnkey Deployment",
+        href: "/services/licensing-support-turnkey",
+        desc: "Licensing, warranty and turnkey deployment from one partner.",
+      },
     ],
   },
   {
@@ -180,6 +185,16 @@ const nav: NavItem[] = [
         href: "/leadership",
         desc: "Meet the people leading Comtech Associates.",
       },
+      {
+        label: "Careers",
+        href: "/careers",
+        desc: "Build your future with a team of passionate IT professionals.",
+      },
+      {
+        label: "Awards",
+        href: "/awards",
+        desc: "Recognition from Cisco and Fortinet for our partnership and delivery.",
+      },
     ],
   },
 ];
@@ -270,10 +285,10 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
     >
       <Link href="/" className="logo" onClick={close}>
         <Image
-          src="/images/Comtech_Logo_Design/Png/Comtech_Logo_Design-05.webp"
+          src="/images/Comtech_Logo.png"
           alt="Comtech Associates"
-          width={180}
-          height={56}
+          width={213}
+          height={64}
           className="h-auto w-[145px] sm:w-[180px]"
         />
       </Link>

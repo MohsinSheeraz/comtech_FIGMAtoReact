@@ -27,7 +27,7 @@ const stats: [string, string][] = [
 const services = [
   {
     title: "Enterprise IT Management and Support",
-    text: "Enterprise IT management from a single team: helpdesk, desktop support, asset lifecycle, and monitoring, with clear service levels across every site.",
+    text: "Enterprise IT management from a single team: helpdesk, desktop support, asset lifecycle and monitoring, with clear service levels across every site.",
   },
   {
     title: "Enterprise Networking",
@@ -62,7 +62,7 @@ const steps: [string, string, string][] = [
   [
     "01",
     "We Inventory",
-    "What you have, where it is, and who is responsible for it.",
+    "What you have, where it is and who is responsible for it.",
   ],
   [
     "02",
@@ -80,11 +80,11 @@ const steps: [string, string, string][] = [
 const why = [
   {
     title: "One Accountable Team",
-    text: "Networking, security, data center, and managed IT, without the finger-pointing.",
+    text: "Networking, security, data center and managed IT without the finger-pointing.",
   },
   {
     title: "Same Standard Everywhere",
-    text: "Every branch gets the security and support headquarters gets.",
+    text: "Every branch receives the security and support headquarters does.",
   },
   {
     title: "Multi-Vendor Expertise",
@@ -99,36 +99,36 @@ const why = [
 const faq: [string, string][] = [
   [
     "What does Comtech Associates' enterprise IT service cover?",
-    "Networking, cybersecurity, data center, and managed IT support, delivered by one team across all your sites.",
+    "Networking, cybersecurity, data center and managed IT support, delivered by one team across all your sites.",
   ],
   [
     "Can you take over IT from several existing vendors?",
-    "Yes. Comtech Associates inventories what is in place, standardizes it, and consolidates where it makes sense, rather than replacing everything at once.",
+    "Yes. Comtech Associates inventories what is in place, standardizes it and consolidates where it makes sense, rather than replacing everything at once.",
   ],
   [
     "How do you keep security consistent across branches?",
-    "One baseline, applied everywhere, and monitored from one 24/7 operations team.",
+    "One baseline, applied everywhere and monitored from one 24/7 operations team.",
   ],
   [
     "Do you work alongside our in-house IT team?",
-    "Yes. Many organizations keep a core team and add Comtech Associates for coverage, specialist work, or after-hours support.",
+    "Yes. Many organizations keep a core team and add Comtech Associates for coverage, specialist work or after-hours support.",
   ],
 ];
 
 const related = [
   {
     title: "Data Center & Cloud Solutions",
-    text: "Core infrastructure, migration, and disaster recovery.",
+    text: "Design, migration and disaster recovery for core systems.",
     href: "/services/data-center",
   },
   {
     title: "Cybersecurity",
-    text: "Enterprise security controls, SOC monitoring, and incident protection.",
+    text: "Managed security and SOC monitoring across every site.",
     href: "/services/cyber-security",
   },
   {
     title: "Network & IT Infrastructure",
-    text: "One secure network design across offices and branches.",
+    text: "Multi-site switching, wireless and connectivity.",
     href: "/services/networking-it-infrastructure",
   },
 ];
@@ -205,7 +205,7 @@ export default function Enterprise() {
           <SecHead
             eyebrow="Scale"
             title="Scale We Have Already Run"
-            sub="250+ projects delivered over 10+ years, including large multi-site work for leading financial institutions."
+            sub="1000+ projects delivered over 10+ years, including large multi-site work for leading financial institutions."
           />
           <div className="two">
             <div className="flex flex-col">

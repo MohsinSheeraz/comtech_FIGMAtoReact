@@ -152,7 +152,7 @@ const data: PartnerDetailData = {
   },
   // TODO: the design says the project story is still pending from the client; swap in the real story when supplied
   cta: {
-    title: "Start your private cloud journey?",
+    title: "Start your private cloud journey.",
     text: "Request an assessment and we’ll scope what VMware Cloud Foundation could look like in your environment.",
     label: "Request a Private Cloud Assessment",
   },

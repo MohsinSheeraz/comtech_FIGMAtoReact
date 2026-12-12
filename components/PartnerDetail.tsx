@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { PageGlows } from "@/components/Glow";
 import { PartnerHero } from "@/components/PartnerHero";
@@ -20,7 +21,12 @@ type Card = { title: string; text: string };
 export type PartnerDetailData = {
   hero: { title: ReactNode; text: ReactNode; cta: string };
   intro: { title: ReactNode; paragraphs: string[]; tagline: string };
-  audience: { title: ReactNode; sub?: string; items: Card[] };
+  audience: {
+    title: ReactNode;
+    sub?: string;
+    items: Card[];
+    image?: { src: string; alt: string };
+  };
   comparisonTable?: {
     subtitle: string;
     leftHeader: string;
@@ -125,7 +131,9 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
                     {d.comparisonTable.rows.map(([left, right], index) => (
                       <tr
                         key={left}
-                        className={index % 2 === 0 ? "bg-[#111111]" : "bg-[#0c0c0c]"}
+                        className={
+                          index % 2 === 0 ? "bg-[#111111]" : "bg-[#0c0c0c]"
+                        }
                       >
                         <td className="border-t border-[#252525] px-[10px] py-[12px] text-[14px] leading-[24px] text-white/70 md:px-[14px] md:text-[16px] md:leading-[26px]">
                           {left}
@@ -140,25 +148,48 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
               </div>
             </Container>
           </section>
-        ) : d.audience.items.length > 0 && (
-          <section className="pb-10 pt-16 lg:pb-0 lg:pt-[110px]">
-            <Container>
-              <SectionHeading>{d.audience.title}</SectionHeading>
-              {d.audience.sub && (
-                <SectionIntro
-                  intro={d.audience.sub}
-                  className="mt-4 lg:mt-[24px]"
-                />
-              )}
-              <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:mt-[56px] lg:grid-cols-4 lg:gap-[28px]">
-                {d.audience.items.map((c) => (
-                  <GlowCard key={c.title} className="h-full">
-                    <CardText title={c.title} text={c.text} />
-                  </GlowCard>
-                ))}
-              </div>
-            </Container>
-          </section>
+        ) : (
+          d.audience.items.length > 0 && (
+            <section className="pb-10 pt-16 lg:pb-[40px] lg:pt-[110px]">
+              <Container>
+                <SectionHeading>{d.audience.title}</SectionHeading>
+                {d.audience.sub && (
+                  <SectionIntro
+                    intro={d.audience.sub}
+                    className="mt-4 lg:mt-[24px]"
+                  />
+                )}
+                {d.audience.image ? (
+                  <div className="mt-10 grid items-stretch gap-8 lg:mt-[56px] lg:grid-cols-[1.15fr_1fr] lg:gap-[20px]">
+                    <div className="relative min-h-[260px] overflow-hidden rounded-[28px] border border-white/10 lg:min-h-[420px]">
+                      <Image
+                        src={d.audience.image.src}
+                        alt={d.audience.image.alt}
+                        fill
+                        sizes="(min-width: 1024px) 55vw, 100vw"
+                        className="object-cover"
+                      />
+                    </div>
+                    <div className="grid gap-6 sm:grid-cols-2 lg:gap-[20px] xl:grid-cols-2">
+                      {d.audience.items.map((c) => (
+                        <GlowCard key={c.title} className="h-full">
+                          <CardText title={c.title} text={c.text} />
+                        </GlowCard>
+                      ))}
+                    </div>
+                  </div>
+                ) : (
+                  <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:mt-[56px] lg:grid-cols-4 lg:gap-[28px]">
+                    {d.audience.items.map((c) => (
+                      <GlowCard key={c.title} className="h-full">
+                        <CardText title={c.title} text={c.text} />
+                      </GlowCard>
+                    ))}
+                  </div>
+                )}
+              </Container>
+            </section>
+          )
         )}
 
         {/* solution cards with the dashed snake */}
@@ -175,7 +206,10 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
           <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
             <Container>
               <SectionHeading>{d.why.title}</SectionHeading>
-              <SectionIntro intro={WHY_INTRO} className="mt-4 lg:mt-[28px] max-w-4xl!" />
+              <SectionIntro
+                intro={WHY_INTRO}
+                className="mt-4 lg:mt-[28px] max-w-4xl!"
+              />
               <div className="mt-10 lg:mt-[59px]">
                 <NumberedCards items={d.why.items} />
               </div>
@@ -248,7 +282,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         <section className="mt-16 py-16 lg:mt-20 lg:py-20">
           <Container>
             <PinnedFaq
-            visual={<PartnerLockup layout="stack" />}
+              visual={<PartnerLockup layout="stack" />}
               head={
                 <>
                   <h2 className="text-3xl font-normal leading-tight text-white md:text-4xl lg:text-[40px]">

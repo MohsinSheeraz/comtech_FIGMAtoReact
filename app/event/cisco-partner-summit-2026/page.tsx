@@ -207,10 +207,10 @@ export default function CiscoPartnerSummit() {
       </div>
 
       <CtaPanel
-        title="Explore Comtech Associates’ services"
-        text="Learn more about Comtech Associates’ networking, cybersecurity, data center, and managed IT capabilities."
-        label="Explore Services"
-        href="/services"
+        title="About Comtech Associates"
+        text="Comtech Associates is an enterprise IT solutions partner delivering networking, cybersecurity, data center and cloud, managed IT and software solutions through leading technology partnerships."
+        label="Talk to Us About Cisco"
+        href="/contact-us"
       />
     </main>
   );

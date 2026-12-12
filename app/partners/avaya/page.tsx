@@ -27,7 +27,7 @@ const data: PartnerDetailData = {
         organizations plan, deploy and support business communications.
       </>
     ),
-    cta: "Get in Touch with Our Partners",
+    cta: "Request an Avaya Communications Assessment",
   },
   intro: {
     title: (
@@ -38,13 +38,17 @@ const data: PartnerDetailData = {
       </>
     ),
     paragraphs: [
-      "Customers, staff and partners all expect to reach you, and to be heard clearly when they do. Comtech helps organizations plan, deploy and support Avaya communications so calls, meetings and customer conversations just work.",
+      "Customers, staff and partners all expect to reach you, and to be heard clearly when they do. Comtech Associates helps organizations plan, deploy and support Avaya communications so calls, meetings and customer conversations just work.",
       "Our certified engineers integrate Avaya into your existing IT environment and support it after go-live.",
     ],
     tagline: "Plan it. Deploy it. Keep it running.",
   },
   audience: {
     title: "Organizations that live on the phone.",
+    image: {
+      src: "/images/AvayamiddlesectionImage.png",
+      alt: "Comtech Associates and Avaya exhibition booth",
+    },
     sub: "Four places where Avaya earns its keep.",
     items: [
       {
@@ -80,8 +84,8 @@ const data: PartnerDetailData = {
         text: "Enterprise-grade VoIP calling for offices and branches.",
       },
       {
-        title: "Collaboration",
-        text: "Tools for voice, video and messaging across teams.",
+        title: "Unified Communications",
+        text: "Voice, video and messaging brought together on one platform.",
       },
       {
         title: "Contact Center",
@@ -145,7 +149,7 @@ const data: PartnerDetailData = {
       ],
       [
         "What can Avaya replace in our phone setup?",
-        "Avaya covers IP telephony, contact center and cloud communications. Exact product lines are confirmed during scoping.",
+        "Avaya covers IP telephony, unified communications, contact center and cloud communications. Exact product lines are confirmed during scoping.",
       ],
       [
         "Will it work with our existing network?",

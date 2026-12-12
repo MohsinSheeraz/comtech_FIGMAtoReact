@@ -25,7 +25,7 @@ const data: PartnerDetailData = {
         Wi-Fi 6, switching, routing and voice on one platform family. Comtech Associates is an <b className="font-bold">Authorized Grandstream Partner</b> delivering it across Pakistan.
       </>
     ),
-    cta: " Request an Assessment ",
+    cta: "Request a Grandstream Network Assessment",
   },
   intro: {
     title: <>Genuine Grandstream. Certified deployment.</>,
@@ -81,8 +81,8 @@ const data: PartnerDetailData = {
         text: "Layer 2+ and Layer 3 managed switches with PoE support.",
       },
       {
-        title: "Voice and Data",
-        text: "Voice, video and data technologies for connected workplaces.",
+        title: "Unified Communications",
+        text: "Voice, video and data in one platform for better collaboration and lower communication costs.",
       },
       {
         title: "Cloud Management",
@@ -149,7 +149,7 @@ const data: PartnerDetailData = {
       ],
       [
         "Does Grandstream cover calling as well as Wi-Fi?",
-        "Yes. The available voice and collaboration range brings voice, video and data into one platform.",
+        "Yes. The unified communications range brings voice, video and data into one platform.",
       ],
       [
         "Can it handle a busy environment?",
@@ -158,7 +158,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Don’t get left behind?",
+    title: "Don’t get left behind.",
     text: "Future-proof your network today. Request an assessment and talk to our Grandstream specialists.",
     label: "Request a Grandstream Network Assessment",
   },

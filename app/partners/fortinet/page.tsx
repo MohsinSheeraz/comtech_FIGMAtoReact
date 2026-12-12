@@ -76,27 +76,27 @@ const data: PartnerDetailData = {
     items: [
       {
         title: "Network Edge",
-        text: "FortiGate next-generation firewalls inspect traffic at every entry point.",
+        text: "FortiGate next-gen firewalls, inspecting traffic at every entry point",
       },
       {
         title: "Wide Area Network",
-        text: "FortiGate Secure SD-WAN replaces costly, unreliable branch links.",
+        text: "FortiGate Secure SD-WAN, replacing costly, unreliable branch links",
       },
       {
         title: "Wireless & Switching",
-        text: "FortiAP and FortiSwitch are managed under the same security policy.",
+        text: "FortiAP and FortiSwitch, managed under the same security policy",
       },
       {
         title: "Endpoint",
-        text: "FortiClient protects laptops and devices wherever they connect.",
+        text: "FortiClient, protecting laptops and devices wherever they connect",
       },
       {
         title: "Email & Web",
-        text: "FortiMail and web filtering stop phishing, malware and risky sites.",
+        text: "FortiMail and web filtering, stopping phishing, malware and risky sites",
       },
       {
         title: "Visibility & Control",
-        text: "FortiAnalyzer and FortiManager provide one console for the whole fabric.",
+        text: "FortiAnalyzer and FortiManager, one console for the whole fabric",
       },
     ],
   },
@@ -113,7 +113,7 @@ const data: PartnerDetailData = {
       },
       {
         title: "Proven in Regulated Banking",
-        text: "Live in production for a regulated financial institution, not a lab environment or demo.",
+        text: "Live in production for a regulated financial institution, not a lab environment or a demo.",
       },
       {
         title: "Advanced Partner, Certified Engineers",
@@ -121,6 +121,24 @@ const data: PartnerDetailData = {
       },
     ],
   },
+  beforeFaq: [
+    {
+      title: "Beyond the Firewall: Security Services Around Fortinet",
+      sub: "Hardware is the start. These named services keep it effective.",
+      items: [
+        { title: "Security Assessments", text: "A review of your network, policies and exposure, so Fortinet is configured for the risks you actually have." },
+        { title: "Vulnerability Assessment & Penetration Testing", text: "Testing your network and applications for weaknesses before an attacker does." },
+        { title: "Incident Response", text: "Support when something goes wrong: contain, investigate and recover." },
+        { title: "Managed SOC & 24/7 Monitoring", text: "Continuous monitoring of your environment, with alerts acted on rather than ignored." },
+      ],
+    },
+    {
+      title: "Deployed on a Live Multi-Branch Banking Network",
+      items: [
+        { title: "Karakoram Bank (KCBL): Fortinet Secure SD-WAN", text: "Comtech Associates deployed Fortinet Secure SD-WAN for Karakoram Bank (KCBL), connecting branch locations over encrypted, centrally managed links in place of legacy connections." },
+      ],
+    },
+  ],
   status: {
     title: "Fortinet Credentials",
     sub: "Advanced Partner status, proven specialization and a certified engineering bench.",
@@ -143,7 +161,7 @@ const data: PartnerDetailData = {
     items: [
       [
         "What's the difference between Fortinet Secure SD-WAN and a traditional network setup?",
-        "Secure SD-WAN combines networking and security into one managed layer, routing branch traffic over encrypted links with built-in threat inspection instead of relying on separate routers and a perimeter firewall.",
+        "Secure SD-WAN combines networking and security into one managed layer, routing branch traffic over encrypted links with built-in threat inspection, instead of relying on separate routers and a perimeter firewall.",
       ],
       [
         "Is Fortinet only for large enterprises, or does it work for smaller networks too?",
@@ -155,7 +173,7 @@ const data: PartnerDetailData = {
       ],
       [
         "Can Fortinet work with the network equipment we already have?",
-        "Yes. Fortinet firewalls and SD-WAN commonly run alongside hardware from other vendors. Comtech Associates designs the integration so security policy stays consistent.",
+        "Yes. Fortinet firewalls and SD-WAN commonly run alongside hardware from other vendors. Comtech Associates designs the integration so security policy stays consistent across the environment.",
       ],
       [
         "Does Comtech Associates test our security, or only install equipment?",

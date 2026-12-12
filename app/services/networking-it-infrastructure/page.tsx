@@ -17,58 +17,46 @@ export function generateMetadata(): Promise<Metadata> {
     alternates: {
       canonical: "https://comtech.net.pk/services/networking-it-infrastructure",
     },
-    keywords:
-      "",
+    keywords: "",
   });
 }
 
 const capabilities = [
-  [
-    "Enterprise Switching, Routing & Wireless",
-    "LAN and WAN design, including VLAN configuration.",
-  ],
-  [
-    "SD-WAN",
-    "Centrally managed, secure connectivity between offices and branches.",
-  ],
-  [
-    "Structured Cabling",
-    "Cabling for new offices, data centers and campus expansions.",
-  ],
-  [
-    "Network Monitoring & Management",
-    "Monitoring that catches degradation before it becomes an outage.",
-  ],
-  [
-    "IP Telephony, Video & Surveillance",
-    "IP telephony and video conferencing integration, plus IP surveillance and CCTV networking.",
-  ],
-  [
-    "Industrial Networking",
-    "Connectivity and accessories for environments that require them.",
-  ],
+  "Enterprise switching, routing and wireless, including LAN and WAN design and VLAN configuration",
+  "SD-WAN for centrally managed, secure connectivity between offices and branches",
+  "Structured cabling for new offices, data centers and campus expansions",
+  "Network monitoring and management that catches degradation before it becomes an outage",
+  "Network security, including segmentation and network access control (NAC)",
+  "Acceptance testing, as-built documentation and customer handover on every project",
+  "IP telephony and video conferencing integration, and IP surveillance and CCTV networking",
+  "Industrial networking and connectivity accessories, where the environment requires it",
 ];
 
 const steps: [string, string, string][] = [
   [
     "01",
-    "Assess",
-    "A site survey and current-state audit.",
+    "Discover & Assess",
+    "A site survey, current-state review and traffic assessment.",
   ],
   [
     "02",
-    "Design",
-    "Architecture sized to your traffic, sites and growth plan.",
+    "Consult & Design",
+    "Architecture sized to your traffic, sites, uptime targets and growth plan.",
   ],
   [
     "03",
-    "Deploy",
-    "Installation sequenced to minimize planned downtime.",
+    "Deploy & Integrate",
+    "Installation and migration sequenced to minimize planned downtime.",
   ],
   [
     "04",
-    "Manage",
-    "Monitoring, support and capacity planning.",
+    "Validate & Handover",
+    "Acceptance testing, as-built documentation and knowledge transfer to your team.",
+  ],
+  [
+    "05",
+    "Manage & Optimize",
+    "Monitoring, support and capacity planning after go-live.",
   ],
 ];
 
@@ -81,10 +69,7 @@ const trust = [
     "Multi-Vendor Expertise",
     "Cisco, Huawei, HPE Aruba, H3C, Ubiquiti, TP-Link and D-Link, chosen to fit the environment.",
   ],
-  [
-    "Security Built In",
-    "Compliance and segmentation planned from day one.",
-  ],
+  ["Security Built In", "Compliance and segmentation planned from day one."],
   [
     "Support After Go-Live",
     "Deployment, maintenance, licensing, warranty and technical support.",
@@ -94,36 +79,36 @@ const trust = [
 const faq: [string, string][] = [
   [
     "What causes network downtime, and how do you prevent it?",
-    "Common causes include hardware failure, configuration issues and capacity limits. Resilient design, monitoring and planned maintenance help reduce the risk and impact of outages.",
+    "Most enterprise downtime traces back to hardware failure, misconfiguration or capacity limits. Prevention comes down to redundant design, proactive monitoring and planned capacity.",
   ],
   [
-    "Can you work with our existing network equipment?",
-    "Yes. We assess existing equipment and can integrate supported platforms into the proposed design where they remain fit for purpose.",
+    "What is SD-WAN, and do I need it?",
+    "SD-WAN centrally manages and secures connections between locations. It is worth considering once you have more than a couple of branch sites.",
   ],
   [
-    "What is SD-WAN, and when is it useful?",
-    "SD-WAN centrally manages connectivity between offices and branches. It can be useful for multi-site organizations that need consistent connectivity and centralized oversight.",
+    "Do you support hardware we already have in place?",
+    "Yes. Comtech Associates integrates with and supports existing networking hardware alongside our partner platforms.",
   ],
   [
     "How much does structured cabling cost?",
-    "Cost depends on site size, cable specifications and existing infrastructure. We scope requirements after reviewing the site and project needs.",
+    "It depends on building size, cable category and existing infrastructure. We scope it after a site survey.",
   ],
   [
-    "Can you integrate IP telephony and video conferencing?",
-    "Yes. IP telephony and video conferencing can be integrated with the network design, including the connectivity and traffic requirements of the environment.",
+    "Do you provide VoIP setup for call centers and BPOs?",
+    "Yes. VoIP infrastructure designed for contact center call volume and uptime.",
   ],
 ];
 
 const more = [
   [
     "Cybersecurity",
-    "Security services to complement network design, access controls and segmentation.",
+    "Security controls built on top of the network architecture.",
     "Explore Cybersecurity",
     "/services/cyber-security",
   ],
   [
     "Data Center & Cloud Solutions",
-    "Data center, storage and cloud infrastructure connected to your enterprise network.",
+    "Servers, storage and connectivity for the systems your data lives on.",
     "Explore Data Center & Cloud Solutions",
     "/services/data-center",
   ],
@@ -187,19 +172,20 @@ export default function Networking() {
         className="p-40! mt-14!"
         title={
           <>
-            Network &amp; IT Infrastructure
+            Enterprise Networks
             <br />
-            Built for Business Continuity
+            Designed for Uptime
           </>
         }
         text={
           <>
-            Comtech Associates designs, deploys and supports enterprise
-            networking and IT infrastructure, from switching and wireless to
-            SD-WAN, cabling, monitoring and integrated communications.
+            Comtech Associates designs, deploys and manages enterprise network
+            infrastructure for banks, hospitals, telecom operators and large
+            organizations, built on Cisco, Huawei, HPE Aruba, H3C and other
+            leading platforms.
           </>
         }
-        primary="Discuss Your Network Requirements"
+        primary="Talk to Our Network Team"
         secondary="Explore Cybersecurity"
         secondaryHref="/services/cyber-security"
       />
@@ -209,7 +195,7 @@ export default function Networking() {
         items={[
           ["10+ Years", "Network Experience"],
           ["1000+", "Projects Delivered"],
-          ["15", "Technology Partners"],
+          ["24/7", "Monitoring"],
         ]}
         interactive
       />
@@ -219,16 +205,16 @@ export default function Networking() {
           <SecHead
             title={
               <>
-                Network Capabilities, <br /> End to End
+                Everything Your Network Needs, <br /> End to End
               </>
             }
-            sub="From core infrastructure to the services that run on it, each component is planned to work as part of a connected network."
+            sub="We build and manage the network as one connected system, so nothing is left as someone else’s problem."
           />
         </div>
-        <div className="wrap grid gap-6 md:grid-cols-2 min-[1101px]:grid-cols-3">
-          {capabilities.map(([title, text]) => (
-            <GlowCard key={title} className="h-full">
-              <CardText title={title} text={text} />
+        <div className="wrap grid gap-6 md:grid-cols-2 min-[1101px]:grid-cols-4">
+          {capabilities.map((text) => (
+            <GlowCard key={text} className="h-full">
+              <p className="text-[18px] leading-[31px] text-white">{text}</p>
             </GlowCard>
           ))}
         </div>
@@ -242,19 +228,18 @@ export default function Networking() {
         <section className="wrap sec">
           <div className="grid items-start gap-8 min-[1101px]:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] min-[1101px]:gap-16">
             <h2 className={H2}>
-              One Vendor,
+              One Team, Every
               <br />
-              Every System
+              System Working
               <br />
-              Working Together
+              Together
             </h2>
             <div>
               <p className={P}>
-                Our system integration practice connects networking, security
-                and infrastructure into a coordinated environment. We work
-                across Cisco, Huawei, HPE Aruba, H3C, Ubiquiti, TP-Link and
-                D-Link platforms, selecting and integrating solutions around
-                the requirements of each deployment.
+                The hardest part of enterprise IT is getting every system to
+                work as one. Our system integration practice connects
+                networking, security and infrastructure into a single
+                environment.
               </p>
               <div className="mt-8">
                 <Btn href="/contact-us">Connect With Us</Btn>
@@ -300,49 +285,40 @@ export default function Networking() {
 
         <section className="wrap flex flex-col gap-24 pb-10 pt-10 min-[1101px]:gap-32 text-center md:text-left">
           <Feature
-            title="Security Built Into the Network, Not Bolted On"
+            title="Security Built Into the Network"
             image="/images/Privacy_Protection.webp"
             imageAlt="A digital shield protecting a lock on a connected network"
           >
             <p>
-              Network segmentation and access controls are designed to support
-              applicable security and compliance requirements, rather than
-              being treated as a separate concern from the network itself.
-              Requirements differ by sector and organization; our
-              Cybersecurity practice can help address the broader security
-              picture.
+              Segmentation and access controls are designed into the network
+              from the start, to support the compliance requirements your sector
+              carries.
             </p>
           </Feature>
 
           <Feature
-            title="Built for the Environments Where Downtime Isn't an Option"
+            title="Built for Environments Where Downtime Is Not an Option"
             flip
-            image="/images/BuiltForEnvironment.webp"
+            image="/images/networkingservicepageSection2.png"
             imageAlt="Two professionals reviewing a tablet outside an office building"
           >
             <p>
-              Network environments have different availability, coverage and
-              device-density requirements. We plan infrastructure for
-              organizations across healthcare, education, retail, banking,
-              telecommunications and the public sector.
-            </p>
-            <p>
-              The design can also account for BPO and contact-center
-              requirements, including IP telephony, video conferencing and
-              networked surveillance.
+              Hospital networks where a dropped connection can delay patient
+              care, campus networks that keep every classroom and lab connected,
+              and contact center and BPO networks with VoIP.
             </p>
           </Feature>
 
           <Feature
             title="Results You Can Verify"
-            image="/images/VerifyResults.webp"
+            image="/images/networkingservicepageSection3.png"
             imageAlt="An hourglass beside a laptop during a work discussion"
           >
             <p>
-              Comtech Associates implemented a Fortinet Secure SD-WAN solution
-              for Karakoram Bank (KCBL), supporting connectivity, reliability
-              and security across its branches as part of the bank&apos;s
-              digital transformation.
+              Comtech Associates deployed Fortinet Secure SD-WAN for Karakoram
+              Bank (KCBL), linking branch locations over encrypted, centrally
+              managed connections. A complete network infrastructure was also
+              built from a bare facility for Karwan-e-Hayat.
             </p>
             <div className="mt-6">
               <Btn href="/contact-us">Get in Touch Today</Btn>
@@ -352,7 +328,7 @@ export default function Networking() {
 
         <section className="wrap sec mt-40!">
           <h2 className={`${H2} mx-auto max-w-[760px] text-center`}>
-            Why Businesses Trust Comtech Associates
+            Why Enterprises Trust Comtech Associates
             <br />
             With Their Network
           </h2>
@@ -409,9 +385,9 @@ export default function Networking() {
       </section>
 
       <CtaPanel
-        title="Plan Your Network and IT Infrastructure"
-        text="Tell us about your sites, existing systems and infrastructure goals. Our team can help you identify the right next steps."
-        label="Discuss Your Requirements"
+        title="Let’s Build a Network That Performs"
+        text="Whether you are outgrowing your current network or building a new office, our network team will design it around your traffic, sites and growth."
+        label="Design My Network"
       />
     </main>
   );

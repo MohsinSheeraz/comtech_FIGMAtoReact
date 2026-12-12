@@ -155,7 +155,7 @@ export default function About() {
         <section className="wrap sec mt-24!">
           <SecHead
             title="What We Do"
-            sub="We work across four connected disciplines because modern IT infrastructure isn't four separate problems; it's one system."
+            sub="We work across five connected disciplines because modern IT infrastructure isn't four separate problems; it's one system."
           />
           <div className="grid grid-cols-3 gap-5">
             {services.map((c) => (
@@ -165,14 +165,14 @@ export default function About() {
                 {...c}
               />
             ))}
-            <StatementCard className="col-span-2" />
+            <StatementCard className="col-span-1" />
           </div>
         </section>
       </div>
 
       <div className="relative overflow-x-clip mt-40">
         <Glow className="bottom-[8%] -left-[150px] size-[600px]" />
-        <CeoQuote title="The Faces Behind The Work" showLeadershipLink wide />
+        <CeoQuote title="The Faces Behind the Work" showLeadershipLink wide />
       </div>
 
       <section className="wrap sec mt-64! max-w-6xl!">
@@ -218,7 +218,7 @@ export default function About() {
         </div>
       </section>
       <CtaPanel
-        title="Let's Build Something That Lasts"
+        title="Let’s Build Something That Lasts"
         text="Whether you need one service or the full range, start a conversation with our solutions team."
         label="Start a Conversation"
       />

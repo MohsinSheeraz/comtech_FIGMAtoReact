@@ -37,25 +37,13 @@ const data: PartnerDetailData = {
     tagline: "Choose what you need. We’ll make it work together.",
   },
   audience: {
-    title: "Networks big and small.",
-    sub: "H3C also offers products for smaller businesses.",
+    title: "Four situations where HPE earns its place.",
+    sub: "Written for the questions customers bring us.",
     items: [
-      {
-        title: "Enterprises and campuses",
-        text: "Wired and wireless networks for sites that keep growing.",
-      },
-      {
-        title: "Branch and wide-area networks",
-        text: "Routing built for connecting many locations.",
-      },
-      {
-        title: "Data centers",
-        text: "Servers, storage and switching from the same vendor.",
-      },
-      {
-        title: "Smaller businesses",
-        text: "Right-sized products from H3C’s SMB range.",
-      },
+      { title: "Replacing aging servers", text: "A planned move to current ProLiant compute." },
+      { title: "Taming storage growth", text: "Storage sized for the data you have and the data coming." },
+      { title: "Upgrading Wi-Fi", text: "Access points and cloud management for campuses and branches." },
+      { title: "Building toward hybrid cloud", text: "A path from today’s data center to a GreenLake-style model." },
     ],
   },
   layers: {
@@ -110,8 +98,8 @@ const data: PartnerDetailData = {
         text: "We map servers, storage and networking to your workloads first.",
       },
       {
-        title: "Local team",
-        text: "Offices in Karachi, Islamabad, Lahore and Quetta.",
+        title: "Experienced team",
+        text: "Implementation expertise and ongoing technical support.",
       },
       {
         title: "Support after go-live",
@@ -125,11 +113,7 @@ const data: PartnerDetailData = {
     stats: [
       { big: "Authorized", small: "HPE Partner" },
       { big: "6", small: "HPE areas we can scope with you" },
-      {
-        big: "4",
-        small:
-          "offices: Karachi, Islamabad, Lahore, Quetta",
-      },
+      { big: "1000+", small: "projects delivered" },
     ],
   },
   faq: {

@@ -22,13 +22,13 @@ const data: PartnerDetailData = {
     ),
     text: (
       <>
-        Servers, storage, backup and business PCs from one trusted source. Comtech Associates is an <b className="font-bold">Authorized Dell Partner</b> supplying and supporting Dell technology across Pakistan.
+        Servers, storage, backup and business PCs from one trusted source. Comtech Associates is an <b className="font-bold">Authorized Dell Partner</b>, supplying and supporting Dell technology across Pakistan.
       </>
     ),
-    cta: "Request a Dell Infrastructure Assessment ",
+    cta: "Request a Dell Infrastructure Assessment",
   },
   intro: {
-    title: <>A strategic partner, not just a reseller.</>,
+    title: <>A strategic partner for design, deployment and support.</>,
     paragraphs: [
       "Innovation drives sustainable business success, and Comtech Associates helps organizations use Dell technology for efficiency, security and scalability, from the data center to the workstation.",
       "We are authorized to sell Dell products with manufacturer-backed support and authenticity assurance. Our certified professionals handle consultation, solution design and post-deployment technical support for small and mid-sized enterprises and large corporations alike.",
@@ -96,9 +96,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        A reseller that behaves{" "}
-        <br />
-        like an IT partner.
+        An IT partner from procurement through support.
       </>
     ),
     items: [
@@ -157,7 +155,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Modernize on your terms?",
+    title: "Modernize on your terms.",
     text: "Request an assessment and we’ll map your servers, storage and devices to what Dell can do for you.",
     label: "Request a Dell Infrastructure Assessment",
   },

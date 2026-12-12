@@ -10,7 +10,7 @@ export const services = [
     href: "/services/networking-it-infrastructure",
     summary: "Design, deploy and manage business networks.",
     p: S1,
-    img: "Hand_shake",
+    img: "whatwedo_service1",
     bullets: [
       "LAN/WAN design & deployment, structured cabling",
       "SD-WAN across multiple offices and branches",
@@ -39,7 +39,7 @@ export const services = [
     href: "/services/data-center",
     summary: "Build, migrate and support data centers and cloud.",
     p: DATA_CENTER,
-    img: "Cloud_Services",
+    img: "whatwedo_service3",
     bullets: [
       "Data center design & architecture (Tier II-IV aligned)",
       "Migration services, including Azure data center migration",
@@ -54,12 +54,26 @@ export const services = [
     href: "/services/managed-it-services",
     summary: "Keep IT operations, users and assets supported.",
     p: MANAGED_IT,
-    img: "IT_Management",
+    img: "whatwedo_service4",
     bullets: [
       "IT staff augmentation: hire Cisco-certified engineers, cloud engineers, DevOps engineers & cybersecurity analysts",
       "IT asset lifecycle management: procurement through secure disposition",
       "Next-gen desktop support",
       "After-sales support; deployment, maintenance & extended warranty",
+    ],
+  },
+  {
+    number: "05",
+    t: "Licensing, Support & Turnkey Deployment",
+    href: "/services/licensing-support-turnkey",
+    summary: "Licensing, warranty and turnkey deployment from one partner.",
+    p: "Comtech Associates manages enterprise licensing, warranty and technical support, and delivers turnkey deployments so your technology works from day one and stays supported.",
+    img: "whatwedo_service5",
+    bullets: [
+      "Enterprise licensing: procured, tracked and renewed",
+      "Warranty, extended warranty and vendor support management",
+      "Turnkey deployment: design, installation, configuration and handover",
+      "Maintenance and technical support after go-live",
     ],
   },
 ];

@@ -25,7 +25,7 @@ export const events = [
     date: "26–28 October 2026",
     location: "Vancouver, Canada",
     excerpt:
-      "Comtech Associates CEO Farooq Zaheer represented the company at Cisco’s global partner gathering, where the programme focused on partner growth, security, networking, and AI.",
+      "Comtech Associates’ CEO joined Cisco’s global partner community for three days of strategy, product direction and partner sessions.",
     image: "/images/CiscoPartnerSummit2026_TitleImage.webp",
     imageAlt: "Vancouver Convention Centre, venue for Cisco Partner Summit 2026",
   },
@@ -37,7 +37,7 @@ export const events = [
     date: "22–24 September 2026",
     location: "Expo Centre Karachi, Pakistan",
     excerpt:
-      "Comtech Associates and Cisco presented enterprise networking, cybersecurity, data center, and collaboration solutions at the 28th ITCN Asia.",
+      "Comtech Associates exhibited as Silver Sponsor at the 28th ITCN Asia, alongside Cisco.",
     image: "/images/ITCNAsia2026_TitleImage.webp",
     imageAlt: "ITCN Asia 2026 event artwork for Comtech Associates and Cisco",
   },
@@ -45,8 +45,8 @@ export const events = [
 
 export const summit = {
   pill: "Event recap | Vancouver, Canada | 26–28 October 2026",
-  title: "Comtech Associates’ Cisco Partner Summit 2026 Recap",
-  lead: "Comtech Associates CEO Farooq Zaheer represented the company at Cisco’s global partner gathering in Vancouver.",
+  title: "Comtech Associates at Cisco Partner Summit 2026",
+  lead: "Farooq Zaheer, CEO of Comtech Associates, joined Cisco’s global partner community in Vancouver for three days of strategy, product direction and partner conversations.",
   text: "The 26–28 October summit brought Cisco’s partner community together for conversations about strategy, product direction, partner growth, security, networking, and AI.",
 
   about: {
@@ -306,7 +306,7 @@ export const summit = {
     cards: [
       {
         title: "Cisco Partnership",
-        text: "Cisco  , with seven Cisco credentials: Registered, SMB and Mid-Market Business, Extended Detection and Response (XDR), Services, Security, Networking, and Cloud and AI Infrastructure.",
+        text: "Comtech Associates attended as a Cisco partner across Networking, Security, Services, and Cloud and AI Infrastructure.",
       },
       {
         title: "On The Stage With Cisco",

@@ -30,8 +30,9 @@ const services = [
     text: "Cybersecurity for healthcare means protecting the records, devices, and connections clinicians rely on, without slowing them down. Comtech Associates builds healthcare IT security around the cyber security threats in healthcare that matter most, from ransomware to stolen patient records.",
     bullets: [
       "Cybersecurity for hospitals: next-generation firewalls, endpoint protection and network segmentation",
+      "Healthcare data breach prevention: email security, web filtering, access control and monitoring",
       "24/7 security operations monitoring",
-      "Security assessments aligned to HIPAA requirements for health information",
+      "Security assessments aligned to the data protection standards your facility answers to",
     ],
   },
   {
@@ -80,30 +81,30 @@ const experience = [
 const steps: [string, string, string][] = [
   [
     "01",
-    "We Review",
+    "Review",
     "Where patient data lives, who can reach it, and what would stop if a system failed.",
   ],
   [
     "02",
-    "We Protect",
-    "Security controls matched to the risks in your environment, not a generic checklist.",
+    "Protect",
+    "Security controls matched to the risks in your environment.",
   ],
   [
     "03",
-    "We Prepare",
+    "Prepare",
     "Backup and recovery plans tested before you need them.",
   ],
-  ["04", "We Monitor", "Round-the-clock watching, with a team that answers."],
+  ["04", "Monitor", "Round-the-clock monitoring with a team that responds."],
 ];
 
 const why = [
   {
     title: "Privacy and Uptime, Together",
-    text: "One partner covering security and infrastructure, so neither gets traded for the other.",
+    text: "One partner covering security and infrastructure, so neither is traded for the other.",
   },
   {
     title: "Compliance-Aligned Practices",
-    text: "Delivery built around HIPAA and ISO 27001 requirements, matched to what your facility answers to.",
+    text: "Delivery designed to support the standards your facility answers to: applicable Pakistani healthcare and data protection requirements, ISO/IEC 27001 and ISO 27799, and HIPAA or GDPR where patient data from those regions is handled.",
   },
   {
     title: "Multi-Vendor Infrastructure",
@@ -111,7 +112,7 @@ const why = [
   },
   {
     title: "Support That Responds",
-    text: "A 24/7 operations team and experienced engineers, not a ticket queue.",
+    text: "A 24/7 operations team and experienced engineers, who own the outcome.",
   },
 ];
 
@@ -125,8 +126,8 @@ const faq: [string, string][] = [
     "Layered controls: firewalls and segmentation, endpoint and email protection, access control, and 24/7 monitoring, backed by regular security assessments.",
   ],
   [
-    "Is Comtech Associates HIPAA compliant?",
-    "Comtech Associates' delivery practices are aligned to HIPAA requirements. Compliance itself rests with your organization, and Comtech Associates designs your environment to support it.",
+    "Which healthcare data protection standards does Comtech Associates support?",
+    "Comtech Associates designs environments to support the standards a facility answers to: applicable Pakistani healthcare and data protection requirements, ISO/IEC 27001 and ISO 27799 for health information security, and HIPAA or GDPR where patient data from the United States or the European Union is handled. Compliance rests with your organization, and we design your environment to support it.",
   ],
   [
     "Can you run a healthcare data center or host our systems?",
@@ -145,18 +146,18 @@ const faq: [string, string][] = [
 const related = [
   {
     title: "Cybersecurity",
-    text: "Managed security, SOC monitoring, and protection for healthcare systems.",
+    text: "Managed security, SOC monitoring and compliance-aligned protection.",
     href: "/services/cyber-security",
   },
   {
     title: "Data Center & Cloud Solutions",
-    text: "Resilient infrastructure and disaster recovery for critical workloads.",
+    text: "Design, migration and disaster recovery for critical clinical systems.",
     href: "/services/data-center",
   },
   {
-    title: "Network & IT Infrastructure",
-    text: "Hospital, clinic, wireless, and multi-site connectivity.",
-    href: "/services/networking-it-infrastructure",
+    title: "IT & Managed Services",
+    text: "Helpdesk, desktop support and asset lifecycle for busy facilities.",
+    href: "/services/managed-it-services",
   },
 ];
 
@@ -264,7 +265,7 @@ export default function Healthcare() {
             head={
               <>
                 <h2 className={H2}>
-                  Straight Answers
+                  Healthcare IT, Straight Answers
                 </h2>
                 <p className="mt-5">
                   Have questions? Our FAQ section has you covered with quick
@@ -301,7 +302,7 @@ export default function Healthcare() {
       </section>
 
       <CtaPanel
-        title="Ready to Protect Your Patients' Data and Your Uptime?"
+        title="Ready to Protect Patient Data and Clinical Uptime?"
         text="Tell us which clinical systems cannot go down, and we will show where patient records are exposed and how to keep care running."
         label="Protect My Clinical Systems"
       />

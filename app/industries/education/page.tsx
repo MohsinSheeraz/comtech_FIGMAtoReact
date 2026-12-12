@@ -18,7 +18,7 @@ export function generateMetadata(): Promise<Metadata> {
 }
 
 const stats: [string, string][] = [
-  ["5,000+", "Students and faculty on one Comtech-built campus network"],
+  ["5,000+", "students and faculty on one campus network built by Comtech Associates"],
   ["Wi-Fi 6", "Campus coverage"],
   ["1000+", "Projects delivered"],
 ];
@@ -45,17 +45,20 @@ const running: [React.ReactNode, string][] = [
 ];
 
 const related = [
-  
-
+  {
+    title: "Network & IT Infrastructure",
+    text: "Campus switching, wireless and cabling.",
+    href: "/services/networking-it-infrastructure",
+  },
   {
     title: "Cybersecurity",
     text: "Protection for student records, research and administration.",
     href: "/services/cyber-security",
   },
   {
-    title: "IT &amp; Managed Services",
+    title: "IT & Managed Services",
     text: "Desktop support, asset lifecycle and staff augmentation.",
-    href: "/services/it-managed-services",
+    href: "/services/managed-it-services",
   },
 ];
 
@@ -73,7 +76,7 @@ const campusServices = [
   {
     eyebrow: "SECURITY",
     title: "Cybersecurity for an Open Campus",
-    text: "Campuses are open by design, with thousands of personal devices on one network. Our cybersecurity solutions for education protect student records, research and administration using next-generation firewalls, endpoint protection and email security.",
+    text: "Campuses are open by design, with thousands of personal devices on one network. Our cybersecurity solutions for education protect student records, research and administration, using next-generation firewalls, endpoint protection and email security.",
     bullets: [
       "Network segmentation between students, staff and administration",
       "Firewalls, endpoint protection and email filtering",
@@ -100,42 +103,42 @@ const campusServices = [
 const steps: [string, string, string][] = [
   [
     "01",
-    "We Survey",
-    "A walk-through of buildings, hostels, and labs to map where people actually connect.",
+    "Survey",
+    "A walk-through of buildings, hostels and labs to map where people connect.",
   ],
   [
     "02",
-    "We Plan",
-    "Coverage and capacity designed around your headcount and your budget.",
+    "Plan",
+    "Coverage and capacity designed around your headcount and budget.",
   ],
   [
     "03",
-    "We Install",
-    "Scheduled around timetables and breaks, so teaching isn’t interrupted.",
+    "Install",
+    "Scheduled around timetables and breaks.",
   ],
   [
     "04",
-    "We Support",
-    "Ongoing monitoring and help when something goes down on a Monday morning.",
+    "Support",
+    "Ongoing monitoring and responsive help.",
   ],
 ];
 
 const why = [
   {
     title: "Proven at Campus Scale",
-    text: "A live deployment serving 5,000+ students, not a small-office pilot.",
+    text: "A live deployment serving 5,000+ students.",
   },
   {
     title: "Built for Lean IT Teams",
-    text: "Managed support that works alongside the staff you already have.",
+    text: "Managed support that works alongside existing staff.",
   },
   {
     title: "One Partner for Network and Security",
-    text: "Wi-Fi, switching, and cybersecurity from one team, so nothing falls between vendors.",
+    text: "Wi-Fi, switching and cybersecurity from one team.",
   },
   {
-    title: "Nearby in Four Cities",
-    text: "Karachi, Islamabad, Lahore, and Quetta, so support arrives in person.",
+    title: "Support After Go-Live",
+    text: "Maintenance, licensing and technical support continue after deployment.",
   },
 ];
 
@@ -146,7 +149,7 @@ const faq: [string, string][] = [
   ],
   [
     "Can one Wi-Fi network handle thousands of students?",
-    "It can when it is designed for density. Comtech’s Huawei deployment served more than 5,000 students and faculty across a university campus.",
+    "It can when it is designed for density. Comtech Associates’ Huawei deployment served more than 5,000 students and faculty across a university campus.",
   ],
   [
     "Do you work with schools as well as universities?",
@@ -180,7 +183,7 @@ export default function Education() {
           </>
         }
         text="Comtech Associates delivers IT services for the education sector: campus-wide connectivity, cybersecurity and managed IT support for schools, colleges and universities."
-        primary="Request a Campus IT Assessment"
+        primary="Request a Campus IT Consultation"
         secondary="Explore our Services"
       />
 
@@ -190,7 +193,7 @@ export default function Education() {
         <SecHead
           eyebrow="SCHOOLS AND UNIVERSITIES"
           title="One Page, Two Kinds of Campus"
-          sub="A school and a university don’t need the same IT. Comtech Associates builds for both."
+          sub="A school and a university do not need the same IT. Comtech Associates builds for both."
         />
         <div className="two">
           <div className="flex flex-col">
@@ -198,9 +201,7 @@ export default function Education() {
               Schools
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              IT solutions for schools that are simple to run and hard to break.
-              Reliable classroom Wi-Fi, safe student networks, and IT services
-              for schools that don’t need a full-time IT team on staff.
+              Reliable classroom Wi-Fi, safe student networks and IT support without a full-time in-house team.
             </p>
             {/* <div className="mt-auto">
               <Btn v="o" href="/partners">
@@ -213,13 +214,10 @@ export default function Education() {
 
           <div className="flex flex-col min-[1101px]:ml-10">
             <h2 className="h2 text-[34px]! leading-[44px]! tracking-tighter!">
-              Colleges and Universities
+              Colleges and universities
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              IT solutions for the education industry at campus scale: thousands
-              of students, hostels, labs, and research networks, with
-              cybersecurity for higher education built around an open,
-              always-busy environment.
+              Campus-scale Wi-Fi, hostels, labs and research networks, with cybersecurity designed for an open, always-busy environment.
             </p>
             {/* <div className="mt-auto">
               <Btn v="o" href="/contact-us">

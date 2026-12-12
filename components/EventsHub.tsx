@@ -31,26 +31,31 @@ const earlierEvents = [
     location: "Pakistan",
     description: "A partner event hosted by Comtech Associates.",
   },
+  {
+    title: "ITCN Asia",
+    location: "Lahore",
+    description: "Comtech Associates attended with Cisco.",
+  },
 ];
 
 const eventBenefits = [
   {
     title: "Live solution demonstrations",
     description:
-      "See networking, security, and data center solutions running in practice.",
+      "Networking, security and data center solutions shown running.",
   },
   {
     title: "Direct access to experts",
     description:
-      "Meet our sales and engineering specialists and bring your questions.",
+      "Sales and engineering specialists available in person.",
   },
   {
     title: "Vendor conversations",
-    description: "Meet and exchange ideas with our technology partners.",
+    description: "Meetings alongside our technology partners.",
   },
   {
     title: "A clear next step",
-    description: "Leave with a defined starting point for your environment.",
+    description: "A defined starting point for your environment.",
   },
 ];
 
@@ -177,9 +182,11 @@ export function EventsHub({ today }: { today: string }) {
   return (
     <>
       <section id="featured-events" className="wrap sec mt-20! scroll-mt-24">
-        <SectionEyebrow>FEATURED EVENT</SectionEyebrow>
+        <SectionEyebrow>FEATURED HIGHLIGHT</SectionEyebrow>
         <h2 className="mt-4 text-[36px] font-medium leading-tight tracking-tight sm:text-[44px]">
-          Featured Event
+          {featuredEvent
+            ? `Featured Highlight: ${featuredEvent.title}`
+            : "Featured Event"}
         </h2>
 
         {featuredEvent ? (
@@ -370,7 +377,7 @@ export function EventsHub({ today }: { today: string }) {
                       className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-[14px] font-medium text-white transition hover:border-[#8b5cf6]/70 hover:bg-white/5"
                     >
                       <FaLinkedinIn aria-hidden="true" />
-                      Follow Comtech on LinkedIn
+                      Follow Comtech Associates on LinkedIn for event announcements
                     </a>
                   ) : undefined
                 }

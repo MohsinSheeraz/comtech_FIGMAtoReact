@@ -115,7 +115,7 @@ const baseServicePages: ServicePageData[] = [
       },
     ],
     stepsTitle: "How We Get You Secure",
-    reasonsTitle: "Why Enterprises Trust Comtech With Their Security",
+    reasonsTitle: "Why Enterprises Trust Comtech Associates With Their Security",
     faqTitle: "Straight Answers",
     capabilities: [],
     capabilityList: [
@@ -131,6 +131,25 @@ const baseServicePages: ServicePageData[] = [
     ],
     contentSections: [
       {
+        title: "Protection Across the Full Security Lifecycle",
+        fullWidth: true,
+        paragraphs: [
+          "Comtech Associates structures security work around five stages: identify, protect, detect, respond and recover.",
+          "Identify: security assessment, vulnerability assessment and penetration testing (VAPT), and remediation consulting",
+          "Protect: next-generation firewalls, Zero Trust principles, secure access and identity and access management",
+          "Detect: endpoint protection, EDR and XDR, SIEM and threat detection",
+          "Respond: incident response planning and support",
+          "Recover: backup, recovery and cyber resilience planning",
+        ],
+      },
+      {
+        title: "What We Deliver Directly, and With Our Partners",
+        fullWidth: true,
+        paragraphs: [
+          "Comtech Associates delivers security assessment, design, deployment and support directly. Where an engagement calls for a capability delivered by a technology partner or OEM, the delivery model and service boundaries are stated in the proposal before work begins.",
+        ],
+      },
+      {
         title: "Compliance Without the Headache",
         paragraphs: [
           "We build security programs around the frameworks regulated organizations report against, including the SBP Cybersecurity Framework, PCI DSS, HIPAA and PECA, with ISO 27001 alignment where relevant.",
@@ -144,26 +163,11 @@ const baseServicePages: ServicePageData[] = [
       },
     ],
     steps: [
-      [
-        "01",
-        "Assess",
-        "A baseline audit of your security posture and compliance gaps.",
-      ],
-      [
-        "02",
-        "Design",
-        "Security architecture mapped to your sector’s requirements.",
-      ],
-      [
-        "03",
-        "Deploy",
-        "Implementation across network, endpoint, identity and cloud layers.",
-      ],
-      [
-        "04",
-        "Manage",
-        "Ongoing monitoring, testing cadence and incident readiness.",
-      ],
+      ["01", "Discover & Assess", "A baseline review of security posture, assets and risk."],
+      ["02", "Consult & Design", "Security architecture mapped to your sector’s requirements."],
+      ["03", "Deploy & Integrate", "Controls implemented across network, endpoint, identity and cloud layers."],
+      ["04", "Validate & Handover", "Configuration validation, test results and documentation handed to your team."],
+      ["05", "Manage & Optimize", "Monitoring, threat detection, testing cadence and continuous improvement."],
     ],
     reasons: [
       {
@@ -175,7 +179,7 @@ const baseServicePages: ServicePageData[] = [
         text: "Round-the-clock monitoring and response.",
       },
       {
-        title: "Compliance Built for Your Sector",
+        title: "Compliance for Your Sector",
         text: "Programs built around the frameworks your regulators enforce.",
       },
       {
@@ -185,7 +189,7 @@ const baseServicePages: ServicePageData[] = [
     ],
     faq: [
       [
-        "Why can't my internal IT team just handle security?",
+        "Why can’t my internal IT team just handle security?",
         "They can, alongside everything else on their plate. A dedicated security team whose only job is watching the environment catches what a part-time one misses.",
       ],
       [
@@ -197,8 +201,8 @@ const baseServicePages: ServicePageData[] = [
         "It depends on scope and environment size. VAPT engagements are scoped individually after an assessment call.",
       ],
       [
-        "Do I actually need ISO 27001 certification?",
-        "ISO 27001 certification is not a universal legal requirement. Requirements vary by sector and jurisdiction, and enterprise clients or regulators may still expect it, particularly in banking and healthcare.",
+        "Do I need ISO 27001 certification?",
+        "It is not legally required in most sectors, but it is increasingly expected by enterprise clients and regulators, especially in banking and healthcare.",
       ],
       [
         "Can you support organizations in several locations?",
@@ -294,7 +298,7 @@ const baseServicePages: ServicePageData[] = [
       {
         title: "Migrations Fail on Management, Not Technology",
         paragraphs: [
-          "Data center projects can run into trouble when nobody owns the timeline or the cutover window is not agreed. Every engagement has a dedicated project manager.",
+          "Most data center projects go wrong because nobody owned the timeline or the cutover window was not agreed. Every engagement has a dedicated project manager.",
         ],
         fullWidth: true,
       },
@@ -313,28 +317,13 @@ const baseServicePages: ServicePageData[] = [
     ],
     stepsTitle: "How We Get You Migrated",
     steps: [
-      [
-        "01",
-        "Assess",
-        "Infrastructure audit and capacity and compliance review.",
-      ],
-      [
-        "02",
-        "Design",
-        "Architecture aligned to Tier II to IV and your growth plan.",
-      ],
-      [
-        "03",
-        "Migrate",
-        "Structured migration within an agreed downtime window.",
-      ],
-      [
-        "04",
-        "Manage",
-        "24/7 NOC monitoring and capacity planning.",
-      ],
+      ["01", "Discover & Assess", "Infrastructure audit, workload dependencies, capacity and recovery objectives."],
+      ["02", "Consult & Design", "Architecture, sizing, platform selection and migration planning."],
+      ["03", "Deploy & Integrate", "Installation, migration, configuration and integration within an agreed downtime window."],
+      ["04", "Validate & Handover", "Acceptance and recovery testing, documentation and handover."],
+      ["05", "Manage & Optimize", "Monitoring, support, capacity planning and lifecycle management."],
     ],
-    reasonsTitle: "Why Enterprises Trust Comtech With Their Data Center",
+    reasonsTitle: "Why Enterprises Trust Comtech Associates With Their Data Center",
     reasons: [
       {
         title: "Design Built for Your Tier",
@@ -360,7 +349,7 @@ const baseServicePages: ServicePageData[] = [
         "The servers, storage, networking and power systems that house the systems a business depends on, whether a server room or a dedicated facility.",
       ],
       [
-        "Does Comtech operate its own data center facility?",
+        "Does Comtech Associates operate its own data center facility?",
         "No. Comtech Associates designs, builds, migrates and manages data center infrastructure in your facility or in a hosted or cloud environment. It is an integrator, not a colocation provider.",
       ],
       [
@@ -369,7 +358,7 @@ const baseServicePages: ServicePageData[] = [
       ],
       [
         "What Tier level does my business need?",
-        "It depends on uptime and risk. Tier II suits most standard enterprise needs; Tier III to IV suit businesses where downtime has severe financial or regulatory cost.",
+        "It depends on uptime and risk. Tier II suits most standard enterprise needs; Tier III to IV suit businesses where downtime has severe financial or regulatory cost. Tier references describe design alignment, not formal facility certification.",
       ],
       [
         "Do I need disaster recovery if I use cloud infrastructure?",
@@ -467,28 +456,35 @@ const baseServicePages: ServicePageData[] = [
         ],
         fullWidth: true,
       },
+      {
+        title: "Choose the Engagement Model That Fits Your Operation",
+        fullWidth: true,
+        paragraphs: [
+          "Comtech Associates structures managed IT support around four engagement models.",
+          "Project-based support for specific implementations",
+          "Annual maintenance contracts for ongoing technical maintenance",
+          "Fully managed services for organizations outsourcing defined IT operations",
+          "Dedicated technical resources for additional engineering capacity",
+        ],
+      },
+      {
+        title: "Clear Coverage, Reporting and Escalation",
+        fullWidth: true,
+        paragraphs: [
+          "Each managed service engagement defines coverage hours, response targets, reporting and escalation paths in the service agreement.",
+          "Service desk for incident and service request management",
+          "Remote and onsite technical support",
+          "Preventive maintenance and warranty services",
+          "Reporting, SLA monitoring and escalation",
+        ],
+      },
     ],
     steps: [
-      [
-        "01",
-        "Assess",
-        "A review of IT operations, staffing and asset inventory.",
-      ],
-      [
-        "02",
-        "Design",
-        "A resourcing or asset-management plan matched to your gaps.",
-      ],
-      [
-        "03",
-        "Deploy",
-        "Placement or rollout coordinated to avoid disruption.",
-      ],
-      [
-        "04",
-        "Manage",
-        "Ongoing support, maintenance and lifecycle tracking.",
-      ],
+      ["01", "Discover & Assess", "A review of IT operations, staffing, assets and support history."],
+      ["02", "Consult & Design", "Service scope, coverage hours, response targets and reporting defined with you."],
+      ["03", "Deploy & Integrate", "Onboarding, tooling, access and transition of day-to-day operations."],
+      ["04", "Validate & Handover", "Service acceptance, baseline reports and named escalation contacts."],
+      ["05", "Manage & Optimize", "Service delivery, reporting, SLA monitoring and continual improvement."],
     ],
     reasons: [
       {
@@ -497,7 +493,7 @@ const baseServicePages: ServicePageData[] = [
       },
       {
         title: "Experienced Engineers",
-        text: "Engineers across Cisco, AWS, Azure and DevOps disciplines, sourced and vetted by Comtech.",
+        text: "Engineers across Cisco, AWS, Azure and DevOps disciplines, sourced and vetted by Comtech Associates.",
       },
       {
         title: "Asset Lifecycle Experience",
@@ -511,7 +507,7 @@ const baseServicePages: ServicePageData[] = [
     faq: [
       [
         "What is the difference between IT staff augmentation and outsourcing?",
-        "Staff augmentation places Comtech engineers on your team under your direction. Outsourcing hands over an entire function for Comtech Associates to run. We offer both.",
+        "Staff augmentation places Comtech Associates engineers on your team under your direction. Outsourcing hands over an entire function for Comtech Associates to run. We offer both.",
       ],
       [
         "Do you offer remote developers, or only on-site staff?",
@@ -551,6 +547,117 @@ const baseServicePages: ServicePageData[] = [
       },
     ],
   },
+  {
+    slug: "licensing-support-turnkey",
+    title: "IT Licensing, Support & Turnkey Deployment | Comtech",
+    description:
+      "Enterprise IT licensing, warranty, technical support and turnkey deployment from Comtech Associates, from procurement to ongoing support.",
+    keyword: "IT licensing, support & turnkey deployment",
+    heroEyebrow: "LICENSING, SUPPORT & TURNKEY DEPLOYMENT",
+    heroTitle: "From Procurement to Ongoing Support, Under One Partner",
+    heroText:
+      "Comtech Associates manages enterprise licensing, warranty and technical support, and delivers turnkey deployments so your technology works from day one and stays supported.",
+    ctaLabel: "Talk to a Licensing Specialist",
+    stats: [],
+    overviewTitle: "What Is Included",
+    overviewCards: [
+      {
+        title: "Enterprise Licensing",
+        text: "Software and subscription licensing from our technology partners, procured, tracked and renewed.",
+      },
+      {
+        title: "Warranty and Extended Support",
+        text: "Warranty coverage, extended warranty and vendor support management.",
+      },
+      {
+        title: "Turnkey Deployment",
+        text: "Design, installation, configuration and handover as a single project with one owner.",
+      },
+      {
+        title: "Maintenance and Technical Support",
+        text: "Ongoing maintenance, patching and technical support after go-live.",
+      },
+      {
+        title: "IT Infrastructure Deployment",
+        text: "Networking, security, servers and storage deployed and integrated across sites.",
+      },
+      {
+        title: "Asset Lifecycle Management",
+        text: "Tracking from procurement to secure end-of-life disposition.",
+      },
+    ],
+    capabilities: [],
+    stepsTitle: "How Turnkey Delivery Works",
+    steps: [
+      ["01", "Discover & Assess", "Requirements, licensing needs and site conditions."],
+      ["02", "Consult & Design", "Product and licence selection through our authorized partners."],
+      ["03", "Deploy & Integrate", "Installation and integration to the agreed plan."],
+      ["04", "Validate & Handover", "Acceptance, documentation and handover with licence records."],
+      ["05", "Manage & Optimize", "Renewals, warranty and technical support over time."],
+    ],
+    reasonsTitle: "Why Organizations Choose Comtech Associates",
+    reasons: [
+      {
+        title: "Authorized Channels",
+        text: "Products sourced through our technology partnerships, which include Cisco, Fortinet, HPE, Dell and Huawei.",
+      },
+      {
+        title: "One Point of Accountability",
+        text: "Procurement, deployment and support from one team.",
+      },
+      {
+        title: "Lifecycle Visibility",
+        text: "Licences, warranties and renewals tracked in one place.",
+      },
+      {
+        title: "Support After Go-Live",
+        text: "Maintenance and technical support continue after handover.",
+      },
+    ],
+    faqTitle: "Straight Answers",
+    faq: [
+      [
+        "What does turnkey deployment mean?",
+        "One team designs, procures, installs, configures and hands over the solution, ready to use.",
+      ],
+      [
+        "Can you manage licence renewals?",
+        "Yes. We track licences and renewal dates so coverage does not lapse.",
+      ],
+      [
+        "Do you offer extended warranty?",
+        "Yes, where the vendor program allows it. Coverage depends on the product.",
+      ],
+      [
+        "Can you support equipment we already own?",
+        "We assess existing equipment first and advise on support options.",
+      ],
+    ],
+    finalCtaLabel: "Scope My Deployment",
+    ctaTitle: "Deploy It Once, Support It for Years",
+    ctaText:
+      "Tell us what needs to be deployed, licensed and supported, and we will scope it end to end.",
+    relatedServices: [
+      {
+        title: "IT & Managed Services",
+        text: "Staff augmentation, desktop support and asset lifecycle.",
+        href: "/services/managed-it-services",
+        linkLabel: "Explore IT & Managed Services",
+      },
+      {
+        title: "Network & IT Infrastructure",
+        text: "Enterprise networking deployment.",
+        href: "/services/networking-it-infrastructure",
+        linkLabel: "Explore Network & IT Infrastructure",
+      },
+      {
+        title: "Data Center & Cloud Solutions",
+        text: "Servers, storage and recovery.",
+        href: "/services/data-center",
+        linkLabel: "Explore Data Center & Cloud Solutions",
+      },
+    ],
+  },
 ];
 
 const getBaseServicePage = (slug: string): ServicePageData => {
@@ -564,11 +671,13 @@ const getBaseServicePage = (slug: string): ServicePageData => {
 const cyberSecurityPage = getBaseServicePage("cyber-security");
 const dataCenterPage = getBaseServicePage("data-center");
 const managedItPage = getBaseServicePage("managed-it-services");
+const licensingPage = getBaseServicePage("licensing-support-turnkey");
 
 export const servicePages: ServicePageData[] = [
   cyberSecurityPage,
   dataCenterPage,
   managedItPage,
+  licensingPage,
 ];
 
 export function ServiceDetail({ service }: { service: ServicePageData }) {

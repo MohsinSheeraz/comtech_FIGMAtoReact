@@ -27,7 +27,7 @@ const stats: [string, string][] = [
 const experience = [
   {
     title: "For Operators and ISPs: The Network",
-    text: "Telecom infrastructure built to scale as subscribers and traffic grow. Comtech works as a telecommunication infrastructure contractor for access, transport and core, using Huawei and Cisco carrier-grade lines.",
+    text: "Telecom infrastructure built to scale as subscribers and traffic grow. Comtech Associates works as a telecommunication infrastructure contractor for access, transport and core, using Huawei and Cisco carrier-grade lines.",
     bullets: [
       "GPON access networks for broadband expansion",
       "Optical transmission for long-haul and metro transport",
@@ -46,7 +46,7 @@ const experience = [
   },
   {
     title: "Data Center Solutions for Telecom",
-    text: "Telecom workloads cannot tolerate gaps. Comtech designs, migrates and supports data center environments for telecom platforms, with servers and storage, backup and disaster recovery built in.",
+    text: "Telecom workloads cannot tolerate gaps. Comtech Associates designs, migrates and supports data center environments for telecom platforms, with servers and storage, backup and disaster recovery built in.",
     bullets: [
       "Data center infrastructure on Cisco, HPE, Dell and Huawei platforms",
       "Core and edge data center switching",
@@ -115,12 +115,12 @@ const faq: [string, string][] = [
     "Access, transport, routing and data center infrastructure on carrier-grade Huawei and Cisco technology, plus the IT and security that run the business.",
   ],
   [
-    "Does Comtech Associateswork with ISPs and operators, or only enterprises?",
+    "Does Comtech Associates work with ISPs and operators, or only enterprises?",
     "Both. Comtech Associates provides backbone infrastructure for operators and ISPs, and IT services for telecom businesses.",
   ],
   [
     "Can Comtech Associates help plan a 5G-ready network?",
-    "Comtech Associates deploys routing, optical transmission, and GPON technology to support broadband expansion and 5G readiness.",
+    "Comtech Associates deploys Huawei enterprise routing, optical transmission and GPON technology that supports broadband expansion and 5G readiness.",
   ],
   [
     "Can you migrate our data center without risking live services?",
@@ -135,17 +135,17 @@ const faq: [string, string][] = [
 const related = [
   {
     title: "Network & IT Infrastructure",
-    text: "Carrier, access, and core connectivity designed around your network.",
+    text: "Routing, switching and wireless for sites and exchanges.",
     href: "/services/networking-it-infrastructure",
   },
   {
     title: "Data Center & Cloud Solutions",
-    text: "Infrastructure and recovery for the systems behind telecom services.",
+    text: "Design, migration and disaster recovery for telecom platforms.",
     href: "/services/data-center",
   },
   {
     title: "Cybersecurity",
-    text: "Security controls, monitoring, and protection for network operations.",
+    text: "24/7 monitoring for network and corporate systems.",
     href: "/services/cyber-security",
   },
 ];
@@ -215,7 +215,7 @@ export default function Telecom() {
           <SecHead
             eyebrow="THE STACK"
             title="The Technology Behind the Backbone"
-            sub="A telecom network is a stack. This is the one Comtech builds, layer by layer."
+            sub="A telecom network is a stack. This is the one Comtech Associates builds, layer by layer."
           />
           <div className="grid gap-6 md:grid-cols-4 lg:gap-[28px]">
             {services.map((service) => (
@@ -293,8 +293,8 @@ export default function Telecom() {
 
       <CtaPanel
         title="Ready to Build a Backbone That Scales?"
-        text="An assessment maps your network, capacity, and growth plans before anything is proposed."
-        label="Request a Telecom Infrastructure Assessment"
+        text="Share your network, capacity and growth plans, and we will design a backbone that scales before anything is built."
+        label="Plan My Network Build"
       />
     </main>
   );

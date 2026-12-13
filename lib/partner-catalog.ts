@@ -23,7 +23,8 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "cisco",
         name: "Cisco",
-        logo: "/images/CiscoTransparentBG.png",
+        logo: "/images/CiscoPartnerOriginalLogo_Light.png",
+        cardLogo: "/images/CiscoPartnerOriginalLogo_Dark.png",
         text: "Cisco Partner: Networking, Security, Services, Cloud and AI Infrastructure. Enterprise networking, switching, routing and wireless, aligned with Cisco 360 terminology.",
         buttonText: "Explore Cisco Solutions",
       },

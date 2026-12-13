@@ -214,7 +214,7 @@ export const gitexFooter = {
       ],
     },
     {
-      title: "Comtech",
+      title: "Comtech Associates",
       links: [
         { label: "Our company", href: "/about-us" },
         { label: "Achievements", href: "#awards" },

@@ -225,7 +225,7 @@ export default function Networking() {
         className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px] pb-24"
         style={{ background: bandA }}
       >
-        <section className="wrap sec">
+        {/* <section className="wrap sec">
           <div className="grid items-start gap-8 min-[1101px]:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] min-[1101px]:gap-16">
             <h2 className={H2}>
               One Team, Every
@@ -246,39 +246,18 @@ export default function Networking() {
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
 
-        <section className="wrap sec">
-          <SecHead
-            title="How We Get You Connected"
-            sub="Every network project, whether it's a single-office LAN or a multi-city SD-WAN rollout, follows the same disciplined process."
-          />
-          <HowWeWork steps={steps} compact />
-        </section>
-      </div>
-
-      {/* hardware + feature rows, with the blue glows from Figma */}
-      <div className="relative overflow-x-clip">
-        <Glow
-          className="top-[18%] -left-[260px] size-[760px]"
-          color="rgba(30,64,255,.45)"
-        />
-        <Glow
-          className="bottom-[2%] -right-[260px] size-[700px]"
-          color="rgba(30,64,255,.4)"
-        />
-
-        <section className="wrap sec mt-16">
+                <section className="wrap sec mt-16">
           <div className="mx-auto max-w-[900px] text-center">
             <h2 className={H2}>
-              Certified Engineers,
+              One Team, Every System
               <br />
-              Not Just Certified Boxes
+              Working Together
             </h2>
             <p className={`${P} mt-5`}>
-              Our engineers work with Cisco, Huawei, HPE Aruba, H3C, Ubiquiti,
-              TP-Link and D-Link solutions. Platform selection is based on
-              technical requirements and the existing environment.
+              The hardest part of enterprise IT is getting every system to work as one. Our system integration
+              practice connects networking, security and infrastructure into a single environment.
             </p>
           </div>
         </section>
@@ -326,6 +305,31 @@ export default function Networking() {
           </Feature>
         </section>
 
+
+
+
+
+
+        <section className="wrap sec">
+          <SecHead
+            title="How We Get You Connected"
+            sub=""
+          />
+          <HowWeWork steps={steps} compact />
+        </section>
+      </div>
+
+      {/* hardware + feature rows, with the blue glows from Figma */}
+      <div className="relative overflow-x-clip">
+        <Glow
+          className="top-[18%] -left-[260px] size-[760px]"
+          color="rgba(30,64,255,.45)"
+        />
+        <Glow
+          className="bottom-[2%] -right-[260px] size-[700px]"
+          color="rgba(30,64,255,.4)"
+        />
+
         <section className="wrap sec mt-40!">
           <h2 className={`${H2} mx-auto max-w-[760px] text-center`}>
             Why Enterprises Trust Comtech Associates
@@ -353,9 +357,7 @@ export default function Networking() {
             head={
               <>
                 <h2 className={H2}>
-                  Frequently
-                  <br />
-                  Asked Questions
+                  Straight Answers
                 </h2>
                 <p className="mt-5">
                   Have questions? Our FAQ section has you covered with quick

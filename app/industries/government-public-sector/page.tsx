@@ -246,7 +246,7 @@ export default function Government() {
 
         <section className="wrap sec mt-16!">
           <SecHead
-          eyebrow="WHY COMTECH"
+          eyebrow="WHY COMTECH ASSOCIATES"
             title="Why Public Entities Choose Comtech Associates"
             sub="Public sector IT should be predictable. Comtech Associates makes it that way."
           />

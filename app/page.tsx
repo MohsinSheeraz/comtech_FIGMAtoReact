@@ -120,24 +120,27 @@ const fullIndustries: [string, string, string, string][] = [
   ],
 ];
 
-const ourClients: [string, string, string, string][] = [
+const ourClients: [string, string, string, string, string][] = [
   [
     "BankIslami Pakistan Limited",
     "Cisco ACI Fabric for the Disaster Recovery Network",
     "Comtech Associates deployed and operationalized a Cisco ACI fabric for the bank’s disaster recovery network, migrating Layer 2 and Layer 3 connectivity for the DR site’s servers, chassis and service devices. A full DR drill run on Cisco ACI confirmed the new infrastructure was ready.",
     "View Case Study",
+    "/case-study/bankislami",
   ],
   [
     "Samba Bank",
     "Pan-Pakistan SD-WAN for a Distributed ATM Network",
     "Comtech Associates delivered an SD-WAN connecting Samba Bank’s ATMs at Aramco petrol pumps across the country. The bank manages a geographically distributed ATM estate with consistent connectivity, stronger performance and centralized control.",
     "View Case Study",
+    "/case-study/samba-bank",
   ],
   [
     "Karwan-e-Hayat",
     "A Complete Network, Built From the Ground Up",
     "Comtech Associates built the full network infrastructure for Karwan-e-Hayat, taking a bare facility to a working, supported network, and continues to provide after-sales support.",
     "View Case Study",
+    "/case-study/karwan-e-hayat",
   ],
   // [
   //   "More Client Success Stories",
@@ -295,10 +298,6 @@ export default function Home() {
               delivered as one coordinated capability rather than isolated
               projects.
             </p>
-            <p className="text-[18px]! leading-[31px]! tracking-tighter! font-bold">
-              Listen before recommending. Understand before proposing. Solve
-              before selling.
-            </p>
 
             <div className="row" style={{ marginTop: 30 }}>
               <Btn href="/contact-us">Connect with Us</Btn>
@@ -313,7 +312,7 @@ export default function Home() {
               before selling.
             </div>
             <Image
-              src="/images/Hand_shake_two.webp"
+              src="/images/home1stImage.png"
               alt="Two business professionals shaking hands in front of network screens"
               width={490}
               height={323}
@@ -422,9 +421,9 @@ export default function Home() {
         <div className="wrap">
           <SecHead
             eyebrow="WHAT WE DO"
-            title="Four capabilities. One accountable partner."
+            title="Five capabilities. One accountable partner."
             sub="Each capability is designed to work with the others, so your network, security, data center and operations stay aligned."
-            cta
+
           />
           <div className="g3">
             {homeServices.map((service) => (
@@ -439,7 +438,7 @@ export default function Home() {
               <ResourcesCard />
             </div>
           </div>
-          <SecHead
+          {/* <SecHead
             className="mt-16 min-[1101px]:mt-40"
             title="What Drives Us"
             sub="The purpose behind every network we build, every system we secure, and every partnership we keep."
@@ -480,10 +479,9 @@ export default function Home() {
                 technologies that empower business growth and long-term success.
               </p>
             </div>
-          </div>
+          </div> */}
         </div>
       </section>
-
       <section className="wrap mt-10! mb-20!">
         <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[#5724d8]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(87,36,216,0.12)] sm:p-10 flex flex-col items-center text-center!">
           <p className="mb-4 text-[12px] font-semibold uppercase tracking-[.18em] text-[#c2a4ff]">
@@ -499,10 +497,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-
-      <div>
-        <TechnologySection />
-      </div>
 
       <div>
         <PinnedStory
@@ -522,7 +516,7 @@ export default function Home() {
                 as="p"
                 className="mb-5 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]"
               >
-                WHY COMTECH
+                WHY COMTECH ASSOCIATES
               </Reveal>
               <Reveal
                 as="h2"
@@ -553,7 +547,7 @@ export default function Home() {
           media={
             <Reveal as="div" className="card why-media" delay={0.15}>
               <Image
-                src="/images/Section_Business_Enterprise.webp"
+                src="/images/HomePageSlider_RightImage.png"
                 alt="Business professionals meeting beneath a connected globe graphic"
                 width={652}
                 height={641}
@@ -562,6 +556,7 @@ export default function Home() {
           }
         />
       </div>
+
       <section className="wrap sec mt-12!">
         <SecHead
           className="mb-4!"
@@ -572,8 +567,8 @@ export default function Home() {
           sub="Comtech Associates designs, deploys and supports the networks and data center infrastructure that banks and enterprises run on. These are three of the projects we are proud to have delivered."
         />
         <div className="card mx-auto mt-20">
-          <div className="grid grid-cols-2 gap-5 p-5 mx-auto">
-            {ourClients.map(([title, subtitle, text, cta], index) => (
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 p-5 mx-auto">
+            {ourClients.map(([title, subtitle, text, cta, href], index) => (
               <div
                 className={`gborder-new card flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""}`}
                 key={title}
@@ -589,7 +584,7 @@ export default function Home() {
                 </p>
                 {cta && (
                   <div className="mt-auto pt-8">
-                    <Btn href="/contact-us">{cta}</Btn>
+                    <Btn href={href}>{cta}</Btn>
                   </div>
                 )}
               </div>
@@ -605,6 +600,22 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+
+      <section id="partners" className="panel pan-b-new">
+        <div className="wrap">
+          <SecHead
+            eyebrow="TECHNOLOGY PARTNERS"
+            title="Meet Our Technology Partners"
+            sub="Comtech Associates works with leading global technology providers across networking, security, data center and communications."
+          />
+        </div>
+        <PartnerSlider />
+        {/* <div className="wrap">
+          <TestimonialCarousel />
+        </div> */}
+      </section>
+
 
       <section className="wrap sec mt-12!">
         <SecHead
@@ -630,24 +641,12 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <div className="mb-20 my-10">
         <CeoQuote title="A Message from Our CEO" />
       </div>
-
-      <section id="partners" className="panel pan-b-new">
-        <div className="wrap">
-          <SecHead
-            eyebrow="TECHNOLOGY PARTNERS"
-            title="Meet Our Technology Partners"
-            sub="Comtech Associates works with leading global technology providers across networking, security, data center and communications. Our Cisco partnership spans networking, security, services, cloud and AI infrastructure; Comtech Associates is also a Fortinet Advanced Partner."
-          />
-        </div>
-        <PartnerSlider />
-        {/* <div className="wrap">
-          <TestimonialCarousel />
-        </div> */}
-      </section>
+      <div>
+        <TechnologySection />
+      </div>
 
       <CtaPanel
         title="Let’s Build the Right Technology Solution"

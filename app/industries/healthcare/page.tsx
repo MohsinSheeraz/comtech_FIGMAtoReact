@@ -37,7 +37,7 @@ const services = [
   },
   {
     title: "Hospital and Clinic IT Infrastructure",
-    text: "Healthcare IT infrastructure has to perform around the clock. Comtech designs and supports networks, wireless and servers for hospitals, multi-site clinics and laboratories, so records, imaging and scheduling stay available.",
+    text: "Healthcare IT infrastructure has to perform around the clock. Comtech Associates designs and supports networks, wireless and servers for hospitals, multi-site clinics and laboratories, so records, imaging and scheduling stay available.",
       bullets: [
       "Reliable wired and wireless networks across wards and departments",
       "Secure links between clinics, laboratories and head office",
@@ -46,7 +46,7 @@ const services = [
   },
   {
     title: "Healthcare Data Center and Disaster Recovery",
-    text: "Clinical systems cannot afford extended downtime. Comtech designs, migrates and supports healthcare data center environments with disaster recovery built in, drawing on servers and storage, hyper-converged infrastructure, and backup and disaster recovery platforms from Cisco, HPE, Dell, Huawei and H3C.",
+    text: "Clinical systems cannot afford extended downtime. Comtech Associates designs, migrates and supports healthcare data center environments with disaster recovery built in, drawing on servers and storage, hyper-converged infrastructure, and backup and disaster recovery platforms from Cisco, HPE, Dell, Huawei and H3C.",
      bullets: [
       "Servers and storage for clinical, imaging and administrative workloads",
       "Hyper-converged infrastructure (HCI) for consolidated, scalable deployments",
@@ -58,7 +58,7 @@ const services = [
   },
   {
     title: "Managed IT for Healthcare",
-    text: "Managed IT services for healthcare take routine IT off clinical and administrative teams. As a managed service provider, Comtech handles helpdesk, desktop support and monitoring, with responsive IT support for medical staff.",
+    text: "Managed IT services for healthcare take routine IT off clinical and administrative teams. As a managed service provider, Comtech Associates handles helpdesk, desktop support and monitoring, with responsive IT support for medical staff.",
      bullets: [
       "Helpdesk and on-site support",
       "Asset lifecycle management for workstations and devices",
@@ -223,7 +223,7 @@ export default function Healthcare() {
           <SecHead
           eyebrow="CAPABILITY"
             title="Enterprise Infrastructure Capability"
-            sub="Healthcare shares its hardest requirements with other regulated sectors: continuity, privacy and no tolerance for surprises. Comtech applies the same enterprise infrastructure disciplines to healthcare environments."
+            sub="Healthcare shares its hardest requirements with other regulated sectors: continuity, privacy and no tolerance for surprises. Comtech Associates applies the same enterprise infrastructure disciplines to healthcare environments."
           />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
             {experience.map((item) => (

@@ -267,7 +267,7 @@ export function EventsHub({ today }: { today: string }) {
               </p>
             </div>
             <span className="text-[13px] tracking-[0.16em] text-white/45">
-              COMTECH EVENT HUB
+              COMTECH ASSOCIATES EVENT HUB
             </span>
           </div>
 

@@ -83,6 +83,30 @@ const data: PartnerDetailData = {
       },
     ],
   },
+   credentials: {
+    title: "An Authorized Huawei Enterprise Reseller",
+    text: "Huawei Technologies Pakistan recognizes Comtech Associates as a Huawei Enterprise Business Partner and Authorized Reseller for Pakistan.",
+    stats: [
+      { big: "Huawei Enterprise Business Partner", small: "Program" },
+      { big: "Authorized Reseller", small: "Partner status" },
+      { big: "Pakistan", small: "Territory" },
+      { big: "8 March 2026", small: "Valid through" },
+    ],
+    // badge: {
+    //   src: "/images/partner-logos/fortinet-advanced-partner-badge.png",
+    //   alt: "Fortinet Advanced Partner badge",
+    // },
+    letter: {
+      href: "/documents/Huawei-Partner-Certificate-COMTECH.pdf",
+      viewLabel: "View Authorization Letter",
+      downloadLabel: "Download PDF",
+    },
+    specializations: [
+      // { big: "SD-WAN", small: "Specialization" },
+      // { big: "Operational Technology", small: "Specialization" },
+      // { big: "SASE", small: "Specialization" },
+    ],
+  },
   why: {
     title: "We make Huawei fit Pakistan, not the other way round.",
     items: [
@@ -104,7 +128,7 @@ const data: PartnerDetailData = {
     title: "Status, scope and scale.",
     sub: "Three facts that frame the relationship.",
     stats: [
-      { big: "Authorized", small: "Huawei Partner" },
+      { big: "Authorized", small: "Huawei Enterprise Business Partner" },
       { big: "4", small: "Huawei solution areas we deliver" },
       { big: "5,000+", small: "students on a Huawei campus network" },
     ],

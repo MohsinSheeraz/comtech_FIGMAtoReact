@@ -89,7 +89,7 @@ export default function Awards() {
               At Cisco Partner Summit 2026, Comtech Associates was recognized as One Cisco
               Partner of the Year for its innovation, leadership, and best practices as a
               Cisco partner. Cisco presented the award at the EMEA MEA-TRC Theatre Awards in
-              Vancouver, where CEO Muhammad Farooq Zaheer represented Comtech.
+              Vancouver, where CEO Muhammad Farooq Zaheer represented Comtech Associates.
             </p>
             <div className="mt-8 flex flex-wrap items-stretch gap-4">
               <Btn href="https://www.usatoday.com/press-release/story/60920/comtech-associates-named-one-cisco-partner-of-the-year/">
@@ -158,7 +158,7 @@ export default function Awards() {
         <SecHead
           eyebrow="2026 · Pakistan"
           title={<>Five Awards at the Ingram Micro Gulf x Cisco Awards Night</>}
-          sub="Separate from the Vancouver award, Comtech received five Cisco awards at the Ingram Micro Gulf x Cisco Awards Night in Pakistan."
+          sub="Separate from the Vancouver award, Comtech Associates received five Cisco awards at the Ingram Micro Gulf x Cisco Awards Night in Pakistan."
         />
         <div className="mt-10 grid grid-cols-2 gap-[18px] lg:grid-cols-5">
           {ingram.map((a) => (
@@ -199,8 +199,7 @@ export default function Awards() {
                 are grateful to Cisco for a partnership that keeps growing.”
               </p>
               <span className="mt-1.5 block text-xl text-white/70">
-                <b className="font-medium text-white">Muhammad Farooq Zaheer</b> · CEO, Comtech
-                Associates
+                <b className="font-medium text-white">Muhammad Farooq Zaheer</b> · CEO, Comtech Associates
               </span>
             </div>
           </div>

@@ -51,7 +51,7 @@ const staticPages: SeoPage[] = [
   {
     path: "/events/cisco-partner-summit-2026",
     label: "Events › Cisco Partner Summit 2026",
-    title: "Cisco Partner Summit 2026 Highlights | Comtech",
+    title: "Cisco Partner Summit 2026 Highlights | Comtech Associates",
     description:
       "Highlights from Cisco Partner Summit 2026 in Vancouver, where Comtech Associates CEO Farooq Zaheer joined Cisco’s global partner community.",
     aliases: ["/event/cisco-partner-summit-2026"],
@@ -236,14 +236,14 @@ const staticPages: SeoPage[] = [
   {
     path: "/partners/hpe",
     label: "Partners › Hpe",
-    title: "HPE Partner in Pakistan | Comtech Associates",
+    title: "HPE Business Partner in three areas in Pakistan | Comtech Associates",
     description:
       "HPE ProLiant servers, Alletra storage, Aruba networking and GreenLake in Pakistan, supplied and supported by Comtech Associates, an authorized partner.",
   },
   {
     path: "/partners/huawei",
     label: "Partners › Huawei",
-    title: "Huawei Partner in Pakistan | Comtech Associates",
+    title: "Huawei Enterprise Business Partner in Pakistan",
     description:
       "Huawei Wi-Fi 6, data center, security and GPON solutions in Pakistan, deployed and supported by Comtech Associates, an authorized Huawei partner.",
   },
@@ -258,7 +258,7 @@ const staticPages: SeoPage[] = [
     path: "/partners/hp-poly",
     label: "Partners › HP Poly",
     title:
-      "Polycom (HP Poly) Partner in Pakistan | Comtech",
+      "Polycom (HP Poly) Partner in Pakistan | Comtech Associates",
     description:
       "Polycom (HP Poly) headsets, video conferencing and conference phones in Pakistan, installed and supported by Comtech Associates.",
     aliases: ["/partners/polycom"],
@@ -305,7 +305,7 @@ const staticPages: SeoPage[] = [
       "/services/network-it-infrastructure",
     ],
     label: "Services › Network & IT Infrastructure",
-    title: "Network & IT Infrastructure in Pakistan | Comtech",
+    title: "Network & IT Infrastructure in Pakistan | Comtech Associates",
     description:
       "Enterprise switching, routing, wireless, SD-WAN and structured cabling, designed, deployed and managed by Comtech Associates on Cisco, Huawei and H3C.",
   },
@@ -320,7 +320,7 @@ const staticPages: SeoPage[] = [
     path: "/services/data-center",
     aliases: ["/services/data-center-cloud"],
     label: "Services › Data Center & Cloud Solutions",
-    title: "Data Center & Cloud Solutions in Pakistan | Comtech",
+    title: "Data Center & Cloud Solutions in Pakistan | Comtech Associates",
     description:
       "Data center design, migration, hyper-converged infrastructure and disaster recovery from Comtech Associates, on Cisco, HPE, Dell, Huawei, H3C and VMware.",
   },
@@ -335,7 +335,7 @@ const staticPages: SeoPage[] = [
   {
     path: "/services/licensing-support-turnkey",
     label: "Services › Licensing, Support & Turnkey Deployment",
-    title: "IT Licensing, Support & Turnkey Deployment | Comtech",
+    title: "IT Licensing, Support & Turnkey Deployment | Comtech Associates",
     description:
       "Enterprise IT licensing, warranty, technical support and turnkey deployment from Comtech Associates, from procurement to ongoing support.",
   },

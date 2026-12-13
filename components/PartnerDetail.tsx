@@ -18,6 +18,11 @@ import {
 
 type Card = { title: string; text: string };
 
+
+
+
+
+
 export type PartnerDetailData = {
   hero: { title: ReactNode; text: ReactNode; cta: string };
   intro: { title: ReactNode; paragraphs: string[]; tagline: string };
@@ -34,6 +39,7 @@ export type PartnerDetailData = {
     rows: [string, string][];
   };
   layers: { title: ReactNode; sub: string; items: Card[] }; // EVEN number of cards
+  
   why: { title: ReactNode; items: Card[] }; // 4 cards (numbered 01-04)
   beforeFaq?: {
     title: ReactNode;
@@ -47,16 +53,51 @@ export type PartnerDetailData = {
   };
   faq: { title: ReactNode; items: [string, string][] };
   cta: { title: string; text: string; label: string };
-};
-
-// same two-line intro used on the Cisco page
-const WHY_INTRO = {
-  a: "As a certified partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
-  b: "We serve enterprises in four major cities, backed by certified engineers, not a reseller who ships hardware and disappears.",
+    credentials?: {
+    title: string;
+    text: string;
+    stats: { big: string; small: string }[];
+    badge?: { src: string; alt: string };
+    letter: { href: string; viewLabel: string; downloadLabel: string };
+    specializationsTitle?: string;
+    specializations: { big: string; small: string }[];
+  };
 };
 
 const FAQ_TEXT =
   "Have questions? Our FAQ section has you covered with quick answers to the most common inquiries.";
+
+
+// static class names so Tailwind keeps them; picks columns from the number of cards
+const COLS: Record<number, string> = {
+  1: "grid-cols-1 mx-auto max-w-[420px]",
+  2: "grid-cols-1 sm:grid-cols-2",
+  3: "grid-cols-1 md:grid-cols-3",
+  4: "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4",
+};
+const colsFor = (n: number) => COLS[Math.min(Math.max(n, 1), 4)];
+
+function CredCard({ big, small }: { big: string; small: string }) {
+  return (
+    <div
+      className="flex min-h-[150px] rounded-[24px] p-px"
+      style={{ background: BORDER_GRADIENT }}
+    >
+      <div
+        className="flex w-full flex-1 flex-col items-center justify-center rounded-[23px] px-5 py-6 text-center"
+        style={{ background: "linear-gradient(180deg,#0a0a0a 0%,#050505 100%)" }}
+      >
+        <p className="text-[24px] font-normal leading-[30px] text-white lg:text-[28px] lg:leading-[34px]">
+          {big}
+        </p>
+        <p className="mt-2 text-[15px] leading-[22px] text-white/80 lg:text-[16px]">
+          {small}
+        </p>
+      </div>
+    </div>
+  );
+}
+  
 
 export function PartnerDetail({ d }: { d: PartnerDetailData }) {
   return (
@@ -201,15 +242,80 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
           </Container>
         </section>
 
+
+        
+                  {/* credentials + authorization letter (optional) */}
+        {/* credentials + authorization letter (optional) */}
+        {d.credentials && (
+          <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
+            <Container>
+              <SectionHeading>{d.credentials.title}</SectionHeading>
+              <SectionIntro
+                intro={d.credentials.text}
+                className="mt-4 max-w-4xl! lg:mt-[24px]"
+              />
+
+              {d.credentials.stats.length > 0 && (
+                <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px]">
+                  <div className={`grid gap-4 p-4 ${colsFor(d.credentials.stats.length)}`}>
+                    {d.credentials.stats.map((s) => (
+                      <CredCard key={s.big + s.small} {...s} />
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {(d.credentials.badge || d.credentials.letter) && (
+                <div className="mt-10 flex flex-col items-center gap-6">
+                  {d.credentials.badge && (
+                    <Image
+                      src={d.credentials.badge.src}
+                      alt={d.credentials.badge.alt}
+                      width={220}
+                      height={220}
+                      className="h-auto w-[160px] lg:w-[200px]"
+                    />
+                  )}
+                  <div className="flex flex-wrap justify-center gap-3">
+                    <a
+                      href={d.credentials.letter.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn p"
+                    >
+                      {d.credentials.letter.viewLabel}
+                    </a>
+                    <a href={d.credentials.letter.href} download className="btn o">
+                      {d.credentials.letter.downloadLabel}
+                    </a>
+                  </div>
+                </div>
+              )}
+
+              {/* only rendered when there are specializations */}
+              {!!d.credentials.specializations?.length && (
+                <div className="mt-12 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px]">
+                  <div className={`grid gap-4 p-4 ${colsFor(d.credentials.specializations.length)}`}>
+                    {d.credentials.specializations.map((s) => (
+                      <CredCard key={s.big + s.small} {...s} />
+                    ))}
+                  </div>
+                </div>
+              )}
+            </Container>
+          </section>
+        )}
+
+
+
+
+
+
         {/* why Comtech Associates (numbered 01-04) */}
         {d.why.items.length > 0 && (
           <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
             <Container>
               <SectionHeading>{d.why.title}</SectionHeading>
-              <SectionIntro
-                intro={WHY_INTRO}
-                className="mt-4 lg:mt-[28px] max-w-4xl!"
-              />
               <div className="mt-10 lg:mt-[59px]">
                 <NumberedCards items={d.why.items} />
               </div>

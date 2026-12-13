@@ -56,7 +56,7 @@ function InfoCards({ items }: { items: [string, string][] }) {
     <div className="mt-8 grid gap-4 sm:grid-cols-2">
       {items.map(([title, description]) => (
         <div
-          className="rounded-2xl border border-white/10 bg-white/[0.03] p-6"
+          className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 text-center"
           key={title}
         >
           <h3 className="text-xl font-medium">{title}</h3>
@@ -79,14 +79,14 @@ function PolicySection({
   children: React.ReactNode;
 }) {
   return (
-    <section className="border-t border-white/10 py-10 md:py-14">
+    <section className="border-t border-white/10 py-10 text-center md:py-14">
       <p className="text-sm font-medium uppercase tracking-[0.16em] text-violet-300">
         {eyebrow}
       </p>
       <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-4xl">
         {title}
       </h2>
-      <div className="mt-5 max-w-4xl text-base leading-8 text-white/75 md:text-lg">
+      <div className="mx-auto mt-5 max-w-4xl text-base leading-8 text-white/75 md:text-lg">
         {children}
       </div>
     </section>
@@ -95,17 +95,17 @@ function PolicySection({
 
 export default function PrivacyPolicyPage() {
   return (
-    <main>
+    <main className="text-center">
       <PageGlows />
       <div className="wrap relative pb-16 pt-36 md:pb-24 md:pt-48 mt-20!">
-        <header className="max-w-4xl pb-12 md:pb-16">
+        <header className="pb-12 md:pb-16">
           <p className="text-sm font-medium uppercase tracking-[0.16em] text-violet-300">
             Privacy Policy
           </p>
           <h1 className="mt-4 text-4xl font-medium leading-tight tracking-tight md:text-6xl">
             Your Information, Handled With Care.
           </h1>
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-white/75">
+          <p className="mt-6 text-lg leading-8 text-white/75">
             This page explains what Comtech Associates collects through
             comtech.net.pk, why we collect it, and the choices you have.
           </p>
@@ -115,7 +115,7 @@ export default function PrivacyPolicyPage() {
           eyebrow="The short version"
           title="What you should know first."
         >
-          <ul className="list-disc space-y-2 pl-6">
+          <ul className="list-inside list-disc space-y-2">
             <li>
               We collect only what we need to answer you and run our website.
             </li>

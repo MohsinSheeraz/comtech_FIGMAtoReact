@@ -69,8 +69,9 @@ const services = [
 
 const deployments = [
   {
-    title: "Bank Islami",
+    title: "BankIslami",
     text: "Comtech Associates delivered a Cisco ACI data center deployment paired with a disaster recovery network migration.",
+    cta: { label: "View Case Study", href: "/case-study/bankislami" },
   },
   {
     title: "Karakoram Bank (KCBL)",
@@ -131,7 +132,7 @@ const faq: [string, string][] = [
   ],
   [
     "Can Comtech Associates migrate a bank data center without disrupting operations?",
-    "Migrations are staged and planned around live operations, with disaster recovery in place first. Comtech Associates has delivered a Cisco ACI deployment and DR network migration for Bank Islami.",
+    "Migrations are staged and planned around live operations, with disaster recovery in place first. Comtech Associates has delivered a Cisco ACI deployment and DR network migration for BankIslami.",
   ],
   [
     "Can Comtech Associates connect and secure our branch network?",
@@ -235,6 +236,13 @@ export default function BankingAndFinance() {
                 <p className="mt-[21px] text-[18px] leading-[31px] text-white">
                   {deployment.text}
                 </p>
+                {deployment.cta && (
+                  <div className="mt-7">
+                    <Btn v="o" href={deployment.cta.href}>
+                      {deployment.cta.label}
+                    </Btn>
+                  </div>
+                )}
               </GlowCard>
             ))}
           </div>

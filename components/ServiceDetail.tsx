@@ -236,7 +236,7 @@ const baseServicePages: ServicePageData[] = [
   },
   {
     slug: "data-center",
-    title: "Data Center & Cloud Solutions in Pakistan | Comtech",
+    title: "Data Center & Cloud Solutions in Pakistan | Comtech Associates",
     description:
       "Data center design, migration, hyper-converged infrastructure and disaster recovery from Comtech Associates, on Cisco, HPE, Dell, Huawei, H3C and VMware.",
     keyword: "data center and cloud solutions",
@@ -549,7 +549,7 @@ const baseServicePages: ServicePageData[] = [
   },
   {
     slug: "licensing-support-turnkey",
-    title: "IT Licensing, Support & Turnkey Deployment | Comtech",
+    title: "IT Licensing, Support & Turnkey Deployment | Comtech Associates",
     description:
       "Enterprise IT licensing, warranty, technical support and turnkey deployment from Comtech Associates, from procurement to ongoing support.",
     keyword: "IT licensing, support & turnkey deployment",

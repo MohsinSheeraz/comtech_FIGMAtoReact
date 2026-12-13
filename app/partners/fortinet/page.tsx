@@ -100,6 +100,30 @@ const data: PartnerDetailData = {
       },
     ],
   },
+    credentials: {
+    title: "Authorized Fortinet Partner",
+    text: "Fortinet confirmed Comtech Associates as an authorized FortiPartner in its Certificate of Authorized Reseller, issued on 8 March 2026: Advanced level of engagement, Integrator business model, with SD-WAN, Operational Technology and SASE specializations.",
+    stats: [
+      { big: "Advanced", small: "Level of Engagement" },
+      { big: "Integrator", small: "Business Model" },
+      { big: "5", small: "Fortinet Certified Engineers" },
+      { big: "8 March 2026", small: "Certificate of Authorized Reseller issued" },
+    ],
+    // badge: {
+    //   src: "/images/partner-logos/fortinet-advanced-partner-badge.png",
+    //   alt: "Fortinet Advanced Partner badge",
+    // },
+    letter: {
+      href: "/documents/Fortinet-Authorized-Reseller-Certificate.pdf",
+      viewLabel: "View Authorization Letter",
+      downloadLabel: "Download PDF",
+    },
+    specializations: [
+      { big: "SD-WAN", small: "Specialization" },
+      { big: "Operational Technology", small: "Specialization" },
+      { big: "SASE", small: "Specialization" },
+    ],
+  },
   why: {
     title: "Why Enterprises Choose Comtech Associates for Fortinet",
     items: [

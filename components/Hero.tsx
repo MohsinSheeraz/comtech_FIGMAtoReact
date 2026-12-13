@@ -70,7 +70,7 @@ export const Hero = ({
     <div className="row" style={{ marginTop: globe ? 24 : 0 }}>
       <Btn href={primaryHref}>{primary}</Btn>
       {secondary && (
-        <Btn v="o" href={secondaryHref}>
+        <Btn  className="hidden! lg:flex!"  v="o" href={secondaryHref}>
           {secondary}
         </Btn>
       )}

@@ -23,16 +23,16 @@ export function generateMetadata(): Promise<Metadata> {
 // Software Development is discontinued for this client; keep it out of all public pages and navigation.
 const off = [
   [
-    "Cybersecurity",
-    "Next-generation firewalls, endpoint protection and antivirus, email security, web filtering and threat detection, with managed security, VAPT, incident response and identity and access management.",
-    "Explore Cybersecurity",
-    "/services/cyber-security",
-  ],
-  [
     "Network & IT Infrastructure",
     "Enterprise switching, routing, wireless, SD-WAN and structured cabling, designed, deployed and monitored on Cisco, Huawei, HPE Aruba, H3C and other leading platforms.",
     "Explore Network & IT Infrastructure",
     "/services/networking-it-infrastructure",
+  ],
+  [
+    "Cybersecurity",
+    "Next-generation firewalls, endpoint protection and antivirus, email security, web filtering and threat detection, with managed security, VAPT, incident response and identity and access management.",
+    "Explore Cybersecurity",
+    "/services/cyber-security",
   ],
   [
     "Data Center & Cloud Solutions",
@@ -284,7 +284,7 @@ export default function Services() {
       <section className="wrap sec max-w-[1764px]! p-5 sm:p-20! mt-20! testing">
         <div className="why">
           <div>
-            <SectionEyebrow className="mb-5">WHY COMTECH</SectionEyebrow>
+            <SectionEyebrow className="mb-5">WHY COMTECH ASSOCIATES</SectionEyebrow>
             <h2 className="h2">Why enterprises choose Comtech Associates</h2>
             <div className="check">
               {checks.map(([title, text]) => (

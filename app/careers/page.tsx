@@ -103,7 +103,7 @@ export default function Careers() {
       <section id="openings" className="wrap sec mt-16! scroll-mt-28">
         <SecHead
           title="Similar Openings"
-          sub="A school and a university don't need the same IT. Comtech builds for both."
+          sub="A school and a university don't need the same IT. Comtech Associates builds for both."
         />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {openings.map((o, i) => (

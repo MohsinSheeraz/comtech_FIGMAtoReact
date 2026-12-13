@@ -33,7 +33,7 @@ const data: PartnerDetailData = {
       "Innovation drives sustainable business success, and Comtech Associates helps organizations use Dell technology for efficiency, security and scalability, from the data center to the workstation.",
       "We are authorized to sell Dell products with manufacturer-backed support and authenticity assurance. Our certified professionals handle consultation, solution design and post-deployment technical support for small and mid-sized enterprises and large corporations alike.",
     ],
-    tagline: "Every product is genuine, performance tested and covered by Dell’s official warranty.",
+    tagline: "Every product is genuine and covered by Dell’s official warranty.",
   },
   audience: {
     title: "Four jobs Dell helps you finish.",
@@ -93,6 +93,30 @@ const data: PartnerDetailData = {
       },
     ],
   },
+  credentials: {
+    title: "Authorized by Dell Technologies",
+    text: "Comtech Associates is an Authorized Tier Partner in the Dell Technologies Partner Program, recognized for the 2026 program year.",
+    stats: [
+      { big: "Dell Technologies", small: "Partner Program" },
+      { big: "Authorized Tier Partner", small: "Partner status" },
+      { big: "5", small: "Fortinet Certified Engineers" },
+      { big: "1 February 2026 to 30 January 2027", small: "Recognition period" },
+    ],
+    // badge: {
+    //   src: "/images/partner-logos/fortinet-advanced-partner-badge.png",
+    //   alt: "Fortinet Advanced Partner badge",
+    // },
+    letter: {
+      href: "/documents/DELL-AUTHORIZED-PARTNER-2027.jpeg",
+      viewLabel: "View Authorization Letter",
+      downloadLabel: "Download PDF",
+    },
+    specializations: [
+      // { big: "SD-WAN", small: "Specialization" },
+      // { big: "Operational Technology", small: "Specialization" },
+      // { big: "SASE", small: "Specialization" },
+    ],
+  },
   why: {
     title: (
       <>
@@ -122,7 +146,7 @@ const data: PartnerDetailData = {
     title: "Authorized, five categories, delivered nationwide.",
     sub: "What the partnership covers.",
     stats: [
-      { big: "Authorized", small: "Dell Partner" },
+      { big: "Authorized", small: "Dell Technologies Authorized Tier Partner" },
       { big: "5", small: "Dell product categories we deliver" },
       { big: "Nationwide", small: "delivery across Pakistan" },
     ],

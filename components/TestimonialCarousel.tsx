@@ -7,7 +7,7 @@ const items = [
     type: "Customer testimonial",
     quote:
       "“Comtech Associates delivered a Cisco ACI data center deployment with a disaster recovery network migration for BankIslami.”",
-    name: "Bank Islami",
+    name: "BankIslami",
     title: "Unleashing the Power of Cisco ACI",
   },
   {

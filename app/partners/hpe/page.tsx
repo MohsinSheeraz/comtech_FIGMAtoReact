@@ -80,6 +80,30 @@ const data: PartnerDetailData = {
       },
     ],
   },
+   credentials: {
+    title: "Recognized by HPE Across Three Business Areas",
+    text: "HPE recognized Comtech Associates for fiscal year 2026 as a Compute Business Partner, a Hybrid Cloud Business Partner and a Networking Business Partner.",
+    stats: [
+      { big: "Compute Business Partner", small: "HPE partner membership, fiscal year 2026" },
+      { big: "Hybrid Cloud Business Partner", small: "HPE partner membership, fiscal year 2026" },
+      { big: "Networking Business Partner", small: "HPE partner membership, fiscal year 2026" },
+      // { big: "8 March 2026", small: "Valid through" },
+    ],
+    // badge: {
+    //   src: "/images/partner-logos/fortinet-advanced-partner-badge.png",
+    //   alt: "Fortinet Advanced Partner badge",
+    // },
+    letter: {
+      href: "/documents/HPE-PARTNER-CERTIFICATE-COMTECH.jpeg",
+      viewLabel: "View Authorization Letter",
+      downloadLabel: "Download PDF",
+    },
+    specializations: [
+      // { big: "SD-WAN", small: "Specialization" },
+      // { big: "Operational Technology", small: "Specialization" },
+      // { big: "SASE", small: "Specialization" },
+    ],
+  },
   why: {
     title: (
       <>
@@ -111,7 +135,7 @@ const data: PartnerDetailData = {
     title: "Authorized, broad and local.",
     sub: "Three facts at a glance.",
     stats: [
-      { big: "Authorized", small: "HPE Partner" },
+      { big: "Authorized", small: "HPE Business Partner in three areas" },
       { big: "6", small: "HPE areas we can scope with you" },
       { big: "1000+", small: "projects delivered" },
     ],

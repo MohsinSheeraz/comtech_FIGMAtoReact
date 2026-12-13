@@ -260,7 +260,12 @@ export function CiscoCredentials({ data }: { data: CredentialsData }) {
       <div className="mx-auto mt-10 w-full max-w-[1280px] rounded-[32px] border border-[#212121] bg-[linear-gradient(135deg,#17102e_0%,#0b0a12_55%,#080808_100%)] p-6 shadow-[0_30px_80px_rgba(0,0,0,.45)] sm:p-9 lg:p-12">
         <div className="grid items-center gap-8 lg:grid-cols-[auto_auto_1fr_auto_1fr] lg:gap-10">
           <div className="flex justify-center lg:px-6">
-            <CiscoMark />
+            {/* <CiscoMark /> */}
+             <img
+              src="/images/CiscoPartnerOriginalLogo_Light.png"
+              alt="Cisco Partner Logo"
+              className="block h-auto w-[150px] lg:w-[200px]"
+            />
           </div>
           <i aria-hidden className="hidden h-full min-h-[220px] w-[3px] rounded-full lg:block" style={{ background: GRADIENT_LINE }} />
           <div>

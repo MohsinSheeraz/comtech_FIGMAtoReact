@@ -6,6 +6,8 @@ const isStaging = process.env.NOINDEX === "1";
 
 const nextConfig: NextConfig = {
     trailingSlash: false,
+    // dev only: lets a phone on the same Wi-Fi (http://192.168.x.x:3000) load the dev JS, otherwise buttons like the menu do nothing
+    allowedDevOrigins: ["192.168.*.*", "10.*.*.*", "172.*.*.*"],
     ...(isStaging ? { output: "standalone" as const } : {}),
     images: {
         ...(isStaging ? { unoptimized: true } : {}),
@@ -14,6 +16,8 @@ const nextConfig: NextConfig = {
     },
     async redirects() {
         return [
+            { source: "/about", destination: "/about-us", permanent: true },
+            { source: "/industries/banking", destination: "/industries/banking-and-finance", permanent: true },
             { source: "/event", destination: "/events", permanent: true },
             { source: "/event/:path*", destination: "/events/:path*", permanent: true },
             { source: "/partners/dlink", destination: "/partners/d-link", permanent: true },

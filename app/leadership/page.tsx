@@ -109,18 +109,6 @@ export default function Leadership() {
                   <p className="max-w-[560px] text-[18px] leading-[31px] tracking-tighter">
                     {p.bio}
                   </p>
-                  {p.linkedin && (
-                    <a
-                      href={p.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`${p.name} on LinkedIn`}
-                      className="mt-5 inline-flex w-fit items-center gap-2 text-[16px] font-medium text-[#a88aff] transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a88aff]"
-                    >
-                      <FaLinkedinIn size={18} aria-hidden="true" />
-                      LinkedIn profile
-                    </a>
-                  )}
                 </div>
               ) : (
                 <div
@@ -135,6 +123,23 @@ export default function Leadership() {
                     sizes="(min-width: 1101px) 700px, 100vw"
                     className="absolute inset-x-0 bottom-0 mx-auto h-[92%] w-auto max-w-full object-contain object-bottom"
                   />
+                  {p.linkedin && (
+                    <a
+                      href={p.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${p.name} on LinkedIn`}
+                      className="group absolute left-4 top-[22%] z-10 flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a88aff] sm:left-6"
+                    >
+                      <span className="flex items-center gap-2 rounded-xl border border-white/10 bg-black/85 px-4 py-3 text-[15px] font-medium text-white transition-colors group-hover:bg-[#0a66c2]">
+                        <FaLinkedinIn size={18} aria-hidden="true" />
+                        LinkedIn
+                      </span>
+                      {/* single connector line from the label towards the person */}
+                      <span aria-hidden className="h-px w-[14vw] max-w-[150px] bg-white/60" />
+                      <span aria-hidden className="size-[6px] rounded-full bg-white/80" />
+                    </a>
+                  )}
                 </div>
               ),
             )}

@@ -98,7 +98,7 @@ const nav: NavItem[] = [
       },
       {
         label: "D-Link",
-        href: "/partners/dlink",
+        href: "/partners/d-link",
         desc: "Switches, Wi-Fi, IP cameras and storage.",
       },
       {

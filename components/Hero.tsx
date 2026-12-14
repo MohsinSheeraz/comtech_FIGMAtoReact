@@ -38,7 +38,7 @@ export const Hero = ({
   className?: string;
 }) => (
   <section
-    className={`mx-auto wrap hero ${globe ? "g" : ""} ${safeClass(className)}`}
+    className={`mx-auto w-full wrap hero ${globe ? "g max-sm:min-h-0!" : ""} ${safeClass(className)}`}
   >
     <span
       className={`pill text-[16px] ${(eyebrow ?? pill) ? "" : "invisible"}`}
@@ -77,7 +77,7 @@ export const Hero = ({
     </div>
     {globe && (
       <DeferredGlobe
-        className="globe [mask-image:linear-gradient(to_bottom,#000_45%,transparent)]"
+        className="globe max-sm:hidden [mask-image:linear-gradient(to_bottom,#000_45%,transparent)]"
         fallbackSrc="/images/globe-hero-poster.webp"
         animatedSrc="/images/globe-hero.webp"
         animateRevealMs={2100}
@@ -89,7 +89,7 @@ export const Hero = ({
     )}
 
     {logos && (
-      <HeroLogos className={globe ? "mt-60 mb-20 sm:mt-96 sm:mb-1" : "mt-14"} />
+      <HeroLogos className={globe ? "mt-12 mb-10 sm:mt-96 sm:mb-1" : "mt-14"} />
     )}
   </section>
 );

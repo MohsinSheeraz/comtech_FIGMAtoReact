@@ -545,7 +545,7 @@ export default function Cisco() {
               className="mt-4 max-w-4xl! lg:mt-[24px]"
             />
 
-            <div className="mt-10 grid grid-cols-2 gap-4 lg:mt-[56px] lg:grid-cols-4 lg:gap-[28px]">
+            <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-[56px] lg:grid-cols-4 lg:gap-[28px]">
               {ciscoBadges.map((b) => (
                 <GlowCard key={b.label} className="h-full">
                   <div className="flex h-full flex-col items-center text-center">

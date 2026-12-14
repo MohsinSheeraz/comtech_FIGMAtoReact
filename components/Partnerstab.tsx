@@ -101,20 +101,27 @@ export function PartnersTabs() {
         </div>
       </div>
 
-      <div
-        role="tabpanel"
-        id={`panel-${current.id}`}
-        aria-labelledby={`tab-${current.id}`}
-        className="mt-[70px] grid gap-x-[33px] gap-y-[64px] md:grid-cols-2 lg:mt-[114px] lg:grid-cols-3"
-      >
-        {current.partners.length ? (
-          current.partners.map((p) => <PartnerCard key={p.slug} p={p} />)
-        ) : (
-          <p className="col-span-full text-center text-[18px] text-white/60">
-            Partners for this category will be added soon.
-          </p>
-        )}
-      </div>
+      {/* every panel is in the HTML; only the active one is shown */}
+      {partnerTabs.map((t) => (
+        <div
+          key={t.id}
+          role="tabpanel"
+          id={`panel-${t.id}`}
+          aria-labelledby={`tab-${t.id}`}
+          hidden={t.id !== current.id}
+          className={`mt-[70px] gap-x-[33px] gap-y-[64px] md:grid-cols-2 lg:mt-[114px] lg:grid-cols-3 ${
+            t.id === current.id ? "grid" : "hidden"
+          }`}
+        >
+          {t.partners.length ? (
+            t.partners.map((p) => <PartnerCard key={p.slug} p={p} />)
+          ) : (
+            <p className="col-span-full text-center text-[18px] text-white/60">
+              Partners for this category will be added soon.
+            </p>
+          )}
+        </div>
+      ))}
     </div>
   );
 }

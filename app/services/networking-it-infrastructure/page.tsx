@@ -172,7 +172,7 @@ export default function Networking() {
         className="p-40! mt-14!"
         title={
           <>
-            Enterprise Networks
+            Enterprise Networks{" "}
             <br />
             Designed for Uptime
           </>
@@ -228,9 +228,9 @@ export default function Networking() {
         {/* <section className="wrap sec">
           <div className="grid items-start gap-8 min-[1101px]:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] min-[1101px]:gap-16">
             <h2 className={H2}>
-              One Team, Every
+              One Team, Every{" "}
               <br />
-              System Working
+              System Working{" "}
               <br />
               Together
             </h2>
@@ -251,7 +251,7 @@ export default function Networking() {
                 <section className="wrap sec mt-16">
           <div className="mx-auto max-w-[900px] text-center">
             <h2 className={H2}>
-              One Team, Every System
+              One Team, Every System{" "}
               <br />
               Working Together
             </h2>
@@ -332,7 +332,7 @@ export default function Networking() {
 
         <section className="wrap sec mt-40!">
           <h2 className={`${H2} mx-auto max-w-[760px] text-center`}>
-            Why Enterprises Trust Comtech Associates
+            Why Enterprises Trust Comtech Associates{" "}
             <br />
             With Their Network
           </h2>

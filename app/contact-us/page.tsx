@@ -57,7 +57,7 @@ export default function Contact() {
     <main>
       <PageGlows variant="inner" />
 
-      <section className="pb-16 pt-12 lg:pb-[90px] lg:pt-[100px]">
+      <section id="contact-form" className="scroll-mt-24 pb-16 pt-12 lg:pb-[90px] lg:pt-[100px]">
         <div className="wrap grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,754px)] lg:gap-[60px]">
           <div>
             <h1 className="text-[40px] font-medium leading-[48px] tracking-tighter md:text-[56px] md:leading-[66px] lg:text-[64px] lg:leading-[75px]">
@@ -109,6 +109,20 @@ export default function Contact() {
           <ContactForm />
         </div>
       </section>
+      {/* full-width office map, tinted to sit on the dark theme */}
+      <section aria-label="Our Karachi office on the map" className="relative h-[60vh] min-h-[380px] max-h-[620px] w-full overflow-hidden">
+        <iframe
+          title="Comtech Associates office, The Hive, NASTP, Karachi"
+          src="https://www.google.com/maps?q=24.8600294,67.0633746&z=16&hl=en&output=embed"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
+          className="absolute inset-0 size-full border-0 [filter:invert(92%)_hue-rotate(180deg)_saturate(.85)_contrast(.9)]"
+        />
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#040404] to-transparent" />
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#040404] to-transparent" />
+      </section>
+
       <section className="py-12 lg:py-[90px]">
         <div className="wrap">
           <h2 className="text-center text-[34px] font-normal leading-[1.15] tracking-tighter text-white lg:text-[48px] lg:leading-[56px]">
@@ -146,6 +160,7 @@ export default function Contact() {
         title="Book Time With Our Team"
         text="Pick a time and tell us what you are working on. We will listen first and recommend only what fits."
         label="Book a Call with Our Team"
+        href="#contact-form"
       />
     </main>
   );

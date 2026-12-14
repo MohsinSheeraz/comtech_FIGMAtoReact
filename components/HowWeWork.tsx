@@ -7,17 +7,17 @@ type Step = [string, string, string];
 
 // Card centre (% of stage) + restrained tilt. A 5th card extends the zigzag and ends on the left.
 const slots = [
-    "min-[1101px]:left-[22.7%] min-[1101px]:top-[18.3%] min-[1101px]:rotate-[-3deg]",
-    "min-[1101px]:left-[78%] min-[1101px]:top-[34.1%] min-[1101px]:rotate-[3deg]",
-    "min-[1101px]:left-[22.7%] min-[1101px]:top-[61.5%] min-[1101px]:rotate-[3deg]",
-    "min-[1101px]:left-[72%] min-[1101px]:top-[81.2%] min-[1101px]:rotate-[-3deg]",
+    "min-[1101px]:left-[22.7%] min-[1101px]:top-[18.3%] min-[1101px]:rotate-[-1deg]",
+    "min-[1101px]:left-[78%] min-[1101px]:top-[34.1%] min-[1101px]:rotate-[1deg]",
+    "min-[1101px]:left-[22.7%] min-[1101px]:top-[61.5%] min-[1101px]:rotate-[1deg]",
+    "min-[1101px]:left-[72%] min-[1101px]:top-[81.2%] min-[1101px]:rotate-[-1deg]",
 ];
 const slots5 = [
-    "min-[1101px]:left-[22.7%] min-[1101px]:top-[15%] min-[1101px]:rotate-[-3deg]",
-    "min-[1101px]:left-[78%] min-[1101px]:top-[28%] min-[1101px]:rotate-[3deg]",
-    "min-[1101px]:left-[22.7%] min-[1101px]:top-[50.4%] min-[1101px]:rotate-[3deg]",
-    "min-[1101px]:left-[72%] min-[1101px]:top-[66.6%] min-[1101px]:rotate-[-3deg]",
-    "min-[1101px]:left-[22.7%] min-[1101px]:top-[86%] min-[1101px]:rotate-[-3deg]",
+    "min-[1101px]:left-[22.7%] min-[1101px]:top-[15%] min-[1101px]:rotate-[-1deg]",
+    "min-[1101px]:left-[78%] min-[1101px]:top-[28%] min-[1101px]:rotate-[1deg]",
+    "min-[1101px]:left-[22.7%] min-[1101px]:top-[50.4%] min-[1101px]:rotate-[1deg]",
+    "min-[1101px]:left-[72%] min-[1101px]:top-[66.6%] min-[1101px]:rotate-[-1deg]",
+    "min-[1101px]:left-[22.7%] min-[1101px]:top-[86%] min-[1101px]:rotate-[-1deg]",
 ];
 
 // Path nodes in the stage space (card edges where the dotted line attaches)

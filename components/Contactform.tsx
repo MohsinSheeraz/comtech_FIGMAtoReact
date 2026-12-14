@@ -161,7 +161,7 @@ export function ContactForm() {
         if (Object.keys(nextErrors).length > 0) return;
         if (!siteKey) {
           setStatusMessage(
-            "Online form protection is being configured. Please call +92 213 4404440.",
+            "Online form protection is being configured. Please call +92 21 3440 4440.",
           );
           return;
         }

@@ -48,7 +48,7 @@ export const ceoSummitLeader = {
   role: "CEO, Comtech Associates",
   /* same photo as the Leadership page */
   image: "/images/Muhammad_Farooq_Zaheer.webp",
-  text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15 technology partners. Under his leadership, Comtech’s Cisco partnership has grown from SMB Partner to Premier Integrator, and the company has delivered a Cisco ACI data center deployment and disaster recovery network migration for Bank Islami.",
+  text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15 technology partners. Under his leadership, Comtech’s Cisco partnership has grown from SMB Partner to Integrator, and the company has delivered a Cisco ACI data center deployment and disaster recovery network migration for Bank Islami.",
 };
 
 export const ceoSummitSchedule = {
@@ -120,7 +120,7 @@ export const ceoSummitTopics = {
       text: "How Pakistani banks and other regulated sectors are preparing for the State Bank’s Cyber Shield strategy and the national push for security operations centers.",
     },
     {
-      title: "From SMB Partner to Premier Integrator",
+      title: "From SMB Partner to Integrator",
       text: "What it takes to grow a Cisco partnership, one credential at a time.",
     },
     {
@@ -141,7 +141,7 @@ export const ceoSummitTopics = {
 export const ceoSummitCompany = {
   eyebrow: "Why Comtech",
   title: "The Company Behind the CEO",
-  text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, managed IT, and custom software for banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 250+ projects, and offices in Karachi, Islamabad, Lahore, and Quetta.",
+  text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, and managed IT for banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 1000+ projects, and offices in Karachi, Islamabad, Lahore, and Quetta.",
   image: "/images/CiscoSummitCompany.png",
   imageCaption: "Enterprise networking. Security. Infrastructure.",
   deliversTitle: "What Comtech delivers",
@@ -155,7 +155,7 @@ export const ceoSummitCompany = {
   cards: [
     {
       title: "Cisco partnership",
-      text: "Cisco Premier Partner, with seven Cisco credentials: Registered, SMB and Mid-Market Business, Extended Detection and Response (XDR), Services, Security, Networking, and Cloud and AI Infrastructure.",
+      text: "Cisco Partner, with six Cisco credentials: SMB and Mid-Market Business, Extended Detection and Response (XDR), Services, Security, Networking, and Cloud and AI Infrastructure.",
     },
     {
       title: "On the stage with Cisco",
@@ -228,5 +228,5 @@ export const ceoSummitFooter = {
       ],
     },
   ],
-  copyright: "© 2026 Comtech AI. All rights reserved",
+  copyright: "© 2026 Comtech Associates. All rights reserved",
 };

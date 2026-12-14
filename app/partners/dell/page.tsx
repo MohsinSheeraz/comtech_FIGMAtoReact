@@ -143,11 +143,11 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized, five categories, delivered nationwide.",
+    title: "Authorized, six categories, delivered nationwide.",
     sub: "What the partnership covers.",
     stats: [
       { big: "Authorized", small: "Dell Technologies Authorized Tier Partner" },
-      { big: "5", small: "Dell product categories we deliver" },
+      { big: "6", small: "Dell product categories we deliver" },
       { big: "Nationwide", small: "delivery across Pakistan" },
     ],
   },

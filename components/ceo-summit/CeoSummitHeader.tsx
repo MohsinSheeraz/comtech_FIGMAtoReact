@@ -20,14 +20,14 @@ export function CeoSummitLockup({ className = "" }: { className?: string }) {
       <span aria-hidden="true" className="h-[48px] w-px shrink-0 bg-[#00b9f5]" />
       <span className="flex flex-col items-center gap-1">
         <Image
-          src="/images/CiscoTransparentBG.png"
-          alt="Cisco"
-          width={160}
-          height={90}
+          src="/images/CiscoPartnerOriginalLogo_Dark.png"
+          alt="Cisco Partner"
+          width={366}
+          height={366}
           priority
-          className="h-[34px] w-auto brightness-0 invert"
+          className="h-[34px] w-auto"
         />
-        <span className="text-[10px] leading-none text-white/85">Premier Partner</span>
+        <span className="text-[10px] leading-none text-white/85">Cisco Partner</span>
       </span>
     </span>
   );

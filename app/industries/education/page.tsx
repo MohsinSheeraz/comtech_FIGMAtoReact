@@ -177,7 +177,7 @@ export default function Education() {
         logos={false}
         title={
           <>
-            Campus IT That Performs When
+            Campus IT That Performs When{" "}
             <br />
             Everyone Logs On at Once
           </>

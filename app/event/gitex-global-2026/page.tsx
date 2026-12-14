@@ -10,7 +10,6 @@ import { GitexFooter } from "@/components/gitex/GitexFooter";
 import {
   GitexAbout,
   GitexAwardsAndLeaders,
-  GitexBooking,
   GitexCompany,
   GitexExpect,
   GitexHero,
@@ -38,7 +37,6 @@ export default function GitexGlobal2026() {
         <GitexExpect />
         <GitexValue />
         <GitexAwardsAndLeaders />
-        <GitexBooking />
       </main>
       <GitexFooter />
     </div>

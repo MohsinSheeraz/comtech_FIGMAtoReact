@@ -177,7 +177,7 @@ export default function BankingAndFinance() {
       <Hero
         logos={false}
         title={
-          <>Mission-Critical IT for Banking, 
+          <>Mission-Critical IT for Banking,{" "}
           <br />
           Without the Maintenance Window
           </>
@@ -279,7 +279,7 @@ export default function BankingAndFinance() {
             head={
               <>
                 <h2 className={H2}>
-                  Banking IT, Straight
+                  Banking IT, Straight{" "}
                   <br />
                   Answers
                 </h2>

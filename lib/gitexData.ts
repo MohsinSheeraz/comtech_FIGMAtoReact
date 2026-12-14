@@ -14,19 +14,19 @@ export const gitexHero = {
   titleAt: "at",
   titleGradient: "GITEX Global 2026",
   text: [
-    "Comtech Associates is attending GITEX Global 2026 in Dubai. Schedule an executive meeting with",
-    "our CEO, Muhammad Farooq Zaheer, to discuss your infrastructure strategy, security posture and technology partnerships.",
+    "Comtech Associates attended GITEX Global 2026 in Dubai. Our CEO, Muhammad Farooq Zaheer, met",
+    "customers and partners to discuss infrastructure strategy, security posture and technology partnerships.",
   ],
 };
 
 export const gitexAbout = {
   eyebrow: "ABOUT THE EVENT",
   title: ["About GITEX", "Global 2026"],
-  text: "GITEX Global brings enterprises, government bodies and technology vendors together in Dubai each December. Comtech Associates is attending to meet customers and partners in person.",
+  text: "GITEX Global brings enterprises, government bodies and technology vendors together in Dubai each December. Comtech Associates attended to meet customers and partners in person.",
   facts: [
     { label: "GITEX Summit", text: "7 December | Dubai World Trade Centre (invite only)" },
     { label: "GITEX Global Expo", text: "8 to 11 December | Dubai Exhibition Centre, Expo City Dubai" },
-    { label: "Comtech Associates", text: "Attending. Meetings by appointment, 8 to 11 December." },
+    { label: "Comtech Associates", text: "Attended. Executive meetings held 8 to 11 December." },
   ],
   image: "/images/gitex/gitex-stage.jpg",
   imageAlt: "Keynote stage and audience at GITEX Global in Dubai",
@@ -40,14 +40,14 @@ export const gitexCompany = {
     { value: "10+", label: "years in operation", tone: "blue" },
     { value: "1000+", label: "projects delivered", tone: "orange" },
     { value: "15", label: "technology partners", tone: "blue" },
-    { value: "6", label: "Cisco awards in 2026", tone: "orange" },
+    { value: "5", label: "Cisco awards in 2026", tone: "orange" },
   ] as const,
   approach: "Our approach: listen before recommending, understand before proposing,",
   approachAccent: "solve before selling.",
 };
 
 export const gitexPartnerLogos = [
-  { src: "/images/ciscoLogo.png", alt: "Cisco" },
+  { src: "/images/CiscoPartnerOriginalLogo_Dark.png", alt: "Cisco Partner" },
   { src: "/images/partner-logos/fortinet-marquee.png", alt: "Fortinet" },
   { src: "/images/partner-logos/huawei-official.png", alt: "Huawei" },
   { src: "/images/partner-logos/hpe-wordmark.svg", alt: "HPE" },
@@ -209,7 +209,7 @@ export const gitexFooter = {
       links: [
         { label: "About Event", href: "#about" },
         { label: "Leadership", href: "#leadership" },
-        { label: "Schedule", href: "#book" },
+        { label: "Contact Us", href: "/contact-us" },
         { label: "Conversations", href: "#why-meet-us" },
       ],
     },
@@ -219,7 +219,7 @@ export const gitexFooter = {
         { label: "Our company", href: "/about-us" },
         { label: "Achievements", href: "#awards" },
         { label: "Awards", href: "#awards" },
-        { label: "Book an Interview", href: "#book" },
+        { label: "Talk to Our Team", href: "/contact-us" },
       ],
     },
     {
@@ -232,5 +232,5 @@ export const gitexFooter = {
       ],
     },
   ],
-  copyright: "© 2026 Comtech AI. All rights reserved",
+  copyright: "© 2026 Comtech Associates. All rights reserved",
 };

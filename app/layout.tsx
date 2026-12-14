@@ -84,10 +84,10 @@ export default async function RootLayout({
               url: "https://comtech.net.pk",
               description:
                 "Comtech Associates delivers enterprise IT solutions across Pakistan and has completed 1000+ projects.",
-              telephone: "+92 213 4404440",
+              telephone: "+92 21 3440 4440",
               contactPoint: {
                 "@type": "ContactPoint",
-                telephone: "+92 213 4404440",
+                telephone: "+92 21 3440 4440",
                 contactType: "customer service",
               },
             }),

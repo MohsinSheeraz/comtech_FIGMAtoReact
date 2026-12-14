@@ -123,12 +123,12 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized, established and four areas wide.",
+    title: "Authorized, established and six product families wide.",
     sub: "Where the relationship stands.",
     stats: [
       { big: "Authorized", small: "H3C Partner" },
       { big: "2019", small: "year H3C entered the Pakistani market" },
-      { big: "4", small: "H3C areas we can scope: networking, computing, storage, security" },
+      { big: "6", small: "H3C product families we can scope" },
     ],
   },
   faq: {

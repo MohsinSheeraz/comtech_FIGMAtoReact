@@ -3,6 +3,7 @@ import { pageMetadata } from "@/lib/page-seo";
 
 import Image from "next/image";
 import { Btn } from "@/components/Button";
+import { ResourcesCard } from "@/components/ResourcesCard";
 import { CtaPanel } from "@/components/CtaPanel";
 import { Hero } from "@/components/Hero";
 import { PageGlows } from "@/components/Glow";
@@ -208,6 +209,9 @@ export default function Services() {
                     </div>
                   </div>
                 ))}
+                <div className="card pad-outer bg-[#080808]! flex h-full p-4!">
+                  <ResourcesCard className="h-full" />
+                </div>
               </div>
               <section className="wrap mt-50! mb-20!">
                 <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[#5724d8]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(87,36,216,0.12)] sm:p-10 flex flex-col items-center text-center!">

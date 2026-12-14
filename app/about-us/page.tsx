@@ -51,7 +51,7 @@ export default function About() {
   return (
     <main>
       <PageGlows variant="inner" />
-      <div className="flex min-h-[calc(100svh-99px)] flex-col max-[1100px]:min-h-[calc(100svh-72px)]">
+      <div className="flex flex-col md:min-h-[calc(100svh-99px)] max-[1100px]:md:min-h-[calc(100svh-72px)]">
         <Hero
           className="p-40! mt-14!"
           eyebrow="About Comtech Associates"
@@ -59,8 +59,8 @@ export default function About() {
           text={
             <>
               Comtech Associates brings together leading technology
-              partnerships, technical expertise and
-              <br />
+              partnerships, technical expertise and{" "}
+              <br className="hidden lg:block" />
               comprehensive IT capabilities to deliver integrated solutions for
               organizations worldwide.
             </>
@@ -69,8 +69,8 @@ export default function About() {
           secondary="Explore our Services"
         />
 
-        <section className="wrap -mt-8!">
-          <div className="card gborder-new mx-auto max-w-[1080px] px-6 py-7 text-center sm:px-10 sm:py-9">
+        <section className="wrap w-full mt-6! sm:-mt-8!">
+          <div className="card gborder-new mx-auto max-w-[1080px] px-5 py-6 text-center sm:px-10 sm:py-9">
             <h2 className="text-[28px] font-medium leading-[36px] tracking-tighter text-white sm:text-[38px] sm:leading-[46px]">
               Technology Partnerships That Work as One
             </h2>
@@ -80,13 +80,13 @@ export default function About() {
               your network, security, data center and communications work
               together.
             </p>
-            <Btn href="/partners" v="o" className="mt-5">
+            <Btn href="/partners" v="o" className="mt-5 w-full sm:w-auto">
               Meet Our Technology Partners
             </Btn>
           </div>
         </section>
         <Stats
-          className="mt-auto pt-16 pb-6!"
+          className="mt-auto pt-10 pb-6! sm:pt-16"
           compact
           boxed
           interactive
@@ -101,16 +101,16 @@ export default function About() {
 
       {/* Gradient frame: Who We Are + Mission/Vision + What We Do */}
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mt-10 w-[94%] md:mt-16 max-w-[1764px] rounded-[40px]"
         style={{ background: frameBg }}
       >
         <section className="wrap sec about-who">
           <div>
-            <h2 className="h2 text-[46px] leading-[54px] tracking-tighter">
+            <h2 className="h2 text-[34px] leading-[42px] tracking-tighter md:text-[46px] md:leading-[54px]">
               Who We Are
             </h2>
             <span className="bar mt-8!" />
-            <p className="text-[24px] leading-[38px] tracking-tighter">
+            <p className="text-[18px] leading-[30px] tracking-tighter md:text-[24px] md:leading-[38px]">
               Comtech Associates has spent more than a decade designing,
               deploying and supporting the networking, security and
               infrastructure that banks, hospitals, telecom operators and large
@@ -135,15 +135,16 @@ export default function About() {
             height={619}
             loading="lazy"
             decoding="async"
+            className="mx-auto mt-8 h-auto w-full max-w-[420px] md:mt-0 md:max-w-none"
             style={{ height: "auto" }}
           />
         </section>
 
-        <section className="wrap mt-20!">
+        <section className="wrap mt-12! md:mt-20!">
           <div className="grid gap-6 md:grid-cols-2 md:gap-10">
             {mv.map(([t, p]) => (
               <div className="card pad-outer h-full" key={t}>
-                <div className="gborder-new card svc svc-dark h-full p-16!">
+                <div className="gborder-new card svc svc-dark h-full p-7! sm:p-10! lg:p-16!">
                   <h2 className="h2 h2-lg">{t}</h2>
                   <p>{p}</p>
                 </div>
@@ -152,12 +153,12 @@ export default function About() {
           </div>
         </section>
 
-        <section className="wrap sec mt-24!">
+        <section className="wrap sec mt-16! md:mt-24!">
           <SecHead
             title="What We Do"
             sub="We work across five connected disciplines because modern IT infrastructure isn't four separate problems; it's one system."
           />
-          <div className="grid grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 min-[1101px]:grid-cols-3">
             {services.map((c) => (
               <ServiceCard
                 className="gborder-new bg-transparent!"
@@ -170,12 +171,12 @@ export default function About() {
         </section>
       </div>
 
-      <div className="relative overflow-x-clip mt-40">
+      <div className="relative overflow-x-clip mt-24 md:mt-40">
         <Glow className="bottom-[8%] -left-[150px] size-[600px]" />
         <CeoQuote title="The Faces Behind the Work" showLeadershipLink wide />
       </div>
 
-      <section className="wrap sec mt-64! max-w-6xl!">
+      <section className="wrap sec mt-32! max-w-6xl! md:mt-64!">
         <SecHead
           title="Recognized by Our Partners"
           sub="Recognition from Cisco and Fortinet, 2024 to 2026."

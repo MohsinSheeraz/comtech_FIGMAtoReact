@@ -229,13 +229,13 @@ export async function POST(request: Request) {
   const from = process.env.FORM_FROM_EMAIL?.trim();
   if (!siteKey || !secretKey) {
     return fail(
-      "Online spam protection is not configured yet. Please call +92 213 4404440.",
+      "Online spam protection is not configured yet. Please call +92 21 3440 4440.",
       503,
     );
   }
   if (!resendApiKey || !from) {
     return fail(
-      "Online form delivery is being configured. Please call +92 213 4404440.",
+      "Online form delivery is being configured. Please call +92 21 3440 4440.",
       503,
     );
   }

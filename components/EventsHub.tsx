@@ -72,7 +72,7 @@ const socialLinks = [
   },
   {
     label: "Facebook",
-    href: "https://www.facebook.com/Comtech%20Associates.Associates",
+    href: "https://www.facebook.com/Comtech.Associates",
     Icon: FaFacebookF,
   },
 ];

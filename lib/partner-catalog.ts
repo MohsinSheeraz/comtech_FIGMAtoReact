@@ -24,7 +24,7 @@ export const partnerTabs: PartnerTab[] = [
         slug: "cisco",
         name: "Cisco",
         logo: "/images/CiscoPartnerOriginalLogo_Light.png",
-        cardLogo: "/images/CiscoPartnerOriginalLogo_Dark.png",
+                cardLogo: "/images/CiscoPartnerOriginalLogo_Dark.png",
         text: "Cisco Partner: Networking, Security, Services, Cloud and AI Infrastructure. Enterprise networking, switching, routing and wireless, aligned with Cisco 360 terminology.",
         buttonText: "Explore Cisco Solutions",
       },
@@ -123,8 +123,65 @@ export const partnerTabs: PartnerTab[] = [
       },
     ],
   },
+  {
+    id: "communications",
+    label: "Communications & Collaboration",
+    partners: [
+      {
+        slug: "avaya",
+        name: "Avaya",
+        logo: "/images/partner-logos/avaya-official.svg",
+        text: "Authorized Partner. IP telephony, unified communications and contact center solutions.",
+        buttonText: "Explore Avaya Solutions",
+      },
+      {
+        slug: "hp-poly",
+        name: "HP Poly",
+        logo: "/images/PolycomLogoTransparent.png",
+        text: "Authorized Partner. HP Poly headsets, video conferencing and collaboration endpoints.",
+        buttonText: "Explore HP Poly Solutions",
+      },
+      {
+        slug: "grandstream",
+        name: "Grandstream",
+        logo: "/images/partner-logos/grandstream-official.png",
+        logoSize: "wide",
+        text: "Authorized Partner. Wi-Fi 6 access points, switching, routing and voice solutions.",
+        buttonText: "Explore Grandstream Solutions",
+      },
+    ],
+  },
 ];
 
-export const partnerLogos = partnerTabs.flatMap(({ partners }) =>
-  partners.flatMap(({ name, logo }) => (logo ? [{ name, src: logo }] : [])),
-);
+/* One display order for the hero logo strip and the home "Meet our partners" slider.
+   It follows the Partners mega menu in components/Header.tsx. */
+const partnerSequence = [
+  "cisco",
+  "kaspersky",
+  "avaya",
+  "huawei",
+  "broadcom",
+  "dell",
+  "grandstream",
+  "h3c",
+  "hpe",
+  "hp-poly",
+  "d-link",
+  "sangfor",
+  "tp-link",
+  "ubiquiti",
+  "fortinet",
+];
+
+const allPartners = partnerTabs.flatMap(({ partners }) => partners);
+export const orderedPartners: Partner[] = partnerSequence.flatMap((slug) => {
+  const p = allPartners.find((x) => x.slug === slug);
+  return p ? [p] : [];
+});
+
+/* Hero strip: official colours, normalised files in public/images/partner-strip (sizes in lib/partner-strip.ts). */
+export const partnerLogos = orderedPartners.map(({ slug, name }) => ({
+  slug,
+  name,
+  src: `/images/partner-strip/${slug}.png?v=7`, // bump ?v when the files are regenerated (images are cached for a week)
+}));

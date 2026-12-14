@@ -177,7 +177,7 @@ export default function Government() {
         eyebrow="GOVERNMENT & PUBLIC SECTOR"
         title={
           <>
-            Public Sector IT Built for
+            Public Sector IT Built for{" "}
             <br />
             Accountability at Scale
           </>

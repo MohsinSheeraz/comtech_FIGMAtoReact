@@ -75,10 +75,10 @@ export function GitexHeader() {
         </nav>
 
         <a
-          href="#book"
+          href="/contact-us"
           className="hidden h-[47px] items-center rounded-full border-[1.5px] border-white px-[23px] text-[16px] font-medium transition-colors hover:bg-white hover:text-[#080f28]! focus-visible:bg-white focus-visible:text-[#080f28]! lg:inline-flex"
         >
-          Book a Meeting
+          Contact Us
         </a>
 
         <button
@@ -108,8 +108,8 @@ export function GitexHeader() {
               </li>
             ))}
           </ul>
-          <a href="#book" className="gx-btn gx-btn--grad mt-5 w-full" onClick={() => setOpen(false)}>
-            Book a Meeting
+          <a href="/contact-us" className="gx-btn gx-btn--grad mt-5 w-full" onClick={() => setOpen(false)}>
+            Contact Us
           </a>
         </nav>
       )}

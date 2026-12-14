@@ -329,7 +329,7 @@ export function CiscoCredentials({ data }: { data: CredentialsData }) {
                   aria-haspopup="dialog"
                   aria-label={`View certificate: ${active.certTitle}`}
                   onClick={(e) => openViewer(all, all.indexOf(active), e.currentTarget)}
-                  className="block w-[260px] max-w-full rotate-[3deg] cursor-pointer overflow-hidden rounded-[14px] bg-white shadow-[0_18px_40px_rgba(0,0,0,.55)] transition-transform duration-300 hover:rotate-0 hover:scale-[1.03]"
+                  className="block w-[260px] max-w-full rotate-[1deg] cursor-pointer overflow-hidden rounded-[14px] bg-white shadow-[0_18px_40px_rgba(0,0,0,.55)] transition-transform duration-300 hover:rotate-0 hover:scale-[1.03]"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={active.image} alt={`${active.certTitle} certificate`} className="block h-auto w-full" loading="lazy" />

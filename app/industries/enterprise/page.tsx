@@ -148,7 +148,7 @@ export default function Enterprise() {
         eyebrow="Enterprise"
         title={
           <>
-            One Standard for Every Department,
+            One Standard for Every Department,{" "}
             <br />
             Site, and System
           </>

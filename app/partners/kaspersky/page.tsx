@@ -149,7 +149,7 @@ const data: PartnerDetailData = {
     stats: [
       { big: "Kaspersky Partner", small: "Authorized" },
       { big: "8", small: "Kaspersky product lines we deliver" },
-      { big: "2025", small: "Kaspersky Partner Summit attended" },
+      { big: "Attended", small: "Kaspersky Partner Summit 2025" },
     ],
   },
   faq: {

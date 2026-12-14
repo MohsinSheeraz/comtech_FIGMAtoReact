@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "@/lib/page-seo";
 import { Btn } from "@/components/Button";
 import { CtaPanel } from "@/components/CtaPanel";
@@ -101,12 +102,19 @@ const sectorBenefits: [string, string][] = [
   ],
 ];
 
-const provenDeployments = [
+const provenDeployments: {
+  title: string;
+  category: string;
+  text: string;
+  visual: string;
+  href?: string;
+}[] = [
   {
     title: "BankIslami",
     category: "BANKING · DATA CENTER",
     text: "Comtech Associates delivered a Cisco ACI data center deployment paired with a disaster recovery network migration.",
     visual: "from-[#251544] via-[#121324] to-[#08090d]",
+    href: "/case-study/bankislami",
   },
   {
     title: "Karakoram Bank (KCBL)",
@@ -187,7 +195,7 @@ export default function Industries() {
         logos={false}
         title={
           <>
-            Enterprise IT for Industries
+            Enterprise IT for Industries{" "}
             <br />
             Where Uptime Matters
           </>
@@ -309,40 +317,59 @@ export default function Industries() {
             className="mb-10!"
           />
           <div className="grid gap-5 lg:grid-cols-3">
-            {provenDeployments.map((deployment, index) => (
-              <a
-                key={deployment.title}
-                href="#"
-                aria-label={`View case study: ${deployment.title}`}
-                className="group flex h-full flex-col overflow-hidden rounded-[28px] border border-white/10 bg-[#09090d] transition duration-300 hover:-translate-y-1 hover:border-[#7950e2]/70 hover:shadow-[0_20px_60px_rgba(74,38,150,0.18)]"
-              >
-                <div
-                  aria-hidden="true"
-                  className={`relative flex h-[154px] items-end overflow-hidden bg-gradient-to-br ${deployment.visual} p-6`}
+            {provenDeployments.map((deployment, index) => {
+              const cardClassName = `flex h-full flex-col overflow-hidden rounded-[28px] border bg-[#09090d] ${
+                deployment.href
+                  ? "group border-white/10 transition duration-300 hover:-translate-y-1 hover:border-[#7950e2]/70 hover:shadow-[0_20px_60px_rgba(74,38,150,0.18)]"
+                  : "border-white/10"
+              }`;
+              const cardContent = (
+                <>
+                  <div
+                    aria-hidden="true"
+                    className={`relative flex h-[154px] items-end overflow-hidden bg-gradient-to-br ${deployment.visual} p-6`}
+                  >
+                    <span className="absolute -right-3 -top-10 text-[150px] font-semibold leading-none tracking-tighter text-white/[0.045] transition-transform duration-500 group-hover:scale-105">
+                      0{index + 1}
+                    </span>
+                    <span className="absolute -right-8 -top-9 size-40 rounded-full border border-white/[0.08]" />
+                    <span className="absolute -right-1 top-8 size-24 rounded-full border border-white/[0.08]" />
+                    <span className="absolute inset-0 bg-[linear-gradient(135deg,transparent_42%,rgba(255,255,255,0.035)_42.2%,transparent_42.6%,transparent_58%,rgba(255,255,255,0.025)_58.2%,transparent_58.6%)]" />
+                    <span className="relative rounded-full border border-white/15 bg-black/25 px-3 py-1.5 text-[11px] font-medium tracking-[0.12em] text-white/75 backdrop-blur">
+                      {deployment.category}
+                    </span>
+                  </div>
+                  <div className="flex flex-1 flex-col p-6 sm:p-7">
+                    <h3 className="text-[23px] font-medium leading-[30px] tracking-tight text-white">
+                      {deployment.title}
+                    </h3>
+                    <p className="mt-3 flex-1 text-[16px] leading-[27px] text-white/70">
+                      {deployment.text}
+                    </p>
+                    {deployment.href && (
+                      <span className="mt-6 inline-flex items-center gap-2 text-[15px] font-medium text-[#c4adff] transition-colors group-hover:text-white">
+                        View Case Study <span aria-hidden="true">→</span>
+                      </span>
+                    )}
+                  </div>
+                </>
+              );
+
+              return deployment.href ? (
+                <Link
+                  key={deployment.title}
+                  href={deployment.href}
+                  aria-label={`View case study: ${deployment.title}`}
+                  className={cardClassName}
                 >
-                  <span className="absolute -right-3 -top-10 text-[150px] font-semibold leading-none tracking-tighter text-white/[0.045] transition-transform duration-500 group-hover:scale-105">
-                    0{index + 1}
-                  </span>
-                  <span className="absolute -right-8 -top-9 size-40 rounded-full border border-white/[0.08]" />
-                  <span className="absolute -right-1 top-8 size-24 rounded-full border border-white/[0.08]" />
-                  <span className="absolute inset-0 bg-[linear-gradient(135deg,transparent_42%,rgba(255,255,255,0.035)_42.2%,transparent_42.6%,transparent_58%,rgba(255,255,255,0.025)_58.2%,transparent_58.6%)]" />
-                  <span className="relative rounded-full border border-white/15 bg-black/25 px-3 py-1.5 text-[11px] font-medium tracking-[0.12em] text-white/75 backdrop-blur">
-                    {deployment.category}
-                  </span>
-                </div>
-                <div className="flex flex-1 flex-col p-6 sm:p-7">
-                  <h3 className="text-[23px] font-medium leading-[30px] tracking-tight text-white">
-                    {deployment.title}
-                  </h3>
-                  <p className="mt-3 flex-1 text-[16px] leading-[27px] text-white/70">
-                    {deployment.text}
-                  </p>
-                  <span className="mt-6 inline-flex items-center gap-2 text-[15px] font-medium text-[#c4adff] transition-colors group-hover:text-white">
-                    View Case Study <span aria-hidden="true">→</span>
-                  </span>
-                </div>
-              </a>
-            ))}
+                  {cardContent}
+                </Link>
+              ) : (
+                <article key={deployment.title} className={cardClassName}>
+                  {cardContent}
+                </article>
+              );
+            })}
           </div>
         </section>
 
@@ -366,7 +393,7 @@ export default function Industries() {
             head={
               <>
                 <h2 className={H2}>
-                  Industry Solutions,
+                  Industry Solutions,{" "}
                   <br />
                   Straight Answers
                 </h2>

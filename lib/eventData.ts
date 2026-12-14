@@ -286,7 +286,7 @@ export const summit = {
         text: "How Pakistani banks and other regulated sectors were preparing for the State Bank’s Cyber Shield strategy and the national push for security operations centers.",
       },
       {
-        title: "From SMB Partner To Premier Integrator",
+        title: "From SMB Partner To Integrator",
         text: "What it took to grow a Cisco partnership, one credential at a time.",
       },
       {

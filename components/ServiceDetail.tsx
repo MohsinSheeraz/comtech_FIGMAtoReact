@@ -909,7 +909,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
               <h2 className="h2">
                 {service.faqTitle ?? (
                   <>
-                    Frequently
+                    Frequently{" "}
                     <br />
                     Asked Questions
                   </>

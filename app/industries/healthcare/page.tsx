@@ -176,7 +176,7 @@ export default function Healthcare() {
         eyebrow="HEALTHCARE"
         title={
           <>
-            Healthcare IT That Protects Patient Data
+            Healthcare IT That Protects Patient Data{" "}
             <br />
             and Keeps Clinical Systems Online
           </>

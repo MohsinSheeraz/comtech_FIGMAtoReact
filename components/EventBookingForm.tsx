@@ -23,7 +23,7 @@ const formats = ["In person in Vancouver", "Video call", "Written Q and A"];
 const topics = [
   "Cisco’s AI-Era Platform, Seen From Pakistan",
   "Securing Regulated Industries",
-  "From SMB Partner To Premier Integrator",
+  "From SMB Partner To Integrator",
   "The Data Center That Cannot Go Down",
   "The Network As A Business Decision",
   "Pakistan’s Place in a Global Partner Ecosystem",
@@ -72,7 +72,7 @@ export function EventBookingForm() {
         setErrors(nextErrors);
         if (Object.keys(nextErrors).length > 0) return;
         if (!siteKey) {
-          setStatusMessage("Online form protection is being configured. Please call +92 213 4404440.");
+          setStatusMessage("Online form protection is being configured. Please call +92 21 3440 4440.");
           return;
         }
 

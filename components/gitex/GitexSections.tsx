@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { FaLinkedinIn } from "react-icons/fa";
 import { FiArrowUpRight, FiCheckCircle, FiChevronDown } from "react-icons/fi";
 import {
@@ -21,10 +22,10 @@ function Pill({ children, variant = "", className = "" }: { children: React.Reac
 
 function BookButton({ className = "" }: { className?: string }) {
   return (
-    <a href="#book" className={`gx-btn gx-btn--grad ${className}`}>
-      Book a Meeting
+    <Link href="/contact-us" className={`gx-btn gx-btn--grad ${className}`}>
+      Talk to Our Team
       <FiArrowUpRight aria-hidden="true" size={18} />
-    </a>
+    </Link>
   );
 }
 

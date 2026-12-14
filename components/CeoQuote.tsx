@@ -36,11 +36,11 @@ export const CeoQuote = ({
     >
       {/* LEFT: text column */}
       <div className={wide ? "w-full max-w-[500px]" : ""}>
-        <h2 className="text-[46px] font-medium leading-[54px] tracking-tight text-white">
+        <h2 className="text-[32px] font-medium leading-[40px] tracking-tight text-white md:text-[46px] md:leading-[54px]">
           {title}
         </h2>
 
-        <q className="mt-5 block text-[36px] italic leading-[39px] tracking-tighter text-white [quotes:none]">
+        <q className="mt-5 block text-[24px] italic leading-[31px] tracking-tighter text-white [quotes:none] md:text-[36px] md:leading-[39px]">
           &quot;We didn&apos;t start big; we started with belief. Every
           connection we built, every solution we delivered, came from the idea
           that technology should empower people.&quot;

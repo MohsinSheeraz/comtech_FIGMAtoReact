@@ -129,15 +129,37 @@ export default function Leadership() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`${p.name} on LinkedIn`}
-                      className="group absolute left-4 top-[22%] z-10 flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a88aff] sm:left-6"
+                      className="group absolute bottom-[14%] left-4 z-10 flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a88aff] sm:left-6"
                     >
-                      <span className="flex items-center gap-2 rounded-xl border border-white/10 bg-black/85 px-4 py-3 text-[15px] font-medium text-white transition-colors group-hover:bg-[#0a66c2]">
-                        <FaLinkedinIn size={18} aria-hidden="true" />
+                      <span className="flex items-center gap-3 rounded-full border border-white/15 bg-[#0b0618]/80 py-1.5 pl-1.5 pr-4 text-[15px] font-medium text-white shadow-[0_10px_28px_rgba(0,0,0,0.5)] backdrop-blur-md transition duration-300 group-hover:-translate-y-0.5 group-hover:border-[#0a66c2] group-hover:bg-[#0a66c2] group-hover:shadow-[0_12px_32px_rgba(10,102,194,0.45)]">
+                        <span className="grid size-9 place-items-center rounded-full bg-[#0a66c2] transition-colors duration-300 group-hover:bg-white group-hover:text-[#0a66c2]">
+                          <FaLinkedinIn size={16} aria-hidden="true" />
+                        </span>
                         LinkedIn
+                        <svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 14 14"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="1.8"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden
+                          className="text-white/60 transition duration-300 group-hover:-translate-y-px group-hover:translate-x-px group-hover:text-white"
+                        >
+                          <path d="M3 11 11 3M5 3h6v6" />
+                        </svg>
                       </span>
-                      {/* single connector line from the label towards the person */}
-                      <span aria-hidden className="h-px w-[14vw] max-w-[150px] bg-white/60" />
-                      <span aria-hidden className="size-[6px] rounded-full bg-white/80" />
+                      {/* connector: runs from the button to a point on the lower part of the person */}
+                      <span
+                        aria-hidden
+                        className="h-px w-[12vw] max-w-[140px] bg-gradient-to-r from-white/15 to-white/80"
+                      />
+                      <span aria-hidden className="relative grid size-2 place-items-center">
+                        <span className="absolute size-full rounded-full bg-white/70 motion-safe:animate-ping" />
+                        <span className="relative size-[7px] rounded-full bg-white shadow-[0_0_10px_rgba(255,255,255,0.9)]" />
+                      </span>
                     </a>
                   )}
                 </div>

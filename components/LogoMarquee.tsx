@@ -2,25 +2,42 @@
 
 import { useEffect, useRef, type ReactNode } from "react";
 
-/* Seconds for the strip to drift past one full copy of the logos (same pace as the old CSS marquee). */
-const LOOP_SECONDS = 40;
 /* After the last touch / scroll, wait this long (ms) before the strip drifts again. */
 const RESUME_DELAY = 2500;
 
+type Props = {
+  children: ReactNode;
+  /** Seconds for the strip to drift past one full copy of the logos. */
+  loopSeconds: number;
+  /** Accessible name of the strip. */
+  label: string;
+  /** Classes for the outer box (width, margins, position). */
+  className?: string;
+  /** Classes for the scrolling element (vertical padding, so glows/hover lifts are not clipped). */
+  scrollerClassName?: string;
+};
+
 /*
- * Horizontal logo strip that works by hand and on its own.
+ * Horizontal logo strip that works by hand and on its own (hero logos + technology partners).
  *
  * It used to be a CSS transform marquee inside `overflow: hidden`. On iPhone that meant:
  *   - "Reduce Motion" on  -> the animation is switched off, the strip is frozen on the first
- *     two logos and the rest can never be reached;
+ *     few logos and the rest can never be reached;
  *   - "Reduce Motion" off -> it drifts, but a swipe does nothing (nothing is scrollable).
  *
  * Now the strip is a real native scroller (swipe, momentum, trackpad), and a small loop nudges
  * `scrollLeft` to keep it drifting. It stops drifting while a finger or mouse is on it and for a
- * moment afterwards, and it never drifts when the user prefers reduced motion (they can still
- * swipe it). Children must be two identical copies of the logo list so the loop is seamless.
+ * moment afterwards. When the visitor has Reduce Motion switched on (OS accessibility setting) it
+ * does not drift, on purpose, but every logo stays reachable by swiping.
+ * Children must be two identical copies of the logo list so the loop is seamless.
  */
-export function PartnerMarquee({ children }: { children: ReactNode }) {
+export function LogoMarquee({
+  children,
+  loopSeconds,
+  label,
+  className = "",
+  scrollerClassName = "",
+}: Props) {
   const scroller = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -98,7 +115,7 @@ export function PartnerMarquee({ children }: { children: ReactNode }) {
       const dt = last ? Math.min(t - last, 250) : 0;
       last = t;
       if (!reduceMotion.matches && !hovering && !touching && t > holdUntil) {
-        pos += (half / LOOP_SECONDS) * (dt / 1000);
+        pos += (half / loopSeconds) * (dt / 1000);
         if (pos >= half * 1.5) pos -= half;
         write(pos);
       }
@@ -139,20 +156,20 @@ export function PartnerMarquee({ children }: { children: ReactNode }) {
       el.removeEventListener("pointerleave", onPointerLeave);
       window.removeEventListener("resize", onResize);
     };
-  }, []);
+  }, [loopSeconds]);
 
   return (
     <div
-      className="mt-8 sm:mt-14 [-webkit-mask-image:linear-gradient(90deg,transparent,#000_5%,#000_95%,transparent)] [mask-image:linear-gradient(90deg,transparent,#000_5%,#000_95%,transparent)]"
+      className={`${className} [-webkit-mask-image:linear-gradient(90deg,transparent,#000_5%,#000_95%,transparent)] [mask-image:linear-gradient(90deg,transparent,#000_5%,#000_95%,transparent)]`}
     >
       <div
         ref={scroller}
-        data-partner-scroller
-        role="region"
-        aria-label="Our technology partners"
-        className="partner-scroller overflow-x-auto overflow-y-hidden overscroll-x-contain py-8 [scrollbar-width:none] sm:py-14"
+        data-logo-scroller
+        role="group"
+        aria-label={label}
+        className={`overflow-x-auto overflow-y-hidden overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${scrollerClassName}`}
       >
-        <div className="flex w-max">{children}</div>
+        <div className="flex w-max items-center">{children}</div>
       </div>
     </div>
   );

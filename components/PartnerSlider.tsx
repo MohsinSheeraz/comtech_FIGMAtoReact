@@ -1,5 +1,5 @@
 import { orderedPartners } from "@/lib/partner-catalog";
-import { PartnerMarquee } from "@/components/PartnerMarquee";
+import { LogoMarquee } from "@/components/LogoMarquee";
 
 type Logo = { name: string; src: string };
 const supplementalLogoSources: Record<string, string> = {
@@ -42,9 +42,13 @@ export function PartnerSlider() {
     </div>
   );
   return (
-    <PartnerMarquee>
-      <style>{`.partner-scroller::-webkit-scrollbar{display:none}
-@keyframes edge-wave{
+    <LogoMarquee
+      label="Technology partner logos"
+      loopSeconds={40}
+      className="mt-8 sm:mt-14"
+      scrollerClassName="py-8 sm:py-14"
+    >
+      <style>{`@keyframes edge-wave{
   0%{opacity:1;box-shadow:0 0 0 0 rgba(124,88,230,.36),0 0 0 1px rgba(210,190,255,.9),0 0 28px 7px rgba(121,80,226,.68)}
   100%{opacity:0;box-shadow:0 0 0 48px rgba(124,88,230,0),0 0 0 49px rgba(190,165,255,0),0 0 52px 18px rgba(121,80,226,0)}
 }
@@ -74,6 +78,6 @@ export function PartnerSlider() {
 }`}</style>
       {list(false)}
       {list(true)}
-    </PartnerMarquee>
+    </LogoMarquee>
   );
 }

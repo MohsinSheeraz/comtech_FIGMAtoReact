@@ -24,7 +24,11 @@ type Props = {
 export function Reveal({ as = "div", delay = 0, y = 28, duration = 0.8, className, id, children }: Props) {
   const reduce = useReducedMotion();
   const Tag = tags[as] as typeof motion.div;
-  if (reduce) return <Tag id={id} className={className}>{children}</Tag>;
+  // Render the same markup for everyone. The server cannot know the visitor's Reduce Motion setting,
+  // so it always sends the hidden starting state (opacity 0). Returning a plain element here when
+  // `reduce` is true made React keep that server-side opacity:0 on the client and nothing ever
+  // revealed it, so iPhone users with Reduce Motion on never saw these blocks. With Reduce Motion we
+  // still reveal on scroll, just instantly and without the slide.
   return (
     <Tag
       id={id}
@@ -32,7 +36,7 @@ export function Reveal({ as = "div", delay = 0, y = 28, duration = 0.8, classNam
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: "some", margin: "0px 0px -80px 0px" }}
-      transition={{ duration, delay, ease: EASE }}
+      transition={reduce ? { duration: 0 } : { duration, delay, ease: EASE }}
     >
       {children}
     </Tag>

@@ -1,4 +1,5 @@
 import { orderedPartners } from "@/lib/partner-catalog";
+import { PartnerMarquee } from "@/components/PartnerMarquee";
 
 type Logo = { name: string; src: string };
 const supplementalLogoSources: Record<string, string> = {
@@ -41,8 +42,8 @@ export function PartnerSlider() {
     </div>
   );
   return (
-    <div className="group/slider mt-8 overflow-hidden py-8 sm:mt-14 sm:py-14 [mask-image:linear-gradient(90deg,transparent,#000_5%,#000_95%,transparent)]">
-      <style>{`@keyframes partner-marquee{to{transform:translateX(-50%)}}
+    <PartnerMarquee>
+      <style>{`.partner-scroller::-webkit-scrollbar{display:none}
 @keyframes edge-wave{
   0%{opacity:1;box-shadow:0 0 0 0 rgba(124,88,230,.36),0 0 0 1px rgba(210,190,255,.9),0 0 28px 7px rgba(121,80,226,.68)}
   100%{opacity:0;box-shadow:0 0 0 48px rgba(124,88,230,0),0 0 0 49px rgba(190,165,255,0),0 0 52px 18px rgba(121,80,226,0)}
@@ -71,10 +72,8 @@ export function PartnerSlider() {
 @media (prefers-reduced-motion:reduce){
   .partner-card:hover .partner-wave{animation:none;opacity:0}
 }`}</style>
-      <div className="flex w-max will-change-transform [animation:partner-marquee_40s_linear_infinite] group-hover/slider:[animation-play-state:paused] motion-reduce:animate-none">
-        {list(false)}
-        {list(true)}
-      </div>
-    </div>
+      {list(false)}
+      {list(true)}
+    </PartnerMarquee>
   );
 }

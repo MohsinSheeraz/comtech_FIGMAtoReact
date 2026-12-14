@@ -1,0 +1,159 @@
+"use client";
+
+import { useEffect, useRef, type ReactNode } from "react";
+
+/* Seconds for the strip to drift past one full copy of the logos (same pace as the old CSS marquee). */
+const LOOP_SECONDS = 40;
+/* After the last touch / scroll, wait this long (ms) before the strip drifts again. */
+const RESUME_DELAY = 2500;
+
+/*
+ * Horizontal logo strip that works by hand and on its own.
+ *
+ * It used to be a CSS transform marquee inside `overflow: hidden`. On iPhone that meant:
+ *   - "Reduce Motion" on  -> the animation is switched off, the strip is frozen on the first
+ *     two logos and the rest can never be reached;
+ *   - "Reduce Motion" off -> it drifts, but a swipe does nothing (nothing is scrollable).
+ *
+ * Now the strip is a real native scroller (swipe, momentum, trackpad), and a small loop nudges
+ * `scrollLeft` to keep it drifting. It stops drifting while a finger or mouse is on it and for a
+ * moment afterwards, and it never drifts when the user prefers reduced motion (they can still
+ * swipe it). Children must be two identical copies of the logo list so the loop is seamless.
+ */
+export function PartnerMarquee({ children }: { children: ReactNode }) {
+  const scroller = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = scroller.current;
+    if (!el) return;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    // One copy of the list is exactly half the scrollable width. The two copies are identical, so
+    // moving by `half` never changes what is on screen: we use that to loop in both directions.
+    let half = el.scrollWidth / 2;
+    let pos = half; // float position we drift to (scrollLeft itself may be rounded by the browser)
+    let written = 0; // what scrollLeft read back right after our own last write
+
+    // The browser may round what we assign (page zoom, device pixels), so remember the value it
+    // actually kept: a later scroll event that lands there is ours, anything else is the user's.
+    const write = (v: number) => {
+      el.scrollLeft = v;
+      written = el.scrollLeft;
+    };
+    write(pos);
+
+    let raf = 0;
+    let last = 0;
+    let holdUntil = 0;
+    let hovering = false;
+    let touching = false;
+    let settle: number | undefined;
+
+    // Keep the position in the middle band so there is always room to swipe either way.
+    const keepInBand = () => {
+      let s = el.scrollLeft;
+      if (s < half * 0.5) s += half;
+      else if (s >= half * 1.5) s -= half;
+      if (s !== el.scrollLeft) write(s);
+      pos = s;
+    };
+
+    // Re-centre only once the user has stopped (touch released and momentum finished): moving
+    // scrollLeft in the middle of a swipe would cancel it on iOS.
+    const scheduleSettle = () => {
+      window.clearTimeout(settle);
+      settle = window.setTimeout(() => (touching ? scheduleSettle() : keepInBand()), 160);
+    };
+
+    // A scroll we did not cause (swipe, momentum, trackpad) -> adopt it and hold the drift.
+    const onScroll = () => {
+      if (Math.abs(el.scrollLeft - written) <= 1.5) return;
+      pos = written = el.scrollLeft;
+      holdUntil = performance.now() + RESUME_DELAY;
+      scheduleSettle();
+    };
+
+    const onTouchStart = () => {
+      touching = true;
+    };
+    const onTouchEnd = () => {
+      touching = false;
+      holdUntil = performance.now() + RESUME_DELAY;
+      scheduleSettle();
+    };
+    // Mouse only: on touch screens "hover" sticks after a tap and would freeze the strip.
+    const onPointerEnter = (e: PointerEvent) => {
+      if (e.pointerType === "mouse") hovering = true;
+    };
+    const onPointerLeave = (e: PointerEvent) => {
+      if (e.pointerType === "mouse") hovering = false;
+    };
+    const onResize = () => {
+      half = el.scrollWidth / 2;
+      keepInBand();
+    };
+
+    const tick = (t: number) => {
+      // Cap only to avoid a leap after the tab was in the background; slow frames must not slow the drift.
+      const dt = last ? Math.min(t - last, 250) : 0;
+      last = t;
+      if (!reduceMotion.matches && !hovering && !touching && t > holdUntil) {
+        pos += (half / LOOP_SECONDS) * (dt / 1000);
+        if (pos >= half * 1.5) pos -= half;
+        write(pos);
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    const start = () => {
+      if (!raf) {
+        last = 0;
+        raf = requestAnimationFrame(tick);
+      }
+    };
+    const stop = () => {
+      cancelAnimationFrame(raf);
+      raf = 0;
+    };
+
+    // Only run the loop while the strip is on screen.
+    const io = new IntersectionObserver(([entry]) => (entry.isIntersecting ? start() : stop()));
+    io.observe(el);
+
+    el.addEventListener("scroll", onScroll, { passive: true });
+    el.addEventListener("touchstart", onTouchStart, { passive: true });
+    el.addEventListener("touchend", onTouchEnd, { passive: true });
+    el.addEventListener("touchcancel", onTouchEnd, { passive: true });
+    el.addEventListener("pointerenter", onPointerEnter);
+    el.addEventListener("pointerleave", onPointerLeave);
+    window.addEventListener("resize", onResize);
+
+    return () => {
+      stop();
+      io.disconnect();
+      window.clearTimeout(settle);
+      el.removeEventListener("scroll", onScroll);
+      el.removeEventListener("touchstart", onTouchStart);
+      el.removeEventListener("touchend", onTouchEnd);
+      el.removeEventListener("touchcancel", onTouchEnd);
+      el.removeEventListener("pointerenter", onPointerEnter);
+      el.removeEventListener("pointerleave", onPointerLeave);
+      window.removeEventListener("resize", onResize);
+    };
+  }, []);
+
+  return (
+    <div
+      className="mt-8 sm:mt-14 [-webkit-mask-image:linear-gradient(90deg,transparent,#000_5%,#000_95%,transparent)] [mask-image:linear-gradient(90deg,transparent,#000_5%,#000_95%,transparent)]"
+    >
+      <div
+        ref={scroller}
+        data-partner-scroller
+        role="region"
+        aria-label="Our technology partners"
+        className="partner-scroller overflow-x-auto overflow-y-hidden overscroll-x-contain py-8 [scrollbar-width:none] sm:py-14"
+      >
+        <div className="flex w-max">{children}</div>
+      </div>
+    </div>
+  );
+}

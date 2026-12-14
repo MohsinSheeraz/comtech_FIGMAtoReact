@@ -138,6 +138,7 @@ const data: PartnerDetailData = {
   beforeFaq: [
     {
       title: "In the room at Kaspersky Partner Summit 2025.",
+      centered: true,
       items: [
         { title: "Track record", text: "Comtech Associates attended the Kaspersky Partner Summit 2025 and has delivered enterprise Kaspersky deployments." },
       ],

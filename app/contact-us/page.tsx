@@ -69,6 +69,29 @@ export default function Contact() {
               tell us what you are working on. We will connect you with the right specialist, not a generic ticket queue.
             </p>
 
+            <section className="card gborder-new mt-8 p-5 sm:p-6">
+              <p className="text-[11px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
+                Enquiry Routing
+              </p>
+              <h2 className="mt-2 text-[24px] font-medium leading-[32px] tracking-tight text-white">
+                Reach the Right Team
+              </h2>
+              <p className="mt-2 text-[15px] leading-6 tracking-tight text-white/75">
+                Choose the route that fits your enquiry so it reaches the right
+                team first.
+              </p>
+              <ul className="mt-3 list-disc space-y-1 pl-5 text-[15px] leading-6 tracking-tight text-white/85 marker:text-[#b79cff]">
+                <li>
+                  <strong className="font-semibold text-white">Sales enquiries:</strong>{" "}
+                  new projects and technology requirements
+                </li>
+                <li>
+                  <strong className="font-semibold text-white">Technical support:</strong>{" "}
+                  existing customers and support requests
+                </li>
+              </ul>
+            </section>
+
             <span className="bar mb-9! mt-9!" />
 
             <div className="space-y-[14px] text-[18px] leading-[31px] tracking-tighter">

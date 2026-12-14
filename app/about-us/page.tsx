@@ -217,6 +217,11 @@ export default function About() {
             </div>
           ))}
         </div>
+        <div className="mt-8 flex justify-center">
+          <Btn href="/awards" v="p" >
+            Explore All Awards
+          </Btn>
+        </div>
       </section>
       <CtaPanel
         title="Let’s Build Something That Lasts"

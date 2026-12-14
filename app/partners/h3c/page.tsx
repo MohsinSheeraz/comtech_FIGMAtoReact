@@ -98,9 +98,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Fewer vendors,{" "}
-        <br />
-        fewer handoffs.
+        Fewer vendors, fewer handoffs.
       </>
     ),
     items: [

@@ -5,21 +5,17 @@ import { BORDER_GRADIENT } from "@/components/PartnersUI";
 
 type Item = { title: string; text: string };
 
-/* "Why Cisco": a numbered list with one open item.
-   - Wide desktop screens: the block pins to the screen and scrolling steps through the items
-     (the scroll length is STEP_VH of screen height per item).
-   - Everything else (phones, tablets, short or reduced-motion screens): a plain accordion, tap to open.
-   Rows keep the same size whether open or closed, so nothing jumps while you scroll. */
-
 const STEP_VH = 40;
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const EASE = "ease-[cubic-bezier(0.22,1,0.36,1)]";
 
 export function WhyCisco({
   heading,
+  subheading,
   items,
 }: {
   heading: ReactNode;
+  subheading?: ReactNode;
   items: Item[];
 }) {
   const n = items.length;
@@ -113,6 +109,11 @@ export function WhyCisco({
         }
       >
         {heading}
+        {subheading != null && (
+          <div className="mx-auto mt-4 max-w-[1120px] text-center text-[16px] leading-7 text-white/75 md:text-[18px] md:leading-[32px]">
+            {subheading}
+          </div>
+        )}
 
         <div className="mx-auto mt-8 grid w-full max-w-[1320px] gap-8 lg:mt-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-center lg:gap-14">
           {/* the list (an accordion on small screens) */}

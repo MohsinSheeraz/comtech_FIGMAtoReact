@@ -93,30 +93,6 @@ const data: PartnerDetailData = {
       },
     ],
   },
-  credentials: {
-    title: "Authorized by Dell Technologies",
-    text: "Comtech Associates is an Authorized Tier Partner in the Dell Technologies Partner Program, recognized for the 2026 program year.",
-    stats: [
-      { big: "Dell Technologies", small: "Partner Program" },
-      { big: "Authorized Tier Partner", small: "Partner status" },
-      { big: "5", small: "Fortinet Certified Engineers" },
-      { big: "1 February 2026 to 30 January 2027", small: "Recognition period" },
-    ],
-    // badge: {
-    //   src: "/images/partner-logos/fortinet-advanced-partner-badge.png",
-    //   alt: "Fortinet Advanced Partner badge",
-    // },
-    letter: {
-      href: "/documents/DELL-AUTHORIZED-PARTNER-2027.jpeg",
-      viewLabel: "View Authorization Letter",
-      downloadLabel: "Download PDF",
-    },
-    specializations: [
-      // { big: "SD-WAN", small: "Specialization" },
-      // { big: "Operational Technology", small: "Specialization" },
-      // { big: "SASE", small: "Specialization" },
-    ],
-  },
   why: {
     title: (
       <>

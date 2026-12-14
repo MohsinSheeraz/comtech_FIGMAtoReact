@@ -119,6 +119,7 @@ const data: PartnerDetailData = {
   beforeFaq: [
     {
       title: "A campus that runs on Huawei.",
+      centered: true,
       items: [
         { title: "On the ground", text: "Comtech Associates deployed Huawei S-Series switches and AirEngine access points at a major university campus, serving more than 5,000 students." },
       ],

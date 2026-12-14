@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { PageGlows } from "@/components/Glow";
 import { PartnerHero } from "@/components/PartnerHero";
 import { PartnerLockup } from "@/components/PartnerLockup";
+import { Btn } from "@/components/Button";
 import { CtaPanel } from "@/components/CtaPanel";
 import { PinnedFaq } from "@/components/PinnedFaq";
 import { NumberedCards } from "@/components/NumberedCards";
@@ -44,8 +45,10 @@ export type PartnerDetailData = {
   beforeFaq?: {
     title: ReactNode;
     sub?: string;
-    items: Card[];
+    centered?: boolean;
+    items: (Card & { cta?: { label: string; href: string } })[];
   }[];
+  hideStatus?: boolean;
   status: {
     title: string;
     sub: string;
@@ -324,38 +327,40 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         )}
 
         {/* authorized and local */}
-        <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
-          <Container className="">
-            <SectionHeading>{d.status.title}</SectionHeading>
-            <SectionIntro intro={d.status.sub} className="mt-4 lg:mt-[20px]" />
-            <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px]">
-              <div className="grid gap-[10px] md:grid-cols-3 p-4">
-                {d.status.stats.map((s) => (
-                  <div
-                    key={s.big + s.small}
-                    className="rounded-[24px] p-px h-40 mx-2"
-                    style={{ background: BORDER_GRADIENT }}
-                  >
+        {!d.hideStatus && (
+          <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
+            <Container className="">
+              <SectionHeading>{d.status.title}</SectionHeading>
+              <SectionIntro intro={d.status.sub} className="mt-4 lg:mt-[20px]" />
+              <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px]">
+                <div className="grid gap-[10px] md:grid-cols-3 p-4">
+                  {d.status.stats.map((s) => (
                     <div
-                      className="flex h-full min-h-[130px] flex-col items-center justify-center rounded-[23px] px-6 py-6 text-center"
-                      style={{
-                        background:
-                          "linear-gradient(180deg,#0a0a0a 0%,#050505 100%)",
-                      }}
+                      key={s.big + s.small}
+                      className="rounded-[24px] p-px h-40 mx-2"
+                      style={{ background: BORDER_GRADIENT }}
                     >
-                      <p className="text-[28px] font-normal leading-[36px] text-white lg:text-[32px]">
-                        {s.big}
-                      </p>
-                      <p className="mt-1 text-[16px] leading-[24px] text-white lg:text-[18px]">
-                        {s.small}
-                      </p>
+                      <div
+                        className="flex h-full min-h-[130px] flex-col items-center justify-center rounded-[23px] px-6 py-6 text-center"
+                        style={{
+                          background:
+                            "linear-gradient(180deg,#0a0a0a 0%,#050505 100%)",
+                        }}
+                      >
+                        <p className="text-[28px] font-normal leading-[36px] text-white lg:text-[32px]">
+                          {s.big}
+                        </p>
+                        <p className="mt-1 text-[16px] leading-[24px] text-white lg:text-[18px]">
+                          {s.small}
+                        </p>
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  ))}
+                </div>
               </div>
-            </div>
-          </Container>
-        </section>
+            </Container>
+          </section>
+        )}
 
         {d.beforeFaq?.map((section) => (
           <section
@@ -373,10 +378,35 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
                   </p>
                 )}
               </div>
-              <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:mt-[56px] lg:gap-x-[46px] lg:gap-y-[48px]">
+              <div
+                className={`mt-10 grid gap-6 lg:mt-[56px] ${
+                  section.centered
+                    ? "mx-auto max-w-[620px] grid-cols-1"
+                    : "sm:grid-cols-2 lg:gap-x-[46px] lg:gap-y-[48px]"
+                }`}
+              >
                 {section.items.map((item) => (
                   <GlowCard key={item.title} className="h-full">
-                    <CardText title={item.title} text={item.text} />
+                    <div
+                      className={
+                        section.centered
+                          ? "text-center [&>span]:mx-auto"
+                          : undefined
+                      }
+                    >
+                      <CardText title={item.title} text={item.text} />
+                    </div>
+                    {item.cta && (
+                      <div
+                        className={`mt-7 flex ${
+                          section.centered ? "justify-center" : ""
+                        }`}
+                      >
+                        <Btn href={item.cta.href} v="p">
+                          {item.cta.label}
+                        </Btn>
+                      </div>
+                    )}
                   </GlowCard>
                 ))}
               </div>

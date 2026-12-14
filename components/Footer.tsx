@@ -122,7 +122,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="-mt-2 hover:underline"
               >
-                The Hive, 3rd Floor, NASTP, Faisal Cantonment, Main Shahrah-e-Faisal, Karachi
+                B-12, Marine Faisal 10/A, Block-6, PECHS, Shahrah-e-Faisal, Karachi, Pakistan
               </a>
             </div>
           </div>

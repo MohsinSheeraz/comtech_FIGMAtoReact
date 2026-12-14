@@ -155,7 +155,7 @@ export function PartnerLockup({
       <motion.div variants={side(1)} className="lk-logo lk-logo-r">
         {(partner.src || partner.logoText) && (
           <span
-            className={`lk-logo-plate${["HPE", "Broadcom", "Huawei"].includes(partner.name) ? " lk-mono" : ""}`}
+            className={`lk-logo-plate${["HPE", "Broadcom", "Huawei", "Grandstream", "HP Poly"].includes(partner.name) ? " lk-mono" : ""}`}
           >
             {partner.name === "Sangfor" ? (
               <span className="lk-sangfor-lockup">

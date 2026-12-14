@@ -15,7 +15,7 @@ const nav: NavItem[] = [
     label: "Services",
     href: "/services",
     children: [
-       {
+      {
         label: "Network & IT Infrastructure",
         href: "/services/networking-it-infrastructure",
         desc: "Design, deployment and 24/7 monitoring for networks that can't go down.",
@@ -245,12 +245,10 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
   const path = usePathname() ?? "/";
   const showPostSidebar = posts.length > 2;
 
-
   const isActive = (href: string) =>
     href === "/" ? path === "/" : path === href || path.startsWith(href + "/");
   const itemActive = (it: NavItem) =>
     isActive(it.href) || !!it.children?.some((c) => isActive(c.href));
-
 
   useEffect(() => {
     const el = dd ? panels.current[dd] : null;
@@ -264,7 +262,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
   const show = (k: string) => {
     setDd(k);
   };
-  const hideNow = () => setDd(null); 
+  const hideNow = () => setDd(null);
   const close = () => {
     setOpen(false);
     setDd(null);
@@ -352,85 +350,101 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
               const on = dd === it.label;
               const items = it.children!;
               return (
-  <div
-    key={it.label}
-    ref={(el) => {
-      panels.current[it.label] = el;
-    }}
-    aria-hidden={!on}
-    inert={!on}
-    className={`absolute inset-x-0 top-0 p-8 transition-[opacity,transform] duration-200 ease-out ${
-      on ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-1 opacity-0"
-    }`}
-  >
-    <div className="mb-5 flex items-center gap-2 text-[20px] font-medium leading-[28px]">
-      <span>{it.label}</span>
-      <Chevron open={on} />
-    </div>
-    <div className={`grid items-start gap-6 ${showPostSidebar ? "grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]" : ""}`}>
-      <div>
-        <ul className="flex flex-wrap gap-4">
-          {items.map((c) => (
-            <li
-              key={c.label}
-              className={`min-w-0 grow ${
-                showPostSidebar ? "basis-[calc((100%-1rem)/2)]" : "basis-[calc((100%-2rem)/3)]"
-              }`}
-            >
-              <Link
-                href={c.href}
-                onClick={close}
-                aria-current={isActive(c.href) ? "page" : undefined}
-                className="group flex h-full items-center justify-between gap-4 rounded-2xl border border-white/10 p-5 transition-colors hover:border-[#7950e2] hover:bg-white/5"
-              >
-                <span>
-                  <span className="block text-[18px] font-medium leading-[25px]">{c.label}</span>
-                  {c.desc && (
-                    <span className="mt-1 block text-[16px] leading-[24px] text-white/80">{c.desc}</span>
-                  )}
-                </span>
-                <ArrowCircle />
-              </Link>
-            </li>
-          ))}
-        </ul>
+                <div
+                  key={it.label}
+                  ref={(el) => {
+                    panels.current[it.label] = el;
+                  }}
+                  aria-hidden={!on}
+                  inert={!on}
+                  className={`absolute inset-x-0 top-0 p-8 transition-[opacity,transform] duration-200 ease-out ${
+                    on
+                      ? "translate-y-0 opacity-100"
+                      : "pointer-events-none translate-y-1 opacity-0"
+                  }`}
+                >
+                  <div className="mb-5 flex items-center gap-2 text-[20px] font-medium leading-[28px]">
+                    <span>{it.label}</span>
+                    <Chevron open={on} />
+                  </div>
+                  <div
+                    className={`grid items-start gap-6 ${showPostSidebar ? "grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]" : ""}`}
+                  >
+                    <div>
+                      <ul className="flex flex-wrap gap-4">
+                        {items.map((c) => (
+                          <li
+                            key={c.label}
+                            className={`min-w-0 grow ${
+                              showPostSidebar
+                                ? "basis-[calc((100%-1rem)/2)]"
+                                : "basis-[calc((100%-2rem)/3)]"
+                            }`}
+                          >
+                            <Link
+                              href={c.href}
+                              onClick={close}
+                              aria-current={
+                                isActive(c.href) ? "page" : undefined
+                              }
+                              className="group flex h-full items-center justify-between gap-4 rounded-2xl border border-white/10 p-5 transition-colors hover:border-[#7950e2] hover:bg-white/5"
+                            >
+                              <span>
+                                <span className="block text-[18px] font-medium leading-[25px]">
+                                  {c.label}
+                                </span>
+                                {c.desc && (
+                                  <span className="mt-1 block text-[16px] leading-[24px] text-white/80">
+                                    {c.desc}
+                                  </span>
+                                )}
+                              </span>
+                              <ArrowCircle />
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
 
-      </div>
-
-      {showPostSidebar && (
-        <div className="flex flex-col gap-2 rounded-2xl border border-white/10 bg-white/[0.03] p-3">
-          {posts.map((p) => (
-            <Link
-              key={p.slug}
-              href={`/blog/${p.slug}`}
-              onClick={close}
-              className="flex items-center gap-4 rounded-xl p-2 transition-colors hover:bg-white/10"
-            >
-              <Image
-                src={p.image}
-                alt={p.title}
-                width={104}
-                height={72}
-                sizes="104px"
-                className="h-[72px] w-[104px] shrink-0 rounded-lg object-cover"
-              />
-              <span className="min-w-0">
-                <span className="line-clamp-2 block text-[16px] font-medium leading-[23px]">{p.title}</span>
-                <span className="mt-1 block text-[15px] text-[#c9b6ff]">Read More</span>
-              </span>
-            </Link>
-          ))}
-        </div>
-      )}
-    </div>
-  </div>
-);
+                    {showPostSidebar && (
+                      <div className="flex flex-col gap-2 rounded-2xl border border-white/10 bg-white/[0.03] p-3">
+                        {posts.map((p) => (
+                          <Link
+                            key={p.slug}
+                            href={`/blog/${p.slug}`}
+                            onClick={close}
+                            className="flex items-center gap-4 rounded-xl p-2 transition-colors hover:bg-white/10"
+                          >
+                            <Image
+                              src={p.image}
+                              alt={p.title}
+                              width={104}
+                              height={72}
+                              sizes="104px"
+                              className="h-[72px] w-[104px] shrink-0 rounded-lg object-cover"
+                            />
+                            <span className="min-w-0">
+                              <span className="line-clamp-2 block text-[16px] font-medium leading-[23px]">
+                                {p.title}
+                              </span>
+                              <span className="mt-1 block text-[15px] text-[#c9b6ff]">
+                                Read More
+                              </span>
+                            </span>
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              );
             })}
         </div>
       </div>
 
       <div className="hdr-cta flex items-center gap-3" onMouseEnter={hideNow}>
-        <Btn v="o" href="/admin" className="support-login">
+        <Btn v="o" href="https://supportcomtech.net.pk/"
+         className="support-login">
           Support Login
         </Btn>
         <Btn v="p" href="/contact-us">
@@ -510,7 +524,11 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
             ),
           )}
           <div className="mnav-cta">
-            <Btn v="o" href="/admin" className="support-login">
+            <Btn
+              v="o"
+              href="https://supportcomtech.net.pk/"
+              className="support-login"
+            >
               Support Login
             </Btn>
             <Btn v="p" href="/contact-us">

@@ -158,8 +158,16 @@ const data: PartnerDetailData = {
     },
     {
       title: "Deployed on a Live Multi-Branch Banking Network",
+      centered: true,
       items: [
-        { title: "Karakoram Bank (KCBL): Fortinet Secure SD-WAN", text: "Comtech Associates deployed Fortinet Secure SD-WAN for Karakoram Bank (KCBL), connecting branch locations over encrypted, centrally managed links in place of legacy connections." },
+        {
+          title: "Karakoram Bank (KCBL): Fortinet Secure SD-WAN",
+          text: "Comtech Associates deployed Fortinet Secure SD-WAN for Karakoram Bank (KCBL), connecting branch locations over encrypted, centrally managed links in place of legacy connections.",
+          cta: {
+            label: "Explore All Case Studies",
+            href: "/case-study",
+          },
+        },
       ],
     },
   ],
@@ -175,6 +183,7 @@ const data: PartnerDetailData = {
       { big: "SASE", small: "Specialization" },
     ],
   },
+  hideStatus: true,
   faq: {
     title: (
       <>

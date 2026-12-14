@@ -111,8 +111,16 @@ const data: PartnerDetailData = {
   beforeFaq: [
     {
       title: "Karwan-e-Hayat: a hospital network built on D-Link.",
+      centered: true,
       items: [
-        { title: "Case file", text: "Comtech Associates built the network infrastructure for Karwan-e-Hayat using D-Link hardware." },
+        {
+          title: "Case file",
+          text: "Comtech Associates built the network infrastructure for Karwan-e-Hayat using D-Link hardware.",
+          cta: {
+            label: "View Case Study",
+            href: "/case-study/karwan-e-hayat",
+          },
+        },
       ],
     },
   ],

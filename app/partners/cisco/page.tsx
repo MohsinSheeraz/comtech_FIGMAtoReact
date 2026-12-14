@@ -210,7 +210,7 @@ const portfolio = [
 const whyCisco = [
   {
     title: "Scale and Breadth",
-    text: "Cisco reported about 79,500 employees across 95 countries and roughly US$50 billion in revenue in fiscal 2021, with products spanning networking, collaboration, security, wireless, data center, IoT, video, analytics, and software.",
+    text: "Cisco’s portfolio spans networking, collaboration, security, wireless, data center, IoT, video, analytics and software, supplied to customers worldwide.",
   },
   {
     title: "Secure by Design",
@@ -218,11 +218,11 @@ const whyCisco = [
   },
   {
     title: "A Net Zero Commitment",
-    text: "In September 2021, Cisco committed to reach net zero greenhouse gas emissions across all scopes by 2040, with net zero for its direct operations (Scopes 1 and 2) targeted by 2025.",
+    text: "Cisco publishes sustainability commitments covering its operations and products. Current targets and progress are in Cisco’s latest Purpose Report.",
   },
   {
     title: "Efficient Hardware",
-    text: "Cisco reports its Silicon One based 8201 router uses 26x less power than its predecessor, one example of its focus on energy efficient product design.",
+    text: "Cisco treats energy efficiency as a design objective across its networking portfolio.",
   },
   {
     title: "Circular by Design",
@@ -230,15 +230,31 @@ const whyCisco = [
   },
   {
     title: "Skills Pipeline",
-    text: "Through Cisco Networking Academy, Cisco reported 3.09 million learners in fiscal 2021 and more than 15 million participants since 1997, across 180 countries. A deep talent pool helps organizations hire people trained on Cisco technology.",
+    text: "Through Cisco Networking Academy, Cisco trains learners worldwide, which gives organizations a deeper pool of people trained on Cisco technology.",
   },
 ];
 
 const ciscoBadges = [
-  { src: "/images/cisco-ccna.png", label: "CCNA", name: "Cisco Certified Network Associate" },
-  { src: "/images/cisco-ccnp.png", label: "CCNP", name: "Cisco Certified Network Professional" },
-  { src: "/images/cisco-cct.png", label: "CCT", name: "Cisco Certified Technician" },
-  { src: "/images/cisco-black-belt-academy.png", label: "Cisco Black Belt Academy", name: "" },
+  {
+    src: "/images/cisco-ccna.png",
+    label: "CCNA",
+    name: "Cisco Certified Network Associate",
+  },
+  {
+    src: "/images/cisco-ccnp.png",
+    label: "CCNP",
+    name: "Cisco Certified Network Professional",
+  },
+  {
+    src: "/images/cisco-cct.png",
+    label: "CCT",
+    name: "Cisco Certified Technician",
+  },
+  {
+    src: "/images/cisco-black-belt-academy.png",
+    label: "Cisco Black Belt Academy",
+    name: "",
+  },
 ];
 
 const whyComtech = [
@@ -350,7 +366,7 @@ export default function Cisco() {
         title={
           <>
             Advancing Pakistan’s Digital Future <br />
-            as a Cisco Networking Partner
+            as a Cisco Partner
           </>
         }
         text="Comtech Associates is a Cisco partner in four categories (Networking, Security, Services, and Cloud & AI Infrastructure), designing, deploying, and supporting Cisco networking, security, and data center technology for banks, government, and enterprises."
@@ -368,7 +384,14 @@ export default function Cisco() {
               A Partnership That Grew Into <br />
               Something Real
             </SectionHeading>
-            <div className="mx-auto mt-10 grid max-w-[1100px] gap-10 lg:mt-[60px] lg:max-w-[1320px] lg:grid-cols-[1fr_4px_1fr] lg:gap-[56px] pb-20!">
+            <SectionIntro
+              intro={
+                "From enabling the small businesses to architecting eterprise Cisco deployments."
+              }
+              className="max-w-4xl!"
+            />
+
+            <div className="mx-auto mt-20! grid max-w-[1100px] gap-10 lg:mt-[60px] lg:max-w-[1320px] lg:grid-cols-[1fr_4px_1fr] lg:gap-[56px] pb-20!">
               {journey.map((j, i) => (
                 <div
                   key={j.title}
@@ -394,7 +417,10 @@ export default function Cisco() {
         <section className="pb-16 pt-[80px] lg:pb-[125px] lg:pt-[130px]">
           <Container className="pb-16!">
             <SectionHeading>The Cisco Portfolio We Deliver</SectionHeading>
-            <SectionIntro intro={intro} className="mt-4 lg:mt-[29px] max-w-4xl!" />
+            <SectionIntro
+              intro={intro}
+              className="mt-4 lg:mt-[29px] max-w-4xl!"
+            />
           </Container>
 
           {/* mobile / tablet: simple stack */}
@@ -461,6 +487,25 @@ export default function Cisco() {
         */}
       </div>
 
+      <section className="py-10 lg:py-14">
+        <Container>
+          <div className="mx-auto max-w-[1100px]">
+            <h2 className="text-center text-[30px] font-medium leading-[1.15] tracking-[-0.04em] text-white sm:text-[38px] lg:text-[44px]">
+              Proven on a Live Banking Environment
+            </h2>
+            <article className="card gborder-new mt-7 bg-[#0d0a15] p-6 sm:p-8">
+              <h3 className="text-[18px] font-medium leading-7 text-[#c4adff] sm:text-[21px]">
+                BankIslami: Cisco ACI Data Center and DR Network Migration
+              </h3>
+              <p className="mt-3 text-[16px] leading-7 text-white/80 sm:text-[18px]">
+                Comtech Associates delivered a Cisco ACI data center deployment
+                paired with a disaster recovery network migration.
+              </p>
+            </article>
+          </div>
+        </Container>
+      </section>
+
       {/* Why Cisco scroll stage */}
       <div className="relative isolate">
         {/* Why Cisco (pinned: scroll moves through the 6 items) */}
@@ -472,6 +517,9 @@ export default function Cisco() {
                   Why Cisco: A Technology Partner <br />
                   With a Stated Purpose
                 </SectionHeading>
+              }
+              subheading={
+                <SectionIntro intro="Cisco's published purpose is to power an inclusive future for all." />
               }
               items={whyCisco}
             />
@@ -512,7 +560,10 @@ export default function Cisco() {
               Why Businesses Choose Comtech Associates <br />
               as Their Cisco Partner
             </SectionHeading>
-            <SectionIntro intro={intro} className="mt-4 lg:mt-[28px] max-w-4xl!" />
+            <SectionIntro
+              intro={"What Cisco builds is above. What Comtech Associates does with it is below."}
+              className="mt-4 lg:mt-[28px] max-w-4xl!"
+            />
 
             <div className="mt-10 grid gap-6 md:grid-cols-2 lg:mt-[59px] lg:gap-x-[46px] lg:gap-y-[48px]">
               {whyComtech.map((it) => (
@@ -597,7 +648,8 @@ export default function Cisco() {
                   </h3>
                   <Underline className="mt-6" />
                   <p className="mt-5 text-[17px] leading-[29px] text-white/85 lg:text-[18px] lg:leading-[31px]">
-                   Networking, Security, Services, and Cloud & AI Infrastructure
+                    Networking, Security, Services, and Cloud & AI
+                    Infrastructure
                   </p>
                   <Link
                     href="/contact-us"

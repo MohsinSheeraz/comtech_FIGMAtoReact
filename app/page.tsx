@@ -76,10 +76,10 @@ const why: [string, string][] = [
     "Proven Delivery",
     "More than 1,000 projects delivered across banking, telecom, healthcare, government and enterprise.",
   ],
-  [
-    "Certified Where It Counts",
-    "Cisco, Fortinet, Huawei, Dell, HPE, and Kaspersky, among others, have confirmed technology partnerships.",
-  ],
+  // [
+  //   "Certified Where It Counts",
+  //   "Cisco, Fortinet, Huawei, Dell, HPE, and Kaspersky, among others, have confirmed technology partnerships.",
+  // ],
 ];
 
 const fullIndustries: [string, string, string, string][] = [
@@ -121,13 +121,14 @@ const fullIndustries: [string, string, string, string][] = [
   ],
 ];
 
-const ourClients: [string, string, string, string, string][] = [
+const ourClients: [string, string, string, string, string, string][] = [
   [
     "BankIslami Pakistan Limited",
     "Cisco ACI Fabric for the Disaster Recovery Network",
     "Comtech Associates deployed and operationalized a Cisco ACI fabric for the bank’s disaster recovery network, migrating Layer 2 and Layer 3 connectivity for the DR site’s servers, chassis and service devices. A full DR drill run on Cisco ACI confirmed the new infrastructure was ready.",
     "View Case Study",
     "/case-study/bankislami",
+    "/images/bankIslamiLogo.png",
   ],
   [
     "Samba Bank",
@@ -135,6 +136,7 @@ const ourClients: [string, string, string, string, string][] = [
     "Comtech Associates delivered an SD-WAN connecting Samba Bank’s ATMs at Aramco petrol pumps across the country. The bank manages a geographically distributed ATM estate with consistent connectivity, stronger performance and centralized control.",
     "View Case Study",
     "/case-study/samba-bank",
+    "/images/sambabankLogo.png",
   ],
   [
     "Karwan-e-Hayat",
@@ -142,6 +144,7 @@ const ourClients: [string, string, string, string, string][] = [
     "Comtech Associates built the full network infrastructure for Karwan-e-Hayat, taking a bare facility to a working, supported network, and continues to provide after-sales support.",
     "View Case Study",
     "/case-study/karwan-e-hayat",
+    "/images/karwanehayatLogo.png",
   ],
   // [
   //   "More Client Success Stories",
@@ -532,13 +535,22 @@ export default function Home() {
           sub="Comtech Associates designs, deploys and supports the networks and data center infrastructure that banks and enterprises run on. These are three of the projects we are proud to have delivered."
         />
         <div className="card mx-auto mt-20">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 p-5 mx-auto">
-            {ourClients.map(([title, subtitle, text, cta, href], index) => (
+          <div className="mx-auto grid grid-cols-1 gap-x-5 gap-y-16 px-5 pb-5 pt-14 lg:grid-cols-2">
+            {ourClients.map(([title, subtitle, text, cta, href, logo], index) => (
               <div
-                className={`gborder-new card flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""}`}
+                className={`gborder-new card relative flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""}`}
                 key={title}
               >
-                <h3 className="h3">{title}</h3>
+                <span className="absolute -top-9 right-8 z-10 grid size-[88px] place-items-center rounded-full bg-white shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
+                  <Image
+                    src={logo}
+                    alt={`${title} logo`}
+                    width={64}
+                    height={64}
+                    className="h-auto max-h-[60px] w-auto max-w-[60px] object-contain"
+                  />
+                </span>
+                <h3 className="h3 pr-16 sm:pr-20">{title}</h3>
                 {subtitle && (
                   <p className="mt-2 text-[18px] leading-[28px] tracking-tighter text-white/90">
                     {subtitle}

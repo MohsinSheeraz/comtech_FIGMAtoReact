@@ -247,7 +247,7 @@ export default function Home() {
             <p className="mb-5 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
               Who We Are
             </p>
-            <h2 className="h2 tracking-tighter! leading-13!">
+            <h2 className="h2 tracking-tighter! leading-[1.2]! min-[1101px]:leading-13!">
               An enterprise infrastructure partner,
               <br />
               <span className="-mt-2 gt tracking-tighter! ">
@@ -279,13 +279,18 @@ export default function Home() {
               Listen before recommending. Understand before proposing. Solve
               before selling.
             </div>
-            <Image
-              src="/images/home1stImage.png"
-              alt="Two business professionals shaking hands in front of network screens"
-              width={490}
-              height={323}
-              style={{ width: "100%", height: "100%", objectFit: "cover" }}
-            />
+            {/* The photo fills its own wrapper (fill = absolutely positioned). It used to be
+                a grid item with height:100%, which iOS Safari resolved against the whole
+                .side grid (~2.3x too tall), so it spilled over the next section's heading. */}
+            <div className="relative w-full max-[1100px]:aspect-[490/323]">
+              <Image
+                src="/images/home1stImage.png"
+                alt="Two business professionals shaking hands in front of network screens"
+                fill
+                sizes="(min-width: 1101px) 33vw, 100vw"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>

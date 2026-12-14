@@ -2,13 +2,6 @@
   margin-top: 32px;
 }
 
-.why-slider-row {
-  display: grid;
-  grid-template-columns: 44px minmax(0, 1fr) 44px;
-  align-items: center;
-  gap: 14px;
-}
-
 .why-slider .stack {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -53,12 +46,27 @@
   outline-offset: 3px;
 }
 
+/* controls row under the card: dots + counter (left), arrows side by side (right) */
+.why-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
 .why-pagination {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+}
+
+.why-arrows {
+  display: flex;
+  flex: none;
   gap: 10px;
-  margin-top: 20px;
 }
 
 .why-dots {
@@ -115,14 +123,13 @@
 }
 
 @media (max-width: 1100px) {
-  .why-slider-row {
-    grid-template-columns: 36px minmax(0, 1fr) 36px;
+  .why-arrows {
     gap: 8px;
   }
 
   .why-slider-arrow {
-    width: 36px;
-    height: 36px;
+    width: 40px;
+    height: 40px;
   }
 
   .why-slider .stack {

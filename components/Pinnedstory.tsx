@@ -109,63 +109,66 @@ export function PinnedStory({ glow, head, cards, media }: Props) {
             aria-roledescription="carousel"
             aria-label="Why businesses choose Comtech Associates"
           >
-            <div className="why-slider-row">
-              <button
-                type="button"
-                onClick={() => move(-1)}
-                aria-label="Previous reason"
-                className="why-slider-arrow"
-              >
-                <Arrow direction="previous" />
-              </button>
-              <div className="stack">
-                <AnimatePresence initial={false} mode="wait" custom={direction}>
-                  <motion.div
-                    key={active}
-                    custom={direction}
-                    variants={slideVariants}
-                    initial="enter"
-                    animate="center"
-                    exit="exit"
-                    transition={{
-                      duration: reduceMotion ? 0 : 0.42,
-                      ease,
-                    }}
-                    className="pin-card"
-                    role="group"
-                    aria-roledescription="slide"
-                    aria-label={`${active + 1} of ${count}`}
-                  >
-                    {cards[active]}
-                  </motion.div>
-                </AnimatePresence>
-              </div>
-              <button
-                type="button"
-                onClick={() => move(1)}
-                aria-label="Next reason"
-                className="why-slider-arrow"
-              >
-                <Arrow direction="next" />
-              </button>
+            <div className="stack">
+              <AnimatePresence initial={false} mode="wait" custom={direction}>
+                <motion.div
+                  key={active}
+                  custom={direction}
+                  variants={slideVariants}
+                  initial="enter"
+                  animate="center"
+                  exit="exit"
+                  transition={{
+                    duration: reduceMotion ? 0 : 0.42,
+                    ease,
+                  }}
+                  className="pin-card"
+                  role="group"
+                  aria-roledescription="slide"
+                  aria-label={`${active + 1} of ${count}`}
+                >
+                  {cards[active]}
+                </motion.div>
+              </AnimatePresence>
             </div>
-            <div className="why-pagination">
-              <div className="why-dots" aria-label="Choose a reason">
-                {cards.map((_, index) => (
-                  <button
-                    key={index}
-                    type="button"
-                    onClick={() => select(index)}
-                    aria-label={`Go to reason ${index + 1}`}
-                    aria-current={index === active ? "true" : undefined}
-                  >
-                    <span />
-                  </button>
-                ))}
+            {/* controls under the card: dots + counter on the left, arrows side by side on the right */}
+            <div className="why-controls">
+              <div className="why-pagination">
+                <div className="why-dots" aria-label="Choose a reason">
+                  {cards.map((_, index) => (
+                    <button
+                      key={index}
+                      type="button"
+                      onClick={() => select(index)}
+                      aria-label={`Go to reason ${index + 1}`}
+                      aria-current={index === active ? "true" : undefined}
+                    >
+                      <span />
+                    </button>
+                  ))}
+                </div>
+                <div className="why-count">
+                  {String(active + 1).padStart(2, "0")} /{" "}
+                  {String(count).padStart(2, "0")}
+                </div>
               </div>
-              <div className="why-count flex! justify-between!">
-                {String(active + 1).padStart(2, "0")} /{" "}
-                {String(count).padStart(2, "0")}
+              <div className="why-arrows">
+                <button
+                  type="button"
+                  onClick={() => move(-1)}
+                  aria-label="Previous reason"
+                  className="why-slider-arrow"
+                >
+                  <Arrow direction="previous" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => move(1)}
+                  aria-label="Next reason"
+                  className="why-slider-arrow"
+                >
+                  <Arrow direction="next" />
+                </button>
               </div>
             </div>
           </div>

@@ -71,11 +71,16 @@ export const StatementCard = ({
   ctaHref = "/contact-us",
   ctaLabel = "Connect with Us",
 }: StatementCardProps) => (
+  /* Phones: height follows the content with even 24px padding. The fixed h-96 + 40px padding
+     is for the desktop grid; on a phone the text is taller than 384px, so it ate the
+     top/bottom padding and left the button touching the card edge. */
   <article
-    className={`h-96 p-10! gap-5! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center ${className}`}
+    className={`h-96 p-10! gap-5! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center max-md:h-auto max-md:gap-4! max-md:p-6! ${className}`}
   >
     <LiquidBg />
-    <h2 className="text-2xl relative z-10">{heading}</h2>
+    <h2 className="relative z-10 text-2xl max-md:text-[22px] max-md:leading-[30px]">
+      {heading}
+    </h2>
     {subheading && (
       <p className="relative z-10 flex-none! -mt-2 text-[18px]! leading-[28px]! font-medium! text-white/90">
         {subheading}
@@ -86,7 +91,7 @@ export const StatementCard = ({
         {description}
       </p>
     )}
-    <div className="relative z-10 mt-auto">
+    <div className="relative z-10 mt-auto max-md:pt-2">
       <Btn
         className="bg-white! text-gray-700! hover:bg-[var(--g)]! hover:text-white!"
         href={ctaHref}

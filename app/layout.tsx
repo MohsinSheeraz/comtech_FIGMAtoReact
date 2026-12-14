@@ -45,8 +45,7 @@ export const metadata: Metadata = {
       "Comtech Associates delivers Cisco networking, cybersecurity, data center, and managed IT services across Pakistan, with 1000+ projects delivered.",
     images: [DEFAULT_OG_IMAGE_URL],
   },
-  // Staging builds (NOINDEX=1) are kept out of search engines.
-  ...(process.env.NOINDEX === "1" ? { robots: { index: false, follow: false } } : {}),
+  robots: { index: false, follow: false },
 };
 
 // Pages are pre-rendered, then refreshed in the background at most every 5 minutes, so

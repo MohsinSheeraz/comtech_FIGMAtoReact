@@ -47,8 +47,7 @@ const nextConfig: NextConfig = {
                     { key: "X-Content-Type-Options", value: "nosniff" },
                     { key: "X-Frame-Options", value: "SAMEORIGIN" },
                     { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-                    // Staging builds (NOINDEX=1) tell crawlers not to index or follow anything.
-                    ...(isStaging ? [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] : []),
+                    { key: "X-Robots-Tag", value: "noindex, nofollow" },
                 ],
             },
             {

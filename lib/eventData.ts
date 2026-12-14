@@ -30,6 +30,19 @@ export const events = [
     imageAlt: "Vancouver Convention Centre, venue for Cisco Partner Summit 2026",
   },
   {
+    slug: "cisco-partner-summit-2026-canada",
+    title: "Meet Our CEO at Cisco Partner Summit 2026",
+    startDate: "2026-10-26",
+    endDate: "2026-10-28",
+    date: "26–28 October 2026",
+    location: "Vancouver, Canada",
+    excerpt:
+      "Farooq Zaheer, CEO of Comtech Associates, joined Cisco’s global partner community in Vancouver and was available for interviews before, during and after the summit.",
+    image: "/images/CiscoPartner_NestedImage.webp",
+    imageAlt: "Comtech Associates and Cisco booth",
+    pageHref: "/events/cisco-partner-summit-2026-canada",
+  },
+  {
     slug: "itcn-asia-2026",
     title: "ITCN Asia 2026",
     startDate: "2026-09-22",

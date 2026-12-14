@@ -1,0 +1,154 @@
+/* Standalone landing page for "Comtech CEO at Cisco Partner Summit 2026".
+   Brings its own header/footer, so the site-wide ones are hidden while it is open.
+   Everything is scoped under .cps. */
+
+body:has(.cps) .site-chrome {
+  display: none;
+}
+
+html:has(.cps) {
+  zoom: 1 !important;
+}
+
+@layer components {
+  .cps {
+    --cps-bg: #06142b;
+    --cps-panel: #071a38;
+    --cps-line: rgba(255, 255, 255, 0.12);
+    --cps-cyan: #00b9f5;
+    background: var(--cps-bg);
+    color: #fff;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: normal;
+    overflow-x: clip;
+  }
+
+  .cps section[id] {
+    scroll-margin-top: 90px;
+  }
+
+  .cps-wrap {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+  }
+
+  .cps-eyebrow {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    color: var(--cps-cyan);
+  }
+
+  .cps-h2 {
+    font-size: 44px;
+    line-height: 1.15;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  .cps-lead {
+    font-size: 16px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.82);
+  }
+
+  @media (max-width: 767px) {
+    .cps-h2 {
+      font-size: 32px;
+    }
+  }
+
+  .cps-sec {
+    padding: 88px 0 0;
+  }
+
+  .cps-card {
+    border: 1px solid rgba(0, 185, 245, 0.35);
+    background: #07172f;
+    border-radius: 20px;
+    box-shadow: 0 0 28px rgba(0, 185, 245, 0.12);
+  }
+
+  .cps-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 22px;
+    border-radius: 8px;
+    background: var(--cps-cyan);
+    color: #04101c;
+    font-weight: 500;
+    font-size: 16px;
+    transition: background 0.2s;
+  }
+
+  .cps-btn:hover {
+    background: #6bd6f5;
+  }
+
+  .cps-btn--ghost {
+    background: transparent;
+    color: var(--cps-cyan);
+    border: 1.5px solid var(--cps-cyan);
+  }
+
+  .cps-btn--ghost:hover {
+    background: var(--cps-cyan);
+    color: #04101c;
+  }
+
+  .cps-nav-link {
+    transition: color 0.2s;
+  }
+
+  .cps-nav-link:hover {
+    color: var(--cps-cyan);
+  }
+
+  .cps-header {
+    transition: background 0.25s, backdrop-filter 0.25s;
+  }
+
+  .cps-header.is-scrolled {
+    background: rgba(6, 20, 43, 0.94);
+    backdrop-filter: blur(10px);
+  }
+
+  .cps-line {
+    height: 1px;
+    background: var(--cps-line);
+  }
+
+  .cps-tab {
+    height: 46px;
+    padding: 0 22px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 185, 245, 0.45);
+    background: transparent;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+  }
+
+  .cps-tab[aria-selected="true"] {
+    background: var(--cps-cyan);
+    border-color: var(--cps-cyan);
+    color: #04101c;
+    font-weight: 600;
+  }
+
+  .cps-chip {
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 185, 245, 0.45);
+    background: #07172f;
+    font-size: 15px;
+  }
+}

@@ -26,6 +26,7 @@ const topics = [
   "From SMB Partner To Premier Integrator",
   "The Data Center That Cannot Go Down",
   "The Network As A Business Decision",
+  "Pakistan’s Place in a Global Partner Ecosystem",
 ];
 
 const Field = ({

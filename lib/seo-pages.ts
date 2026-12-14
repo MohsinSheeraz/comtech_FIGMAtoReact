@@ -57,6 +57,14 @@ const staticPages: SeoPage[] = [
     aliases: ["/event/cisco-partner-summit-2026"],
   },
   {
+    path: "/events/cisco-partner-summit-2026-canada",
+    label: "Events › Meet Our CEO at Cisco Partner Summit 2026",
+    title: "Comtech CEO at Cisco Partner Summit 2026 | Vancouver",
+    description:
+      "Farooq Zaheer, CEO of Comtech Associates, at Cisco Partner Summit 2026 in Vancouver, 26 to 28 October. Schedule, conversation topics and interview booking.",
+    aliases: ["/event/cisco-partner-summit-2026-canada"],
+  },
+  {
     path: "/events/gitex-global-2026",
     label: "Events › GITEX Global 2026",
     title: "Meet Comtech Associates at GITEX Global 2026 | Dubai",

@@ -58,7 +58,7 @@ export const itcn = {
       },
     ],
     booth: "Comtech Associates × Cisco",
-    hall: "Hall # 04 · Booths D-119 to D124 and D133 to D138",
+    hall: "Hall # 04 · Booths 'D122-D135 & D118-D139",
   },
 
   comtechTeam: {

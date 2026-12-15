@@ -10,6 +10,7 @@ import { SecHead } from "@/components/SecHead";
 import { Stats } from "@/components/Stats";
 import { NumberedCards } from "@/components/NumberedCards";
 import { GlowCard, Underline } from "@/components/PartnersUI";
+import Image from "next/image";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/industries", {
@@ -22,6 +23,32 @@ const stats: [string, string][] = [
   ["1000+", "Projects Delivered"],
   ["6 Sectors", "Served"],
   ["24/7", "Security Operations Support"],
+];
+const ourClients: [string, string, string, string, string, string][] = [
+  [
+    "BankIslami Pakistan Limited",
+    "Cisco ACI Fabric for the Disaster Recovery Network",
+    "Comtech Associates deployed and operationalized a Cisco ACI fabric for the bank’s disaster recovery network, migrating Layer 2 and Layer 3 connectivity for the DR site’s servers, chassis and service devices. A full DR drill run on Cisco ACI confirmed the new infrastructure was ready.",
+    "View Case Study",
+    "/case-study/bankislami",
+    "/images/bankIslamiLogo.png",
+  ],
+  [
+    "Samba Bank",
+    "Pan-Pakistan SD-WAN for a Distributed ATM Network",
+    "Comtech Associates delivered an SD-WAN connecting Samba Bank’s ATMs at Aramco petrol pumps across the country. The bank manages a geographically distributed ATM estate with consistent connectivity, stronger performance and centralized control.",
+    "View Case Study",
+    "/case-study/samba-bank",
+    "/images/sambabankLogo.png",
+  ],
+  [
+    "Karwan-e-Hayat",
+    "A Complete Network, Built From the Ground Up",
+    "Comtech Associates built the full network infrastructure for Karwan-e-Hayat, taking a bare facility to a working, supported network, and continues to provide after-sales support.",
+    "View Case Study",
+    "/case-study/karwan-e-hayat",
+    "/images/karwanehayatLogo.png",
+  ],
 ];
 const sectors = [
   {
@@ -137,16 +164,17 @@ const why = [
   },
   {
     title: "Compliance-Aligned Practices",
-    text: "Delivery built around ISO 27001, PCI DSS, HIPAA, and GDPR requirements, matched to what your sector answers to.",
+    text: "Delivery requirements, matched to what your sector answers to.",
+    // text: "Delivery built around ISO 27001, PCI DSS, HIPAA, and GDPR requirements, matched to what your sector answers to.",
   },
   {
     title: "24/7 Security Operations",
     text: "A round-the-clock SOC watching the environment after go-live, not just at handover.",
   },
-  {
-    title: "Present in Four Cities",
-    text: "Karachi, Islamabad, Lahore, and Quetta, so multi-site organizations get local engineers.",
-  },
+  // {
+  //   title: "Present in Four Cities",
+  //   text: "Karachi, Islamabad, Lahore, and Quetta, so multi-site organizations get local engineers.",
+  // },
 ];
 
 // TODO: answers 2-4 were not in the design; drafted from existing site copy, replace with final copy.
@@ -309,7 +337,57 @@ export default function Industries() {
           </div>
         </section>
 
-        <section className="wrap sec mt-12!">
+           <section className="wrap sec my-32!">
+        <SecHead
+          className="mb-4!"
+          eyebrow="PROVEN DELIVERY"
+          title={
+            <>Proven Delivery</>
+          }
+          sub="Featured deployments delivered by Comtech Associates."
+        />
+        <div className="mx-auto ">
+          <div className="mx-auto grid grid-cols-1 gap-x-5 gap-y-16 px-5 pb-5 pt-14 lg:grid-cols-2">
+            {ourClients.map(([title, subtitle, text, cta, href, logo], index) => (
+              <div
+                className={`gborder-new card relative flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""} ${
+                  ourClients.length % 2 === 1 && index === ourClients.length - 1
+                    ? "lg:col-span-2 lg:w-1/2 lg:justify-self-center"
+                    : ""
+                }`}
+                key={title}
+              >
+                <span className="absolute -top-9 right-8 z-10 grid size-[88px] place-items-center rounded-full bg-white shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
+                  <Image
+                    src={logo}
+                    alt={`${title} logo`}
+                    width={64}
+                    height={64}
+                    className="h-auto max-h-[60px] w-auto max-w-[60px] object-contain"
+                  />
+                </span>
+                <h3 className="h3 pr-16 sm:pr-20">{title}</h3>
+                {subtitle && (
+                  <p className="mt-2 text-[18px] leading-[28px] tracking-tighter text-white/90">
+                    {subtitle}
+                  </p>
+                )}
+                <p className="mt-4 text-[18px] leading-[27px] tracking-tighter text-white/75">
+                  {text}
+                </p>
+                {cta && (
+                  <div className="mt-auto pt-8">
+                    <Btn href={href}>{cta}</Btn>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+
+        {/* <section className="wrap sec mt-12!">
           <SecHead
             eyebrow="PROVEN DELIVERY"
             title="Proven Delivery"
@@ -371,15 +449,15 @@ export default function Industries() {
               );
             })}
           </div>
-        </section>
+        </section> */}
 
-        <section className="wrap sec mt-16!">
+        {/* <section className="wrap sec mt-16!">
           <SecHead
             title="Why Regulated Sectors Choose Comtech Associates"
             sub="When uptime and compliance aren’t optional, you need one team accountable for the whole stack."
           />
           <NumberedCards items={why} />
-        </section>
+        </section> */}
       </div>
 
       {/* FAQ band */}

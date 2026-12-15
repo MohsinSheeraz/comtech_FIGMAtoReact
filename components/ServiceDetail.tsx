@@ -45,6 +45,8 @@ type ServicePageData = {
     title: string;
     paragraphs: string[];
     fullWidth?: boolean;
+    eyebrow?: string;
+    items?: string[];
   }[];
   partnerSection?: { title: string; paragraphs: string[] };
   partnerCards?: {
@@ -131,10 +133,12 @@ const baseServicePages: ServicePageData[] = [
     ],
     contentSections: [
       {
+        eyebrow: "Security lifecycle",
         title: "Protection Across the Full Security Lifecycle",
-        fullWidth: true,
         paragraphs: [
           "Comtech Associates structures security work around five stages: identify, protect, detect, respond and recover.",
+        ],
+        items: [
           "Identify: security assessment, vulnerability assessment and penetration testing (VAPT), and remediation consulting",
           "Protect: next-generation firewalls, Zero Trust principles, secure access and identity and access management",
           "Detect: endpoint protection, EDR and XDR, SIEM and threat detection",
@@ -143,22 +147,39 @@ const baseServicePages: ServicePageData[] = [
         ],
       },
       {
+        eyebrow: "Delivery model",
         title: "What We Deliver Directly, and With Our Partners",
-        fullWidth: true,
         paragraphs: [
-          "Comtech Associates delivers security assessment, design, deployment and support directly. Where an engagement calls for a capability delivered by a technology partner or OEM, the delivery model and service boundaries are stated in the proposal before work begins.",
+          "Comtech Associates delivers security assessment, design, deployment and support directly.",
+        ],
+        items: [
+          "Partner or OEM capabilities are identified in the proposal",
+          "Delivery models and service boundaries are agreed before work begins",
         ],
       },
       {
+        eyebrow: "Compliance frameworks",
         title: "Compliance Without the Headache",
         paragraphs: [
-          "We build security programs around the frameworks regulated organizations report against, including the SBP Cybersecurity Framework, PCI DSS, HIPAA and PECA, with ISO 27001 alignment where relevant.",
+          "We build security programs around the frameworks regulated organizations report against.",
+        ],
+        items: [
+          "SBP Cybersecurity Framework",
+          "PCI DSS, HIPAA and PECA",
+          "ISO 27001 alignment where relevant",
         ],
       },
       {
+        eyebrow: "Technology partners",
         title: "Enterprise-Grade Technology",
         paragraphs: [
-          "Our security practice runs on platforms from Fortinet, Cisco, Kaspersky and Sangfor, chosen to fit each environment.",
+          "Our security practice uses platforms chosen to fit each environment.",
+        ],
+        items: [
+          "Fortinet",
+          "Cisco",
+          "Kaspersky",
+          "Sangfor",
         ],
       },
     ],
@@ -450,17 +471,23 @@ const baseServicePages: ServicePageData[] = [
     capabilities: [],
     contentSections: [
       {
+        eyebrow: "Vendor ecosystem",
         title: "Backed by Real Vendor Relationships",
         paragraphs: [
-          "Our IT services practice works with Dell, HPE and D-Link for hardware, alongside an engineering bench across Cisco, AWS and Azure.",
+          "Our IT services practice pairs trusted hardware vendors with experienced engineers across leading platforms.",
         ],
-        fullWidth: true,
+        items: [
+          "Hardware relationships with Dell, HPE and D-Link",
+          "Engineering capabilities across Cisco, AWS and Azure",
+        ],
       },
       {
+        eyebrow: "Flexible engagement",
         title: "Choose the Engagement Model That Fits Your Operation",
-        fullWidth: true,
         paragraphs: [
           "Comtech Associates structures managed IT support around four engagement models.",
+        ],
+        items: [
           "Project-based support for specific implementations",
           "Annual maintenance contracts for ongoing technical maintenance",
           "Fully managed services for organizations outsourcing defined IT operations",
@@ -468,10 +495,12 @@ const baseServicePages: ServicePageData[] = [
         ],
       },
       {
+        eyebrow: "Service delivery",
         title: "Clear Coverage, Reporting and Escalation",
-        fullWidth: true,
         paragraphs: [
           "Each managed service engagement defines coverage hours, response targets, reporting and escalation paths in the service agreement.",
+        ],
+        items: [
           "Service desk for incident and service request management",
           "Remote and onsite technical support",
           "Preventive maintenance and warranty services",
@@ -681,6 +710,10 @@ export const servicePages: ServicePageData[] = [
 ];
 
 export function ServiceDetail({ service }: { service: ServicePageData }) {
+  const isManagedItService = service.slug === "managed-it-services";
+  const usesStructuredContentCards =
+    isManagedItService || service.slug === "cyber-security";
+
   return (
     <main>
       <PageGlows variant="inner" />
@@ -804,26 +837,80 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
 
         {service.contentSections && (
           <section className="wrap sec">
-            <div className="grid gap-6 md:grid-cols-2">
-              {service.contentSections.map((content) => (
-                <GlowCard
-                  key={content.title}
-                  className={`h-full ${content.fullWidth ? "md:col-span-2" : ""}`}
-                >
-                  <h3 className="text-[26px] font-normal leading-[31px] text-white">
-                    {content.title}
-                  </h3>
-                  <span className="bar mt-[20px]!" />
-                  {content.paragraphs.map((paragraph) => (
-                    <p
-                      className="mt-[21px] text-[18px] leading-[31px] text-white"
-                      key={paragraph}
-                    >
-                      {paragraph}
-                    </p>
-                  ))}
-                </GlowCard>
-              ))}
+            <div
+              className={`grid gap-5 md:grid-cols-2 ${
+                isManagedItService ? "lg:grid-cols-3" : ""
+              }`}
+            >
+              {service.contentSections.map((content, index) =>
+                usesStructuredContentCards ? (
+                  <article
+                    key={content.title}
+                    className="group relative flex h-full flex-col overflow-hidden rounded-[26px] gborder-new bg-[linear-gradient(145deg,rgba(30,18,57,.8),rgba(8,8,12,.96))] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#8052df]/60 hover:shadow-[0_20px_60px_rgba(87,36,216,.18)] sm:p-8"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#8b5cf6]/80 to-transparent"
+                    />
+                    <div className="mb-6 flex items-center justify-between gap-4">
+                      <p className="text-[12px] font-semibold uppercase leading-5 tracking-[0.16em] text-[#bd9cff]">
+                        {content.eyebrow}
+                      </p>
+                      <span
+                        aria-hidden="true"
+                        className="grid size-9 shrink-0 place-items-center rounded-full border border-[#8b5cf6]/30 bg-[#8b5cf6]/10 text-[12px] font-semibold text-[#d3c0ff]"
+                      >
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                    </div>
+                    <h3 className="text-[22px] font-medium leading-[29px] text-white sm:text-[24px] sm:leading-[31px]">
+                      {content.title}
+                    </h3>
+                    {content.paragraphs.map((paragraph) => (
+                      <p
+                        className="mt-4 text-[15px] leading-7 text-white/70"
+                        key={paragraph}
+                      >
+                        {paragraph}
+                      </p>
+                    ))}
+                    {content.items && (
+                      <ul className="mt-auto space-y-3 pt-6">
+                        {content.items.map((item) => (
+                          <li
+                            className="flex items-start gap-3 border-t border-white/10 pt-3 text-[15px] leading-6 text-white/90"
+                            key={item}
+                          >
+                            <span
+                              aria-hidden="true"
+                              className="mt-[9px] size-1.5 shrink-0 rounded-full bg-[#a78bfa]"
+                            />
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </article>
+                ) : (
+                  <GlowCard
+                    key={content.title}
+                    className={`h-full ${content.fullWidth ? "md:col-span-2" : ""}`}
+                  >
+                    <h3 className="text-[26px] font-normal leading-[31px] text-white">
+                      {content.title}
+                    </h3>
+                    <span className="bar mt-[20px]!" />
+                    {content.paragraphs.map((paragraph) => (
+                      <p
+                        className="mt-[21px] text-[18px] leading-[31px] text-white"
+                        key={paragraph}
+                      >
+                        {paragraph}
+                      </p>
+                    ))}
+                  </GlowCard>
+                ),
+              )}
             </div>
           </section>
         )}
@@ -919,7 +1006,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
                 Straight answers about {service.keyword} and how Comtech
                 Associates can help.
               </p>
-              <Btn href="/contact-us">Talk to an IT Consultant</Btn>
+              {/* <Btn href="/contact-us">Talk to an IT Consultant</Btn> */}
             </>
           }
         />
@@ -927,7 +1014,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
 
       {service.relatedServices && (
         <section className="wrap sec">
-          <SecHead title="You Might Also Need…" />
+          <SecHead title="You Might Also Need" />
           <div className="grid gap-6 md:grid-cols-3 lg:gap-x-[46px] lg:gap-y-[48px]">
             {service.relatedServices.map((related) => (
               <GlowCard key={related.title} className="h-full">

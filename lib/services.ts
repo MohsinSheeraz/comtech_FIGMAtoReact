@@ -30,7 +30,7 @@ export const services = [
       "Managed security services & 24x7 monitoring via our Security Operations Center",
       "Endpoint security & cloud security posture management",
       "Identity & access management (IAM) and threat intelligence",
-      "Compliance & governance: ISO 27001, PCI DSS, HIPAA, SBP Cybersecurity Framework, PECA 2024/25",
+      // "Compliance & governance: ISO 27001, PCI DSS, HIPAA, SBP Cybersecurity Framework, PECA 2024/25",
     ],
   },
   {

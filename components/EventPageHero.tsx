@@ -19,8 +19,8 @@ export function EventPageHero({
   eyebrow?: string;
   image?: string;
   compactTitle?: boolean;
-  href: string;
-  buttonLabel: string;
+  href?: string;
+  buttonLabel?: string;
 }) {
   return (
     <section className="relative isolate min-h-[650px] overflow-hidden bg-[#06172b] md:min-h-[780px]">
@@ -73,12 +73,14 @@ export function EventPageHero({
             {text}
           </p>
         )}
-        <Link
-          href={href}
-          className="mt-8 inline-flex min-h-[46px] items-center justify-center rounded-[9px] bg-[#2ab9e8] px-6 py-3 text-[16px] font-medium tracking-normal text-[#04101c] transition-colors hover:bg-[#6bd6f5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-        >
-          {buttonLabel}
-        </Link>
+        {href && buttonLabel && (
+          <Link
+            href={href}
+            className="mt-8 inline-flex min-h-[46px] items-center justify-center rounded-[9px] bg-[#2ab9e8] px-6 py-3 text-[16px] font-medium tracking-normal text-[#04101c] transition-colors hover:bg-[#6bd6f5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          >
+            {buttonLabel}
+          </Link>
+        )}
       </div>
     </section>
   );

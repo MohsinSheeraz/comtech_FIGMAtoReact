@@ -162,7 +162,7 @@ export default function Telecom() {
       <PageGlows variant="inner" />
       <Hero
         logos={false}
-        eyebrow="TELECOM"
+        eyebrow="TELECOMMUNICATIONS"
         title="The Backbone Behind Every Connection"
         text="Comtech Associates delivers telecom infrastructure services and telecom IT solutions: access, transport, routing and data center for operators, ISPs and telecom businesses that cannot afford a dropped connection."
         primary="Request a Telecom Infrastructure Consultation"

@@ -150,20 +150,20 @@ const moreProjects: MoreProject[] = [
   },
 ];
 
-const testimonials = [
-  {
-    quote:
-      "Working with the team was a great experience. Their networking solutions improved our connectivity, strengthened our infrastructure, and helped us achieve a more reliable and secure network environment.",
-    name: "John Kendy",
-    role: "IT Infrastructure Manager, Tech Core Solutions",
-  },
-  {
-    quote:
-      "Working with the team was a great experience. Their networking solutions improved our connectivity, strengthened our infrastructure, and helped us achieve a more reliable and secure network environment.",
-    name: "John Kendy",
-    role: "IT Infrastructure Manager, Tech Core Solutions",
-  },
-];
+// const testimonials = [
+//   {
+//     quote:
+//       "Working with the team was a great experience. Their networking solutions improved our connectivity, strengthened our infrastructure, and helped us achieve a more reliable and secure network environment.",
+//     name: "John Kendy",
+//     role: "IT Infrastructure Manager, Tech Core Solutions",
+//   },
+//   {
+//     quote:
+//       "Working with the team was a great experience. Their networking solutions improved our connectivity, strengthened our infrastructure, and helped us achieve a more reliable and secure network environment.",
+//     name: "John Kendy",
+//     role: "IT Infrastructure Manager, Tech Core Solutions",
+//   },
+// ];
 
 /* ---------- pieces ---------- */
 
@@ -211,8 +211,8 @@ export default function CaseStudies() {
         text="Comtech Associates designs, deploys and supports the network, security and data center infrastructure that banks and large organizations depend on. These projects show how we work: understand the requirement, design the right architecture, and prove that it performs."
         primary="Explore Our Projects"
         primaryHref="#featured-projects"
-        secondary="Explore our Services"
-        secondaryHref="/services"
+        secondary="Let's Connect"
+        secondaryHref="/contact-us"
       />
 
       <Stats
@@ -268,7 +268,7 @@ export default function CaseStudies() {
       </section>
 
       {/* client voice */}
-      <section className="wrap sec mt-16!">
+      {/* <section className="wrap sec mt-16!">
         <SecHead
           title="Our Satisfied Clients"
           sub="A selection of further deployments across sectors. Each strip links to its own case study once approved."
@@ -289,7 +289,7 @@ export default function CaseStudies() {
             </GlowCard>
           ))}
         </div>
-      </section>
+      </section> */}
       <CtaPanel
         title="Next-Generation Network Infrastructure"
         text="Networking is the foundation of modern communication, connecting computers, servers, and devices to share information efficiently. From small office networks to large enterprise infrastructures, reliable networking ensures seamless connectivity, enhanced security, and better performance."

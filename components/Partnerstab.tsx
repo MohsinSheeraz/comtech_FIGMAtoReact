@@ -8,59 +8,57 @@ import { partnerTabs, type Partner } from "@/lib/partner-catalog";
 
 function PartnerCard({ p }: { p: Partner }) {
   return (
-    <article className="rounded-[32px] border border-[#212121] bg-[#080808] p-[10px]">
-      <div
-        className="h-full rounded-[24px] p-px"
-        style={{ background: BORDER_GRADIENT }}
-      >
+    <Link
+      href={`/partners/${p.slug}`}
+      aria-label={`Explore ${p.name} solutions`}
+      className="block h-full cursor-pointer rounded-[32px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9747FF]"
+    >
+      <article className="h-full rounded-[32px] border border-[#212121] bg-[#080808] p-[10px]">
         <div
-          className="relative flex h-full flex-col rounded-[23px] px-[28px] pb-[32px] pt-[84px] lg:px-[32px]"
-          style={{
-            background: "linear-gradient(180deg,#100725 0%,#0D0A15 100%)",
-          }}
+          className="h-full rounded-[24px] p-px"
+          style={{ background: BORDER_GRADIENT }}
         >
-
-          <span className="absolute left-[23px] top-0 flex h-[78px] w-[150px] -translate-y-1/2 items-center justify-center rounded-2xl border border-[#e5e7eb] bg-[#f7f7f5] px-4 py-3">
-            {p.cardLogo ?? p.logo ? (
-              <Image
-                src={(p.cardLogo ?? p.logo)!}
-                alt={`${p.name} logo`}
-                width={140}
-                height={56}
-                className={`max-h-full object-contain ${p.logoSize === "wide" ? "max-w-[128px]" : "max-w-[82px]"}`}
-              />
-            ) : p.logoText ? (
-              <span className="text-center text-[14px] font-semibold leading-tight text-[#111]">
-                {p.logoText}
-              </span>
-            ) : (
-              <span
-                aria-hidden
-                className="text-[20px] font-semibold text-white"
-              >
-                {p.name.slice(0, 1)}
-              </span>
-            )}
-          </span>
-
-          <h3 className="text-[26px] font-normal leading-[31px] text-white">
-            {p.name}
-          </h3>
-          <Underline className="mt-[20px]" />
-          <p className="mt-[21px] flex-1 text-[18px] leading-[31px] text-white">
-            {p.text}
-          </p>
-
-          <Link
-            href={`/partners/${p.slug}`}
-            className="mt-[28px] inline-flex h-[43px] items-center self-start rounded-[10px] border border-[#242424] bg-[#0b0b0b] px-6 text-[16px] text-white transition-colors hover:border-[#7950E2]"
+          <div
+            className="relative flex h-full flex-col rounded-[23px] px-[28px] pb-[32px] pt-[84px] lg:px-[32px]"
+            style={{
+              background: "linear-gradient(180deg,#100725 0%,#0D0A15 100%)",
+            }}
           >
-            {/* Read More */}
-           { p.buttonText ?? "Read More" }
-          </Link>
+
+            <span className="absolute left-[23px] top-0 flex h-[78px] w-[150px] -translate-y-1/2 items-center justify-center rounded-2xl border border-[#e5e7eb] bg-[#f7f7f5] px-4 py-3">
+              {p.cardLogo ?? p.logo ? (
+                <Image
+                  src={(p.cardLogo ?? p.logo)!}
+                  alt={`${p.name} logo`}
+                  width={140}
+                  height={56}
+                  className={`max-h-full object-contain ${p.logoSize === "wide" ? "max-w-[128px]" : "max-w-[82px]"} ${p.slug === "ubiquiti" ? "scale-125" : ""}`}
+                />
+              ) : p.logoText ? (
+                <span className="text-center text-[14px] font-semibold leading-tight text-[#111]">
+                  {p.logoText}
+                </span>
+              ) : (
+                <span
+                  aria-hidden
+                  className="text-[20px] font-semibold text-white"
+                >
+                  {p.name.slice(0, 1)}
+                </span>
+              )}
+            </span>
+
+            <h3 className="text-[26px] font-normal leading-[31px] text-white">
+              {p.name}
+            </h3>
+            <Underline className="mt-[20px]" />
+            <p className="mt-[21px] flex-1 text-[18px] leading-[31px] text-white">
+              {p.text}
+            </p>
+          </div>
         </div>
-      </div>
-    </article>
+      </article>
+    </Link>
   );
 }
 

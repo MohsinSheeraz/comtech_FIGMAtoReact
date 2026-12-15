@@ -15,7 +15,7 @@ const details = {
   email: "info@comtech.net.pk",
   phone: "+92 21 3440 4440",
   address:
-    "The Hive, 3rd Floor, NASTP, Faisal Cantonment, Main Shahrah-e-Faisal, Karachi",
+    "B-12, Marine Faisal 10/A, Block-6, PECHS, Shahrah-e-Faisal, Karachi, Pakistan",
   addressHref: "https://maps.app.goo.gl/9Fgj1dndq3DPC2sP7",
 };
 
@@ -57,7 +57,10 @@ export default function Contact() {
     <main>
       <PageGlows variant="inner" />
 
-      <section id="contact-form" className="scroll-mt-24 pb-16 pt-12 lg:pb-[90px] lg:pt-[100px]">
+      <section
+        id="contact-form"
+        className="scroll-mt-24 pb-16 pt-12 lg:pb-[90px] lg:pt-[100px]"
+      >
         <div className="wrap grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,754px)] lg:gap-[60px]">
           <div>
             <h1 className="text-[40px] font-medium leading-[48px] tracking-tighter md:text-[56px] md:leading-[66px] lg:text-[64px] lg:leading-[75px]">
@@ -66,7 +69,8 @@ export default function Contact() {
             <p className="mt-8 max-w-[611px] text-[18px] leading-[31px] tracking-tighter lg:mt-[35px]">
               Whether you are closing a security gap, planning a data center
               migration, modernizing a network or adding engineers to your team,
-              tell us what you are working on. We will connect you with the right specialist, not a generic ticket queue.
+              tell us what you are working on. We will connect you with the
+              right specialist, not a generic ticket queue.
             </p>
 
             <section className="card gborder-new mt-8 p-5 sm:p-6">
@@ -82,11 +86,15 @@ export default function Contact() {
               </p>
               <ul className="mt-3 list-disc space-y-1 pl-5 text-[15px] leading-6 tracking-tight text-white/85 marker:text-[#b79cff]">
                 <li>
-                  <strong className="font-semibold text-white">Sales enquiries:</strong>{" "}
+                  <strong className="font-semibold text-white">
+                    Sales enquiries:
+                  </strong>{" "}
                   new projects and technology requirements
                 </li>
                 <li>
-                  <strong className="font-semibold text-white">Technical support:</strong>{" "}
+                  <strong className="font-semibold text-white">
+                    Technical support:
+                  </strong>{" "}
                   existing customers and support requests
                 </li>
               </ul>
@@ -133,7 +141,10 @@ export default function Contact() {
         </div>
       </section>
       {/* full-width office map, tinted to sit on the dark theme */}
-      <section aria-label="Our Karachi office on the map" className="relative h-[60vh] min-h-[380px] max-h-[620px] w-full overflow-hidden">
+      <section
+        aria-label="Our Karachi office on the map"
+        className="relative h-[60vh] min-h-[380px] max-h-[620px] w-full overflow-hidden"
+      >
         <iframe
           title="Comtech Associates office, The Hive, NASTP, Karachi"
           src="https://www.google.com/maps?q=24.8600294,67.0633746&z=16&hl=en&output=embed"
@@ -142,8 +153,14 @@ export default function Contact() {
           allowFullScreen
           className="absolute inset-0 size-full border-0 [filter:invert(92%)_hue-rotate(180deg)_saturate(.85)_contrast(.9)]"
         />
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#040404] to-transparent" />
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#040404] to-transparent" />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#040404] to-transparent"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#040404] to-transparent"
+        />
       </section>
 
       <section className="py-12 lg:py-[90px]">

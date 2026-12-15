@@ -1,5 +1,6 @@
 import { TechLines } from "./TechLines";
 import { DeferredGlobe } from "@/components/three/DeferredGlobe";
+import { TechnologyCarousel } from "./TechnologyCarousel";
 
 type Item = { t: string; s: string };
 
@@ -56,7 +57,7 @@ export function TechnologySection() {
       {/* stage = 1262 x 570 in TechLines; every size inside scales from it */}
       <div className="@container relative mx-auto mt-10 w-full max-w-[1300px] min-[1101px]:mt-4 min-[1101px]:aspect-[1062/480]">
         {/* sphere */}
-<div className="pointer-events-none absolute inset-0 min-[1101px]:inset-auto min-[1101px]:left-[50%] min-[1101px]:top-0 min-[1101px]:h-full min-[1101px]:w-[81%] min-[1101px]:-translate-x-1/2">
+        <div className="pointer-events-none absolute inset-0 hidden min-[1101px]:inset-auto min-[1101px]:left-[50%] min-[1101px]:top-0 min-[1101px]:block min-[1101px]:h-full min-[1101px]:w-[81%] min-[1101px]:-translate-x-1/2">
           <DeferredGlobe
             // fallbackSrc="/images/sphere-rotation-poster.webp"
             animatedSrc="/images/sphere-rotation-lite.webp"
@@ -70,22 +71,20 @@ export function TechnologySection() {
 
         {/* mobile / tablet: swipe row */}
         <div className="relative z-10 min-[1101px]:hidden">
-          <div
-            aria-label="Cisco technology solutions"
-            className="flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-          >
-            {[...left, ...right].map((card) => (
+          <TechnologyCarousel slideCount={left.length + right.length}>
+            {[...left, ...right].map((card, index) => (
               <div
                 key={card.t}
-                className="h-[112px] w-[82%] max-w-[360px] shrink-0 snap-center"
+                data-tech-slide
+                role="group"
+                aria-roledescription="slide"
+                aria-label={`${index + 1} of ${left.length + right.length}`}
+                className="h-[120px] w-[calc(100vw-4rem)] max-w-[460px] shrink-0 snap-center"
               >
                 <TechCard {...card} className="h-full" />
               </div>
             ))}
-          </div>
-          <p className="mt-4 text-center text-xs tracking-wide text-white/60">
-            Swipe to explore
-          </p>
+          </TechnologyCarousel>
         </div>
 
         {/* desktop: two stacks of 4, vertically centred, inset 3.8cqw */}

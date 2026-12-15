@@ -165,7 +165,15 @@ export function PartnerLockup({
               </span>
             ) : partner.src ? (
               /* eslint-disable-next-line @next/next/no-img-element */
-              <img src={partner.src} alt={`${partner.name} logo`} />
+              <img
+                src={partner.src}
+                alt={`${partner.name} logo`}
+                style={
+                  partner.name === "Ubiquiti"
+                    ? { transform: "scale(1.3)" }
+                    : undefined
+                }
+              />
             ) : (
               <span className="lk-logo-text">{partner.logoText}</span>
             )}

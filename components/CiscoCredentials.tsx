@@ -32,7 +32,7 @@ export type CredentialsData = {
   eyebrow: string;
   title: string;
   sub?: string;
-  registered: CredentialItem & { badge: string };
+  registered: CredentialItem & { badge?: string };
   categoriesLabel: string;
   categories: CredentialItem[];
   competenciesLabel: string;
@@ -246,15 +246,17 @@ export function CiscoCredentials({ data }: { data: CredentialsData }) {
           {data.title}
         </h2>
         {data.sub && <p className="mt-3 text-[18px] leading-[30px] text-white/65">{data.sub}</p>}
-        <button
-          type="button"
-          onClick={(e) => openViewer([registered], 0, e.currentTarget)}
-          aria-haspopup="dialog"
-          className="mt-5 inline-flex cursor-pointer items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-5 py-2 text-[15px] text-emerald-300 transition hover:bg-emerald-500/20"
-        >
-          <FiCheckCircle aria-hidden size={18} />
-          {registered.badge}
-        </button>
+        {registered.badge && (
+          <button
+            type="button"
+            onClick={(e) => openViewer([registered], 0, e.currentTarget)}
+            aria-haspopup="dialog"
+            className="mt-5 inline-flex cursor-pointer items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-5 py-2 text-[15px] text-emerald-300 transition hover:bg-emerald-500/20"
+          >
+            <FiCheckCircle aria-hidden size={18} />
+            {registered.badge}
+          </button>
+        )}
       </div>
 
       <div className="mx-auto mt-10 w-full max-w-[1280px] rounded-[32px] border border-[#212121] bg-[linear-gradient(135deg,#17102e_0%,#0b0a12_55%,#080808_100%)] p-6 shadow-[0_30px_80px_rgba(0,0,0,.45)] sm:p-9 lg:p-12">

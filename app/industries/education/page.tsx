@@ -184,7 +184,7 @@ export default function Education() {
         }
         text="Comtech Associates delivers IT services for the education sector: campus-wide connectivity, cybersecurity and managed IT support for schools, colleges and universities."
         primary="Request a Campus IT Consultation"
-        secondary="Explore our Services"
+        // secondary="Explore our Services"
       />
 
       <Stats items={stats} interactive />

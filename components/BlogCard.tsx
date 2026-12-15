@@ -48,7 +48,7 @@ export function BlogCard({
         Posted by: {post.author} &nbsp;|&nbsp; Date: {post.date}
       </p> */}
       <div className="mt-10 flex items-center justify-between gap-4 text-[14px] leading-[20px] tracking-normal">
-        <p className="shrink-0">Date: {post.date}</p>
+        {/* <p className="shrink-0">Date: {post.date}</p> */}
         {post.author && (
           <p className="min-w-0 truncate text-right" title={post.author}>
             {post.author}

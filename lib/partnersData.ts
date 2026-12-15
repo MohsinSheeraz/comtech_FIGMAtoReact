@@ -25,7 +25,8 @@ export const credentials = {
 // Two sentences so the intro breaks into two lines on desktop, like the design.
 const intro = {
   a: "As a certified Cisco partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
-  b: "We serve enterprises in four major cities, backed by certified engineers, not a reseller who ships hardware and disappears.",
+  // b: "We serve enterprises in four major cities, backed by certified engineers.",
+  b: "We serve enterprises, backed by certified engineers.",
 };
 
 const cardText =

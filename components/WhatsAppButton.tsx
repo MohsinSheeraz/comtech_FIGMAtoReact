@@ -2,7 +2,7 @@
 
 import { FaWhatsapp } from "react-icons/fa";
 
-const WHATSAPP_NUMBER = "922134404440";
+const WHATSAPP_NUMBER = "923311144220";
 const PREFILLED_MESSAGE =
   "Hello, I’d like to learn more about Comtech Associates’ services.";
 const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(PREFILLED_MESSAGE)}`;

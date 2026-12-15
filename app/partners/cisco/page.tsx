@@ -35,7 +35,8 @@ export function generateMetadata(): Promise<Metadata> {
 
 const intro = {
   a: "As a certified Cisco partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
-  b: "We serve enterprises in four major cities, backed by certified engineers, not a reseller who ships hardware and disappears.",
+  // b: "We serve enterprises in four major cities, backed by certified engineers.",
+  b: "We serve enterprises, backed by certified engineers.",
 };
 
 const journey = [
@@ -75,7 +76,6 @@ const credentials2nd: CredentialsData = {
     id: "registered",
     title: "Cisco Registered Partner",
     meta: "Valid to Apr 2027",
-    badge: "Cisco Registered Partner, Pakistan · valid to Apr 2027",
     certTitle: "Cisco Registered Partner",
     validUntil: "April 16, 2027",
     image: `${CERT}/registered.png`,
@@ -329,7 +329,7 @@ const faq = {
     ],
     [
       "Does Comtech Associates support Cisco deployments after installation?",
-      "Yes. Comtech Associates’ Services partner badge covers ongoing support, not just initial deployment.",
+      "Yes. Comtech Associates covers ongoing support, not just initial deployment.",
     ],
   ] as [string, string][],
 };
@@ -651,12 +651,12 @@ export default function Cisco() {
                     Networking, Security, Services, and Cloud & AI
                     Infrastructure
                   </p>
-                  <Link
+                  {/* <Link
                     href="/contact-us"
                     className="mt-8 inline-flex min-h-[52px] w-full items-center justify-center rounded-[8px] bg-white px-3 py-2 text-center text-[15px] font-medium leading-5 text-black! transition-colors hover:bg-[#9747FF] hover:text-white! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9747FF] lg:mt-auto"
                   >
                     Talk to an IT Consultant
-                  </Link>
+                  </Link> */}
                 </div>
               </div>
 

@@ -201,7 +201,7 @@ export default function Government() {
 
         <section className="wrap sec mt-16!">
           <SecHead 
-          eyebrow="WHAT PUBLIC SECTOR IT HAS TO PROVE"
+          // eyebrow="WHAT PUBLIC SECTOR IT HAS TO PROVE"
           title="What Public Sector IT Has to Prove"
           sub="Public systems answer to citizens, auditors and standards, not just users. Our IT services and consulting for government are built to be specified clearly, delivered on scope and documented end to end."
           />

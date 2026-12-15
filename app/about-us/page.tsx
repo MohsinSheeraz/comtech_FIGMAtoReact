@@ -43,6 +43,19 @@ const awards2025And2024: [string, string, string][] = [
   ["Cisco SMB Emerging Partner of the Year", "2024", "Cisco"],
 ];
 
+const aboutServiceDescriptions: Record<string, string> = {
+  "Network & IT Infrastructure":
+    "Enterprise switching, routing, wireless and SD-WAN, designed, deployed and monitored.",
+  Cybersecurity:
+    "Managed security, next-generation firewalls, endpoint protection and compliance-aligned protection.",
+  "Data Center & Cloud Solutions":
+    "Servers and storage, HCI, backup and disaster recovery, and hybrid cloud connectivity.",
+  "IT & Managed Services":
+    "Staff augmentation, asset lifecycle, desktop support and after-sales support.",
+  "Licensing, Support & Turnkey Deployment":
+    "Enterprise licensing, warranty and technical support, with turnkey deployment from one partner.",
+};
+
 // Gradient frame behind Who We Are -> Mission/Vision -> What We Do
 const frameBg =
   "linear-gradient(180deg, transparent 8.06%, rgba(69, 22, 187, 0.42) 43.03%, #040404 80.62%)";
@@ -66,7 +79,8 @@ export default function About() {
             </>
           }
           primary="Connect with Us"
-          secondary="Explore our Services"
+          secondary="Our Partners"
+          secondaryHref="/partners"
         />
 
         <section className="wrap w-full mt-6! sm:-mt-8!">
@@ -156,17 +170,25 @@ export default function About() {
         <section className="wrap sec mt-16! md:mt-24!">
           <SecHead
             title="What We Do"
-            sub="We work across five connected disciplines because modern IT infrastructure isn't four separate problems; it's one system."
+            
           />
-          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 min-[1101px]:grid-cols-3">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 min-[1101px]:grid-cols-3">
             {services.map((c) => (
               <ServiceCard
                 className="gborder-new bg-transparent!"
                 key={c.t}
                 {...c}
+                p={aboutServiceDescriptions[c.t] ?? c.p}
+                bullets={undefined}
               />
             ))}
-            <StatementCard className="col-span-1" />
+            <StatementCard 
+             className="col-span-1"
+              heading="Unified Communications"
+              headingClassName="text-[30px] leading-[1.15] max-md:text-[26px] max-md:leading-[32px]"
+              description="IP telephony, video conferencing and collaboration solutions."
+              descriptionClassName="text-[20px]! leading-[30px]!"
+            />
           </div>
         </section>
       </div>

@@ -269,9 +269,9 @@ export default function Home() {
 
             <div className="row" style={{ marginTop: 30 }}>
               <Btn href="/contact-us">Connect with Us</Btn>
-              <Btn v="o" href="/services">
+              {/* <Btn v="o" href="/services">
                 Explore our Services
-              </Btn>
+              </Btn> */}
             </div>
           </div>
           <div className="side">
@@ -343,7 +343,7 @@ export default function Home() {
             })}
           </div>
           <div className="mt-4">
-            <StatementCard />
+            <StatementCard  />
           </div>
           <div className="mt-6 flex justify-center">
             <ResourcesCard />
@@ -497,9 +497,9 @@ export default function Home() {
               >
                 Why enterprises choose Comtech Associates.
               </Reveal>
-              <Btn v="p" href="/contact-us">
+              {/* <Btn v="p" href="/contact-us">
                 Get in touch
-              </Btn>
+              </Btn> */}
             </>
           }
           cards={why.map(([title, text], index) => (
@@ -513,7 +513,7 @@ export default function Home() {
                 <p className="text-[18px] leading-[31px] tracking-tighter">
                   {text}
                 </p>
-                <Btn href="/contact-us">Connect with Us</Btn>
+                {/* <Btn href="/contact-us">Connect with Us</Btn> */}
               </div>
             </div>
           ))}
@@ -576,7 +576,7 @@ export default function Home() {
               heading="More Client Success Stories"
               subheading="Explore Our Wider Client Portfolio"
               description="From campus Wi-Fi and firewall security to Cisco services and managed support, see how Comtech Associates supports organizations across sectors."
-              ctaLabel="Explore All Case Studies"
+              ctaLabel="Explore All"
               ctaHref="/case-study"
             />
           </div>
@@ -604,7 +604,7 @@ export default function Home() {
           className="cta-spaced mb-4!"
           eyebrow="INDUSTRIES"
           title={<>Infrastructure for sectors where uptime matters.</>}
-          cta
+          // cta
         />
         <div className="card mt-0!">
           <div className="g3 p-5">

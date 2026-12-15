@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "@/lib/page-seo";
 
 import Image from "next/image";
@@ -43,13 +44,13 @@ const off = [
   ],
   [
     "IT & Managed Services",
-    "Managed IT, staff augmentation, asset lifecycle management, desktop support, deployment, maintenance, licensing, warranty and technical support.",
+    "Managed IT, staff augmentation, asset lifecycle management, desktop support, and deployment, maintenance, licensing, warranty and technical support.",
     "Explore IT & Managed Services",
     "/services/managed-it-services",
   ],
   [
     "Licensing, Support & Turnkey Deployment",
-    "Enterprise licensing, warranty and extended support, maintenance and technical support, and turnkey deployment from design to handover.",
+    "Enterprise licensing, warranty and technical support, with turnkey deployments delivered under one owner, so your technology works from day one and stays supported.",
     "Explore Licensing & Turnkey Deployment",
     "/services/licensing-support-turnkey",
   ],
@@ -102,12 +103,12 @@ const faq = [
 ];
 
 const industries = [
-  "Banking & Finance",
-  "Healthcare",
-  "Government & Public Sector",
-  "Telecom",
-  "Education",
-  "Enterprise",
+  { title: "Banking & Finance", slug: "banking-and-finance" },
+  { title: "Healthcare", slug: "healthcare" },
+  { title: "Government & Public Sector", slug: "government-public-sector" },
+  { title: "Telecom", slug: "telecom" },
+  { title: "Education", slug: "education" },
+  { title: "Enterprise", slug: "enterprise" },
 ];
 
 const frameBg =
@@ -221,11 +222,11 @@ export default function Services() {
                   <p className="mt-5 max-w-[650px] text-[16px] leading-[28px] text-white/70 sm:text-[18px] sm:leading-[30px]">
                     IP telephony, video conferencing and collaboration platforms from Cisco, Avaya, Poly and Grandstream, integrated with your network and security. Licensing, support and turnkey deployment are included.
                   </p>
-                  <div className="mt-8">
+                  {/* <div className="mt-8">
                     <Btn v="p" href="/partners">
                       Explore Unified Communications
                     </Btn>
-                  </div>
+                  </div> */}
                 </div>
               </section>
 
@@ -278,9 +279,13 @@ export default function Services() {
         <SecHead eyebrow="INDUSTRIES" title="Industries we serve" />
         <div className="chips">
           {industries.map((industry) => (
-            <div className="chip gborder-new" key={industry}>
-              {industry}
-            </div>
+            <Link
+              className="chip gborder-new cursor-pointer transition-colors hover:border-[#7950e2]/70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              href={`/industries/${industry.slug}`}
+              key={industry.slug}
+            >
+              {industry.title}
+            </Link>
           ))}
         </div>
       </section>

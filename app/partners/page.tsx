@@ -40,7 +40,6 @@ const whychoose = [
   },
 ];
 
-
 const why = {
   heading: "Why Our Technology Partnerships Matter",
   text: "Each partnership gives our engineers access to vendor technical resources, product roadmaps and escalation support. That means solutions designed on current platforms, with an experienced team behind them during and after deployment. Listen before recommending. Understand before proposing. Solve before selling.",
@@ -49,15 +48,15 @@ const why = {
 
 const intro = {
   a: "As a certified Cisco partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7.",
-  b: "We serve enterprises in four major cities, backed by certified engineers, not a reseller who ships hardware and disappears.",
+  // b: "We serve enterprises in four major cities, backed by certified engineers.",
+  b: "We serve enterprises, backed by certified engineers.",
 };
 
 const cta = {
-  title: "Choose the Right Platform for Your Environment",
+  title: "Let's Build the Right Technology Solution",
   text: "Tell us what you are building, and we will recommend the partner and platform that fit, then design, deploy and support them as one solution.",
   label: "Discuss My Technology Stack",
 };
-
 
 const status = {
   title: "Partnership Highlights",
@@ -69,23 +68,19 @@ const status = {
   ],
 };
 
-
-
 export default function Partners() {
   return (
     <main>
       <PageGlows variant="inner" />
       <Hero
-      eyebrow="Technology Partners"
+        eyebrow="Technology Partners"
         logos={false}
-        title={
-          <>
-           Meet Our Technology Partners
-          </>
-        }
+        title={<>Meet Our Technology Partners</>}
         text={
           <>
-            Comtech Associates works with 15 leading global technology providers, with one team designing, deploying and supporting the combined solution.
+            Comtech Associates works with 15 leading global technology
+            providers, with one team designing, deploying and supporting the
+            combined solution.
           </>
         }
         primary="Find the Right Partner Solution"
@@ -130,54 +125,54 @@ export default function Partners() {
         <section className="pb-12 pt-[80px] lg:pb-[76px] lg:pt-[150px]">
           <div className="wrap">
             <SectionHeading>
-              Here’s all the partners of Comtech Associates
+              Meet All of Comtech Associate's Partners.
             </SectionHeading>
             <SectionIntro intro={intro} className="mt-4 lg:mt-[29px]" />
             <div id="partner-solutions" className="scroll-mt-28" />
             <PartnersTabs />
           </div>
         </section>
-         <section className="wrap sec">
+        <section className="wrap sec">
           <SecHead
             title="Why Choose Comtech Associates?"
             sub="One accountable team for the full technology lifecycle."
           />
           <NumberedCards items={whychoose} />
         </section>
-         <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
-                  <Container className="">
-                    <SectionHeading>{status.title}</SectionHeading>
-                    {status.sub && (
-                      <SectionIntro intro={status.sub} className="mt-4 lg:mt-[20px]" />
-                    )}
-                    <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px]">
-                      <div className="grid gap-[10px] md:grid-cols-3 p-4">
-                        {status.stats.map((s) => (
-                          <div
-                            key={s.big + s.small}
-                            className="rounded-[24px] p-px h-40 mx-2"
-                            style={{ background: BORDER_GRADIENT }}
-                          >
-                            <div
-                              className="flex h-full min-h-[130px] flex-col items-center justify-center rounded-[23px] px-6 py-6 text-center"
-                              style={{
-                                background:
-                                  "linear-gradient(180deg,#0a0a0a 0%,#050505 100%)",
-                              }}
-                            >
-                              <p className="text-[28px] font-normal leading-[36px] text-white lg:text-[32px]">
-                                {s.big}
-                              </p>
-                              <p className="mt-1 text-[16px] leading-[24px] text-white lg:text-[18px]">
-                                {s.small}
-                              </p>
-                            </div>
-                          </div>
-                        ))}
-                      </div>
+        <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
+          <Container className="">
+            <SectionHeading>{status.title}</SectionHeading>
+            {status.sub && (
+              <SectionIntro intro={status.sub} className="mt-4 lg:mt-[20px]" />
+            )}
+            <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px]">
+              <div className="grid gap-[10px] md:grid-cols-3 p-4">
+                {status.stats.map((s) => (
+                  <div
+                    key={s.big + s.small}
+                    className="rounded-[24px] p-px h-40 mx-2"
+                    style={{ background: BORDER_GRADIENT }}
+                  >
+                    <div
+                      className="flex h-full min-h-[130px] flex-col items-center justify-center rounded-[23px] px-6 py-6 text-center"
+                      style={{
+                        background:
+                          "linear-gradient(180deg,#0a0a0a 0%,#050505 100%)",
+                      }}
+                    >
+                      <p className="text-[28px] font-normal leading-[36px] text-white lg:text-[32px]">
+                        {s.big}
+                      </p>
+                      <p className="mt-1 text-[16px] leading-[24px] text-white lg:text-[18px]">
+                        {s.small}
+                      </p>
                     </div>
-                  </Container>
-                </section>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Container>
+        </section>
       </div>
 
       <CtaPanel title={cta.title} text={cta.text} label={cta.label} />

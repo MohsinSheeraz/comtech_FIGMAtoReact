@@ -3,15 +3,15 @@
 
 export const gitexNav = [
   { label: "About", href: "#about" },
-  { label: "Why Meet Us", href: "#why-meet-us" },
+  { label: "Why We Met", href: "#why-meet-us" },
   { label: "Awards", href: "#awards" },
   { label: "Leadership", href: "#leadership" },
 ];
 
 export const gitexHero = {
   pill: ["GITEX GLOBAL 2026", "EXPO CITY DUBAI", "8 TO 11 DECEMBER"],
-  titleTop: "Meet Comtech Associates",
-  titleAt: "at",
+  titleTop: "Comtech Associates",
+  titleAt: "attended",
   titleGradient: "GITEX Global 2026",
   text: [
     "Comtech Associates attended GITEX Global 2026 in Dubai. Our CEO, Muhammad Farooq Zaheer, met",
@@ -22,7 +22,7 @@ export const gitexHero = {
 export const gitexAbout = {
   eyebrow: "ABOUT THE EVENT",
   title: ["About GITEX", "Global 2026"],
-  text: "GITEX Global brings enterprises, government bodies and technology vendors together in Dubai each December. Comtech Associates attended to meet customers and partners in person.",
+  text: "GITEX Global brought enterprises, government bodies and technology vendors together in Dubai. Comtech Associates attended to meet customers and partners in person.",
   facts: [
     { label: "GITEX Summit", text: "7 December | Dubai World Trade Centre (invite only)" },
     { label: "GITEX Global Expo", text: "8 to 11 December | Dubai Exhibition Centre, Expo City Dubai" },
@@ -66,23 +66,23 @@ export const gitexPartnerLogos = [
 
 export const gitexExpect = {
   eyebrow: "THE EXECUTIVE MEETING",
-  title: ["What to Expect From", "a Meeting With Our", "CEO"],
-  text: "Each meeting is a structured, one-to-one discussion with Muhammad Farooq Zaheer, CEO of Comtech Associates, held during GITEX Global.",
+  title: ["What We Discussed", "With Our", "CEO"],
+  text: "The meeting was a structured, one-to-one discussion with Muhammad Farooq Zaheer, CEO of Comtech Associates, during GITEX Global.",
   steps: [
     {
       n: "01",
-      title: "Understand Your Priorities",
-      text: "A review of your infrastructure, security and operational objectives, and the constraints that shape them.",
+      title: "Priorities Discussed",
+      text: "We reviewed your infrastructure, security and operational objectives, along with the constraints that shaped them.",
     },
     {
       n: "02",
-      title: "Share Our Experience",
-      text: "Insight from Comtech Associates’ delivery work across financial services, the public sector and enterprise, and from Cisco Partner Summit 2026.",
+      title: "Experience Shared",
+      text: "We shared insights from Comtech Associates’ delivery work across financial services, the public sector and enterprise, and from Cisco Partner Summit 2026.",
     },
     {
       n: "03",
-      title: "Define the Next Step",
-      text: "An agreed follow-up, such as a technical working session with the relevant Comtech Associates specialists, in person or remote.",
+      title: "Next Steps Agreed",
+      text: "We agreed on a follow-up, such as a technical working session with the relevant Comtech Associates specialists, in person or remotely.",
     },
   ],
 };
@@ -113,7 +113,7 @@ export const gitexValue = {
 export const gitexAwards = {
   eyebrow: "RECOGNIZED BY CISCO AND FORTINET",
   title: "Awards and Recognition",
-  text: "Comtech Associates has received recognition from Cisco and Fortinet since 2024, including five Cisco awards in 2026, as well as One Cisco Partner of the Year at Cisco Partner Summit 2026 in Vancouver.",
+  text: "Comtech Associates received recognition from Cisco and Fortinet between 2024 and 2026, including five Cisco awards in 2026 and One Cisco Partner of the Year at Cisco Partner Summit 2026 in Vancouver.",
   featured: {
     year: "2026",
     title: ["One Cisco Partner of the Year", "(MEA-TRC theatre)"],
@@ -150,7 +150,7 @@ const bio =
 export const gitexLeaders = {
   eyebrow: "MEET THE TEAM",
   title: "Leadership Team",
-  text: "Muhammad Farooq Zaheer leads Comtech Associates’ meetings at GITEX Global.",
+  text: "Muhammad Farooq Zaheer led Comtech Associates’ meetings at GITEX Global.",
   people: [
     {
       name: "MUHAMMAD FAROOQ ZAHEER",

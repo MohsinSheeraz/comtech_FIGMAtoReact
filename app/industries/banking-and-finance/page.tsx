@@ -74,8 +74,9 @@ const deployments = [
     cta: { label: "View Case Study", href: "/case-study/bankislami" },
   },
   {
-    title: "Karakoram Bank (KCBL)",
-    text: "Comtech Associates deployed Fortinet Secure SD-WAN across branch locations, linking sites over encrypted, centrally managed connections.",
+    title: "Karwan-e-Hayat",
+    text: "Comtech Associates built the full network infrastructure for Karwan-e-Hayat, taking a bare facility to a working, supported network, and continues to provide after-sales support.",
+    cta: { label: "View Case Study", href: "/case-study/karwan-e-hayat" },
   },
 ];
 
@@ -138,10 +139,10 @@ const faq: [string, string][] = [
     "Can Comtech Associates connect and secure our branch network?",
     "Yes. Fortinet Secure SD-WAN links branches over encrypted, centrally managed connections, as deployed for Karakoram Bank.",
   ],
-  [
-    "Does Comtech Associates provide ongoing support after a project ends?",
-    "Yes. Managed IT, monitoring, and after-sales support continue after go-live.",
-  ],
+  // [
+  //   "Does Comtech Associates provide ongoing support after a project ends?",
+  //   "Yes. Managed IT, monitoring, and after-sales support continue after go-live.",
+  // ],
 ];
 
 const related = [

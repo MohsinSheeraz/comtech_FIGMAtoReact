@@ -57,15 +57,17 @@ export const events = [
 ];
 
 export const summit = {
-  pill: "Event recap | Vancouver, Canada | 26–28 October 2026",
+  pill: "EVENT HIGHLIGHTS | VANCOUVER | 26 TO 28 OCTOBER 2026",
   title: "Comtech Associates at Cisco Partner Summit 2026",
   lead: "Farooq Zaheer, CEO of Comtech Associates, joined Cisco’s global partner community in Vancouver for three days of strategy, product direction and partner conversations.",
-  text: "The 26–28 October summit brought Cisco’s partner community together for conversations about strategy, product direction, partner growth, security, networking, and AI.",
+  text: "",
 
   about: {
-    label: "Event Recap",
-    title: "A gathering of Cisco’s global partner community",
-    text: "Cisco Partner Summit was an invitation-only gathering for Cisco’s global partner community. The 2026 programme focused on go-to-market priorities, partner profitability and growth, the Cisco 360 Partner Program, and the One Cisco Platform’s role in the AI era.",
+    label: "THE SUMMIT",
+    title: "Where Cisco’s Partners Meet",
+    text: "Cisco Partner Summit is an invitation-only gathering of Cisco’s global partner community. The 2026 agenda centered on go-to-market priorities, partner profitability, the Cisco 360 Partner Program, and the One Cisco platform in the AI era.",
+    partner:
+      "Comtech Associates attended as a Cisco partner across Networking, Security, Services, and Cloud and AI Infrastructure.",
     facts: [
       { date: "26 and 27 October", label: "Global keynotes" },
       {
@@ -91,9 +93,23 @@ export const summit = {
   },
 
   schedule: {
-    label: "Programme Highlights",
-    title: "Three days of partner conversations",
-    sub: "The published programme covered leadership, security, networking, cloud, AI, and partner growth.",
+    label: "FAROOQ’S SUMMIT",
+    title: "Summit Highlights, Day by Day",
+    sub: "Highlights from the published programme in Vancouver.",
+    highlights: [
+      {
+        title: "Day 1 | 26 October",
+        text: "The programme included the Leadership Intelligence Circle and an evening dinner with Cisco’s Gulf and Levant partner community.",
+      },
+      {
+        title: "Day 2 | 27 October",
+        text: "Sessions covered security and network modernization, Cisco Cloud Control, the Innovation Exchange, Cisco 360, and the METAC Partner Summit Award Ceremony.",
+      },
+      {
+        title: "Day 3 | 28 October",
+        text: "The programme featured partner growth with Splunk, Solutions Showcase and Cisco Store tours, Partner Exchange, Women In Channels, and the EMEA Celebration.",
+      },
+    ],
     days: [
       {
         tab: "Monday 26 October",
@@ -273,41 +289,29 @@ export const summit = {
   },
 
   topics: {
-    label: "Summit Themes",
-    title: "Six themes that shaped the conversations",
-    sub: "The summit agenda connected partner strategy with practical technology and customer priorities.",
+    label: "TAKEAWAYS",
+    title: "What Comtech Associates Brought to the Conversation",
+    sub: "",
     items: [
       {
-        title: "Cisco’s AI-Era Platform, Seen From Pakistan",
-        text: "What One Cisco and the Cisco 360 Partner Program meant for a partner serving an emerging market.",
+        title: "Securing regulated industries",
+        text: "Pakistan’s banks and regulated sectors were preparing for new cybersecurity expectations, including the State Bank’s Cyber Shield strategy.",
       },
       {
-        title: "Securing Regulated Industries",
-        text: "How Pakistani banks and other regulated sectors were preparing for the State Bank’s Cyber Shield strategy and the national push for security operations centers.",
+        title: "Enterprise data centers",
+        text: "Comtech Associates brought experience delivering Cisco ACI data center and disaster recovery projects for a leading financial institution.",
       },
       {
-        title: "From SMB Partner To Integrator",
-        text: "What it took to grow a Cisco partnership, one credential at a time.",
-      },
-      {
-        title: "The Data Center That Cannot Go Down",
-        text: "Lessons from deploying Cisco ACI and a disaster recovery migration for a Pakistani bank.",
-      },
-      {
-        title: "The Network As A Business Decision",
-        text: "The summit put Wi-Fi 7 and network refresh planning on the boardroom agenda, not just in the server room.",
-      },
-      {
-        title: "Pakistan’s Place In A Global Partner Ecosystem",
-        text: "What a Pakistani integrator brought to Cisco’s worldwide partner community, and what it took home.",
+        title: "Pakistan in a global ecosystem",
+        text: "The perspective of a Pakistani integrator within Cisco’s worldwide partner community.",
       },
     ],
   },
 
   company: {
-    label: "Why Comtech Associates",
-    title: "The Company Behind The CEO",
-    text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, and managed IT services to banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 1000+ projects, and offices in Karachi, Islamabad, Lahore, and Quetta.",
+    label: "ABOUT",
+    title: "About Comtech Associates",
+    text: "Comtech Associates is an enterprise IT solutions partner delivering networking, cybersecurity, data center and cloud, managed IT and software solutions through leading technology partnerships.",
     image: "/images/CiscoSummitCompany.png",
     imageCaption: "Enterprise networking. Security. Infrastructure.",
     delivers: [

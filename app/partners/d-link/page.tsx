@@ -30,7 +30,7 @@ const data: PartnerDetailData = {
   intro: {
     title: <>Reliable, innovative and built around your success.</>,
     paragraphs: [
-      "With more than a decade of experience in IT supply and integration, Comtech Associates works with D-Link to deliver networking you can rely on. Every D-Link product we deliver is genuine, performance tested and backed by the manufacturer’s warranty.",
+      "With more than a decade of experience in IT supply and integration, Comtech Associates works with D-Link to deliver networking you can rely on. Every D-Link product we deliver is genuine and backed by the manufacturer’s warranty.",
       "Our certified professionals work with D-Link’s regional support teams on consultation, network design, deployment and maintenance.",
     ],
     tagline: "Secure office networks. Campus Wi-Fi. Smart surveillance.",
@@ -92,7 +92,7 @@ const data: PartnerDetailData = {
     items: [
       {
         title: "Genuine and warrantied",
-        text: "Every product is genuine, performance tested and backed by manufacturer warranty.",
+        text: "Every product is genuine and backed by manufacturer warranty.",
       },
       {
         title: "Certified technical experts",
@@ -139,7 +139,7 @@ const data: PartnerDetailData = {
   faq: {
     title: "Buying D-Link? Read this first.",
     items: [
-      ["How do we know the products are genuine?", "Comtech Associates states that every D-Link product it delivers is genuine, performance tested and backed by manufacturer warranties."],
+      ["How do we know the products are genuine?", "Comtech Associates states that every D-Link product it delivers is genuine and backed by manufacturer warranties."],
       ["What can D-Link do beyond switches?", "Routers and access points for indoor and outdoor Wi-Fi, CCTV and IP cameras, NAS storage, and network accessories."],
       ["Can you handle the cabling too?", "Yes. Structured cabling is part of what Comtech Associates delivers alongside D-Link equipment."],
       ["Who plans the network?", "Comtech Associates’ certified professionals handle consultation, network design, deployment and maintenance, working with D-Link’s regional support teams."],

@@ -65,7 +65,7 @@ export default function Awards() {
         title={<>Awards and Recognition</>}
         text="Comtech Associates has received recognition from Cisco and Fortinet since 2024, including five Cisco awards in 2026, as well as One Cisco Partner of the Year at Cisco Partner Summit 2026 in Vancouver."
         primary="Connect with Us"
-        secondary="Explore our Services"
+        // secondary="Explore our Services"
       />
 
       {/* Vancouver */}

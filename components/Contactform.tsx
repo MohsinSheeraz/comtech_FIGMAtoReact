@@ -265,7 +265,7 @@ export function ContactForm() {
         </div>
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-email">
-            Email Address (required)
+            Business Email (required)
           </label>
           <input
             className={field}
@@ -288,7 +288,7 @@ export function ContactForm() {
         </div>
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-phone">
-            Phone number
+            Contact Number (with country code)
           </label>
           <input
             className={field}
@@ -384,7 +384,7 @@ export function ContactForm() {
         {/* custom chevron, native select keeps it accessible on mobile */}
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-service">
-            Service of interest
+            Solution of interest (Describe your requirement)
           </label>
           <div className="relative">
             <select

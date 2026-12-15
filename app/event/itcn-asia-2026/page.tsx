@@ -105,8 +105,8 @@ export default function ItcnAsia() {
         compactTitle
         title="Comtech Associates at ITCN Asia 2026"
         text="Comtech Associates took part in the 28th ITCN Asia at Expo Centre Karachi as Silver Sponsor with Cisco, presenting its networking, cybersecurity, data center and IT infrastructure solutions."
-        href="/events"
-        buttonLabel="View Event Gallery"
+        // href="/events"
+        // buttonLabel="View Event Gallery"
       />
 
       <div

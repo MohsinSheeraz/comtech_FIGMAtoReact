@@ -39,6 +39,8 @@ export const partnerTabs: PartnerTab[] = [
         slug: "ubiquiti",
         name: "Ubiquiti",
         logo: "/images/uniquitiLogo.png",
+        cardLogo: "/images/ubiquiti_highquality.png",
+        logoSize: "wide",
         text: "Authorized Partner. UniFi networking, wireless access points, switching, gateways and network management.",
         buttonText: "Explore Ubiquiti Solutions",
       },
@@ -102,9 +104,9 @@ export const partnerTabs: PartnerTab[] = [
     partners: [
       {
         slug: "hpe",
-        name: "HPE",
+        name: "HPE Aruba Networking",
         logo: "/images/partner-logos/hpe-wordmark.svg",
-        text: "Authorized Partner. ProLiant servers, Alletra storage and GreenLake hybrid cloud infrastructure.",
+        text: "Authorized Partner. Campus and branch wireless and switching, managed through Aruba Central.",
         buttonText: "Explore HPE Solutions",
       },
       {

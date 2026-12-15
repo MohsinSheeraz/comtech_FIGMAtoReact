@@ -10,16 +10,17 @@ export function NumberedCards({
   interactive?: boolean;
 }) {
   return (
-    <div className="mx-auto grid max-w-[1440px] gap-6 md:grid-cols-2 lg:gap-x-[46px] lg:gap-y-[48px]">
+<div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-6 md:grid-cols-2 lg:gap-x-[46px] lg:gap-y-[48px]">
       {items.map((it, i) => (
-        <GlowCard
-          key={it.title}
-          className={
-            interactive
-              ? `service-reason-card ${i === 0 ? "is-active" : ""}`
-              : ""
-          }
-        >
+       <GlowCard
+  key={it.title}
+  className={[
+    interactive ? `service-reason-card ${i === 0 ? "is-active" : ""}` : "",
+    items.length % 2 !== 0 && i === items.length - 1
+      ? "md:col-span-2 md:w-[calc(50%-12px)] md:justify-self-center lg:w-[calc(50%-23px)]"
+      : "",
+  ].join(" ")}
+>
           <div className="absolute right-[24px] top-[22px] flex h-[50px] w-[50px] items-center justify-center rounded-full bg-[#6739DC] text-[22px] text-white md:h-[68px] md:w-[68px] lg:right-[34px] lg:top-[32px]">
             {String(i + 1).padStart(2, "0")}
           </div>

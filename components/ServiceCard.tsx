@@ -35,8 +35,12 @@ export const ServiceCard = ({
       </ul>
     )}
     <div className="row mt-3!">
-      <Btn className="btn" v="o" href={href}>
-        Explore Service
+      <Btn
+        className="btn h-auto! min-h-[46px] max-w-full whitespace-normal! px-3! py-2! leading-tight!"
+        v="o"
+        href={href}
+      >
+        Explore {t}
       </Btn>
     </div>
     <div className="relative mt-3! aspect-[384/208] w-full overflow-hidden rounded-[30px]">
@@ -54,8 +58,10 @@ export const ServiceCard = ({
 type StatementCardProps = {
   className?: string;
   heading?: ReactNode;
+  headingClassName?: string;
   subheading?: ReactNode;
   description?: ReactNode;
+  descriptionClassName?: string;
   ctaHref?: string;
   ctaLabel?: ReactNode;
 };
@@ -66,38 +72,44 @@ const DEFAULT_STATEMENT =
 export const StatementCard = ({
   className = "",
   heading = DEFAULT_STATEMENT,
+  headingClassName,
   subheading,
   description,
-  ctaHref = "/contact-us",
-  ctaLabel = "Connect with Us",
+  descriptionClassName,
+  ctaHref,
+  ctaLabel,
 }: StatementCardProps) => (
-  /* Phones: height follows the content with even 24px padding. The fixed h-96 + 40px padding
-     is for the desktop grid; on a phone the text is taller than 384px, so it ate the
-     top/bottom padding and left the button touching the card edge. */
+
   <article
     className={`h-96 p-10! gap-5! card svc fill relative! overflow-hidden! isolate! flex flex-col justify-items-center max-md:h-auto max-md:gap-4! max-md:p-6! ${className}`}
   >
     <LiquidBg />
-    <h2 className="relative z-10 text-2xl max-md:text-[22px] max-md:leading-[30px]">
+    <h2
+      className={`relative z-10 ${headingClassName ?? "text-[28px] max-md:text-[22px] max-md:leading-[30px]"}`}
+    >
       {heading}
     </h2>
     {subheading && (
-      <p className="relative z-10 flex-none! -mt-2 text-[18px]! leading-[28px]! font-medium! text-white/90">
+      <p className="relative z-10 flex-none! -mt-2 text-lg! leading-[28px]! font-medium! text-white">
         {subheading}
       </p>
     )}
     {description && (
-      <p className="relative z-10 flex-none! max-w-[520px] text-[16px]! leading-[26px]! text-white/75">
+      <p
+        className={`relative z-10 flex-none! max-w-[520px] font-medium leading-[26px]! text-white/75 ${descriptionClassName ?? "text-lg"}`}
+      >
         {description}
       </p>
     )}
-    <div className="relative z-10 mt-auto max-md:pt-2">
-      <Btn
-        className="bg-white! text-gray-700! hover:bg-[var(--g)]! hover:text-white!"
-        href={ctaHref}
-      >
-        {ctaLabel}
-      </Btn>
-    </div>
+    {ctaHref && ctaLabel && (
+      <div className="relative z-10 mt-auto max-md:pt-2">
+        <Btn
+          className="bg-white! text-gray-700! hover:bg-[var(--g)]! hover:text-white!"
+          href={ctaHref}
+        >
+          {ctaLabel}
+        </Btn>
+      </div>
+    )}
   </article>
 );

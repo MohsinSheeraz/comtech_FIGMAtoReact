@@ -4,7 +4,9 @@
 export const hero = {
   title: (
     <>
-      Advancing Pakistan’s Digital Future<br />as a Cisco  
+      Advancing Pakistan’s Digital Future
+      <br />
+      as a Cisco
     </>
   ),
   text: "15 certified technology partnerships, one accountable team designing, deploying and supporting all of it.",
@@ -18,15 +20,25 @@ const credentialsText =
 export const credentials = {
   title: "Credentials That Set Us Apart",
   image: "/images/partners/credentials.webp",
-  imageAlt: "Business professionals shaking hands in front of a global network overlay",
+  imageAlt:
+    "Business professionals shaking hands in front of a global network overlay",
   blocks: [
-    { heading: "Why the Partner Behind the Product Matters", text: credentialsText },
-    { heading: "Why the Partner Behind the Product Matters", text: credentialsText },
+    {
+      heading: "Why the Partner Behind the Product Matters",
+      text: credentialsText,
+    },
+    {
+      heading: "Why the Partner Behind the Product Matters",
+      text: credentialsText,
+    },
   ],
 };
 
+// const sectionIntro =
+//   "As a certified Cisco partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7. We serve enterprises in four major cities, backed by certified engineers.";
+
 const sectionIntro =
-  "As a certified Cisco partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7. We serve enterprises in four major cities, backed by certified engineers, not a reseller who ships hardware and disappears.";
+  "As a certified Cisco partner, Comtech Associates designs, deploys, and monitors the network infrastructure banks, hospitals, and manufacturers depend on, 24/7. We serve enterprises, backed by certified engineers.";
 
 const cardText =
   "Centrally managed, secure connectivity between multiple offices or branches, replacing costly point-to-point links with something more resilient and far easier to monitor as you add locations.";
@@ -35,7 +47,11 @@ export const deliver = {
   title: "What We Deliver",
   intro: sectionIntro,
   // Placeholder titles/text exactly as in the design — replace with real copy.
-  cards: Array.from({ length: 6 }, (_, i) => ({ id: i + 1, title: "Cisco", text: cardText })),
+  cards: Array.from({ length: 6 }, (_, i) => ({
+    id: i + 1,
+    title: "Cisco",
+    text: cardText,
+  })),
 };
 
 const textA =
@@ -52,12 +68,48 @@ export const products = {
   items: [
     // NOTE: only 5 product images were supplied. The switch stack image was not
     // uploaded, so Switches temporarily reuses the stack image used by Firewalls.
-    { id: "switches", title: "Cisco Switches", text: textA, image: "/images/partners/firewall-stack.png", alt: "Cisco switches" },
-    { id: "routers", title: "Routers", text: textB, image: "/images/partners/router.png", alt: "Cisco router" },
-    { id: "wireless", title: "Wireless Access Points", text: textC, image: "/images/partners/access-point.png", alt: "Cisco wireless access point" },
-    { id: "firewalls", title: "Firewalls", text: textA, image: "/images/partners/firewall-stack.png", alt: "Cisco firewalls" },
-    { id: "servers", title: "Servers", text: textB, image: "/images/partners/server.png", alt: "Server racks" },
-    { id: "phones", title: "IP Phones", text: textC, image: "/images/partners/ip-phone.png", alt: "Cisco IP phone" },
+    {
+      id: "switches",
+      title: "Cisco Switches",
+      text: textA,
+      image: "/images/partners/firewall-stack.png",
+      alt: "Cisco switches",
+    },
+    {
+      id: "routers",
+      title: "Routers",
+      text: textB,
+      image: "/images/partners/router.png",
+      alt: "Cisco router",
+    },
+    {
+      id: "wireless",
+      title: "Wireless Access Points",
+      text: textC,
+      image: "/images/partners/access-point.png",
+      alt: "Cisco wireless access point",
+    },
+    {
+      id: "firewalls",
+      title: "Firewalls",
+      text: textA,
+      image: "/images/partners/firewall-stack.png",
+      alt: "Cisco firewalls",
+    },
+    {
+      id: "servers",
+      title: "Servers",
+      text: textB,
+      image: "/images/partners/server.png",
+      alt: "Server racks",
+    },
+    {
+      id: "phones",
+      title: "IP Phones",
+      text: textC,
+      image: "/images/partners/ip-phone.png",
+      alt: "Cisco IP phone",
+    },
   ],
 };
 
@@ -86,8 +138,14 @@ export const faq = {
       q: "Does Comtech Associates work with small and mid-size businesses, or only large enterprises?",
       a: "Placeholder answer — replace with the final copy.",
     },
-    { q: "Does Comtech Associates serve clients outside Karachi?", a: "Placeholder answer — replace with the final copy." },
-    { q: "How do I get started with Comtech Associates?", a: "Placeholder answer — replace with the final copy." },
+    {
+      q: "Does Comtech Associates serve clients outside Karachi?",
+      a: "Placeholder answer — replace with the final copy.",
+    },
+    {
+      q: "How do I get started with Comtech Associates?",
+      a: "Placeholder answer — replace with the final copy.",
+    },
   ],
 };
 

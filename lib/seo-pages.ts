@@ -51,7 +51,7 @@ const staticPages: SeoPage[] = [
   {
     path: "/events/cisco-partner-summit-2026",
     label: "Events › Cisco Partner Summit 2026",
-    title: "Cisco Partner Summit 2026 Highlights | Comtech Associates",
+    title: "Cisco Partner Summit 2026 Highlights | Comtech",
     description:
       "Highlights from Cisco Partner Summit 2026 in Vancouver, where Comtech Associates CEO Farooq Zaheer joined Cisco’s global partner community.",
     aliases: ["/event/cisco-partner-summit-2026"],
@@ -67,9 +67,9 @@ const staticPages: SeoPage[] = [
   {
     path: "/events/gitex-global-2026",
     label: "Events › GITEX Global 2026",
-    title: "Meet Comtech Associates at GITEX Global 2026 | Dubai",
+    title: "Comtech Associates Attended GITEX Global 2026 | Dubai",
     description:
-      "Comtech Associates is attending GITEX Global 2026 in Dubai, 8 to 11 December. Book a meeting with CEO Muhammad Farooq Zaheer.",
+      "Comtech Associates attended GITEX Global 2026 in Dubai, 8 to 11 December. CEO Muhammad Farooq Zaheer met customers and partners.",
     aliases: ["/event/gitex-global-2026"],
   },
   {

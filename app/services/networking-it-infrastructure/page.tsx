@@ -331,10 +331,8 @@ export default function Networking() {
         />
 
         <section className="wrap sec mt-40!">
-          <h2 className={`${H2} mx-auto max-w-[760px] text-center`}>
-            Why Enterprises Trust Comtech Associates{" "}
-            <br />
-            With Their Network
+          <h2 className={`${H2} max-w-[900px] text-center! mx-auto`}>
+            Why Enterprises Trust Comtech Associates With Their Network
           </h2>
           <div className="mt-14 grid gap-6 md:grid-cols-2 min-[1101px]:grid-cols-4">
             {trust.map(([title, text]) => (

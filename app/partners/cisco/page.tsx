@@ -170,7 +170,7 @@ const credentials2nd: CredentialsData = {
   ],
   hint: "Click any option to see its details.",
   locatorLabel: "Verify on Cisco Partner Locator",
-  locatorHref: "https://www.cisco.com/go/partnerlocator",
+  locatorHref: "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp#/NzgzNDQ0@MTM2NTYwODk5@RU4=",
 };
 
 // DeliverStage places these 6 at fixed Figma positions: 1 2 / 3 4 / 5 6

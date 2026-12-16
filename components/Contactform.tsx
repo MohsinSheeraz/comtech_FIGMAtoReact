@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Link from "next/link";
 import {
   InlineFieldError,
   type FormFieldErrors,
@@ -132,10 +133,18 @@ const pakistanCities = [
   "Ziarat",
 ];
 
+const privacyAcknowledgementRule: FormFieldRule = {
+  name: "privacyAcknowledgement",
+  label: "privacy acknowledgement",
+  required: true,
+  type: "checkbox",
+};
+
 const validationRules: FormFieldRule[] = [
   { name: "fullName", label: "full name", required: true },
   { name: "email", label: "email address", required: true, type: "email" },
   { name: "phone", label: "phone number", required: true },
+  privacyAcknowledgementRule,
 ];
 
 export function ContactForm() {
@@ -430,6 +439,53 @@ export function ContactForm() {
             name="message"
             id="contact-message"
             placeholder="e.g. We need help securing our business network."
+          />
+        </div>
+      </div>
+
+      <div className="mt-6 flex items-start gap-3">
+        <input
+          className="mt-1 size-4 shrink-0 cursor-pointer accent-[#7950e2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7950e2]"
+          type="checkbox"
+          name="privacyAcknowledgement"
+          id="contact-privacyAcknowledgement"
+          value="yes"
+          aria-invalid={Boolean(errors.privacyAcknowledgement)}
+          aria-describedby={
+            errors.privacyAcknowledgement
+              ? "contact-privacyAcknowledgement-error"
+              : undefined
+          }
+          onChange={(e) => {
+            const control = e.currentTarget;
+            setErrors((current) =>
+              updateFieldError(
+                current,
+                control,
+                privacyAcknowledgementRule,
+              ),
+            );
+          }}
+          required
+        />
+        <div className="text-[14px] leading-6 text-white/80">
+          <label
+            className="font-medium text-white"
+            htmlFor="contact-privacyAcknowledgement"
+          >
+            Privacy acknowledgement*:
+          </label>{" "}
+          I have read the{" "}
+          <Link
+            className="font-semibold text-violet-200 underline underline-offset-2 hover:text-white"
+            href="/privacy-policy"
+          >
+            privacy notice
+          </Link>{" "}
+          and agree to the processing of my enquiry.
+          <InlineFieldError
+            id="contact-privacyAcknowledgement-error"
+            message={errors.privacyAcknowledgement}
           />
         </div>
       </div>

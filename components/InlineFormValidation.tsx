@@ -4,7 +4,7 @@ export type FormFieldRule = {
   name: string;
   label: string;
   required?: boolean;
-  type?: "email";
+  type?: "email" | "checkbox";
 };
 
 export type FormFieldErrors = Record<string, string>;
@@ -24,6 +24,16 @@ export function getFieldError(
   control: FormControl,
   rule: FormFieldRule,
 ): string | undefined {
+  if (rule.type === "checkbox") {
+    if (!(control instanceof HTMLInputElement) || control.type !== "checkbox") {
+      throw new Error(`Form field "${rule.name}" must be a checkbox.`);
+    }
+    if (rule.required && !control.checked) {
+      return "Please acknowledge the privacy notice to continue.";
+    }
+    return;
+  }
+
   const value = control.value.trim();
   if (rule.required && !value) {
     return `Please enter your ${rule.label}.`;

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Btn } from "@/components/Button";
 import { Hero } from "@/components/Hero";
+import type { HeroSlide } from "@/components/HeroCarousel";
 import { PageGlows } from "@/components/Glow";
 import { SecHead } from "@/components/SecHead";
 import { Stats } from "@/components/Stats";
@@ -208,19 +209,39 @@ const homeServices = services.map((service) => ({
   ...(homeServiceCopy[service.href] ?? {}),
 }));
 
+// Home hero. Edit the slides here. The main CTA (below, in <Hero>) is the same on every slide.
+// title: "\n" = line break, {curly braces} = purple highlight.
+const homeHeroSlides: HeroSlide[] = [
+  {
+    title: "Networking, Cybersecurity,\n{Cloud AI & Data Centers}",
+    text: "Comtech Associates brings together leading technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions for organizations worldwide. From consulting and procurement to implementation, integration and ongoing support, we help enterprises build secure, reliable and future-ready IT environments through one trusted partner.",
+    secondary: "Meet Our Technology Partners",
+    secondaryHref: "/partners",
+  },
+  {
+    title: "Four Cisco Partner Categories.\n{One Trusted Team.}",
+    text: "Comtech Associates is a Cisco partner across Networking, Security, Services, and Cloud and AI Infrastructure, with competencies including Extended Detection and Response. One team to design, deploy and support your Cisco environment.",
+    secondary: "Explore Cisco Solutions",
+    secondaryHref: "/partners/cisco",
+  },
+  {
+    title: "ITCN Asia 2026\n{Highlights}",
+    text: "Comtech Associates took part in the 28th ITCN Asia as Silver Sponsor with Cisco, presenting networking, cybersecurity and data center solutions at Expo Centre Karachi, 22 to 24 September 2026.",
+    secondary: "View Event Highlights",
+    secondaryHref: "/events",
+  },
+];
+
 export default function Home() {
   return (
     <main>
       <PageGlows />
       <Hero
         eyebrow="ENTERPRISE IT SOLUTIONS"
-        // title="Your Go-To Enterprise IT Solutions Partner"
-        title="Networking, Cybersecurity, Cloud AI & Data Centers"
-        text="Comtech Associates brings together leading technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions for organizations worldwide. From consulting and procurement to implementation, integration and ongoing support, we help enterprises build secure, reliable and future-ready IT environments through one trusted partner."
+        title={homeHeroSlides[0].title.replace(/[{}]/g, "").replace("\n", " ")}
         primary="Talk to Our Solutions Team"
-        secondary="Meet Our Technology Partners"
-        secondaryHref="/partners"
-        globe
+        primaryHref="/contact-us"
+        slides={homeHeroSlides}
       />
 
       <section className="wrap mt-8!">
@@ -621,6 +642,37 @@ export default function Home() {
       <div>
         <TechnologySection />
       </div>
+
+      <section className="wrap sec mt-16!">
+        <SecHead
+          className="mb-4!"
+          eyebrow="CUSTOMER SUCCESS"
+          title="Proven in Enterprise Banking"
+          sub="Comtech Associates delivered a Cisco ACI data center deployment with a disaster recovery network migration for BankIslami."
+        />
+        <div className="card gborder-new mx-auto max-w-5xl rounded-[28px] bg-[#100a1b]/90 p-8 text-center sm:p-10 md:p-12">
+          <p className="text-center font-medium text-white">
+            Comtech Associates deployed Fortinet Secure SD-WAN for Karakoram
+            Bank (KCBL), linking branch locations over encrypted connections.
+          </p>
+          <ul className="mt-5 list-none space-y-3 p-0 text-base leading-7 text-white/75 sm:text-lg sm:leading-8">
+            <li>
+              <strong className="text-white">Customer challenge:</strong> data
+              center infrastructure required modernization and improved
+              operational visibility.
+            </li>
+            <li>
+              <strong className="text-white">Technology solution:</strong>{" "}
+              Cisco Application Centric Infrastructure (ACI) deployment with a
+              disaster recovery network migration.
+            </li>
+            <li>
+              <strong className="text-white">Business outcomes:</strong> [add
+              approved implementation results and measurable benefits.]
+            </li>
+          </ul>
+        </div>
+      </section>
 
       <CtaPanel
         title="Let’s Build the Right Technology Solution"

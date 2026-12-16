@@ -56,6 +56,12 @@ function parseSubmission(
     const email = readText(fields, "email", 254, true);
     const company = readText(fields, "company", 200);
     const phone = readText(fields, "phone", 40, true);
+    const privacyAcknowledgement = readText(
+      fields,
+      "privacyAcknowledgement",
+      10,
+      true,
+    );
     const country = readText(fields, "country", 120);
     const city = readText(fields, "city", 120);
     const service = readText(fields, "service", 120);
@@ -65,6 +71,7 @@ function parseSubmission(
       email === null ||
       company === null ||
       phone === null ||
+      privacyAcknowledgement !== "yes" ||
       country === null ||
       city === null ||
       service === null ||
@@ -82,6 +89,7 @@ function parseSubmission(
         `Company: ${company || "(not provided)"}`,
         `Email: ${email}`,
         `Phone: ${phone}`,
+        "Privacy acknowledgement: Yes",
         `Country: ${country || "(not provided)"}`,
         `City: ${city || "(not provided)"}`,
         `Service: ${service || "(not provided)"}`,

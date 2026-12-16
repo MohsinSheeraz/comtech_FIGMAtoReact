@@ -90,7 +90,7 @@ const data: PartnerDetailData = {
       { big: "Huawei Enterprise Business Partner", small: "Program" },
       { big: "Authorized Reseller", small: "Partner status" },
       { big: "Pakistan", small: "Territory" },
-      { big: "14 Jan 2026", small: "Valid through" },
+      // { big: "14 Jan 2026", small: "Valid through" },
     ],
     // badge: {
     //   src: "/images/partner-logos/fortinet-advanced-partner-badge.png",

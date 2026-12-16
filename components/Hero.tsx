@@ -1,6 +1,7 @@
 import { Btn } from "@/components/Button";
 import { HeroLogos } from "@/components/HeroLogos";
 import { DeferredGlobe } from "@/components/three/DeferredGlobe";
+import { HeroCarousel, type HeroSlide } from "@/components/HeroCarousel";
 import type { ReactNode } from "react";
 
 const LAYOUT_CLASS = /^(?:[^:\s]+:)*!?(?:p|pt|pb|py|mt|h|min-h)-/;
@@ -21,6 +22,7 @@ export const Hero = ({
   secondary,
   secondaryHref = "/services",
   secondaryDownload,
+  slides,
   globe,
   logos = true,
   className,
@@ -35,6 +37,7 @@ export const Hero = ({
   secondary?: string;
   secondaryHref?: string;
   secondaryDownload?: string;
+  slides?: HeroSlide[];
   globe?: boolean;
   logos?: boolean;
   className?: string;
@@ -61,33 +64,43 @@ export const Hero = ({
       </p>
     )}
 
-    <h1 className="text-[42px] leading-[49px] md:text-[64px] py-5 md:py-auto font-medium tracking-tighter md:leading-[75px]">
-      {title}
-    </h1>
-    {text && (
-      <p className="body mt-5! text-[18px]! font-normal! tracking-tighter! leading-[31px]">
-        {text}
-      </p>
+    {slides ? (
+      <HeroCarousel
+        slides={slides}
+        primary={primary}
+        primaryHref={primaryHref}
+      />
+    ) : (
+      <>
+        <h1 className="text-[42px] leading-[49px] md:text-[64px] py-5 md:py-auto font-medium tracking-tighter md:leading-[75px]">
+          {title}
+        </h1>
+        {text && (
+          <p className="body mt-5! text-[18px]! font-normal! tracking-tighter! leading-[31px]">
+            {text}
+          </p>
+        )}
+        <div className="row" style={{ marginTop: globe ? 24 : 0 }}>
+          <Btn href={primaryHref}>{primary}</Btn>
+          {secondary && (
+            secondaryDownload ? (
+              <a
+                className="btn o hidden! lg:flex!"
+                href={secondaryHref}
+                download={secondaryDownload}
+                title="Action"
+              >
+                {secondary}
+              </a>
+            ) : (
+              <Btn className="hidden! lg:flex!" v="o" href={secondaryHref}>
+                {secondary}
+              </Btn>
+            )
+          )}
+        </div>
+      </>
     )}
-    <div className="row" style={{ marginTop: globe ? 24 : 0 }}>
-      <Btn href={primaryHref}>{primary}</Btn>
-      {secondary && (
-        secondaryDownload ? (
-          <a
-            className="btn o hidden! lg:flex!"
-            href={secondaryHref}
-            download={secondaryDownload}
-            title="Action"
-          >
-            {secondary}
-          </a>
-        ) : (
-          <Btn className="hidden! lg:flex!" v="o" href={secondaryHref}>
-            {secondary}
-          </Btn>
-        )
-      )}
-    </div>
     {globe && (
       <DeferredGlobe
         className="globe max-sm:hidden [mask-image:linear-gradient(to_bottom,#000_45%,transparent)]"

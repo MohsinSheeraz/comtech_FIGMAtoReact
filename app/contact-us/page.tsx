@@ -137,7 +137,44 @@ export default function Contact() {
             </div>
           </div>
 
-          <ContactForm />
+          <div className="space-y-6">
+            <ContactForm />
+            <section
+              aria-labelledby="contact-follow-heading"
+              className="card gborder-new rounded-[30px] p-6 sm:p-8"
+            >
+              <p className="text-[11px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
+                Stay Connected
+              </p>
+              <h2
+                id="contact-follow-heading"
+                className="mt-2 text-[24px] font-medium leading-[32px] tracking-tight text-white"
+              >
+                Follow Comtech Associates
+              </h2>
+              <p className="mt-2 text-[15px] leading-6 text-white/75">
+                Follow our channels for company news, events, and updates from
+                our team.
+              </p>
+              <div className="mt-5 grid gap-3 sm:grid-cols-3">
+                {socials.map(({ label, Icon, href }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-3 py-3 text-sm font-medium text-white/85 transition-colors hover:border-[#7950e2] hover:bg-[#6739DD]/15 hover:text-white"
+                  >
+                    <Icon size={16} aria-hidden="true" />
+                    <span>{label}</span>
+                    <span aria-hidden="true" className="text-white/50">
+                      ↗
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </section>
+          </div>
         </div>
       </section>
       {/* full-width office map, tinted to sit on the dark theme */}

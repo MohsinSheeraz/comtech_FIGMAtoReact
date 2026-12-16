@@ -129,7 +129,7 @@ const data: PartnerDetailData = {
     sub: "Three assurances behind every order.",
     stats: [
       { big: "Authorized", small: "D-Link partner" },
-      { big: "100%", small: "genuine, performance-tested products" },
+      // { big: "100%", small: "genuine, performance-tested products" },
       {
         big: "4",
         small: "D-Link product lines we deliver",

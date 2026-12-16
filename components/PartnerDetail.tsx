@@ -332,8 +332,16 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
             <Container className="">
               <SectionHeading>{d.status.title}</SectionHeading>
               <SectionIntro intro={d.status.sub} className="mt-4 lg:mt-[20px]" />
-              <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px]">
-                <div className="grid gap-[10px] md:grid-cols-3 p-4">
+              <div
+                className={`mx-auto mt-10 w-full rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px] ${
+                  d.status.stats.length === 2 ? "max-w-[700px]" : ""
+                }`}
+              >
+                <div
+                  className={`grid w-full gap-[10px] p-4 ${
+                    d.status.stats.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"
+                  }`}
+                >
                   {d.status.stats.map((s) => (
                     <div
                       key={s.big + s.small}

@@ -18,7 +18,7 @@ type Props = {
 };
 
 /*
- * Horizontal logo strip that works by hand and on its own (hero logos + technology partners).
+ * Horizontal logo strip that works by hand (swipe, trackpad, mouse drag) and on its own (hero logos + technology partners).
  *
  * It used to be a CSS transform marquee inside `overflow: hidden`. On iPhone that meant:
  *   - "Reduce Motion" on  -> the animation is switched off, the strip is frozen on the first
@@ -105,6 +105,29 @@ export function LogoMarquee({
     const onPointerLeave = (e: PointerEvent) => {
       if (e.pointerType === "mouse") hovering = false;
     };
+    // Mouse drag (touch and trackpad already scroll natively). Treated like a touch: no drift, no re-centring.
+    let dragging = false;
+    let startX = 0;
+    let startLeft = 0;
+    const onPointerDown = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse" || e.button !== 0) return;
+      dragging = touching = true;
+      startX = e.clientX;
+      startLeft = el.scrollLeft;
+      el.setPointerCapture(e.pointerId);
+      el.style.cursor = "grabbing";
+    };
+    const onPointerMove = (e: PointerEvent) => {
+      if (dragging) el.scrollLeft = startLeft - (e.clientX - startX);
+    };
+    const onPointerUp = () => {
+      if (!dragging) return;
+      dragging = touching = false;
+      el.style.cursor = "";
+      holdUntil = performance.now() + RESUME_DELAY;
+      scheduleSettle();
+    };
+    const onDragStart = (e: Event) => e.preventDefault(); // no ghost image when dragging a logo
     const onResize = () => {
       half = el.scrollWidth / 2;
       keepInBand();
@@ -142,6 +165,11 @@ export function LogoMarquee({
     el.addEventListener("touchcancel", onTouchEnd, { passive: true });
     el.addEventListener("pointerenter", onPointerEnter);
     el.addEventListener("pointerleave", onPointerLeave);
+    el.addEventListener("pointerdown", onPointerDown);
+    el.addEventListener("pointermove", onPointerMove);
+    el.addEventListener("pointerup", onPointerUp);
+    el.addEventListener("pointercancel", onPointerUp);
+    el.addEventListener("dragstart", onDragStart);
     window.addEventListener("resize", onResize);
 
     return () => {
@@ -154,6 +182,11 @@ export function LogoMarquee({
       el.removeEventListener("touchcancel", onTouchEnd);
       el.removeEventListener("pointerenter", onPointerEnter);
       el.removeEventListener("pointerleave", onPointerLeave);
+      el.removeEventListener("pointerdown", onPointerDown);
+      el.removeEventListener("pointermove", onPointerMove);
+      el.removeEventListener("pointerup", onPointerUp);
+      el.removeEventListener("pointercancel", onPointerUp);
+      el.removeEventListener("dragstart", onDragStart);
       window.removeEventListener("resize", onResize);
     };
   }, [loopSeconds]);
@@ -167,7 +200,7 @@ export function LogoMarquee({
         data-logo-scroller
         role="group"
         aria-label={label}
-        className={`overflow-x-auto overflow-y-hidden overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${scrollerClassName}`}
+        className={`cursor-grab select-none overflow-x-auto overflow-y-hidden overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${scrollerClassName}`}
       >
         <div className="flex w-max items-center">{children}</div>
       </div>

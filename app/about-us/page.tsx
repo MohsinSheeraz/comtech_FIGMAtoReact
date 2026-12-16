@@ -79,8 +79,9 @@ export default function About() {
             </>
           }
           primary="Connect with Us"
-          secondary="Our Partners"
-          secondaryHref="/partners"
+          secondary="Download Company Profile"
+          secondaryHref="/documents/CA%20Magazine%20(Summer)_261020_202243.pdf"
+          secondaryDownload="CA Magazine (Summer)_261020_202243.pdf"
         />
 
         <section className="wrap w-full mt-6! sm:-mt-8!">
@@ -188,6 +189,8 @@ export default function About() {
               headingClassName="text-[30px] leading-[1.15] max-md:text-[26px] max-md:leading-[32px]"
               description="IP telephony, video conferencing and collaboration solutions."
               descriptionClassName="text-[20px]! leading-[30px]!"
+              ctaHref="/unified-communications"
+              ctaLabel="Explore Unified Communications"
             />
           </div>
         </section>

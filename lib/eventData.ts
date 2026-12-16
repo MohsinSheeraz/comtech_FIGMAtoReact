@@ -99,15 +99,15 @@ export const summit = {
     highlights: [
       {
         title: "Day 1 | 26 October",
-        text: "The programme included the Leadership Intelligence Circle and an evening dinner with Cisco’s Gulf and Levant partner community.",
+        text: "Leadership Intelligence Circle. Evening dinner with Cisco’s Gulf and Levant partner community.",
       },
       {
         title: "Day 2 | 27 October",
-        text: "Sessions covered security and network modernization, Cisco Cloud Control, the Innovation Exchange, Cisco 360, and the METAC Partner Summit Award Ceremony.",
+        text: "Sessions on security and network modernization, Cisco Cloud Control, the Innovation Exchange and Cisco 360. METAC Partner Summit Award Ceremony in the evening.",
       },
       {
         title: "Day 3 | 28 October",
-        text: "The programme featured partner growth with Splunk, Solutions Showcase and Cisco Store tours, Partner Exchange, Women In Channels, and the EMEA Celebration.",
+        text: "Partner growth with Splunk, Solutions Showcase and Cisco Store tours, the Partner Exchange, Women In Channels, and the EMEA Celebration.",
       },
     ],
     days: [
@@ -295,15 +295,15 @@ export const summit = {
     items: [
       {
         title: "Securing regulated industries",
-        text: "Pakistan’s banks and regulated sectors were preparing for new cybersecurity expectations, including the State Bank’s Cyber Shield strategy.",
+        text: "Pakistan’s banks and regulated sectors are preparing for new cybersecurity expectations, including the State Bank’s Cyber Shield strategy.",
       },
       {
         title: "Enterprise data centers",
-        text: "Comtech Associates brought experience delivering Cisco ACI data center and disaster recovery projects for a leading financial institution.",
+        text: "Experience delivering Cisco ACI data center and disaster recovery projects for a leading financial institution.",
       },
       {
         title: "Pakistan in a global ecosystem",
-        text: "The perspective of a Pakistani integrator within Cisco’s worldwide partner community.",
+        text: "What a Pakistani integrator brings to Cisco’s worldwide partner community.",
       },
     ],
   },

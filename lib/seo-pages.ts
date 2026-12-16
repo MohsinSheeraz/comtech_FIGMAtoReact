@@ -51,7 +51,7 @@ const staticPages: SeoPage[] = [
   {
     path: "/events/cisco-partner-summit-2026",
     label: "Events › Cisco Partner Summit 2026",
-    title: "Cisco Partner Summit 2026 Highlights | Comtech",
+    title: "Cisco Partner Summit 2026 Highlights | Comtech Associates",
     description:
       "Highlights from Cisco Partner Summit 2026 in Vancouver, where Comtech Associates CEO Farooq Zaheer joined Cisco’s global partner community.",
     aliases: ["/event/cisco-partner-summit-2026"],
@@ -162,6 +162,13 @@ const staticPages: SeoPage[] = [
     label: "Leadership",
     title: "Leadership | Comtech Associates",
     description: "Meet the leadership team behind Comtech Associates, an enterprise networking, cybersecurity and IT infrastructure partner.",
+  },
+  {
+    path: "/resources/unified-communications",
+    label: "Resources › Unified Communications",
+    title: "Unified Communications in Pakistan | Comtech Associates",
+    description:
+      "IP telephony, video conferencing and collaboration solutions from Comtech Associates, built on Cisco, Avaya, Poly and Grandstream.",
   },
   {
     path: "/awards",

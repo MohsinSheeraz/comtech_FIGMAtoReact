@@ -67,7 +67,7 @@ export default function CiscoPartnerSummit() {
                 key={highlight.title}
                 className="card gborder-new rounded-[24px]! p-7!"
               >
-                <h3 className="text-[21px] font-semibold leading-7 text-[#bba3ff]">
+                <h3 className="text-[21px] text-2xl leading-7 ">
                   {highlight.title}
                 </h3>
                 <span className="bar mt-4! mb-4!" />

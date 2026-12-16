@@ -102,6 +102,9 @@ export default function TermsAndConditionsPage() {
             These terms apply when you use Comtech Associates. Please read them,
             and contact us if anything is unclear.
           </p>
+          <p className="mt-4  text-white">
+            Effective Date: December 16, 2026
+          </p>
         </header>
 
         <TermsSection
@@ -191,6 +194,11 @@ export default function TermsAndConditionsPage() {
             </Link>
             .
           </p>
+          <p className="mt-4">
+            <Link className="text-violet-300 underline" href="/privacy-policy">
+              Read the Privacy Policy
+            </Link>
+          </p>
         </TermsSection>
 
         <TermsSection eyebrow="Governing law" title="Which laws apply.">
@@ -218,13 +226,6 @@ export default function TermsAndConditionsPage() {
           >
             Email info@comtech.net.pk
           </a>
-          <p className="mt-8 text-base text-white/75">
-            Also see our{" "}
-            <Link className="text-violet-300 underline" href="/privacy-policy">
-              Privacy Policy
-            </Link>
-            .
-          </p>
         </section>
       </div>
     </main>

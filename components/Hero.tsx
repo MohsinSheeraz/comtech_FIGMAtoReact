@@ -20,6 +20,7 @@ export const Hero = ({
   primaryHref = "/contact-us",
   secondary,
   secondaryHref = "/services",
+  secondaryDownload,
   globe,
   logos = true,
   className,
@@ -33,6 +34,7 @@ export const Hero = ({
   primaryHref?: string;
   secondary?: string;
   secondaryHref?: string;
+  secondaryDownload?: string;
   globe?: boolean;
   logos?: boolean;
   className?: string;
@@ -70,9 +72,20 @@ export const Hero = ({
     <div className="row" style={{ marginTop: globe ? 24 : 0 }}>
       <Btn href={primaryHref}>{primary}</Btn>
       {secondary && (
-        <Btn  className="hidden! lg:flex!"  v="o" href={secondaryHref}>
-          {secondary}
-        </Btn>
+        secondaryDownload ? (
+          <a
+            className="btn o hidden! lg:flex!"
+            href={secondaryHref}
+            download={secondaryDownload}
+            title="Action"
+          >
+            {secondary}
+          </a>
+        ) : (
+          <Btn className="hidden! lg:flex!" v="o" href={secondaryHref}>
+            {secondary}
+          </Btn>
+        )
       )}
     </div>
     {globe && (

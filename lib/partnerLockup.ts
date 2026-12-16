@@ -20,7 +20,7 @@ export const LOCKUP_PARTNERS: Record<string, LockupPartner> = {
   },
   ubiquiti: {
     name: "Ubiquiti",
-    src: "/images/ubiquiti_highquality.png",
+    src: "/images/Ubiquiti_Logo_Horizontal.png",
   },
   hpe: {
     name: "HPE",

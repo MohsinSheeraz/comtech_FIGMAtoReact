@@ -61,7 +61,7 @@ export const gitexPartnerLogos = [
   { src: "/images/partner-logos/grandstream-official.png", alt: "Grandstream" },
   { src: "/images/partner-logos/tp-link-official.svg", alt: "TP-Link" },
   { src: "/images/partner-logos/dlink-official.svg", alt: "D-Link" },
-  { src: "/images/uniquitiLogo.png", alt: "Ubiquiti" },
+  { src: "/images/Ubiquiti_Logo_Horizontal.png", alt: "Ubiquiti" },
 ];
 
 export const gitexExpect = {

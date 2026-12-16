@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/page-seo";
-import Link from "next/link";
 import { PageGlows } from "@/components/Glow";
 
 export function generateMetadata(): Promise<Metadata> {
@@ -20,7 +19,7 @@ const collect: [string, string][] = [
   ],
   [
     "Technical information",
-    "Your IP address, browser type and device type. Cloudflare Turnstile may process technical information and a verification token to help prevent automated form submissions.",
+    "Your IP address, browser type and device type.",
   ],
   [
     "Usage information",
@@ -109,6 +108,9 @@ export default function PrivacyPolicyPage() {
             This page explains what Comtech Associates collects through
             comtech.net.pk, why we collect it, and the choices you have.
           </p>
+          <p className="mt-4 text-white">
+            Effective Date: December 16, 2026
+          </p>
         </header>
 
         <PolicySection
@@ -175,11 +177,8 @@ export default function PrivacyPolicyPage() {
         <PolicySection eyebrow="Sharing" title="Who else may see it.">
           <p>
             We do not sell, trade or rent your information. We may share it with
-            trusted partners who help us run the website and our services,
-            including Cloudflare for spam prevention and our configured email
-            provider to deliver form submissions. These providers process
-            information under their applicable service and data-protection
-            terms.
+            trusted partners who help us run the website and our services. They
+            are bound by confidentiality agreements.
           </p>
         </PolicySection>
 
@@ -208,16 +207,6 @@ export default function PrivacyPolicyPage() {
           >
             Email info@comtech.net.pk
           </a>
-          <p className="mt-8 text-base text-white/75">
-            Also see our{" "}
-            <Link
-              className="text-violet-300 underline"
-              href="/terms-and-conditions"
-            >
-              Terms and Conditions
-            </Link>
-            .
-          </p>
         </section>
       </div>
     </main>

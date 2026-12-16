@@ -2,12 +2,8 @@ import { partnerLogos } from "@/lib/partner-catalog";
 import { partnerStrip } from "@/lib/partner-strip";
 import { LogoMarquee } from "@/components/LogoMarquee";
 
-/* Marks that are only an icon, so the name is printed beside them. */
-const ICON_ONLY = new Set(["sangfor", "ubiquiti"]);
+const ICON_ONLY = new Set(["sangfor"]);
 
-/* Hero logo marquee: a swipeable strip that also drifts (see LogoMarquee), seamless loop (list rendered twice).
-   Every logo is a pre-normalised file in official colours (dark text lightened) (see lib/partner-strip.ts), so they all sit on the
-   dark hero with equal visual weight and equal spacing: no chips, no filters. */
 export function HeroLogos({ className = "" }: { className?: string }) {
   const set = (hidden: boolean) => (
     <div className="flex shrink-0 items-center pr-10 sm:pr-14" aria-hidden={hidden || undefined}>

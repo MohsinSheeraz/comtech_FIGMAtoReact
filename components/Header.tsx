@@ -181,6 +181,11 @@ const nav: NavItem[] = [
         desc: "Summits and expos where we meet partners.",
       },
       {
+        label: "Unified Communications",
+        href: "/unified-communications",
+        desc: "IP telephony, video conferencing and collaboration on Cisco, Avaya, Poly and Grandstream.",
+      },
+      {
         label: "Leadership",
         href: "/leadership",
         desc: "Meet the people leading Comtech Associates.",

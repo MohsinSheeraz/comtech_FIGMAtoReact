@@ -141,7 +141,7 @@ export const ceoSummitTopics = {
 export const ceoSummitCompany = {
   eyebrow: "Why Comtech",
   title: "The Company Behind the CEO",
-  text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, and managed IT for banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 1000+ projects, and offices in Karachi, Islamabad, Lahore, and Quetta.",
+  text: "Comtech Associates is a Pakistani IT solutions company delivering enterprise networking, cybersecurity, data center and cloud, and managed IT for banks, government bodies, universities, hospitals, telecom operators, and large enterprises. Ten-plus years, 1000+ projects.",
   image: "/images/CiscoSummitCompany.png",
   imageCaption: "Enterprise networking. Security. Infrastructure.",
   deliversTitle: "What Comtech delivers",

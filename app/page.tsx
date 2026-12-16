@@ -82,51 +82,44 @@ const why: [string, string][] = [
   // ],
 ];
 
-const fullIndustries: [string, string, string, string][] = [
+const fullIndustries: [string, string, string][] = [
   [
     "Banking & Financial Services",
     "Mission-critical infrastructure, secure branch connectivity and disaster recovery.",
-    "Learn More",
     "/industries/banking-and-finance",
   ],
   [
     "Telecommunications",
     "Carrier-grade networking and infrastructure support.",
-    "Learn More",
     "/industries/telecom",
   ],
   [
     "Healthcare",
     "Always-on systems that protect patient data and support clinical operations.",
-    "Learn More",
     "/industries/healthcare",
   ],
   [
     "Government & Public Sector",
     "Secure, standards-aligned infrastructure for public services.",
-    "Learn More",
     "/industries/government-public-sector",
   ],
   [
     "Education",
     "Campus-wide connectivity, secure access and managed IT.",
-    "Learn More",
     "/industries/education",
   ],
   [
     "Enterprise",
     "Multi-site infrastructure and lifecycle support for large organizations.",
-    "Learn More",
     "/industries/enterprise",
   ],
 ];
 
-const ourClients: [string, string, string, string, string, string][] = [
+const ourClients: [string, string, string, string, string][] = [
   [
     "BankIslami Pakistan Limited",
     "Cisco ACI Fabric for the Disaster Recovery Network",
     "Comtech Associates deployed and operationalized a Cisco ACI fabric for the bank’s disaster recovery network, migrating Layer 2 and Layer 3 connectivity for the DR site’s servers, chassis and service devices. A full DR drill run on Cisco ACI confirmed the new infrastructure was ready.",
-    "View Case Study",
     "/case-study/bankislami",
     "/images/bankIslamiLogo.png",
   ],
@@ -134,7 +127,6 @@ const ourClients: [string, string, string, string, string, string][] = [
     "Samba Bank",
     "Pan-Pakistan SD-WAN for a Distributed ATM Network",
     "Comtech Associates delivered an SD-WAN connecting Samba Bank’s ATMs at Aramco petrol pumps across the country. The bank manages a geographically distributed ATM estate with consistent connectivity, stronger performance and centralized control.",
-    "View Case Study",
     "/case-study/samba-bank",
     "/images/sambabankLogo.png",
   ],
@@ -142,7 +134,6 @@ const ourClients: [string, string, string, string, string, string][] = [
     "Karwan-e-Hayat",
     "A Complete Network, Built From the Ground Up",
     "Comtech Associates built the full network infrastructure for Karwan-e-Hayat, taking a bare facility to a working, supported network, and continues to provide after-sales support.",
-    "View Case Study",
     "/case-study/karwan-e-hayat",
     "/images/karwanehayatLogo.png",
   ],
@@ -223,7 +214,8 @@ export default function Home() {
       <PageGlows />
       <Hero
         eyebrow="ENTERPRISE IT SOLUTIONS"
-        title="Your Go-To Enterprise IT Solutions Partner"
+        // title="Your Go-To Enterprise IT Solutions Partner"
+        title="Networking, Cybersecurity, Cloud AI & Data Centers"
         text="Comtech Associates brings together leading technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions for organizations worldwide. From consulting and procurement to implementation, integration and ongoing support, we help enterprises build secure, reliable and future-ready IT environments through one trusted partner."
         primary="Talk to Our Solutions Team"
         secondary="Meet Our Technology Partners"
@@ -255,7 +247,7 @@ export default function Home() {
               </span>
             </h2>
             <span className="bar mt-2!" />
-            <p className="text-[18px]! leading-[31px]! tracking-tighter!">
+            <p className="text-xl! leading-[31px]! tracking-tighter!">
               Every enterprise runs on its infrastructure: the switches,
               servers, firewalls and connections that decide whether operations
               keep pace or stall. Comtech Associates has spent more than a
@@ -267,12 +259,12 @@ export default function Home() {
               projects.
             </p>
 
-            <div className="row" style={{ marginTop: 30 }}>
+            {/* <div className="row" style={{ marginTop: 30 }}>
               <Btn href="/contact-us">Connect with Us</Btn>
-              {/* <Btn v="o" href="/services">
+              <Btn v="o" href="/services">
                 Explore our Services
-              </Btn> */}
-            </div>
+              </Btn> 
+            </div> */}
           </div>
           <div className="side">
             <div className="purple flex items-center justify-center p-10! text-3xl! md:px-13! md:py-16! md:text-auto!">
@@ -343,7 +335,7 @@ export default function Home() {
             })}
           </div>
           <div className="mt-4">
-            <StatementCard  />
+            <StatementCard />
           </div>
           <div className="mt-6 flex justify-center">
             <ResourcesCard />
@@ -396,7 +388,6 @@ export default function Home() {
             eyebrow="WHAT WE DO"
             title="Five capabilities. One accountable partner."
             sub="Each capability is designed to work with the others, so your network, security, data center and operations stay aligned."
-
           />
           <div className="g3">
             {homeServices.map((service) => (
@@ -468,6 +459,11 @@ export default function Home() {
             Cisco, Avaya, Poly and Grandstream, integrated with your network and
             security.
           </p>
+          <div className="mt-8">
+            <Btn href="/unified-communications">
+              Explore Unified Communications
+            </Btn>
+          </div>
         </div>
       </section>
 
@@ -539,50 +535,48 @@ export default function Home() {
           }
           sub="Comtech Associates designs, deploys and supports the networks and data center infrastructure that banks and enterprises run on. These are three of the projects we are proud to have delivered."
         />
-        <div className="card mx-auto mt-20">
-          <div className="mx-auto grid grid-cols-1 gap-x-5 gap-y-16 px-5 pb-5 pt-14 lg:grid-cols-2">
-            {ourClients.map(([title, subtitle, text, cta, href, logo], index) => (
-              <div
-                className={`gborder-new card relative flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""}`}
-                key={title}
-              >
-                <span className="absolute -top-9 right-8 z-10 grid size-[88px] place-items-center rounded-full bg-white shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
-                  <Image
-                    src={logo}
-                    alt={`${title} logo`}
-                    width={64}
-                    height={64}
-                    className="h-auto max-h-[60px] w-auto max-w-[60px] object-contain"
-                  />
-                </span>
-                <h3 className="h3 pr-16 sm:pr-20">{title}</h3>
-                {subtitle && (
-                  <p className="mt-2 text-[18px] leading-[28px] tracking-tighter text-white/90">
-                    {subtitle}
+        <div className="mx-auto my-10">
+          <div className="mx-auto grid grid-cols-1 gap-x-6 gap-y-12 px-5 pb-5 pt-14 md:grid-cols-3 xl:grid-cols-3">
+            {ourClients.map(
+              ([title, subtitle, text, href, logo], index) => (
+                <Link
+                  href={href}
+                  className={`gborder-new card svc-hover relative flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""}`}
+                  key={title}
+                >
+                  <span className="svc-hover-bg" aria-hidden="true" />
+                  <span className="absolute -top-9 right-8 z-10 grid size-[88px] place-items-center rounded-full bg-white shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
+                    <Image
+                      src={logo}
+                      alt={`${title} logo`}
+                      width={64}
+                      height={64}
+                      className="h-auto max-h-[60px] w-auto max-w-[60px] object-contain"
+                    />
+                  </span>
+                  <h3 className="h3 pr-16 sm:pr-20">{title}</h3>
+                  {subtitle && (
+                    <p className="mt-2 text-[18px] leading-[28px] tracking-tighter text-white/90">
+                      {subtitle}
+                    </p>
+                  )}
+                  <p className="mt-4 text-[18px] leading-[27px] tracking-tighter text-white/75">
+                    {text}
                   </p>
-                )}
-                <p className="mt-4 text-[18px] leading-[27px] tracking-tighter text-white/75">
-                  {text}
-                </p>
-                {cta && (
-                  <div className="mt-auto pt-8">
-                    <Btn href={href}>{cta}</Btn>
-                  </div>
-                )}
-              </div>
-            ))}
-            <StatementCard
-              className="col-span-1"
+                </Link>
+              ),
+            )}
+            {/* <StatementCard
+              className="col-span-1 hidden"
               heading="More Client Success Stories"
               subheading="Explore Our Wider Client Portfolio"
               description="From campus Wi-Fi and firewall security to Cisco services and managed support, see how Comtech Associates supports organizations across sectors."
               ctaLabel="Explore All"
               ctaHref="/case-study"
-            />
+            /> */}
           </div>
         </div>
       </section>
-
 
       <section id="partners" className="panel pan-b-new">
         <div className="wrap">
@@ -598,7 +592,6 @@ export default function Home() {
         </div> */}
       </section>
 
-
       <section className="wrap sec mt-12!">
         <SecHead
           className="cta-spaced mb-4!"
@@ -608,17 +601,16 @@ export default function Home() {
         />
         <div className="card mt-0!">
           <div className="g3 p-5">
-            {fullIndustries.map(([title, text, cta, href], index) => (
-              <div
-                className={`gborder-new card p-12 ${index === 0 ? "f" : ""}`}
+            {fullIndustries.map(([title, text, href], index) => (
+              <Link
+                href={href}
+                className={`gborder-new card svc-hover p-12 ${index === 0 ? "f" : ""}`}
                 key={title}
               >
+                <span className="svc-hover-bg" aria-hidden="true" />
                 <h3 className="h3">{title}</h3>
                 <p>{text}</p>
-                <Btn className="mt-5 py-1! px-3!" href={href}>
-                  {cta}
-                </Btn>
-              </div>
+              </Link>
             ))}
           </div>
         </div>

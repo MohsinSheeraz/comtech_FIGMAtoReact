@@ -24,7 +24,7 @@ export const partnerTabs: PartnerTab[] = [
         slug: "cisco",
         name: "Cisco",
         logo: "/images/CiscoPartnerOriginalLogo_Light.png",
-                cardLogo: "/images/CiscoPartnerOriginalLogo_Dark.png",
+        cardLogo: "/images/CiscoPartnerOriginalLogo_Dark.png",
         text: "Cisco Partner: Networking, Security, Services, Cloud and AI Infrastructure. Enterprise networking, switching, routing and wireless, aligned with Cisco 360 terminology.",
         buttonText: "Explore Cisco Solutions",
       },
@@ -38,8 +38,8 @@ export const partnerTabs: PartnerTab[] = [
       {
         slug: "ubiquiti",
         name: "Ubiquiti",
-        logo: "/images/uniquitiLogo.png",
-        cardLogo: "/images/ubiquiti_highquality.png",
+        logo: "/images/Ubiquiti_Logo_Horizontal.png",
+        cardLogo: "/images/Ubiquiti_Logo_Horizontal.png",
         logoSize: "wide",
         text: "Authorized Partner. UniFi networking, wireless access points, switching, gateways and network management.",
         buttonText: "Explore Ubiquiti Solutions",
@@ -155,8 +155,6 @@ export const partnerTabs: PartnerTab[] = [
   },
 ];
 
-/* One display order for the hero logo strip and the home "Meet our partners" slider.
-   It follows the Partners mega menu in components/Header.tsx. */
 const partnerSequence = [
   "cisco",
   "kaspersky",
@@ -181,9 +179,11 @@ export const orderedPartners: Partner[] = partnerSequence.flatMap((slug) => {
   return p ? [p] : [];
 });
 
-/* Hero strip: official colours, normalised files in public/images/partner-strip (sizes in lib/partner-strip.ts). */
 export const partnerLogos = orderedPartners.map(({ slug, name }) => ({
   slug,
   name,
-  src: `/images/partner-strip/${slug}.png?v=7`, // bump ?v when the files are regenerated (images are cached for a week)
+  src:
+    slug === "ubiquiti"
+      ? "/images/Ubiquiti_Logo_Horizontal.png"
+      : `/images/partner-strip/${slug}.png?v=7`,
 }));

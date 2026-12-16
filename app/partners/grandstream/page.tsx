@@ -126,7 +126,7 @@ const data: PartnerDetailData = {
     sub: "Status and range.",
     stats: [
       { big: "Authorized", small: "Grandstream Partner" },
-      { big: "4", small: "offices: Karachi, Islamabad, Lahore, Quetta" },
+      { big: "250+", small: "projects delivered" },
       { big: "5", small: "Grandstream product categories we deliver" },
     ],
   },

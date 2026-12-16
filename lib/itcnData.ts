@@ -50,15 +50,15 @@ export const itcn = {
         width: 1052,
         height: 592,
       },
-      {
-        image: "/images/ITCNBoothPlan.svg",
-        alt: "Comtech Associates and Cisco booth plan at ITCN Asia",
-        width: 826,
-        height: 152,
-      },
+      // {
+      //   image: "/images/ITCNBoothPlan.svg",
+      //   alt: "Comtech Associates and Cisco booth plan at ITCN Asia",
+      //   width: 826,
+      //   height: 152,
+      // },
     ],
     booth: "Comtech Associates × Cisco",
-    hall: "Hall # 04 · Booths 'D122-D135 & D118-D139",
+    hall: "Hall # 04 · Booths D122-D135 & D118-D139",
   },
 
   comtechTeam: {

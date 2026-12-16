@@ -12,7 +12,9 @@ export const events = [
     date: "8–11 December 2026",
     location: "Dubai Exhibition Centre, Expo City Dubai",
     excerpt:
-      "Meet Comtech Associates at GITEX Global 2026. Book an executive meeting with CEO Muhammad Farooq Zaheer to discuss infrastructure, security, and technology partnerships.",
+      "Meet Comtech Associates at GITEX Global 2026.",
+    // excerpt:
+    //   "Meet Comtech Associates at GITEX Global 2026. Book an executive meeting with CEO Muhammad Farooq Zaheer to discuss infrastructure, security, and technology partnerships.",
     image: "/images/gitex/gitex-stage.jpg",
     imageAlt: "Keynote stage and audience at GITEX Global in Dubai",
     pageHref: "/events/gitex-global-2026",
@@ -29,19 +31,19 @@ export const events = [
     image: "/images/CiscoPartnerSummit2026_TitleImage.webp",
     imageAlt: "Vancouver Convention Centre, venue for Cisco Partner Summit 2026",
   },
-  {
-    slug: "cisco-partner-summit-2026-canada",
-    title: "Meet Our CEO at Cisco Partner Summit 2026",
-    startDate: "2026-10-26",
-    endDate: "2026-10-28",
-    date: "26–28 October 2026",
-    location: "Vancouver, Canada",
-    excerpt:
-      "Farooq Zaheer, CEO of Comtech Associates, joined Cisco’s global partner community in Vancouver and was available for interviews before, during and after the summit.",
-    image: "/images/CiscoPartner_NestedImage.webp",
-    imageAlt: "Comtech Associates and Cisco booth",
-    pageHref: "/events/cisco-partner-summit-2026-canada",
-  },
+  // {
+  //   slug: "cisco-partner-summit-2026-canada",
+  //   title: "Meet Our CEO at Cisco Partner Summit 2026",
+  //   startDate: "2026-10-26",
+  //   endDate: "2026-10-28",
+  //   date: "26–28 October 2026",
+  //   location: "Vancouver, Canada",
+  //   excerpt:
+  //     "Farooq Zaheer, CEO of Comtech Associates, joined Cisco’s global partner community in Vancouver and was available for interviews before, during and after the summit.",
+  //   image: "/images/CiscoPartner_NestedImage.webp",
+  //   imageAlt: "Comtech Associates and Cisco booth",
+  //   pageHref: "/events/cisco-partner-summit-2026-canada",
+  // },
   {
     slug: "itcn-asia-2026",
     title: "ITCN Asia 2026",

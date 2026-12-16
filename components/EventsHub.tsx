@@ -209,9 +209,11 @@ export function EventsHub({ today }: { today: string }) {
                 priority
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
-              <span className="absolute bottom-5 left-5 rounded-full border border-white/20 bg-black/45 px-4 py-2 text-[13px] font-medium tracking-wide text-white backdrop-blur">
-                {featuredIsActive ? "HAPPENING NOW" : "LATEST EVENT"}
-              </span>
+              {featuredIsActive && (
+                <span className="absolute bottom-5 left-5 rounded-full border border-white/20 bg-black/45 px-4 py-2 text-[13px] font-medium tracking-wide text-white backdrop-blur">
+                  HAPPENING NOW
+                </span>
+              )}
             </div>
             <div className="flex flex-col justify-center p-7 sm:p-10 lg:p-12">
               <p className="text-[14px] leading-6 text-[#c2a8ff]">

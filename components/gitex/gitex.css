@@ -1,75 +1,5 @@
-/* GITEX Global 2026 landing page: its own header, footer, fonts and palette (client request).
+/* GITEX Global 2026 landing page: its own header, footer and palette (client request).
    Everything is scoped under .gx so the rest of the site is untouched. */
-
-/* Display face: Montserrat Alternates, with the plain Montserrat capital E (the design's E is not the curly alternate). */
-
-@font-face {
-  font-family: "GX Display";
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("/fonts/gitex/montserrat-alternates-latin-500-normal.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "GX Display";
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("/fonts/gitex/montserrat-alternates-latin-600-normal.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "GX Display";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("/fonts/gitex/montserrat-alternates-latin-700-normal.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "GX Display";
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("/fonts/gitex/montserrat-alternates-latin-800-normal.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "GX Display";
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("/fonts/gitex/montserrat-latin-500-normal.woff2") format("woff2");
-  unicode-range: U+0045;
-}
-
-@font-face {
-  font-family: "GX Display";
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("/fonts/gitex/montserrat-latin-600-normal.woff2") format("woff2");
-  unicode-range: U+0045;
-}
-
-@font-face {
-  font-family: "GX Display";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("/fonts/gitex/montserrat-latin-700-normal.woff2") format("woff2");
-  unicode-range: U+0045;
-}
-
-@font-face {
-  font-family: "GX Display";
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("/fonts/gitex/montserrat-latin-800-normal.woff2") format("woff2");
-  unicode-range: U+0045;
-}
 
 /* This page brings its own header/footer, so the site-wide ones are hidden while it is open. */
 body:has(.gx) .site-chrome {
@@ -93,7 +23,7 @@ html:has(.gx) {
     --gx-border: linear-gradient(90deg, #3b5bff 0%, #6d4bd8 45%, #ff5a1f 100%);
     background: var(--gx-bg);
     color: #fff;
-    font-family: "Poppins", sans-serif;
+    font-family: "DM Sans", sans-serif;
     font-size: 16px;
     line-height: 1.65;
     letter-spacing: normal;
@@ -105,7 +35,7 @@ html:has(.gx) {
   }
 
   .gx-display {
-    font-family: "GX Display", "Poppins", sans-serif;
+    font-family: "DM Sans", sans-serif;
     letter-spacing: -0.01em;
   }
 
@@ -118,7 +48,7 @@ html:has(.gx) {
   }
 
   .gx-h2 {
-    font-family: "GX Display", "Poppins", sans-serif;
+    font-family: "DM Sans", sans-serif;
     font-weight: 800;
     font-size: 44px;
     line-height: 60px;
@@ -142,7 +72,7 @@ html:has(.gx) {
     padding: 0 16px;
     border-radius: 999px;
     background: linear-gradient(90deg, #121947, #241a3c);
-    font-family: "GX Display", "Poppins", sans-serif;
+    font-family: "DM Sans", sans-serif;
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -206,7 +136,7 @@ html:has(.gx) {
     height: 51px;
     padding: 0 34px;
     border-radius: 999px;
-    font-family: "Poppins", sans-serif;
+    font-family: "DM Sans", sans-serif;
     font-size: 18px;
     font-weight: 600;
     color: #fff;
@@ -238,7 +168,7 @@ html:has(.gx) {
 
   .gx-btn--ghost {
     border: 1.5px solid rgba(255, 255, 255, 0.9);
-    font-family: "GX Display", "Poppins", sans-serif;
+    font-family: "DM Sans", sans-serif;
     font-weight: 600;
   }
 
@@ -415,7 +345,7 @@ html:has(.gx) {
     border-radius: 6px;
     background: rgba(255, 255, 255, 0.1);
     color: #fff;
-    font-family: "Poppins", sans-serif;
+    font-family: "DM Sans", sans-serif;
     font-size: 16px;
     outline: none;
     transition:
@@ -478,7 +408,7 @@ html:has(.gx) {
     border-radius: 6px;
     background: #fff;
     color: var(--gx-bg);
-    font-family: "GX Display", "Poppins", sans-serif;
+    font-family: "DM Sans", sans-serif;
     font-weight: 800;
     font-size: 20px;
     transition:

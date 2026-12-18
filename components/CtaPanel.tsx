@@ -5,11 +5,13 @@ export const CtaPanel = ({
   text,
   label,
   href = "/contact-us",
+  secondary,
 }: {
   title: string;
   text: string;
   label: string;
   href?: string;
+  secondary?: { label: string; href: string };
 }) => (
   <section className="wrap">
     <div className="ctapanel">
@@ -18,7 +20,16 @@ export const CtaPanel = ({
       <i className="cta-floor" />
       <h2 className="h2">{title}</h2>
       <p className="body">{text}</p>
-      <Btn href={href}>{label}</Btn>
+      {secondary ? (
+        <div className="flex flex-wrap items-center justify-center gap-4">
+          <Btn href={href}>{label}</Btn>
+          <Btn v="o" href={secondary.href}>
+            {secondary.label}
+          </Btn>
+        </div>
+      ) : (
+        <Btn href={href}>{label}</Btn>
+      )}
     </div>
   </section>
 );

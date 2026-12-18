@@ -81,6 +81,46 @@ const staticPages: SeoPage[] = [
     aliases: ["/event/itcn-asia-2026"],
   },
   {
+    path: "/events/itcn-asia-2026-lahore",
+    label: "Events › 27th ITCN Asia 2026 Lahore",
+    title: "27th ITCN Asia 2026 Lahore - Comtech Associates",
+    description:
+      "Comtech Associates exhibited with Cisco as a Bronze Partner at the 27th ITCN Asia 2026, Expo Centre Lahore, 17 to 19 January 2026.",
+    aliases: ["/event/itcn-asia-2026-lahore"],
+  },
+  {
+    path: "/events/7th-annual-general-meeting-2025",
+    label: "Events › 7th Annual General Meeting 2025",
+    title: "7th Annual General Meeting 2025 - Comtech Associates",
+    description:
+      "Comtech Associates held its 7th Annual General Meeting on 13 December 2025 at Avari Tower, Karachi: one team, one vision, many achievements.",
+    aliases: ["/event/7th-annual-general-meeting-2025"],
+  },
+  {
+    path: "/events/cisco-ingram-micro-partner-awards-2026",
+    label: "Events › Cisco and Ingram Micro Partner Awards 2026",
+    title: "Cisco and Ingram Micro Partner Awards 2026 - Comtech Associates",
+    description:
+      "Comtech Associates won five Cisco awards at the Ingram Micro Gulf and Cisco Awards Night 2026 in Karachi.",
+    aliases: ["/event/cisco-ingram-micro-partner-awards-2026"],
+  },
+  {
+    path: "/events/bankers-premier-league-2026",
+    label: "Events › Bankers Premier League Grand Finale 2026",
+    title: "Bankers Premier League Grand Finale 2026 - Comtech Associates",
+    description:
+      "Comtech Associates hosted the Bankers Premier League Grand Finale and Closing Ceremony at NBP Sports Complex, Karachi, on 21 November 2026.",
+    aliases: ["/event/bankers-premier-league-2026"],
+  },
+  {
+    path: "/events/cisco-connect-2025-dubai",
+    label: "Events › Cisco Connect 2025 Dubai",
+    title: "Cisco Connect 2025 Dubai - Comtech Associates",
+    description:
+      "Comtech Associates leadership attended Cisco Connect 2025 at Jumeirah Beach Hotel, Dubai, exploring AI, networking and innovation with Cisco.",
+    aliases: ["/event/cisco-connect-2025-dubai"],
+  },
+  {
     path: "/case-study",
     label: "Case Studies",
     title: "Enterprise IT Case Studies | Comtech Associates",

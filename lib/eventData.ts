@@ -56,6 +56,71 @@ export const events = [
     image: "/images/ITCNAsia2026_TitleImage.webp",
     imageAlt: "ITCN Asia 2026 event artwork for Comtech Associates and Cisco",
   },
+  {
+    slug: "itcn-asia-2026-lahore",
+    title: "27th ITCN Asia 2026, Lahore",
+    startDate: "2026-01-17",
+    endDate: "2026-01-19",
+    date: "17–19 January 2026",
+    location: "Expo Centre Lahore, Pakistan",
+    excerpt:
+      "Comtech Associates exhibited as Bronze Partner at the 27th ITCN Asia, in collaboration with Cisco.",
+    image: "/images/ITCNAsia2026_TitleImage.webp",
+    imageAlt: "ITCN Asia 2026 event artwork for Comtech Associates and Cisco",
+    pageHref: "/events/itcn-asia-2026-lahore",
+  },
+  {
+    slug: "7th-annual-general-meeting-2025",
+    title: "7th Annual General Meeting 2025",
+    startDate: "2025-12-13",
+    endDate: "2025-12-13",
+    date: "13 December 2025",
+    location: "Avari Tower, Karachi",
+    excerpt:
+      "One team, one vision, many achievements: Comtech Associates celebrated a year of growth at its 7th AGM.",
+    image: "/images/event-placeholder.svg",
+    imageAlt: "Comtech Associates 7th Annual General Meeting 2025",
+    pageHref: "/events/7th-annual-general-meeting-2025",
+  },
+  {
+    slug: "cisco-ingram-micro-partner-awards-2026",
+    title: "Cisco and Ingram Micro Partner Awards 2026",
+    startDate: "2026-09-24",
+    endDate: "2026-09-24",
+    date: "24 September 2026",
+    location: "Karachi, Pakistan",
+    excerpt:
+      "Comtech Associates won five Cisco awards at the Ingram Micro Gulf and Cisco Awards Night.",
+    image: "/images/event-placeholder.svg",
+    imageAlt: "Cisco and Ingram Micro Partner Awards 2026",
+    pageHref: "/events/cisco-ingram-micro-partner-awards-2026",
+  },
+  {
+    slug: "bankers-premier-league-2026",
+    title: "Bankers Premier League Grand Finale 2026",
+    startDate: "2026-11-21",
+    endDate: "2026-11-21",
+    date: "21 November 2026",
+    location: "NBP Sports Complex, Karachi",
+    excerpt:
+      "Comtech Associates hosted the Grand Finale of the corporate cricket tournament for Pakistan's banking sector.",
+    image: "/images/event-placeholder.svg",
+    imageAlt: "Bankers Premier League Grand Finale 2026",
+    pageHref: "/events/bankers-premier-league-2026",
+  },
+  {
+    slug: "cisco-connect-2025-dubai",
+    title: "Cisco Connect 2025",
+    startDate: "2025-06-01",
+    endDate: "2025-06-30",
+    date: "June 2025",
+    location: "Jumeirah Beach Hotel, Dubai",
+    excerpt:
+      "Comtech Associates leadership explored AI, networking and innovation with Cisco in Dubai.",
+    image: "/images/event-placeholder.svg",
+    imageAlt: "Cisco Connect 2025 in Dubai",
+    pageHref: "/events/cisco-connect-2025-dubai",
+  },
 ];
 
 export const summit = {

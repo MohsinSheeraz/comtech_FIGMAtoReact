@@ -185,7 +185,7 @@ export default function Services() {
               <div className="g2">
                 {off.map(([t, p, b, href], index) => (
                   <div
-                    className="card pad-outer bg-[#080808]! flex h-full p-4!"
+                    className="card pad-outer bg-[#080808]! flex h-full"
                     key={t}
                   >
                     <div
@@ -210,7 +210,7 @@ export default function Services() {
                     </div>
                   </div>
                 ))}
-                <div className="card pad-outer bg-[#080808]! flex h-full p-4!">
+                <div className="card pad-outer bg-[#080808]! flex h-full">
                   <ResourcesCard className="h-full" />
                 </div>
               </div>
@@ -222,11 +222,11 @@ export default function Services() {
                   <p className="mt-5 max-w-[650px] text-[16px] leading-[28px] text-white/70 sm:text-[18px] sm:leading-[30px]">
                     IP telephony, video conferencing and collaboration platforms from Cisco, Avaya, Poly and Grandstream, integrated with your network and security. Licensing, support and turnkey deployment are included.
                   </p>
-                  {/* <div className="mt-8">
-                    <Btn v="p" href="/partners">
+                  <div className="mt-8">
+                    <Btn v="p" href="/unified-communications">
                       Explore Unified Communications
                     </Btn>
-                  </div> */}
+                  </div>
                 </div>
               </section>
 

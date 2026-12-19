@@ -159,7 +159,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
               <p className="mb-6 italic text-[15px] leading-6 text-white/70 md:text-[17px]">
                 {d.comparisonTable.subtitle}
               </p>
-              <div className="overflow-x-auto rounded-[24px] border border-[#2a2a2a] bg-[#080808] p-[10px]">
+              <div className="overflow-x-auto rounded-[24px] border border-[#2a2a2a] bg-[#080808] p-3">
                 <table className="w-full min-w-[720px] table-fixed border-collapse overflow-hidden rounded-[16px] text-left">
                   <thead>
                     <tr>
@@ -259,8 +259,8 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
               />
 
               {d.credentials.stats.length > 0 && (
-                <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px]">
-                  <div className={`grid gap-4 p-4 ${colsFor(d.credentials.stats.length)}`}>
+                <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-3 lg:mt-[48px]">
+                  <div className={`grid gap-4 ${colsFor(d.credentials.stats.length)}`}>
                     {d.credentials.stats.map((s) => (
                       <CredCard key={s.big + s.small} {...s} />
                     ))}
@@ -297,8 +297,8 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
 
               {/* only rendered when there are specializations */}
               {!!d.credentials.specializations?.length && (
-                <div className="mt-12 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px]">
-                  <div className={`grid gap-4 p-4 ${colsFor(d.credentials.specializations.length)}`}>
+                <div className="mt-12 rounded-[32px] border border-[#212121] bg-[#080808] p-3">
+                  <div className={`grid gap-4 ${colsFor(d.credentials.specializations.length)}`}>
                     {d.credentials.specializations.map((s) => (
                       <CredCard key={s.big + s.small} {...s} />
                     ))}
@@ -333,12 +333,12 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
               <SectionHeading>{d.status.title}</SectionHeading>
               <SectionIntro intro={d.status.sub} className="mt-4 lg:mt-[20px]" />
               <div
-                className={`mx-auto mt-10 w-full rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px] ${
+                className={`mx-auto mt-10 w-full rounded-[32px] border border-[#212121] bg-[#080808] p-3 lg:mt-[48px] ${
                   d.status.stats.length === 2 ? "max-w-[700px]" : ""
                 }`}
               >
                 <div
-                  className={`grid w-full gap-[10px] p-4 ${
+                  className={`grid w-full gap-[10px] ${
                     d.status.stats.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"
                   }`}
                 >

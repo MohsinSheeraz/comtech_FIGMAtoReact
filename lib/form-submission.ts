@@ -1,4 +1,8 @@
-export type FormKind = "contact" | "event_booking" | "event_registration";
+export type FormKind =
+  | "contact"
+  | "event_booking"
+  | "event_registration"
+  | "solutions_request";
 
 export type FormValues = Record<string, string | string[]>;
 

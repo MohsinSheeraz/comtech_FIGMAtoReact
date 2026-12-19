@@ -160,7 +160,7 @@ const nav: NavItem[] = [
     ],
   },
   { label: "About Us", href: "/about-us" },
-  { label: "Contact Us", href: "/contact-us" },
+  // { label: "Contact Us", href: "/contact-us" },
   {
     label: "Resources",
     href: "/blog",
@@ -276,7 +276,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
 
   return (
     <header
-      className="wrap hdr"
+      className={`wrap hdr${/^\/events?\/[^/]+/.test(path) ? " hdr-black" : ""}`}
       onMouseLeave={hideNow}
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget as Node | null))

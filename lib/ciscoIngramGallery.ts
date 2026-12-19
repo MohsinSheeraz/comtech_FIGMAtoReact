@@ -1,0 +1,20 @@
+// Generated from the client photos (public/images/cisco-ingram/full and /thumb).
+export const ciscoIngramGallery = [
+  { day: 0, name: "p01.webp", w: 640, h: 427 },
+  { day: 0, name: "p02.webp", w: 640, h: 427 },
+  { day: 0, name: "p03.webp", w: 640, h: 427 },
+  { day: 0, name: "p04.webp", w: 640, h: 427 },
+  { day: 0, name: "p05.webp", w: 640, h: 427 },
+  { day: 0, name: "p06.webp", w: 640, h: 427 },
+  { day: 0, name: "p07.webp", w: 640, h: 427 },
+  { day: 0, name: "p08.webp", w: 640, h: 427 },
+  { day: 0, name: "p09.webp", w: 512, h: 640 },
+  { day: 0, name: "p10.webp", w: 512, h: 640 },
+  { day: 0, name: "p11.webp", w: 640, h: 427 },
+  { day: 0, name: "p12.webp", w: 640, h: 427 },
+  { day: 0, name: "p13.webp", w: 640, h: 427 },
+  { day: 0, name: "p14.webp", w: 640, h: 427 },
+  { day: 0, name: "p15.webp", w: 640, h: 427 },
+  { day: 0, name: "p16.webp", w: 640, h: 427 },
+  { day: 0, name: "p17.webp", w: 640, h: 427 },
+] as const;

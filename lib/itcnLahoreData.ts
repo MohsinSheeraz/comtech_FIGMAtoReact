@@ -3,7 +3,7 @@ export const itcnLahore = {
     eyebrow: "Event Recap | 17 to 19 January 2026",
     title: "Comtech Associates at the 27th ITCN Asia 2026",
     text: "Comtech Associates took part as a Bronze Partner, exhibiting in collaboration with Cisco at Expo Centre Lahore.",
-    button: "Explore Our Solutions",
+    button: "View Gallery",
   },
 
   event: {
@@ -62,6 +62,8 @@ export const itcnLahore = {
     ],
   },
 
+  gallery: { label: "Gallery", title: "Event Gallery", sub: "Three days at Expo Centre Lahore, 17 to 19 January 2026." },
+
   highlights: {
     label: "Event Recap",
     title: "Event Highlights",
@@ -81,14 +83,14 @@ export const itcnLahore = {
       { name: "Muhammad Farooq Zaheer", role: "Chief Executive Officer", image: "/images/FarooqZaheer_Small.webp" },
       { name: "Abdul Rehman Zaheer", role: "Director", image: "/images/RehmanZaheer_Small.webp" },
       { name: "Rehan Shaikh", role: "Director of Sales", image: "/images/RehanSheikh_Small.webp" },
-      { name: "Faheem Khan", role: "Business Head" },
-      {
-        name: "Shoaib Hashmi",
-        role: "General Manager, Sales and Technical; Head of Infrastructure and Data Centre Solutions",
-      },
-      { name: "Irfan Ghauri", role: "Head of Solutions" },
-      { name: "Abdul Rehman Afzal", role: "Chief Marketing Officer" },
-      { name: "Jibran Rufi", role: "Chief Technical Officer" },
+      // { name: "Faheem Khan", role: "Business Head" },
+      // {
+      //   name: "Shoaib Hashmi",
+      //   role: "General Manager, Sales and Technical; Head of Infrastructure and Data Centre Solutions",
+      // },
+      // { name: "Irfan Ghauri", role: "Head of Solutions" },
+      // { name: "Abdul Rehman Afzal", role: "Chief Marketing Officer" },
+      // { name: "Jibran Rufi", role: "Chief Technical Officer" },
     ],
   },
 
@@ -143,11 +145,11 @@ export const itcnLahore = {
       {
         name: "Facebook",
         links: [
-          "https://www.facebook.com/share/p/1CMGcE5TSk/",
-          "https://www.facebook.com/share/p/1CzRresG3D/",
-          "https://www.facebook.com/share/r/1KZUM1d2EK/",
-          "https://www.facebook.com/share/r/19wwEibgkR/",
-          "https://www.facebook.com/share/r/1FXPmLcEH6/",
+          "https://www.facebook.com/Comtech.Associates/posts/pfbid033UHnjUodtym8eGjmRcU5jasWwDJPzeV9LvbrsWMmCt3fjhRF2ibqtvsDynvqHChql",
+          "https://www.facebook.com/Comtech.Associates/posts/pfbid0227zGAdCVXYuuFhGNQyT8aPDBE34JMzyfDTSZ5QzS6pY6XoRjzskGhrgZrSAVubiAl",
+          "https://www.facebook.com/reel/844969395030930",
+          "https://www.facebook.com/reel/893191279995042",
+          "https://www.facebook.com/reel/2552160735156671",
         ],
       },
     ],

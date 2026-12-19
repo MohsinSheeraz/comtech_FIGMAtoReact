@@ -19,6 +19,7 @@ export const Hero = ({
   text,
   primary,
   primaryHref = "/contact-us",
+  primaryModal = false,
   secondary,
   secondaryHref = "/services",
   secondaryDownload,
@@ -34,6 +35,7 @@ export const Hero = ({
   text?: ReactNode;
   primary?: string;
   primaryHref?: string;
+  primaryModal?: boolean;
   secondary?: string;
   secondaryHref?: string;
   secondaryDownload?: string;
@@ -46,7 +48,7 @@ export const Hero = ({
     className={`mx-auto w-full wrap hero ${globe ? "g max-sm:min-h-0!" : ""} ${safeClass(className)}`}
   >
     <span
-      className={`pill text-[16px] ${(eyebrow ?? pill) ? "" : "invisible"}`}
+      className={`pill ${(eyebrow ?? pill) ? "" : "invisible"}`}
       aria-hidden={(eyebrow ?? pill) ? undefined : true}
     >
       {(eyebrow ?? pill) ?? "\u00A0"}
@@ -54,7 +56,7 @@ export const Hero = ({
     {small ? (
       <p className="sm text-[24px] font-light!">{small}</p>
     ) : (eyebrow ?? pill) ? (
-      <span aria-hidden="true" className="block h-3" />
+      <span aria-hidden="true" className="block h-0" />
     ) : (
       <p
         className="sm text-[24px] font-light! invisible"
@@ -69,10 +71,11 @@ export const Hero = ({
         slides={slides}
         primary={primary}
         primaryHref={primaryHref}
+        primaryModal={primaryModal}
       />
     ) : (
       <>
-        <h1 className="text-[42px] leading-[49px] md:text-[64px] py-5 md:py-auto font-medium tracking-tighter md:leading-[75px]">
+        <h1 className="text-[42px] leading-[49px] md:text-[64px] pb-5 pt-4 md:py-auto font-medium tracking-tighter md:leading-[75px]">
           {title}
         </h1>
         {text && (

@@ -55,7 +55,7 @@ function InfoCards({ items }: { items: [string, string][] }) {
     <div className="mt-8 grid gap-4 sm:grid-cols-2">
       {items.map(([title, description]) => (
         <div
-          className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 text-center"
+          className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 text-left"
           key={title}
         >
           <h3 className="text-xl font-medium">{title}</h3>
@@ -78,14 +78,14 @@ function PolicySection({
   children: React.ReactNode;
 }) {
   return (
-    <section className="border-t border-white/10 py-10 text-center md:py-14">
+    <section className="border-t border-white/10 py-10 text-left md:py-14">
       <p className="text-sm font-medium uppercase tracking-[0.16em] text-violet-300">
         {eyebrow}
       </p>
       <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-4xl">
         {title}
       </h2>
-      <div className="mx-auto mt-5 max-w-4xl text-base leading-8 text-white/75 md:text-lg">
+      <div className="mt-5 max-w-4xl text-base leading-8 text-white/75 md:text-lg">
         {children}
       </div>
     </section>
@@ -94,7 +94,7 @@ function PolicySection({
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="text-center">
+    <main className="text-left">
       <PageGlows />
       <div className="wrap relative pb-16 pt-36 md:pb-24 md:pt-48 mt-20!">
         <header className="pb-12 md:pb-16">

@@ -13,7 +13,7 @@ function PartnerCard({ p }: { p: Partner }) {
       aria-label={`Explore ${p.name} solutions`}
       className="block h-full cursor-pointer rounded-[32px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9747FF]"
     >
-      <article className="h-full rounded-[32px] border border-[#212121] bg-[#080808] p-[10px]">
+      <article className="h-full rounded-[32px] border border-[#212121] bg-[#080808] p-3">
         <div
           className="h-full rounded-[24px] p-px"
           style={{ background: BORDER_GRADIENT }}

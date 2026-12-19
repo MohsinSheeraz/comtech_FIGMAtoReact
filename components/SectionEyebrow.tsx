@@ -9,7 +9,7 @@ type SectionEyebrowProps = {
 
 const variants = {
   outline:
-    "inline-flex h-[34px] items-center rounded-full border border-white/20 px-4 text-[14px] tracking-normal",
+    "inline-flex h-[34px] items-center rounded-full border border-white/20 px-4 text-[14px] uppercase tracking-normal",
   accent:
     "inline-flex items-center rounded-full bg-[#2ab9e8] px-7 py-2 text-[14px] font-medium leading-6 tracking-normal text-[#04101c] sm:text-[16px]",
 };

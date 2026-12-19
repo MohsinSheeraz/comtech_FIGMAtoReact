@@ -1,0 +1,107 @@
+/* ITCN Asia 2026 recap: styled after the live comtech.net.pk event page (own header, footer, palette).
+   Scoped under .itx so the rest of the site is untouched. */
+
+body:has(.itx) .site-chrome {
+  display: none;
+}
+
+/* the live page has no floating WhatsApp button */
+body:has(.itx) a[aria-label*="WhatsApp"] {
+  display: none;
+}
+
+html:has(.itx) {
+  zoom: 1 !important;
+}
+
+@layer components {
+  .itx {
+    --itx-bg: #09182c;
+    --itx-card: #0e1d30;
+    --itx-accent: #02c8ff;
+    background: var(--itx-bg);
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.6;
+    letter-spacing: normal;
+    overflow-x: clip;
+  }
+  .itx h1,
+  .itx h2,
+  .itx h3,
+  .itx p {
+    letter-spacing: normal;
+  }
+  .itx-card {
+    background: var(--itx-card);
+    border: 1px solid rgba(2, 200, 255, 0.4);
+    border-radius: 20px;
+    box-shadow: 0 0 20px #06111f;
+  }
+  .itx-eyebrow {
+    color: var(--itx-accent);
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+  .itx-h2 {
+    font-size: 35px;
+    line-height: 1.25;
+    font-weight: 600;
+    text-transform: capitalize;
+  }
+  .itx-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: 1px solid var(--itx-accent);
+    color: var(--itx-accent);
+    font-weight: 500;
+    font-size: 15px;
+    transition: background 0.2s, color 0.2s;
+  }
+  .itx-btn:hover {
+    background: var(--itx-accent);
+    color: #04101c;
+  }
+  .itx-btn-solid {
+    background: var(--itx-accent);
+    color: #04101c;
+  }
+  .itx-btn-solid:hover {
+    background: #5fdcff;
+  }
+}
+
+/* purple recap pages reuse the gallery/video components */
+.recap-purple .itx-card { background: #0f0826; border-color: rgba(187, 163, 255, 0.35); box-shadow: none; }
+.recap-purple .itx-btn { border-color: #8f6bff; color: #bba3ff; }
+.recap-purple .itx-btn:hover, .recap-purple .itx-btn-solid { background: #7c4dff; border-color: #7c4dff; color: #fff; }
+
+/* the site's standard section eyebrow: outlined pill, then 16px to the heading */
+.itx-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 16px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #fff;
+  letter-spacing: normal;
+}
+
+/* every button on the event pages shows a pointer; disabled ones are dimmed */
+.itx button:not(:disabled),
+.recap button:not(:disabled),
+.itx summary {
+  cursor: pointer;
+}
+.itx button:disabled,
+.recap button:disabled {
+  cursor: not-allowed;
+}

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { pageMetadata } from "@/lib/page-seo";
 import { Btn } from "@/components/Button";
 import { CtaPanel } from "@/components/CtaPanel";
@@ -70,11 +71,13 @@ const services = [
 const deployments = [
   {
     title: "BankIslami",
+    logo: "/images/bankIslamiLogo.png",
     text: "Comtech Associates delivered a Cisco ACI data center deployment paired with a disaster recovery network migration.",
     cta: { label: "View Case Study", href: "/case-study/bankislami" },
   },
   {
     title: "Karwan-e-Hayat",
+    logo: "/images/karwanehayatLogo.png",
     text: "Comtech Associates built the full network infrastructure for Karwan-e-Hayat, taking a bare facility to a working, supported network, and continues to provide after-sales support.",
     cta: { label: "View Case Study", href: "/case-study/karwan-e-hayat" },
   },
@@ -227,10 +230,20 @@ export default function BankingAndFinance() {
             title="Proven in Enterprise Banking"
             sub="Featured mission-critical infrastructure deployments delivered by Comtech Associates for leading financial institutions."
           />
-          <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
+          <div className="grid gap-x-6 gap-y-14 pt-12 md:grid-cols-2 lg:gap-x-[28px]">
             {deployments.map((deployment) => (
-              <GlowCard key={deployment.title} className="h-full">
-                <h3 className="text-[26px] font-normal leading-[31px] text-white">
+              <div key={deployment.title} className="relative h-full">
+                <span className="absolute -top-9 right-10 z-10 grid size-[88px] place-items-center rounded-full bg-white shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
+                  <Image
+                    src={deployment.logo}
+                    alt={`${deployment.title} logo`}
+                    width={64}
+                    height={64}
+                    className="h-auto max-h-[60px] w-auto max-w-[60px] object-contain"
+                  />
+                </span>
+              <GlowCard className="h-full">
+                <h3 className="pr-20 text-[26px] font-normal leading-[31px] text-white sm:pr-24">
                   {deployment.title}
                 </h3>
                 <Underline className="mt-[20px]" />
@@ -245,6 +258,7 @@ export default function BankingAndFinance() {
                   </div>
                 )}
               </GlowCard>
+              </div>
             ))}
           </div>
         </section>

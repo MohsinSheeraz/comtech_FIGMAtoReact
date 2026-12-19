@@ -265,7 +265,7 @@ export default function Education() {
           <SecHead title="What Keeps a Campus Running" />
           <div className="grid gap-5 min-[1101px]:grid-cols-3 min-[1101px]:gap-[2.4%]">
             {running.map(([t, p], i) => (
-              <div key={i} className="card pad-outer bg-[#080808]! p-4!">
+              <div key={i} className="card pad-outer bg-[#080808]!">
                 <div className="card svc svc-dark gborder-new h-full bg-[#0f0826]! p-4! sm:p-8!">
                   <h3 className="h3 h3-lg text-[26px]! leading-[38px]! tracking-tighter!">
                     {t}

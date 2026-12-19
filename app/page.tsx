@@ -117,13 +117,13 @@ const fullIndustries: [string, string, string][] = [
 ];
 
 const ourClients: [string, string, string, string, string][] = [
-  [
-    "BankIslami Pakistan Limited",
-    "Cisco ACI Fabric for the Disaster Recovery Network",
-    "Comtech Associates deployed and operationalized a Cisco ACI fabric for the bank’s disaster recovery network, migrating Layer 2 and Layer 3 connectivity for the DR site’s servers, chassis and service devices. A full DR drill run on Cisco ACI confirmed the new infrastructure was ready.",
-    "/case-study/bankislami",
-    "/images/bankIslamiLogo.png",
-  ],
+  // [
+  //   "BankIslami Pakistan Limited",
+  //   "Cisco ACI Fabric for the Disaster Recovery Network",
+  //   "Comtech Associates deployed and operationalized a Cisco ACI fabric for the bank’s disaster recovery network, migrating Layer 2 and Layer 3 connectivity for the DR site’s servers, chassis and service devices. A full DR drill run on Cisco ACI confirmed the new infrastructure was ready.",
+  //   "/case-study/bankislami",
+  //   "/images/bankIslamiLogo.png",
+  // ],
   [
     "Samba Bank",
     "Pan-Pakistan SD-WAN for a Distributed ATM Network",
@@ -241,7 +241,9 @@ export default function Home() {
         title={homeHeroSlides[0].title.replace(/[{}]/g, "").replace("\n", " ")}
         primary="Talk to Our Solutions Team"
         primaryHref="/contact-us"
+        primaryModal
         slides={homeHeroSlides}
+        globe
       />
 
       <section className="wrap mt-8!">
@@ -419,7 +421,7 @@ export default function Home() {
               />
             ))}
             <div className="flex h-full flex-col gap-6 ">
-              <StatementCard />
+              <StatementCard className="h-auto! flex-1 justify-center" />
               <ResourcesCard />
             </div>
           </div>
@@ -557,7 +559,7 @@ export default function Home() {
           sub="Comtech Associates designs, deploys and supports the networks and data center infrastructure that banks and enterprises run on. These are three of the projects we are proud to have delivered."
         />
         <div className="mx-auto my-10">
-          <div className="mx-auto grid grid-cols-1 gap-x-6 gap-y-12 px-5 pb-5 pt-14 md:grid-cols-3 xl:grid-cols-3">
+          <div className="mx-auto grid grid-cols-1 gap-x-6 gap-y-12 px-5 pb-5 pt-14 md:grid-cols-2 xl:grid-cols-3">
             {ourClients.map(
               ([title, subtitle, text, href, logo], index) => (
                 <Link
@@ -615,7 +617,7 @@ export default function Home() {
 
       <section className="wrap sec mt-12!">
         <SecHead
-          className="cta-spaced mb-4!"
+          className="cta-spaced mb-8!"
           eyebrow="INDUSTRIES"
           title={<>Infrastructure for sectors where uptime matters.</>}
           // cta

@@ -68,7 +68,7 @@ export const services = [
     href: "/services/licensing-support-turnkey",
     summary: "Licensing, warranty and turnkey deployment from one partner.",
     p: "Comtech Associates manages enterprise licensing, warranty and technical support, and delivers turnkey deployments so your technology works from day one and stays supported.",
-    img: "whatwedo_service5",
+    img: "whatwedo_service5_licensing",
     bullets: [
       "Enterprise licensing: procured, tracked and renewed",
       "Warranty, extended warranty and vendor support management",

@@ -145,8 +145,8 @@ export default function Partners() {
             {status.sub && (
               <SectionIntro intro={status.sub} className="mt-4 lg:mt-[20px]" />
             )}
-            <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-[10px] lg:mt-[48px]">
-              <div className="grid gap-[10px] md:grid-cols-3 p-4">
+            <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-3 lg:mt-[48px]">
+              <div className="grid gap-[10px] md:grid-cols-3">
                 {status.stats.map((s) => (
                   <div
                     key={s.big + s.small}

@@ -428,7 +428,7 @@ export function IndustryDetail({ industry }: { industry: IndustryPageData }) {
             {industry.priorities.map(([title, text]) => (
               <article
                 key={title}
-                className="card pad-outer bg-[#080808]! p-4!"
+                className="card pad-outer bg-[#080808]!"
               >
                 <div className="card svc svc-dark gborder-new h-full bg-[#0f0826]! p-4! sm:p-8!">
                   <h3 className="h3 h3-lg text-[26px]! leading-[38px]! tracking-tighter!">

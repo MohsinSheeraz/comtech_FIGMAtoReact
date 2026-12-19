@@ -17,12 +17,20 @@ const svc: L[] = [
   ["Licensing, Support & Turnkey Deployment", "/services/licensing-support-turnkey"],
 ];
 const ql: L[] = [
-  ["Home", "/"],
   ["About Us", "/about-us"],
-  ["Leadership", "/leadership"],
+  ["Partners", "/partners"],
+  ["Industries", "/industries"],
+  ["Case Studies", "/case-study"],
   ["Events", "/events"],
-  ["Contact Us", "/contact-us"],
 ];
+
+// heading links keep the heading's exact look
+const headLink = {
+  display: "inline",
+  fontSize: "inherit",
+  lineHeight: "inherit",
+  letterSpacing: "inherit",
+} as const;
 const socials = [
   {
     label: "Facebook",
@@ -46,11 +54,17 @@ const socials = [
   // },
 ];
 
-const Col = ({ t, items }: { t: string; items: L[] }) => (
+const Col = ({ t, items, href }: { t: string; items: L[]; href?: string }) => (
   <>
     <div className={t === "Services" ? "lg:-ml-16" : undefined}>
       <h4 className="fh mb-5!">
-        {t}
+        {href ? (
+          <Link href={href} style={headLink}>
+            {t}
+          </Link>
+        ) : (
+          t
+        )}
         <i className="mt-2! mb-2!" />
       </h4>
       {items.map(([label, href]) => (
@@ -100,10 +114,12 @@ export function Footer() {
             </div>
           </div>
           <Col t="Quick Links" items={ql} />
-          <Col t="Services" items={svc} />
+          <Col t="Services" items={svc} href="/services" />
           <div>
             <h4 className="fh mb-5!">
-              Contact
+              <Link href="/contact-us" style={headLink}>
+                Contact
+              </Link>
               <i className="mt-2! mb-2!" />
             </h4>
             <div className="flex flex-row items-center gap-x-5 mb-2">

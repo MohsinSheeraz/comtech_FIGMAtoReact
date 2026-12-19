@@ -175,6 +175,19 @@ function parseSubmission(
     };
   }
 
+  if (kind === "solutions_request") {
+    const name = readText(fields, "name", 120, true);
+    const address = readText(fields, "address", 300, true);
+    const phone = readText(fields, "phone", 40, true);
+    if (name === null || address === null || phone === null) return null;
+
+    return {
+      subject: "New solutions team request (home page)",
+      replyTo: "",
+      text: [`Name: ${name}`, `Address: ${address}`, `Phone: ${phone}`].join("\n"),
+    };
+  }
+
   return null;
 }
 
@@ -212,7 +225,8 @@ export async function POST(request: Request) {
   if (
     kind !== "contact" &&
     kind !== "event_booking" &&
-    kind !== "event_registration"
+    kind !== "event_registration" &&
+    kind !== "solutions_request"
   ) {
     return fail("The form type is not supported.");
   }
@@ -308,7 +322,7 @@ export async function POST(request: Request) {
       body: JSON.stringify({
         from,
         to: [process.env.FORM_TO_EMAIL?.trim() || "info@comtech.net.pk"],
-        reply_to: submission.replyTo,
+        ...(submission.replyTo ? { reply_to: submission.replyTo } : {}),
         subject: submission.subject,
         text: submission.text,
       }),

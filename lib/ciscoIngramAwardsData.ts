@@ -79,13 +79,13 @@ export const ciscoIngram: EventRecapData = {
       { name: "Muhammad Farooq Zaheer", role: "Chief Executive Officer", image: "/images/FarooqZaheer_Small.webp" },
       { name: "Abdul Rehman Zaheer", role: "Director", image: "/images/RehmanZaheer_Small.webp" },
       { name: "Rehan Shaikh", role: "Director of Sales", image: "/images/RehanSheikh_Small.webp" },
-      { name: "Faheem Khan", role: "Business Head" },
-      {
-        name: "Shoaib Hashmi",
-        role: "General Manager, Sales and Technical; Head of Infrastructure and Data Centre Solutions",
-      },
-      { name: "Irfan Ghauri", role: "Head of Solutions" },
-      { name: "Jibran Rufi", role: "Chief Technical Officer" },
+      // { name: "Faheem Khan", role: "Business Head" },
+      // {
+        // name: "Shoaib Hashmi",
+        // role: "General Manager, Sales and Technical; Head of Infrastructure and Data Centre Solutions",
+      // },
+      // { name: "Irfan Ghauri", role: "Head of Solutions" },
+      // { name: "Jibran Rufi", role: "Chief Technical Officer" },
     ],
   },
   guests: {
@@ -94,7 +94,7 @@ export const ciscoIngram: EventRecapData = {
     people: [
       { name: "Kashif Ul Haque", role: "Country General Manager, Pakistan and Afghanistan, Cisco Systems", image: "/images/KashifulHaque_Small.webp" },
       { name: "Osama Zakaria Elshantaf", role: "Director and General Manager, Emerging Gulf and Levant, Cisco", image: "/images/OsamaZakaria_Small.webp" },
-      { name: "Mohamad Besher A.", role: "Systems Engineer, Cisco" },
+      // { name: "Mohamad Besher A.", role: "Systems Engineer, Cisco" },
       { name: "Arsalan Zahid", role: "System Architect, Cisco Pakistan", image: "/images/ArsalanZahid_Small.webp" },
       { name: "Abdul Rafay Essani", role: "Account Executive, Cisco Pakistan", image: "/images/AbdulRafay_Small.webp" },
       { name: "Ahsan Akhtar Khan", role: "Partner Account Manager, Cisco Pakistan", image: "/images/AhsanAkhtar_Small.webp" },
@@ -162,3 +162,31 @@ export const ciscoIngram: EventRecapData = {
     href: "/contact-us",
   },
 };
+
+export const ciscoIngramArticles = [
+  {
+    outlet: "TechJuice",
+    title: "Five Awards, One Milestone: Comtech Associates Honored at Ingram Micro Gulf x Cisco Awards Night",
+    url: "https://www.techjuice.pk/five-awards-one-milestone-comtech-associates-honored-at-the-ingram-micro-gulf-x-cisco-awards-night-in-pakistan/",
+  },
+  {
+    outlet: "NationPulse",
+    title: "Comtech Associates Wins Five Cisco Honors",
+    url: "https://nationpulse.uk/comtech-associates-wins-five-cisco-honors-at-ingram-micro-gulf-awards",
+  },
+];
+
+export const ciscoIngramVideos = [
+  {
+    src: "/videos/cisco-ingram/award-night.mp4",
+    poster: "/videos/cisco-ingram/award-night.webp",
+    title: "Cisco and Comtech Award 2026",
+    meta: "Award night · 1:21",
+  },
+  {
+    src: "/videos/cisco-ingram/partner-awards.mp4",
+    poster: "/videos/cisco-ingram/partner-awards.webp",
+    title: "Cisco Partner Awards 2026",
+    meta: "Event recap · 0:40",
+  },
+];

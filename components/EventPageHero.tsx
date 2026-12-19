@@ -50,7 +50,7 @@ export function EventPageHero({
       />
       <div className="wrap relative z-10 flex min-h-[650px] flex-col items-center justify-center py-20 text-center md:min-h-[780px]">
         {eyebrow && (
-          <SectionEyebrow variant="accent" className="mb-6">
+          <SectionEyebrow className="mb-6">
             {eyebrow}
           </SectionEyebrow>
         )}

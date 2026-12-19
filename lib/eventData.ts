@@ -65,8 +65,8 @@ export const events = [
     location: "Expo Centre Lahore, Pakistan",
     excerpt:
       "Comtech Associates exhibited as Bronze Partner at the 27th ITCN Asia, in collaboration with Cisco.",
-    image: "/images/ITCNAsia2026_TitleImage.webp",
-    imageAlt: "ITCN Asia 2026 event artwork for Comtech Associates and Cisco",
+    image: "/images/ITCNLahore2026_TitleImage.webp",
+    imageAlt: "27th ITCN Asia 2026 Lahore, Hall 01, Expo Centre Lahore, 17 to 19 January 2026",
     pageHref: "/events/itcn-asia-2026-lahore",
   },
   {
@@ -78,7 +78,7 @@ export const events = [
     location: "Avari Tower, Karachi",
     excerpt:
       "One team, one vision, many achievements: Comtech Associates celebrated a year of growth at its 7th AGM.",
-    image: "/images/event-placeholder.svg",
+    image: "/images/agm/full/p07.webp",
     imageAlt: "Comtech Associates 7th Annual General Meeting 2025",
     pageHref: "/events/7th-annual-general-meeting-2025",
   },
@@ -91,7 +91,7 @@ export const events = [
     location: "Karachi, Pakistan",
     excerpt:
       "Comtech Associates won five Cisco awards at the Ingram Micro Gulf and Cisco Awards Night.",
-    image: "/images/event-placeholder.svg",
+    image: "/images/cisco-ingram/full/p01.webp",
     imageAlt: "Cisco and Ingram Micro Partner Awards 2026",
     pageHref: "/events/cisco-ingram-micro-partner-awards-2026",
   },
@@ -104,7 +104,7 @@ export const events = [
     location: "NBP Sports Complex, Karachi",
     excerpt:
       "Comtech Associates hosted the Grand Finale of the corporate cricket tournament for Pakistan's banking sector.",
-    image: "/images/event-placeholder.svg",
+    image: "/images/bpl/full/p01.webp",
     imageAlt: "Bankers Premier League Grand Finale 2026",
     pageHref: "/events/bankers-premier-league-2026",
   },
@@ -117,7 +117,7 @@ export const events = [
     location: "Jumeirah Beach Hotel, Dubai",
     excerpt:
       "Comtech Associates leadership explored AI, networking and innovation with Cisco in Dubai.",
-    image: "/images/event-placeholder.svg",
+    image: "/images/cisco-connect/p1.webp",
     imageAlt: "Cisco Connect 2025 in Dubai",
     pageHref: "/events/cisco-connect-2025-dubai",
   },

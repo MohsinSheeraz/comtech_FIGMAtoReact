@@ -1,12 +1,13 @@
 import type { EventRecapData } from "@/components/EventRecap";
+import { bplGallery } from "@/lib/bplGallery";
 
 export const bpl: EventRecapData = {
   hero: {
     eyebrow: "Event Recap | 21 November 2026",
     title: "Comtech Associates Celebrates the Grand Finale of the Bankers Premier League",
     text: "A corporate cricket tournament bringing Pakistan's banking sector together on the field.",
-    button: "See the Highlights",
-    href: "#highlights",
+    button: "View Gallery",
+    href: "#gallery",
   },
   event: {
     label: "The Event",
@@ -60,14 +61,14 @@ export const bpl: EventRecapData = {
       { name: "Muhammad Farooq Zaheer", role: "Chief Executive Officer", image: "/images/FarooqZaheer_Small.webp" },
       { name: "Abdul Rehman Zaheer", role: "Director", image: "/images/RehmanZaheer_Small.webp" },
       { name: "Rehan Shaikh", role: "Director of Sales", image: "/images/RehanSheikh_Small.webp" },
-      { name: "Abdul Rehman Afzal", role: "Chief Marketing Officer, Event Organizing Team" },
-      { name: "Abdul Aleem Quershi", role: "Marketing Manager, Event Organizing Team" },
-      { name: "Absar Ahmed", role: "Customer Execution Manager, Event Organizing Team" },
-      { name: "Taha Zaidi", role: "Creative Designer, Event Organizing Team" },
-      { name: "Ammar Shah", role: "SEO Specialist, Event Organizing Team" },
-      { name: "Jibran Rufi", role: "Chief Technical Officer" },
-      { name: "Fariha Aqeel", role: "Comtech Associates Team" },
-      { name: "Bushra Anis", role: "Executive Assistant to the CEO and Directors" },
+      // { name: "Abdul Rehman Afzal", role: "Chief Marketing Officer, Event Organizing Team" },
+      // { name: "Abdul Aleem Quershi", role: "Marketing Manager, Event Organizing Team" },
+      // { name: "Absar Ahmed", role: "Customer Execution Manager, Event Organizing Team" },
+      // { name: "Taha Zaidi", role: "Creative Designer, Event Organizing Team" },
+      // { name: "Ammar Shah", role: "SEO Specialist, Event Organizing Team" },
+      // { name: "Jibran Rufi", role: "Chief Technical Officer" },
+      // { name: "Fariha Aqeel", role: "Comtech Associates Team" },
+      // { name: "Bushra Anis", role: "Executive Assistant to the CEO and Directors" },
     ],
   },
   guests: {
@@ -83,6 +84,26 @@ export const bpl: EventRecapData = {
     label: "Why We Host",
     title: "Relationships Beyond Business",
     text: "Comtech Associates believes in building strong corporate relationships beyond business, through collaboration, engagement and shared experiences. The tournament lets us strengthen relationships across the banking sector in a setting that goes beyond meetings.",
+  },
+  gallery: {
+    label: "Gallery",
+    title: "Event Gallery",
+    dir: "/images/bpl",
+    items: bplGallery,
+    alt: "Bankers Premier League Grand Finale 2026, hosted by Comtech Associates",
+  },
+  videos: {
+    label: "Watch",
+    title: "Final Match Highlights",
+    landscape: true,
+    items: [
+      {
+        src: "/videos/bpl/final-highlights.mp4",
+        poster: "/videos/bpl/final-highlights.webp",
+        title: "BPL Final Match Highlights",
+        meta: "HBL vs Bank AL Habib · 0:46",
+      },
+    ],
   },
   social: {
     label: "Follow the Event",

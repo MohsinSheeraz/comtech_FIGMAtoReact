@@ -6,6 +6,9 @@ import { Glow, PageGlows } from "@/components/Glow";
 import { Reveal } from "@/components/Reveal";
 import { SectionEyebrow } from "@/components/SectionEyebrow";
 import { SecHead } from "@/components/SecHead";
+import "@/components/itcn/itcn.css";
+import { ItcnGallery, type GalleryItem } from "@/components/itcn/ItcnGallery";
+import { ItcnVideos } from "@/components/itcn/ItcnVideos";
 
 type Person = { name: string; role: string; image?: string };
 
@@ -25,6 +28,13 @@ export type EventRecapData = {
   why?: { label: string; title: string; text: string; quote?: { by: string; role: string } };
   press?: { label: string; title: string; items: string[] };
   related?: { label: string; title: string; items: { title: string; href: string }[] };
+  gallery?: { label: string; title: string; dir: string; items: readonly GalleryItem[]; alt: string };
+  videos?: {
+    label: string;
+    title: string;
+    landscape?: boolean;
+    items: { src: string; poster: string; title: string; meta: string }[];
+  };
   social: { label: string; title: string; groups: { name: string; links: string[] }[] };
   cta: {
     title: string;
@@ -72,7 +82,7 @@ function PersonCard({ p }: { p: Person }) {
   );
 }
 
-function Team({ label, title, people }: { label: string; title: string; people: Person[] }) {
+export function Team({ label, title, people }: { label: string; title: string; people: Person[] }) {
   return (
     <Reveal as="section" className="wrap sec">
       <SectionEyebrow center className="mb-5">
@@ -96,7 +106,7 @@ function Team({ label, title, people }: { label: string; title: string; people: 
 
 export function EventRecap({ d }: { d: EventRecapData }) {
   return (
-    <main>
+    <main className="recap">
       <PageGlows variant="inner" />
       <EventPageHero
         compactTitle
@@ -108,7 +118,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
       />
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
+        className="relative isolate mx-auto mt-10 w-[94%] max-w-[1764px] rounded-[40px] pb-10"
         style={{ background: frameBg }}
       >
         <Reveal as="section" id="the-event" className="wrap sec">
@@ -205,6 +215,26 @@ export function EventRecap({ d }: { d: EventRecapData }) {
           </Reveal>
         )}
 
+        {d.gallery && (
+          <Reveal as="section" id="gallery" className="wrap sec recap-purple">
+            <SectionEyebrow center className="mb-5">
+              {d.gallery.label}
+            </SectionEyebrow>
+            <SecHead title={d.gallery.title} />
+            <ItcnGallery items={d.gallery.items} dir={d.gallery.dir} alt={d.gallery.alt} />
+          </Reveal>
+        )}
+
+        {d.videos && (
+          <Reveal as="section" id="videos" className="wrap sec recap-purple">
+            <SectionEyebrow center className="mb-5">
+              {d.videos.label}
+            </SectionEyebrow>
+            <SecHead title={d.videos.title} />
+            <ItcnVideos videos={d.videos.items} landscape={d.videos.landscape} />
+          </Reveal>
+        )}
+
         <div id="leadership" className="scroll-mt-8">
           <Team {...d.team} />
           {d.guests && <Team {...d.guests} />}
@@ -236,7 +266,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
         <Glow className="bottom-[8%] -right-[260px] size-[700px]" color="rgba(30,64,255,.35)" />
 
         {d.press && (
-          <Reveal as="section" id="press" className="wrap sec mt-16!">
+          <Reveal as="section" id="press" className="wrap sec mt-0!">
             <SectionEyebrow center className="mb-5">
               {d.press.label}
             </SectionEyebrow>
@@ -255,7 +285,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
         )}
 
         {d.related && (
-          <Reveal as="section" id="solutions" className="wrap sec mt-16!">
+          <Reveal as="section" id="solutions" className="wrap sec mt-0!">
             <SectionEyebrow center className="mb-5">
               {d.related.label}
             </SectionEyebrow>
@@ -274,7 +304,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
           </Reveal>
         )}
 
-        <Reveal as="section" id="posts" className="wrap sec mt-16!">
+        <Reveal as="section" id="posts" className="wrap sec mt-0!">
           <SectionEyebrow center className="mb-5">
             {d.social.label}
           </SectionEyebrow>

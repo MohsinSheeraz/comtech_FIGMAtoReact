@@ -803,7 +803,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
               {service.capabilities.map(([title, text, included], index) => (
                 <article
                   key={title}
-                  className="card pad-outer bg-[#080808]! p-4!"
+                  className="card pad-outer bg-[#080808]!"
                 >
                   <div
                     className={`card svc svc-dark gborder-new service-offer-card h-full p-4! sm:p-8! ${index === 0 ? "is-active" : ""}`}

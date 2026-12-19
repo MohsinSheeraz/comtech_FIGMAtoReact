@@ -51,23 +51,23 @@ export const agm: EventRecapData = {
       { name: "Muhammad Farooq Zaheer", role: "Chief Executive Officer", image: "/images/FarooqZaheer_Small.webp" },
       { name: "Abdul Rehman Zaheer", role: "Director", image: "/images/RehmanZaheer_Small.webp" },
       { name: "Rehan Shaikh", role: "Director of Sales", image: "/images/RehanSheikh_Small.webp" },
-      { name: "Faheem Khan", role: "Business Head" },
-      {
-        name: "Shoaib Hashmi",
-        role: "General Manager, Sales and Technical; Head of Infrastructure and Data Centre Solutions",
-      },
-      { name: "Jibran Rufi", role: "Chief Technical Officer" },
+      // { name: "Faheem Khan", role: "Business Head" },
+      // {
+        // name: "Shoaib Hashmi",
+        // role: "General Manager, Sales and Technical; Head of Infrastructure and Data Centre Solutions",
+      // },
+      // { name: "Jibran Rufi", role: "Chief Technical Officer" },
     ],
   },
-  guests: {
-    label: "Organizing Team",
-    title: "The Organizing Team",
-    people: [
-      { name: "Abdul Rehman Afzal", role: "Chief Marketing Officer" },
-      { name: "Abdul Aleem Quershi", role: "Marketing Manager" },
-      { name: "Absar Ahmed", role: "Customer Execution Manager" },
-    ],
-  },
+  // guests: {
+  // label: "Organizing Team",
+  // title: "The Organizing Team",
+  // people: [
+  // { name: "Abdul Rehman Afzal", role: "Chief Marketing Officer" },
+  // { name: "Abdul Aleem Quershi", role: "Marketing Manager" },
+  // { name: "Absar Ahmed", role: "Customer Execution Manager" },
+  // ],
+  // },
   why: {
     label: "Why It Matters",
     title: "The People Behind Our Progress",

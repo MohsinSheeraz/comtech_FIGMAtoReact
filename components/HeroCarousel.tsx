@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion, useReducedMotion, type Variants } from "motion/react";
 import { Btn } from "@/components/Button";
+import { SolutionsRequestButton } from "@/components/SolutionsRequestModal";
 
 /** Time each slide stays on screen (ms). Raise it for a slower hero. */
 const AUTOPLAY_INTERVAL = 3000;
@@ -42,10 +43,12 @@ export function HeroCarousel({
   slides,
   primary,
   primaryHref = "/contact-us",
+  primaryModal = false,
 }: {
   slides: HeroSlide[];
   primary?: string;
   primaryHref?: string;
+  primaryModal?: boolean;
 }) {
   const [active, setActive] = useState(0);
   const reduce = useReducedMotion();
@@ -168,7 +171,11 @@ export function HeroCarousel({
       </div>
 
       <div className="row mt-9">
-        <Btn href={primaryHref}>{primary}</Btn>
+        {primaryModal ? (
+          <SolutionsRequestButton>{primary}</SolutionsRequestButton>
+        ) : (
+          <Btn href={primaryHref}>{primary}</Btn>
+        )}
         {/* Secondary CTAs share one cell so the pair never shifts; all use the widest button's width. */}
         <div className="grid">
           {slides.map((slide, i) => (

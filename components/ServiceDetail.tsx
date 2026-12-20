@@ -1006,7 +1006,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
                 Straight answers about {service.keyword} and how Comtech
                 Associates can help.
               </p>
-              {/* <Btn href="/contact-us">Talk to an IT Consultant</Btn> */}
+              <Btn href="/contact-us">Talk to Our Solutions Team</Btn>
             </>
           }
         />

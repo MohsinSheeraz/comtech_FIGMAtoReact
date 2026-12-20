@@ -10,7 +10,7 @@ export const hero = {
     </>
   ),
   text: "15 certified technology partnerships, one accountable team designing, deploying and supporting all of it.",
-  primaryCta: { label: "Talk to an IT Consultant", href: "/contact-us" },
+  primaryCta: { label: "Talk to Our Solutions Team", href: "/contact-us" },
   secondaryCta: { label: "Explore our Services", href: "/services" },
 };
 
@@ -23,14 +23,8 @@ export const credentials = {
   imageAlt:
     "Business professionals shaking hands in front of a global network overlay",
   blocks: [
-    {
-      heading: "Why the Partner Behind the Product Matters",
-      text: credentialsText,
-    },
-    {
-      heading: "Why the Partner Behind the Product Matters",
-      text: credentialsText,
-    },
+    { heading: "Why Our Technology Partnerships Matter", text: credentialsText },
+    { heading: "Why Our Technology Partnerships Matter", text: credentialsText },
   ],
 };
 
@@ -150,7 +144,7 @@ export const faq = {
 };
 
 export const cta = {
-  title: "Ready to Solve Your IT Challenge?",
+  title: "Let's Build the Right Technology Solution",
   text: "Whether it’s one service or all five, a conversation with Comtech Associates’ team is the place to start. Tell us what you’re dealing with, a security gap, an unreliable network, a data center migration, a staffing shortfall, or a communications upgrade, and we’ll walk you through how Comtech Associates would approach it, with no obligation to move forward. Most conversations start with a short assessment of your current environment before anything gets proposed.",
   button: { label: "Request an IT Assessment", href: "/contact-us" },
 };

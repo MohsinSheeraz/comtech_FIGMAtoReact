@@ -487,25 +487,6 @@ export default function Cisco() {
         */}
       </div>
 
-      <section className="py-10 lg:py-14">
-        <Container>
-          <div className="mx-auto max-w-[1100px]">
-            <h2 className="text-center text-[30px] font-medium leading-[1.15] tracking-[-0.04em] text-white sm:text-[38px] lg:text-[44px]">
-              Proven on a Live Banking Environment
-            </h2>
-            <article className="card gborder-new mt-7 bg-[#0d0a15] p-6 sm:p-8">
-              <h3 className="text-[18px] font-medium leading-7 text-[#c4adff] sm:text-[21px]">
-                BankIslami: Cisco ACI Data Center and DR Network Migration
-              </h3>
-              <p className="mt-3 text-[16px] leading-7 text-white/80 sm:text-[18px]">
-                Comtech Associates delivered a Cisco ACI data center deployment
-                paired with a disaster recovery network migration.
-              </p>
-            </article>
-          </div>
-        </Container>
-      </section>
-
       {/* Why Cisco scroll stage */}
       <div className="relative isolate">
         {/* Why Cisco (pinned: scroll moves through the 6 items) */}

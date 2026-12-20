@@ -38,17 +38,6 @@ export type MoreProject = {
 
 export const featuredProjects: FilterableProject[] = [
   {
-    slug: "bankislami",
-    logo: "/images/bankIslamiLogo.png",
-    tags: ["BANKING", "CISCO ACI", "DISASTER RECOVERY"],
-    client: "BankIslami Pakistan Limited",
-    sector: "Banking & Finance",
-    capabilities: ["Data Center & Servers", "Networking"],
-    title: "A Disaster Recovery Network Proven in a Live Drill",
-    summary:
-      "A disaster recovery site is only worth what it delivers on the day it is needed. Comtech Associates rebuilt the network behind BankIslami’s DR site on Cisco ACI, then proved it in a drill.",
-  },
-  {
     slug: "samba-bank",
     logo: "/images/sambabankLogo.png",
     tags: ["BANKING", "SD-WAN", "NATIONWIDE CONNECTIVITY"],

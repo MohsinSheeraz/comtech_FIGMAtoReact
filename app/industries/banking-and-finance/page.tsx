@@ -70,10 +70,10 @@ const services = [
 
 const deployments = [
   {
-    title: "BankIslami",
-    logo: "/images/bankIslamiLogo.png",
-    text: "Comtech Associates delivered a Cisco ACI data center deployment paired with a disaster recovery network migration.",
-    cta: { label: "View Case Study", href: "/case-study/bankislami" },
+    title: "Samba Bank",
+    logo: "/images/sambabankLogo.png",
+    text: "Comtech Associates delivered a Pan-Pakistan SD-WAN connecting Samba Bank’s ATM network across petrol-pump locations, with secure, centrally managed connectivity.",
+    cta: { label: "View Case Study", href: "/case-study/samba-bank" },
   },
   {
     title: "Karwan-e-Hayat",
@@ -136,7 +136,7 @@ const faq: [string, string][] = [
   ],
   [
     "Can Comtech Associates migrate a bank data center without disrupting operations?",
-    "Migrations are staged and planned around live operations, with disaster recovery in place first. Comtech Associates has delivered a Cisco ACI deployment and DR network migration for BankIslami.",
+    "Migrations are staged and planned around live operations, with disaster recovery in place first. Comtech Associates develops migration plans around live operations and recovery requirements.",
   ],
   [
     "Can Comtech Associates connect and secure our branch network?",

@@ -26,14 +26,6 @@ const stats: [string, string][] = [
 ];
 const ourClients: [string, string, string, string, string, string][] = [
   [
-    "BankIslami Pakistan Limited",
-    "Cisco ACI Fabric for the Disaster Recovery Network",
-    "Comtech Associates deployed and operationalized a Cisco ACI fabric for the bank’s disaster recovery network, migrating Layer 2 and Layer 3 connectivity for the DR site’s servers, chassis and service devices. A full DR drill run on Cisco ACI confirmed the new infrastructure was ready.",
-    "View Case Study",
-    "/case-study/bankislami",
-    "/images/bankIslamiLogo.png",
-  ],
-  [
     "Samba Bank",
     "Pan-Pakistan SD-WAN for a Distributed ATM Network",
     "Comtech Associates delivered an SD-WAN connecting Samba Bank’s ATMs at Aramco petrol pumps across the country. The bank manages a geographically distributed ATM estate with consistent connectivity, stronger performance and centralized control.",
@@ -136,13 +128,6 @@ const provenDeployments: {
   visual: string;
   href?: string;
 }[] = [
-  {
-    title: "BankIslami",
-    category: "BANKING · DATA CENTER",
-    text: "Comtech Associates delivered a Cisco ACI data center deployment paired with a disaster recovery network migration.",
-    visual: "from-[#251544] via-[#121324] to-[#08090d]",
-    href: "/case-study/bankislami",
-  },
   {
     title: "Karakoram Bank (KCBL)",
     category: "BANKING · SECURE SD-WAN",

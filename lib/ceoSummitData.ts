@@ -48,7 +48,7 @@ export const ceoSummitLeader = {
   role: "CEO, Comtech Associates",
   /* same photo as the Leadership page */
   image: "/images/Muhammad_Farooq_Zaheer.webp",
-  text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15 technology partners. Under his leadership, Comtech’s Cisco partnership has grown from SMB Partner to Integrator, and the company has delivered a Cisco ACI data center deployment and disaster recovery network migration for Bank Islami.",
+  text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15 technology partners. Under his leadership, Comtech’s Cisco partnership has grown from SMB Partner to Integrator.",
 };
 
 export const ceoSummitSchedule = {

@@ -208,23 +208,6 @@ export default function Enterprise() {
             sub="1000+ projects delivered over 10+ years, including large multi-site work for leading financial institutions."
           />
           <div className="two">
-            <div className="flex flex-col">
-              <h2 className="h2 text-[34px]! leading-[44px]! tracking-tighter!">
-                BankIslami
-              </h2>
-              <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-                Comtech Associates delivered a Cisco ACI data center deployment
-                paired with a disaster recovery network migration.
-              </p>
-              {/* <div className="mt-auto">
-              <Btn v="o" href="/partners">
-                See All Technology Partnerships
-              </Btn>
-            </div> */}
-            </div>
-
-            <i />
-
             <div className="flex flex-col min-[1101px]:ml-10">
               <h2 className="h2 text-[34px]! leading-[44px]! tracking-tighter!">
                 Karakoram Bank (KCBL)

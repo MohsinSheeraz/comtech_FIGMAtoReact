@@ -117,13 +117,6 @@ const fullIndustries: [string, string, string][] = [
 ];
 
 const ourClients: [string, string, string, string, string][] = [
-  // [
-  //   "BankIslami Pakistan Limited",
-  //   "Cisco ACI Fabric for the Disaster Recovery Network",
-  //   "Comtech Associates deployed and operationalized a Cisco ACI fabric for the bank’s disaster recovery network, migrating Layer 2 and Layer 3 connectivity for the DR site’s servers, chassis and service devices. A full DR drill run on Cisco ACI confirmed the new infrastructure was ready.",
-  //   "/case-study/bankislami",
-  //   "/images/bankIslamiLogo.png",
-  // ],
   [
     "Samba Bank",
     "Pan-Pakistan SD-WAN for a Distributed ATM Network",
@@ -650,29 +643,17 @@ export default function Home() {
           className="mb-4!"
           eyebrow="CUSTOMER SUCCESS"
           title="Proven in Enterprise Banking"
-          sub="Comtech Associates delivered a Cisco ACI data center deployment with a disaster recovery network migration for BankIslami."
+          sub="Comtech Associates delivers banking infrastructure and cybersecurity solutions for branch connectivity, data centers and managed operations."
         />
         <div className="card gborder-new mx-auto max-w-5xl rounded-[28px] bg-[#100a1b]/90 p-8 text-center sm:p-10 md:p-12">
           <p className="text-center font-medium text-white">
-            Comtech Associates deployed Fortinet Secure SD-WAN for Karakoram
-            Bank (KCBL), linking branch locations over encrypted connections.
+            Comtech Associates delivered a Pan-Pakistan SD-WAN for Samba Bank,
+            connecting the bank’s distributed ATM network with secure,
+            centrally managed connectivity.
           </p>
-          <ul className="mt-5 list-none space-y-3 p-0 text-base leading-7 text-white/75 sm:text-lg sm:leading-8">
-            <li>
-              <strong className="text-white">Customer challenge:</strong> data
-              center infrastructure required modernization and improved
-              operational visibility.
-            </li>
-            <li>
-              <strong className="text-white">Technology solution:</strong>{" "}
-              Cisco Application Centric Infrastructure (ACI) deployment with a
-              disaster recovery network migration.
-            </li>
-            <li>
-              <strong className="text-white">Business outcomes:</strong> [add
-              approved implementation results and measurable benefits.]
-            </li>
-          </ul>
+          <div className="mt-6 flex justify-center">
+            <Btn href="/case-study/samba-bank">View Case Study</Btn>
+          </div>
         </div>
       </section>
 

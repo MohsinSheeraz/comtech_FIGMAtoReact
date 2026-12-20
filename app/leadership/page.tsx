@@ -32,7 +32,7 @@ const people: Person[] = [
   {
     name: "Muhammad Farooq Zaheer",
     role: "CEO, Comtech Associates",
-    bio: "Leads Comtech Associates’ strategic direction and overall business operations. Represents Comtech Associates at major vendor and industry events, including Cisco Partner Summit 2026, and has overseen milestone deployments including the BankIslami Cisco ACI rollout and disaster recovery network migration.",
+    bio: "Leads Comtech Associates’ strategic direction and overall business operations. Represents Comtech Associates at major vendor and industry events, including Cisco Partner Summit 2026, and oversees enterprise technology deployments across the organization.",
     linkedin: "https://www.linkedin.com/in/farooqzaheer/",
     img: "/images/Muhammad_Farooq_Zaheer.webp",
     w: 699,

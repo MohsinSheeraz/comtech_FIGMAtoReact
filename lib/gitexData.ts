@@ -143,7 +143,7 @@ export const gitexAwards = {
 };
 
 const bio =
-  "Leads Comtech Associates’ strategy and operations. Represented the company at Cisco Partner Summit 2026 and has overseen deployments including BankIslami’s Cisco ACI rollout.";
+  "Leads Comtech Associates’ strategy and operations and represents the company at major Cisco and industry events.";
 
 /* `photo` places the cut-out inside the card exactly as it sits in the Figma frame
    (percentages of the card's width/height). */

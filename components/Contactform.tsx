@@ -140,10 +140,50 @@ const privacyAcknowledgementRule: FormFieldRule = {
   type: "checkbox",
 };
 
+const fullNameRule: FormFieldRule = {
+  name: "fullName",
+  label: "full name",
+  required: true,
+};
+const emailRule: FormFieldRule = {
+  name: "email",
+  label: "email address",
+  required: true,
+  type: "email",
+};
+const companyRule: FormFieldRule = {
+  name: "company",
+  label: "company name",
+  required: true,
+};
+const phoneRule: FormFieldRule = {
+  name: "phone",
+  label: "phone number",
+  required: true,
+};
+const cityRule: FormFieldRule = {
+  name: "citySelection",
+  label: "city",
+  required: true,
+};
+const otherCityRule: FormFieldRule = {
+  name: "otherCity",
+  label: "city",
+  required: true,
+};
+const serviceRule: FormFieldRule = {
+  name: "service",
+  label: "solution of interest",
+  required: true,
+};
+
 const validationRules: FormFieldRule[] = [
-  { name: "fullName", label: "full name", required: true },
-  { name: "email", label: "email address", required: true, type: "email" },
-  { name: "phone", label: "phone number", required: true },
+  fullNameRule,
+  emailRule,
+  companyRule,
+  phoneRule,
+  cityRule,
+  serviceRule,
   privacyAcknowledgementRule,
 ];
 
@@ -165,7 +205,10 @@ export function ContactForm() {
         e.preventDefault();
         setSent(false);
         setStatusMessage("");
-        const nextErrors = validateForm(e.currentTarget, validationRules);
+        const nextErrors = validateForm(e.currentTarget, [
+          ...validationRules,
+          ...(city === "Other" ? [otherCityRule] : []),
+        ]);
         setErrors(nextErrors);
         if (Object.keys(nextErrors).length > 0) return;
         if (!siteKey) {
@@ -233,7 +276,7 @@ export function ContactForm() {
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-fullName">
-            Full Name (required)
+            Full Name*
           </label>
           <input
             className={field}
@@ -249,7 +292,7 @@ export function ContactForm() {
             onChange={(e) => {
               const control = e.currentTarget;
               setErrors((current) =>
-                updateFieldError(current, control, validationRules[0]),
+                updateFieldError(current, control, fullNameRule),
               );
             }}
             required
@@ -261,7 +304,7 @@ export function ContactForm() {
         </div>
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-company">
-            Company Name
+            Company Name*
           </label>
           <input
             className={field}
@@ -270,11 +313,21 @@ export function ContactForm() {
             id="contact-company"
             placeholder="e.g. Acme Technologies"
             autoComplete="organization"
+            aria-invalid={Boolean(errors.company)}
+            aria-describedby={errors.company ? "contact-company-error" : undefined}
+            onChange={(e) => {
+              const control = e.currentTarget;
+              setErrors((current) =>
+                updateFieldError(current, control, companyRule),
+              );
+            }}
+            required
           />
+          <InlineFieldError id="contact-company-error" message={errors.company} />
         </div>
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-email">
-            Business Email (required)
+            Business Email*
           </label>
           <input
             className={field}
@@ -288,7 +341,7 @@ export function ContactForm() {
             onChange={(e) => {
               const control = e.currentTarget;
               setErrors((current) =>
-                updateFieldError(current, control, validationRules[1]),
+                updateFieldError(current, control, emailRule),
               );
             }}
             required
@@ -297,7 +350,7 @@ export function ContactForm() {
         </div>
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-phone">
-            Contact Number (with country code)
+            Contact Number (with country code)*
           </label>
           <input
             className={field}
@@ -311,7 +364,7 @@ export function ContactForm() {
             onChange={(e) => {
               const control = e.currentTarget;
               setErrors((current) =>
-                updateFieldError(current, control, validationRules[2]),
+                updateFieldError(current, control, phoneRule),
               );
             }}
             required
@@ -321,17 +374,27 @@ export function ContactForm() {
 
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-city">
-            City
+            City*
           </label>
           <div className="relative">
             <select
               id="contact-city"
+              name="citySelection"
               value={city}
               onChange={(e) => {
                 setCity(e.target.value);
                 setOtherCity("");
+                const control = e.currentTarget;
+                setErrors((current) =>
+                  updateFieldError(current, control, cityRule),
+                );
               }}
               className={`${field} cursor-pointer appearance-none pr-12 ${city ? "text-white" : "text-white/60"}`}
+              aria-invalid={Boolean(errors.citySelection)}
+              aria-describedby={
+                errors.citySelection ? "contact-city-error" : undefined
+              }
+              required
             >
               <option value="" disabled className="bg-[#0b1230] text-white/60">
                 Choose a city
@@ -365,6 +428,10 @@ export function ContactForm() {
               />
             </svg>
           </div>
+          <InlineFieldError
+            id="contact-city-error"
+            message={errors.citySelection}
+          />
           <input
             type="hidden"
             name="city"
@@ -376,16 +443,32 @@ export function ContactForm() {
         {city === "Other" && (
           <div className="flex flex-col gap-2">
             <label className={fieldLabel} htmlFor="contact-other-city">
-              Enter your city
+              Enter your city*
             </label>
             <input
               className={field}
               id="contact-other-city"
               type="text"
               value={otherCity}
-              onChange={(e) => setOtherCity(e.target.value)}
+              name="otherCity"
+              onChange={(e) => {
+                setOtherCity(e.target.value);
+                const control = e.currentTarget;
+                setErrors((current) =>
+                  updateFieldError(current, control, otherCityRule),
+                );
+              }}
               placeholder="Enter your city"
               autoComplete="address-level2"
+              aria-invalid={Boolean(errors.otherCity)}
+              aria-describedby={
+                errors.otherCity ? "contact-other-city-error" : undefined
+              }
+              required
+            />
+            <InlineFieldError
+              id="contact-other-city-error"
+              message={errors.otherCity}
             />
           </div>
         )}
@@ -393,15 +476,26 @@ export function ContactForm() {
         {/* custom chevron, native select keeps it accessible on mobile */}
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-service">
-            Solution of interest (Describe your requirement)
+            Solution of interest (Describe your requirement)*
           </label>
           <div className="relative">
             <select
               id="contact-service"
               name="service"
               value={service}
-              onChange={(e) => setService(e.target.value)}
+              onChange={(e) => {
+                setService(e.target.value);
+                const control = e.currentTarget;
+                setErrors((current) =>
+                  updateFieldError(current, control, serviceRule),
+                );
+              }}
               className={`${field} cursor-pointer appearance-none pr-12 ${service ? "text-white" : "text-white/60"}`}
+              aria-invalid={Boolean(errors.service)}
+              aria-describedby={
+                errors.service ? "contact-service-error" : undefined
+              }
+              required
             >
               <option value="" disabled className="bg-[#0b1230] text-white/60">
                 Choose a service
@@ -428,11 +522,15 @@ export function ContactForm() {
               />
             </svg>
           </div>
+          <InlineFieldError
+            id="contact-service-error"
+            message={errors.service}
+          />
         </div>
 
         <div className="flex flex-col gap-2 sm:col-span-2">
           <label className={fieldLabel} htmlFor="contact-message">
-            Message (required)
+            Message
           </label>
           <textarea
             className={`${field} h-[187px] resize-none py-5`}

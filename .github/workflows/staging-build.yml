@@ -1,0 +1,68 @@
+# Builds the staging bundle (NOINDEX=1, standalone) and pushes ONLY the built output
+# to the `staging-build` branch. cPanel > Git Version Control clones that branch and
+# deploys it with the generated .cpanel.yml, so nothing is built on the shared host.
+name: Build staging bundle
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: staging-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build (staging = noindex + standalone)
+        env:
+          NOINDEX: "1"
+          # inlined into the browser bundle at build time; add it under Settings > Secrets and variables > Actions
+          NEXT_PUBLIC_TURNSTILE_SITE_KEY: ${{ secrets.NEXT_PUBLIC_TURNSTILE_SITE_KEY }}
+        run: npm run build
+
+      - name: Assemble deploy folder
+        env:
+          # folder of the cPanel Node.js app, relative to the cPanel home directory
+          APP_PATH: ${{ vars.STAGING_APP_PATH || 'staging.comtech.net.pk' }}
+        run: |
+          mkdir -p out/.next
+          cp -R .next/standalone/. out/
+          cp -R .next/static out/.next/static
+          cp -R public out/public
+          mkdir -p out/tmp
+          cat > out/.cpanel.yml <<YML
+          ---
+          deployment:
+            tasks:
+              - export DEPLOYPATH=\$HOME/${APP_PATH}
+              - /bin/mkdir -p \$DEPLOYPATH/tmp
+              - /bin/rm -rf \$DEPLOYPATH/.next \$DEPLOYPATH/node_modules
+              - /bin/cp -R server.js package.json node_modules .next public \$DEPLOYPATH/
+              - /bin/touch \$DEPLOYPATH/tmp/restart.txt
+          YML
+          touch out/tmp/.gitkeep
+
+      - name: Push to staging-build branch
+        run: |
+          cd out
+          git init -q -b staging-build
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A -f
+          git commit -q -m "Staging build from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" staging-build

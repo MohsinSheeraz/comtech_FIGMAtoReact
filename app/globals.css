@@ -1624,6 +1624,10 @@ a {
     border-color 0.2s;
 }
 
+.mobile-call svg {
+  transform: scaleX(-1);
+}
+
 .mobile-call:hover {
   border-color: rgba(255, 255, 255, 0.25);
   background: rgba(255, 255, 255, 0.08);

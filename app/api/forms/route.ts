@@ -54,7 +54,7 @@ function parseSubmission(
   if (kind === "contact") {
     const name = readText(fields, "fullName", 120, true);
     const email = readText(fields, "email", 254, true);
-    const company = readText(fields, "company", 200);
+    const company = readText(fields, "company", 200, true);
     const phone = readText(fields, "phone", 40, true);
     const privacyAcknowledgement = readText(
       fields,
@@ -63,8 +63,15 @@ function parseSubmission(
       true,
     );
     const country = readText(fields, "country", 120);
-    const city = readText(fields, "city", 120);
-    const service = readText(fields, "service", 120);
+    const citySelection = readText(fields, "citySelection", 120, true);
+    const otherCity = readText(
+      fields,
+      "otherCity",
+      120,
+      citySelection === "Other",
+    );
+    const city = readText(fields, "city", 120, true);
+    const service = readText(fields, "service", 120, true);
     const message = readText(fields, "message", 4000);
     if (
       name === null ||
@@ -73,7 +80,10 @@ function parseSubmission(
       phone === null ||
       privacyAcknowledgement !== "yes" ||
       country === null ||
+      citySelection === null ||
+      otherCity === null ||
       city === null ||
+      city !== (citySelection === "Other" ? otherCity : citySelection) ||
       service === null ||
       message === null ||
       !validEmail(email)
@@ -86,13 +96,13 @@ function parseSubmission(
       replyTo: email,
       text: [
         `Name: ${name}`,
-        `Company: ${company || "(not provided)"}`,
+        `Company: ${company}`,
         `Email: ${email}`,
         `Phone: ${phone}`,
         "Privacy acknowledgement: Yes",
         `Country: ${country || "(not provided)"}`,
-        `City: ${city || "(not provided)"}`,
-        `Service: ${service || "(not provided)"}`,
+        `City: ${city}`,
+        `Service: ${service}`,
         `Message: ${message || "(not provided)"}`,
       ].join("\n"),
     };

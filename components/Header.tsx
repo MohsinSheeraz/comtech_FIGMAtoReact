@@ -52,6 +52,21 @@ const nav: NavItem[] = [
         desc: "Cisco Partner",
       },
       {
+        label: "Fortinet",
+        href: "/partners/fortinet",
+        desc: "FortiGate firewalls and Secure SD-WAN.",
+      },
+      {
+        label: "Huawei",
+        href: "/partners/huawei",
+        desc: "Smart networking, data center and telecom connectivity.",
+      },
+      {
+        label: "Dell",
+        href: "/partners/dell",
+        desc: "Servers, storage, backup and business PCs.",
+      },
+      {
         label: "Kaspersky",
         href: "/partners/kaspersky",
         desc: "Endpoint, EDR and industrial cybersecurity.",
@@ -62,19 +77,9 @@ const nav: NavItem[] = [
         desc: "IP telephony and contact center solutions.",
       },
       {
-        label: "Huawei",
-        href: "/partners/huawei",
-        desc: "Smart networking, data center and telecom connectivity.",
-      },
-      {
         label: "Broadcom",
         href: "/partners/broadcom",
         desc: "VMware Cloud Foundation private cloud.",
-      },
-      {
-        label: "Dell",
-        href: "/partners/dell",
-        desc: "Servers, storage, backup and business PCs.",
       },
       {
         label: "Grandstream",
@@ -115,11 +120,6 @@ const nav: NavItem[] = [
         label: "Ubiquiti",
         href: "/partners/ubiquiti",
         desc: "UniFi Wi-Fi, switching and long-range links.",
-      },
-      {
-        label: "Fortinet",
-        href: "/partners/fortinet",
-        desc: "FortiGate firewalls and Secure SD-WAN.",
       },
     ],
   },

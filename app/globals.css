@@ -2307,6 +2307,45 @@ main {
 }
 
 
+/* arrow beside the number: slides in from the left on hover, then bobs gently */
+.svc-arrow {
+  display: inline-flex;
+  color: #fff;
+  opacity: 0;
+  transform: translateX(-18px);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+}
+
+.svc-hover:is(:hover, :focus-within) .svc-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.svc-hover:is(:hover, :focus-within) .svc-arrow svg {
+  animation: svc-nudge 1.1s ease-in-out 0.3s infinite;
+}
+
+@keyframes svc-nudge {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svc-arrow {
+    transition: none;
+  }
+  .svc-hover:is(:hover, :focus-within) .svc-arrow svg {
+    animation: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .svc-hover-bg,
   .svc-hover .num,

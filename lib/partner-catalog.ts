@@ -195,11 +195,12 @@ export const partnerTabs: PartnerTab[] = [
 
 const partnerSequence = [
   "cisco",
+  "fortinet",
+  "huawei",
+  "dell",
   "kaspersky",
   "avaya",
-  "huawei",
   "broadcom",
-  "dell",
   "grandstream",
   "h3c",
   "hpe",
@@ -208,7 +209,6 @@ const partnerSequence = [
   "sangfor",
   "tp-link",
   "ubiquiti",
-  "fortinet",
 ];
 
 const allPartners = partnerTabs.flatMap(({ partners }) => partners);

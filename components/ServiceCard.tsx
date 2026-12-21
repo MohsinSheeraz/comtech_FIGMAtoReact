@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import Link from "next/link";
 import { Btn } from "./Button";
 import { LiquidBg } from "@/components/LiquidBg";
 
@@ -24,7 +25,28 @@ export const ServiceCard = ({
 }: Props) => (
   <article className={`card svc svc-hover ${className ?? ""}`}>
     <span className="svc-hover-bg" aria-hidden="true" />
-    <span className="num">{number}</span>
+    <Link
+      href={href}
+      aria-label={`Explore ${t}`}
+      className="absolute inset-0 z-10 cursor-pointer rounded-[inherit] focus-visible:outline-2 focus-visible:outline-white"
+    />
+    <div className="flex items-center gap-4">
+      <span className="num">{number}</span>
+      <span className="svc-arrow" aria-hidden="true">
+        <svg
+          viewBox="0 0 24 24"
+          width="30"
+          height="30"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M4 12h16M14 6l6 6-6 6" />
+        </svg>
+      </span>
+    </div>
     <h3 className="h3">{t}</h3>
     <p className="text-[18px]! leading-[31px]! font-normal!">{p}</p>
     {bullets && (
@@ -34,15 +56,6 @@ export const ServiceCard = ({
         ))}
       </ul>
     )}
-    <div className="row mt-3!">
-      <Btn
-        className="btn h-auto! min-h-[46px] max-w-full whitespace-normal! px-3! py-2! leading-tight!"
-        v="o"
-        href={href}
-      >
-        Explore {t}
-      </Btn>
-    </div>
     <div className="relative mt-3! aspect-[384/208] w-full overflow-hidden rounded-[30px]">
       <Image
         src={`/images/${img}.png`}

@@ -43,7 +43,7 @@ jobs:
           mkdir -p out/.next
           cp -R .next/standalone/. out/
           cp -R .next/static out/.next/static
-          cp -R public out/public
+          mkdir -p out/public && cp -R public/. out/public/
           mkdir -p out/tmp
           cat > out/.cpanel.yml <<YML
           ---

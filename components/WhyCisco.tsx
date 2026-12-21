@@ -228,7 +228,7 @@ export function WhyCisco({
             </div>
 
             <Image
-              src="/images/CiscoPartner_NestedImage.png"
+              src="/images/CiscoPartner_Booth_v2.png"
               alt="Comtech Associates and Cisco partner exhibition booth"
               width={926}
               height={436}

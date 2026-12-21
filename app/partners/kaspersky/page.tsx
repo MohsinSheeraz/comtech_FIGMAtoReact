@@ -41,7 +41,7 @@ const data: PartnerDetailData = {
   audience: {
     title: "Different organizations, different threats.",
     image: {
-      src: "/images/KasperskymiddlesectionImage.png",
+      src: "/images/Kaspersky_Booth_v2.png",
       alt: "Comtech Associates and Kaspersky exhibition booth",
     },
     sub: "Kaspersky also offers security awareness training, threat intelligence and cloud security.",

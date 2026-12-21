@@ -104,7 +104,7 @@ const why = [
   },
   {
     title: "Compliance-Aligned Practices",
-    text: "Delivery designed to support the standards your facility answers to: applicable Pakistani healthcare and data protection requirements, ISO/IEC 27001 and ISO 27799, and HIPAA or GDPR where patient data from those regions is handled.",
+    text: "Delivery designed to support the standards your facility answers to: applicable Pakistani healthcare and data protection requirements, ISO/IEC 27001 and ISO 27799, and GDPR where patient data from those regions is handled.",
   },
   {
     title: "Multi-Vendor Infrastructure",
@@ -125,10 +125,10 @@ const faq: [string, string][] = [
     "How do you protect patient records from a data breach?",
     "Layered controls: firewalls and segmentation, endpoint and email protection, access control, and 24/7 monitoring, backed by regular security assessments.",
   ],
-  [
-    "Which healthcare data protection standards does Comtech Associates support?",
-    "Comtech Associates designs environments to support the standards a facility answers to: applicable Pakistani healthcare and data protection requirements, ISO/IEC 27001 and ISO 27799 for health information security, and HIPAA or GDPR where patient data from the United States or the European Union is handled. Compliance rests with your organization, and we design your environment to support it.",
-  ],
+  // [
+  //   "Which healthcare data protection standards does Comtech Associates support?",
+  //   "Comtech Associates designs environments to support the standards a facility answers to: applicable Pakistani healthcare and data protection requirements, ISO/IEC 27001 and ISO 27799 for health information security, and HIPAA or GDPR where patient data from the United States or the European Union is handled. Compliance rests with your organization, and we design your environment to support it.",
+  // ],
   [
     "Can you run a healthcare data center or host our systems?",
     "Comtech Associates designs, migrates, and supports data center infrastructure, on premises or hybrid. It is an integrator and does not operate colocation facilities.",

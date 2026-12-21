@@ -10,12 +10,12 @@ export function CeoSummitLockup({ className = "" }: { className?: string }) {
   return (
     <span className={`flex shrink-0 items-center gap-4 ${className}`}>
       <Image
-        src="/images/Comtech_Logo.png"
+        src="/images/comtech-logo.png"
         alt="Comtech Associates"
-        width={160}
-        height={56}
+        width={128}
+        height={128}
         priority
-        className="h-[40px] w-auto sm:h-[46px]"
+        className="size-[48px] sm:size-[56px]"
       />
       <span aria-hidden="true" className="h-[48px] w-px shrink-0 bg-[#00b9f5]" />
       <span className="flex flex-col items-center gap-1">

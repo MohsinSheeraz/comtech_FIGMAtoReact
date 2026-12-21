@@ -1,7 +1,7 @@
 import { partnerTabs } from "@/lib/partner-catalog";
 
 export const COMTECH_LOGO =
-  "/images/Comtech_Logo.png";
+  "/images/comtech-logo.png";
 
 export type LockupPartner = { name: string; src?: string; logoText?: string };
 

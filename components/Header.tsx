@@ -49,7 +49,7 @@ const nav: NavItem[] = [
       {
         label: "Cisco",
         href: "/partners/cisco",
-        desc: "Networking Partner: networking, security and data center.",
+        desc: "Networking, security, collaboration and data center solutions.",
       },
       {
         label: "Kaspersky",
@@ -288,11 +288,11 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
     >
       <Link href="/" className="logo" onClick={close}>
         <Image
-          src="/images/Comtech_Logo.png"
+          src="/images/comtech-logo.png"
           alt="Comtech Associates"
-          width={213}
-          height={64}
-          className="h-auto w-[145px] sm:w-[180px]"
+          width={128}
+          height={128}
+          className="size-[52px] sm:size-[60px] min-[1101px]:size-[78px]"
         />
       </Link>
 

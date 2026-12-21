@@ -22,7 +22,7 @@ export function ItcnHeader({
       <div className="flex items-center gap-5">
         <Link href="/" aria-label="Comtech Associates home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${assets}/COMTECH-TAG-2-1.png`} alt="Comtech Associates" width={72} height={72} className="size-[72px]" />
+          <img src="/images/comtech-logo.png" alt="Comtech Associates" width={72} height={72} className="size-[72px]" />
         </Link>
         <span aria-hidden className="h-10 w-px bg-white/25" />
         {/* eslint-disable-next-line @next/next/no-img-element */}

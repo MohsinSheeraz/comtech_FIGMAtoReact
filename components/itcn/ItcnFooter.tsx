@@ -70,7 +70,7 @@ export function ItcnFooter({
       <div className="mx-auto grid max-w-[1400px] gap-x-8 gap-y-12 px-8 pb-10 pt-[88px] sm:grid-cols-2 lg:grid-cols-[1.7fr_1fr_1fr_1.1fr]">
         <div className="max-w-[360px]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${assets}/COMTECH-TAG-2-1.png`} alt="Comtech Associates" width={80} height={80} />
+          <img src="/images/comtech-logo.png" alt="Comtech Associates" width={80} height={80} />
           <p className="mt-5 text-[15px] leading-[1.75] text-white/70">
             Comtech Associates is a certified Cisco partner providing networking, cybersecurity, data center, and managed IT solutions across Pakistan.
           </p>

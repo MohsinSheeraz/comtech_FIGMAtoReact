@@ -20,6 +20,8 @@ const ql: L[] = [
   ["About Us", "/about-us"],
   ["Partners", "/partners"],
   ["Industries", "/industries"],
+  ["Healthcare", "/industries/healthcare"],
+  ["Telecommunications", "/industries/telecom"],
   ["Case Studies", "/case-study"],
   ["Events", "/events"],
 ];
@@ -83,11 +85,11 @@ export function Footer() {
         <div className="foot-cols foot-main border-t border-white/10">
           <div className="col-span-full min-[1201px]:col-auto">
             <Image
-              src="/images/Comtech_Logo.png"
+              src="/images/comtech-logo.png"
               alt="Comtech Associates"
-              width={213}
-              height={64}
-              className="h-auto w-[180px]"
+              width={128}
+              height={128}
+              className="size-[84px]"
             />
             <p className="mt-5 max-w-[420px]! text-[18px] leading-[28px]">
               Comtech Associates is an enterprise IT solutions partner delivering networking, cybersecurity, data center, managed IT and unified communications solutions through leading technology partnerships. Karachi, Pakistan.

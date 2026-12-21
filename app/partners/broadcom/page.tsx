@@ -109,17 +109,17 @@ const data: PartnerDetailData = {
         text: "Deployment from the first consultation through to ongoing support.",
       },
       {
-        title: "Certified and authorized",
-        text: "Authorized partner status and VMware technical certifications.",
+        title: "Authorized and VMware-focused",
+        text: "Authorized partner status and a delivery focus on VMware Cloud Foundation.",
       },
     ],
   },
   status: {
-    title: "Authorized, certified and VMware-focused.",
+    title: "Authorized and VMware-focused.",
     sub: "What stands behind our deployments.",
     stats: [
       { big: "Authorized", small: "Broadcom Partner" },
-      { big: "VMware", small: "technical certifications held" },
+      { big: "VMware", small: "Cloud Foundation delivery focus" },
       { big: "5", small: "Broadcom and VMware platforms we deliver" },
     ],
   },

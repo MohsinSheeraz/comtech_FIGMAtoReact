@@ -376,7 +376,7 @@ export function ContactForm() {
           <label className={fieldLabel} htmlFor="contact-city">
             City*
           </label>
-          <div className="relative">
+          <div className="relative rounded-[10px] bg-white/[0.025] transition-colors hover:bg-white/[0.04]">
             <select
               id="contact-city"
               name="citySelection"
@@ -389,7 +389,7 @@ export function ContactForm() {
                   updateFieldError(current, control, cityRule),
                 );
               }}
-              className={`${field} cursor-pointer appearance-none pr-12 ${city ? "text-white" : "text-white/60"}`}
+              className={`${field} cursor-pointer appearance-none pl-12 pr-14 ${city ? "text-white" : "text-white/60"}`}
               aria-invalid={Boolean(errors.citySelection)}
               aria-describedby={
                 errors.citySelection ? "contact-city-error" : undefined
@@ -414,19 +414,38 @@ export function ContactForm() {
             </select>
             <svg
               aria-hidden
-              width="14"
-              height="10"
-              viewBox="0 0 14 10"
-              className="pointer-events-none absolute right-6 top-1/2 -translate-y-1/2"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="pointer-events-none absolute left-5 top-1/2 -translate-y-1/2 text-[#b79cff]"
             >
-              <path
-                d="M1 1.5 7 8.5l6-7Z"
-                fill="#7950e2"
-                stroke="#7950e2"
-                strokeWidth="1.5"
-                strokeLinejoin="round"
-              />
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.5" />
             </svg>
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute right-3 top-1/2 flex size-8 -translate-y-1/2 items-center justify-center rounded-full bg-[#7950e2]/15"
+            >
+              <svg
+                width="14"
+                height="10"
+                viewBox="0 0 14 10"
+                className="text-[#b79cff]"
+              >
+                <path
+                  d="M1 1.5 7 8.5l6-7Z"
+                  fill="currentColor"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </span>
           </div>
           <InlineFieldError
             id="contact-city-error"

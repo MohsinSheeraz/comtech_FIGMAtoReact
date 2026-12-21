@@ -49,7 +49,7 @@ const nav: NavItem[] = [
       {
         label: "Cisco",
         href: "/partners/cisco",
-        desc: "Networking, security, collaboration and data center solutions.",
+        desc: "Cisco Partner",
       },
       {
         label: "Kaspersky",

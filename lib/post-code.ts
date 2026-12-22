@@ -27,9 +27,30 @@ export function squareRows(rows: string[][]): string[][] {
     return cut.map((r) => [...r, ...Array(w - r.length).fill("")]);
 }
 
-// the text of every heading of one level, used for the Table of Contents
-export const headings = (blocks: Block[], t: "h2" | "h3" = "h2"): string[] =>
-    blocks.flatMap((b) => (b.t === t ? [b.text] : []));
+// the post title is the only H1: a heading block marked h1 in the body is treated as H2
+export const bodyLevel = (t: Block["t"]): "h2" | "h3" | null =>
+    t === "h1" || t === "h2" ? "h2" : t === "h3" ? "h3" : null;
+
+// the text of every section (H2) and subheading (H3) of the body, in order
+export const headings = (blocks: Block[]): string[] =>
+    blocks.flatMap((b) => ("text" in b && bodyLevel(b.t) ? [b.text] : []));
+
+export type TocEntry = { text: string; children: string[] };
+
+// Table of Contents tree: each H2 with the H3 subheadings that follow it
+export function tocTree(blocks: Block[]): TocEntry[] {
+    const out: TocEntry[] = [];
+    for (const b of blocks) {
+        if (!("text" in b)) continue;
+        const lvl = bodyLevel(b.t);
+        if (lvl === "h2") out.push({ text: b.text, children: [] });
+        else if (lvl === "h3") {
+            if (out.length) out[out.length - 1].children.push(b.text);
+            else out.push({ text: b.text, children: [] });
+        }
+    }
+    return out;
+}
 
 // every complete question/answer from the FAQ blocks of a post
 export const faqFromBlocks = (blocks: Block[]) =>

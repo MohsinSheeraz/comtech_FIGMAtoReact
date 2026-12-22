@@ -29,7 +29,9 @@ export function newBlock(t: Block["t"] = "p"): EBlock {
             return { id, t, text: "" };
     }
 }
-export const toEBlocks = (bs: Block[]): EBlock[] => bs.map((b) => ({ ...b, id: uid() }) as EBlock);
+// the post title is the only H1, so an H1 in the body (old posts, pasted text) becomes H2
+export const toEBlocks = (bs: Block[]): EBlock[] =>
+    bs.map((b) => ({ ...(b.t === "h1" ? { ...b, t: "h2" } : b), id: uid() }) as EBlock);
 
 // back to plain blocks (no ids) for the save routes
 export const fromEBlocks = (bs: EBlock[]): Block[] =>
@@ -54,9 +56,8 @@ const focusKey = (b: EBlock) => (b.t === "ul" || b.t === "ol" ? `${b.id}:0` : b.
 
 // the elements shown in the "+" menu (only the ones a blog needs)
 const ELEMENTS: { t: Block["t"]; label: string; icon: string }[] = [
-    { t: "h1", label: "Heading 1", icon: "H1" },
-    { t: "h2", label: "Heading 2", icon: "H2" },
-    { t: "h3", label: "Heading 3", icon: "H3" },
+    { t: "h2", label: "Heading 2 (section)", icon: "H2" },
+    { t: "h3", label: "Heading 3 (subheading)", icon: "H3" },
     { t: "p", label: "Text", icon: "¶" },
     { t: "img", label: "Image", icon: "▣" },
     { t: "table", label: "Table", icon: "▦" },
@@ -69,7 +70,6 @@ const ELEMENTS: { t: Block["t"]; label: string; icon: string }[] = [
 
 const TEXT_STYLES: { t: Block["t"]; label: string }[] = [
     { t: "p", label: "Text" },
-    { t: "h1", label: "H1" },
     { t: "h2", label: "H2" },
     { t: "h3", label: "H3" },
     { t: "quote", label: "Quote" },
@@ -77,9 +77,9 @@ const TEXT_STYLES: { t: Block["t"]; label: string }[] = [
 
 const hint: Record<string, string> = {
     p: "Type text, or paste a table or a picture…",
-    h1: "Heading 1",
-    h2: "Heading 2",
-    h3: "Heading 3",
+    h1: "Heading 2 (section)",
+    h2: "Heading 2 (section)",
+    h3: "Heading 3 (subheading)",
     quote: "Quote",
 };
 

@@ -77,6 +77,7 @@ type StatementCardProps = {
   descriptionClassName?: string;
   ctaHref?: string;
   ctaLabel?: ReactNode;
+  children?: ReactNode;
 };
 
 const DEFAULT_STATEMENT =
@@ -91,6 +92,7 @@ export const StatementCard = ({
   descriptionClassName,
   ctaHref,
   ctaLabel,
+  children,
 }: StatementCardProps) => (
 
   <article
@@ -114,6 +116,7 @@ export const StatementCard = ({
         {description}
       </p>
     )}
+    {children && <div className="relative z-10">{children}</div>}
     {ctaHref && ctaLabel && (
       <div className="relative z-10 mt-auto max-md:pt-2">
         <Btn

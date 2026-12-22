@@ -182,6 +182,28 @@ img {
   justify-content: space-between;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   z-index: 50;
+  position: sticky;
+  top: 0;
+}
+
+/* blurred backing, full width of the window; on a pseudo-element so the bar itself
+   never gets backdrop-filter (that would trap the fixed mobile menu inside the bar) */
+.hdr::before {
+  content: "";
+  position: absolute;
+  /* full window width; vw is scaled by the laptop zoom (viewport-scale.css), so undo it */
+  inset: 0 calc(50% - 50vw / var(--z, 1));
+  z-index: -1;
+  pointer-events: none;
+  background: rgba(5, 5, 10, 0.72);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.hdr.hdr-scrolled::before {
+  opacity: 1;
 }
 
 /* event detail pages (/events/<slug>): solid black bar, full width */
@@ -2989,4 +3011,52 @@ a.btn.o.support-login:focus-visible {
 .recap .sec {
   padding-top: 28px;
   padding-bottom: 28px;
+}
+
+/* Clickable controls show a pointer everywhere (Tailwind's reset leaves buttons on the default arrow) */
+button:not(:disabled),
+[role="button"]:not([aria-disabled="true"]),
+[role="switch"],
+summary,
+select:not(:disabled),
+label:has(> input[type="checkbox"]),
+label:has(> input[type="radio"]),
+input[type="checkbox"]:not(:disabled),
+input[type="radio"]:not(:disabled),
+input[type="file"]:not(:disabled) {
+  cursor: pointer;
+}
+button:disabled,
+select:disabled {
+  cursor: not-allowed;
+}
+
+/* Section entrance (components/SectionReveal.tsx): fade + small rise, cards follow in turn.
+   The attributes only exist until the entrance has finished. */
+[data-sr] {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+[data-sr] [data-sr-item] {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition:
+    opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--sr-d, 0ms),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--sr-d, 0ms);
+}
+[data-sr="in"],
+[data-sr="in"] [data-sr-item] {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-sr],
+  [data-sr] [data-sr-item] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }

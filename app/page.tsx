@@ -92,7 +92,7 @@ const fullIndustries: [string, string, string][] = [
   [
     "Telecommunications",
     "Carrier-grade networking and infrastructure support.",
-    "/industries/telecom",
+    "/industries/telecommunication",
   ],
   [
     "Healthcare",
@@ -476,7 +476,7 @@ export default function Home() {
             security.
           </p>
           <div className="mt-8">
-            <Btn href="/unified-communications">
+            <Btn href="/services/unified-communications">
               Explore Unified Communications
             </Btn>
           </div>

@@ -8,6 +8,7 @@ import Image from "next/image";
 import {
   slugify,
   headings,
+  tocTree,
   faqFromBlocks,
   DEFAULT_SIZES,
   type Block,
@@ -30,6 +31,7 @@ import {
   type EBlock,
 } from "@/app/admin/BlockEditor";
 import { parsePaste } from "@/lib/paste-blocks";
+import { PostToc } from "@/components/PostToc";
 
 type Result = { ok: true; slug: string } | { ok: false; error: string } | null;
 type Device = "desktop" | "tablet" | "mobile";
@@ -184,7 +186,8 @@ export function PostEditor({
   const [schemaType, setSchemaType] = useState<SchemaType>(
     (initial?.schema ?? DEFAULT_SCHEMA).type,
   );
-  const [tocOn, setTocOn] = useState(!!initial?.toc.length);
+  // on by default for new posts; an existing post keeps the choice it was saved with
+  const [tocOn, setTocOn] = useState(initial ? !!initial.toc.length : true);
   const [slugTouched, setSlugTouched] = useState(false);
   const [mode, setMode] = useState<"upload" | "url">("upload");
   const [file, setFile] = useState<File | null>(null);
@@ -327,8 +330,9 @@ export function PostEditor({
 
   /* the intro is its own field; the blocks are the body (empty blocks are not saved) */
   const body = blocks.filter(hasContent);
-  // the Table of Contents is built from the Heading 2 blocks, so it always matches the article
+  // the Table of Contents is built from the H2 sections and their H3 subheadings
   const toc = tocOn ? headings(body) : [];
+  const tocEntries = tocOn ? tocTree(body) : [];
 
   const missing = [
     !f.title.trim() && "title",
@@ -498,7 +502,7 @@ export function PostEditor({
     setSizes(DEFAULT_SIZES);
     setSchemaType(DEFAULT_SCHEMA.type);
     // setShowToc(false);
-    setTocOn(false);
+    setTocOn(true);
     setFile(null);
     setImgUrl("");
     setImgErr("");
@@ -908,7 +912,7 @@ export function PostEditor({
               </button>
             </div>
             <div className="mt-2 grid grid-cols-4 gap-2">
-              {(["h1", "h2", "h3", "p"] as const).map((k) => (
+              {(["h2", "h3", "p"] as const).map((k) => (
                 <div key={k}>
                   <label htmlFor={`size-${k}`} className={label}>
                     {k === "p" ? "Text" : k.toUpperCase()}
@@ -956,8 +960,8 @@ export function PostEditor({
 
             <p className="mt-3 text-[12px] leading-[18px] text-white/55">
               {tocOn
-                ? "Built from your Heading 2 blocks, so it always matches the article. Readers can click an entry to jump to it."
-                : "Turn it on to list your Heading 2 blocks next to the article."}
+                ? "Built from your Heading 2 sections, with their Heading 3 subheadings as bullets underneath. Readers can click an entry to jump to it."
+                : "Turn it on to list your Heading 2 and Heading 3 blocks next to the article."}
             </p>
           </Section>
 
@@ -1187,24 +1191,12 @@ export function PostEditor({
                   </div>
 
                   <aside className="flex flex-col gap-5 @min-[760px]:sticky @min-[760px]:top-24">
-                    {toc.length > 0 ? (
-                      <nav
-                        aria-label="Table of contents"
-                        className="leadership-border rounded-[30px] p-6"
-                      >
-                        <p className="text-[14px] font-medium uppercase tracking-wide text-white/60">
-                          Table of Contents
-                        </p>
-                        <ol className="mt-3 list-decimal space-y-1.5 pl-6 text-[17px] leading-[28px] tracking-tighter">
-                          {toc.map((t, i) => (
-                            <li key={i}>{t}</li>
-                          ))}
-                        </ol>
-                      </nav>
+                    {tocEntries.length > 0 ? (
+                      <PostToc entries={tocEntries} links={false} />
                     ) : (
                       <p className="rounded-[30px] border border-dashed border-white/20 p-6 text-[13px] leading-[20px] text-white/40">
                         {tocOn
-                          ? "Add a Heading 2 block and it shows here."
+                          ? "Add a Heading 2 or Heading 3 block and it shows here."
                           : "The Table of Contents is off. Turn it on in the Table of contents section."}
                       </p>
                     )}

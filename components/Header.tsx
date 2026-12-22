@@ -40,6 +40,11 @@ const nav: NavItem[] = [
         href: "/services/licensing-support-turnkey",
         desc: "Licensing, warranty and turnkey deployment from one partner.",
       },
+      {
+        label: "Unified Communications",
+        href: "/services/unified-communications",
+        desc: "IP telephony, video conferencing and collaboration on Cisco, Avaya, Poly and Grandstream.",
+      },
     ],
   },
   {
@@ -49,7 +54,7 @@ const nav: NavItem[] = [
       {
         label: "Cisco",
         href: "/partners/cisco",
-        desc: "Cisco Partner",
+        desc: "Networking, security, collaboration and data center solutions.",
       },
       {
         label: "Fortinet",
@@ -149,7 +154,7 @@ const nav: NavItem[] = [
       },
       {
         label: "Telecommunications",
-        href: "/industries/telecom",
+        href: "/industries/telecommunication",
         desc: "The backbone behind every connection.",
       },
       {
@@ -179,11 +184,6 @@ const nav: NavItem[] = [
         label: "Events",
         href: "/events",
         desc: "Summits and expos where we meet partners.",
-      },
-      {
-        label: "Unified Communications",
-        href: "/unified-communications",
-        desc: "IP telephony, video conferencing and collaboration on Cisco, Avaya, Poly and Grandstream.",
       },
       {
         label: "Leadership",
@@ -246,6 +246,14 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
   const [dd, setDd] = useState<string | null>(null);
   const [sub, setSub] = useState<string | null>(null);
   const [h, setH] = useState(0);
+  // once the page moves, the bar gets a blurred backing so the menu stays readable over content
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   const panels = useRef<Record<string, HTMLDivElement | null>>({});
   const path = usePathname() ?? "/";
   const showPostSidebar = posts.length > 2;
@@ -276,7 +284,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
 
   return (
     <header
-      className={`wrap hdr${/^\/events?\/[^/]+/.test(path) ? " hdr-black" : ""}`}
+      className={`wrap hdr${/^\/events?\/[^/]+/.test(path) ? " hdr-black" : ""}${scrolled ? " hdr-scrolled" : ""}`}
       onMouseLeave={hideNow}
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget as Node | null))

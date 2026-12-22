@@ -106,7 +106,7 @@ const industries = [
   { title: "Banking & Finance", slug: "banking-and-finance" },
   { title: "Healthcare", slug: "healthcare" },
   { title: "Government & Public Sector", slug: "government-public-sector" },
-  { title: "Telecom", slug: "telecom" },
+  { title: "Telecom", slug: "telecommunication" },
   { title: "Education", slug: "education" },
   { title: "Enterprise", slug: "enterprise" },
 ];
@@ -223,7 +223,7 @@ export default function Services() {
                     IP telephony, video conferencing and collaboration platforms from Cisco, Avaya, Poly and Grandstream, integrated with your network and security. Licensing, support and turnkey deployment are included.
                   </p>
                   <div className="mt-8">
-                    <Btn v="p" href="/unified-communications">
+                    <Btn v="p" href="/services/unified-communications">
                       Explore Unified Communications
                     </Btn>
                   </div>

@@ -304,7 +304,7 @@ export default function Healthcare() {
       <CtaPanel
         title="Ready to Protect Patient Data and Clinical Uptime?"
         text="Tell us which clinical systems cannot go down, and we will show where patient records are exposed and how to keep care running."
-        label="Protect My Clinical Systems"
+        label="Request a Healthcare IT Consultation"
       />
     </main>
   );

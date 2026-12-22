@@ -184,7 +184,7 @@ const staticPages: SeoPage[] = [
       "Healthcare IT services from Comtech Associates: cybersecurity, hospital IT infrastructure, data center and managed IT for patient data and clinical uptime.",
   },
   {
-    path: "/industries/telecom",
+    path: "/industries/telecommunication",
     label: "Industries › Telecommunications",
     title: "Telecom IT Services in Pakistan | Comtech Associates",
     description:
@@ -197,8 +197,8 @@ const staticPages: SeoPage[] = [
     description: "Meet the leadership team behind Comtech Associates, an enterprise networking, cybersecurity and IT infrastructure partner.",
   },
   {
-    path: "/resources/unified-communications",
-    label: "Resources › Unified Communications",
+    path: "/services/unified-communications",
+    label: "Services › Unified Communications",
     title: "Unified Communications in Pakistan | Comtech Associates",
     description:
       "IP telephony, video conferencing and collaboration solutions from Comtech Associates, built on Cisco, Avaya, Poly and Grandstream.",
@@ -439,7 +439,9 @@ export const reservedSeoPaths = [
   "/_next",
   "/event",
   "/industries/telecomunication",
-  "/industries/telecommunication",
+  "/industries/telecom",
+  "/unified-communications",
+  "/resources/unified-communications",
   "/services/cybersecurity",
   "/services/custom-software",
   "/services/custom-software-development",

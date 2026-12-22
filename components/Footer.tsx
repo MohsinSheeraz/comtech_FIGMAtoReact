@@ -21,7 +21,7 @@ const ql: L[] = [
   ["Partners", "/partners"],
   ["Industries", "/industries"],
   ["Healthcare", "/industries/healthcare"],
-  ["Telecommunications", "/industries/telecom"],
+  ["Telecommunications", "/industries/telecommunication"],
   ["Case Studies", "/case-study"],
   ["Events", "/events"],
 ];

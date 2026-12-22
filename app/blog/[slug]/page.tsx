@@ -13,7 +13,8 @@ import {
   getPost,
   getRecentPosts,
 } from "@/lib/posts";
-import { DEFAULT_SIZES, faqFromBlocks, headings, slugify } from "@/lib/post-code";
+import { DEFAULT_SIZES, faqFromBlocks, slugify, tocTree, type TocEntry } from "@/lib/post-code";
+import { PostToc } from "@/components/PostToc";
 import { PostBlock } from "@/components/PostBlock";
 import { PostNav } from "@/components/PostNav";
 import { buildSchema, DEFAULT_SCHEMA } from "@/lib/post-schema";
@@ -77,10 +78,10 @@ export default async function BlogPost({
 
   const sz = post.sizes ?? DEFAULT_SIZES;
   // the Table of Contents lists the real headings of the article ([] = hidden)
-  const articleHeadings = post.content
-    ? headings(post.content)
-    : post.sections.map((section) => section.h);
-  const toc = post.toc?.length === 0 ? [] : articleHeadings;
+  const articleToc: TocEntry[] = post.content
+    ? tocTree(post.content)
+    : post.sections.map((section) => ({ text: section.h, children: [] }));
+  const toc = post.toc?.length === 0 ? [] : articleToc;
 
   const baseSchema = post.schema ?? DEFAULT_SCHEMA;
   const blockFaq = post.content ? faqFromBlocks(post.content) : [];
@@ -154,7 +155,7 @@ export default async function BlogPost({
                   ? post.content.map((b, i) => <PostBlock key={i} b={b} sizes={sz} />)
                   : post.sections.map((s) => (
                       <div key={s.h}>
-                        <h2 id={slugify(s.h)} className={H2}>{s.h}</h2>
+                        <h2 id={slugify(s.h)} className={`${H2} scroll-mt-28`}>{s.h}</h2>
                         {s.p.map((t) => (
                           <p key={t} className={P}>
                             {t}
@@ -169,25 +170,7 @@ export default async function BlogPost({
             <aside className="flex flex-col gap-5 min-[1101px]:sticky min-[1101px]:top-6">
               {/* <SideForm /> */}
 
-              {toc.length > 0 && (
-                <nav
-                  aria-label="Table of contents"
-                  className="rounded-[30px] leadership-border p-6"
-                >
-                  <p className="text-[14px] font-medium uppercase tracking-wide text-white/60">
-                    Table of Contents
-                  </p>
-                  <ol className="mt-3 list-decimal space-y-1.5 pl-6 text-[17px] leading-[28px] tracking-tighter">
-                    {toc.map((t) => (
-                      <li key={t}>
-                        <a href={`#${slugify(t)}`} className="hover:underline">
-                          {t}
-                        </a>
-                      </li>
-                    ))}
-                  </ol>
-                </nav>
-              )}
+              {toc.length > 0 && <PostToc entries={toc} />}
 
               {recent.length > 0 && (
                 <div className="rounded-[30px] leadership-border p-4">

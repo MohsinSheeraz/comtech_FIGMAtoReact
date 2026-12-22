@@ -22,8 +22,9 @@ export function PostBlock({ b, sizes }: { b: Block; sizes: TextSizes }) {
     const gap = blockGap(b.t);
 
     if (b.t === "h1" || b.t === "h2" || b.t === "h3") {
-        const Tag = b.t;
-        return <Tag id={slugify(b.text)} className={`${gap} scroll-mt-6 ${textProps(b.t, sizes).className}`} style={textProps(b.t, sizes).style}>{b.text}</Tag>;
+        // the post title is the page's only H1, so body headings start at H2
+        const Tag = b.t === "h1" ? "h2" : b.t;
+        return <Tag id={slugify(b.text)} className={`${gap} scroll-mt-28 ${textProps(Tag, sizes).className}`} style={textProps(Tag, sizes).style}>{b.text}</Tag>;
     }
     if (b.t === "p")
         return <p className={`${gap} ${textProps("p", sizes).className}`} style={textProps("p", sizes).style}>{b.text}</p>;

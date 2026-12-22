@@ -1,10 +1,10 @@
 /**
- * All copy for /resources/unified-communications lives here.
+ * All copy for /services/unified-communications lives here.
  * Edit text, links or add/remove items in these arrays. The page file needs no changes.
- * Meta title/description are in lib/seo-pages.ts (path "/resources/unified-communications").
+ * Meta title/description are in lib/seo-pages.ts (path "/services/unified-communications").
  */
 
-export const ucPath = "/resources/unified-communications";
+export const ucPath = "/services/unified-communications";
 
 export const ucHero = {
   eyebrow: "UNIFIED COMMUNICATIONS & COLLABORATION",
@@ -18,7 +18,7 @@ export const ucHero = {
 export const ucStats: [string, string][] = [
   ["4", "Communications Platforms"],
   ["10+ Years", "In Operation"],
-  ["250+", "Projects Delivered"],
+  ["1000+", "Projects Delivered"],
 ];
 
 export const ucDeliver = {

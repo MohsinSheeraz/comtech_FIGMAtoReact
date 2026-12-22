@@ -12,8 +12,8 @@ import { NumberedCards } from "@/components/NumberedCards";
 import { GlowCard, Underline } from "@/components/PartnersUI";
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/industries/telecom", {
-    alternates: { canonical: "https://comtech.net.pk/industries/telecom" },
+  return pageMetadata("/industries/telecommunication", {
+    alternates: { canonical: "https://comtech.net.pk/industries/telecommunication" },
   });
 }
 

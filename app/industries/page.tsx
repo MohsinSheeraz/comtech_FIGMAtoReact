@@ -65,7 +65,7 @@ const sectors = [
   },
   {
     title: "Telecommunications",
-    slug: "telecom",
+    slug: "telecommunication",
     text: "We offer carrier-grade networking and infrastructure support for operators and ISPs.",
   },
   {

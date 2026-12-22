@@ -184,14 +184,28 @@ export default function About() {
               />
             ))}
             <StatementCard 
-             className="col-span-1"
+             className="col-span-1 h-auto! md:col-span-2 lg:col-span-1"
               heading="Unified Communications"
               headingClassName="text-[30px] leading-[1.15] max-md:text-[26px] max-md:leading-[32px]"
-              description="IP telephony, video conferencing and collaboration solutions."
-              descriptionClassName="text-[20px]! leading-[30px]!"
-              ctaHref="/unified-communications"
+              description="IP telephony, video conferencing and collaboration on Cisco, Avaya, Poly and Grandstream, planned together with the network they run on."
+              descriptionClassName="text-[18px]! leading-[28px]!"
+              ctaHref="/services/unified-communications"
               ctaLabel="Explore Unified Communications"
-            />
+            >
+              <ul className="grid gap-3 text-[16px] leading-[24px] text-white/85">
+                {[
+                  "IP telephony and PBX for single offices to multi-branch sites",
+                  "Meeting-room video, headsets and collaboration devices",
+                  "Contact center solutions for customer-facing teams",
+                  "Voice and video quality designed into your network",
+                ].map((item) => (
+                  <li className="flex gap-3" key={item}>
+                    <span aria-hidden className="mt-[9px] size-1.5 shrink-0 rounded-full bg-white" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </StatementCard>
           </div>
         </section>
       </div>

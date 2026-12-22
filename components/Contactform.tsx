@@ -17,7 +17,7 @@ import { FormPrivacyNotice } from "@/components/FormPrivacyNotice";
 import { collectFormValues } from "@/lib/form-submission";
 
 const field =
-  "h-[61px] w-full rounded-[10px] border border-[#1a2142] bg-transparent! inset-shadow-sm! px-6 text-[16px] tracking-normal text-white outline-none placeholder:text-white/60 focus:border-[#7950e2] focus:ring-2 focus:ring-[#7950e2]/25";
+  "h-[61px] w-full rounded-[10px] border border-[#1a2142] bg-transparent! inset-shadow-sm! px-6 text-[16px] tracking-normal text-white outline-none placeholder:text-white/60 focus:border-[var(--p-500)] focus:ring-2 focus:ring-[var(--p-500)]/25";
 const fieldLabel = "text-[14px] font-medium leading-5 text-white/80";
 
 const services = [
@@ -431,7 +431,7 @@ export function ContactForm() {
             </svg>
             <span
               aria-hidden="true"
-              className="pointer-events-none absolute right-3 top-1/2 flex size-8 -translate-y-1/2 items-center justify-center rounded-full bg-[#7950e2]/15"
+              className="pointer-events-none absolute right-3 top-1/2 flex size-8 -translate-y-1/2 items-center justify-center rounded-full bg-[var(--p-500)]/15"
             >
               <svg
                 width="14"
@@ -564,7 +564,7 @@ export function ContactForm() {
 
       <div className="mt-6 flex items-start gap-3">
         <input
-          className="mt-1 size-4 shrink-0 cursor-pointer accent-[#7950e2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7950e2]"
+          className="mt-1 size-4 shrink-0 cursor-pointer accent-[var(--p-500)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--p-500)]"
           type="checkbox"
           name="privacyAcknowledgement"
           id="contact-privacyAcknowledgement"

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { FaPhone } from "react-icons/fa";
 import { Btn } from "./Button";
 
@@ -224,7 +225,7 @@ const Chevron = ({ open }: { open: boolean }) => (
 const ArrowCircle = () => (
   <span
     aria-hidden
-    className="grid size-7 shrink-0 place-items-center rounded-full bg-[#5522d6]/40 text-white transition-colors group-hover:bg-[#7950e2]"
+    className="grid size-7 shrink-0 place-items-center rounded-full bg-[var(--p-700b)]/40 text-white transition-colors group-hover:bg-[var(--p-500)]"
   >
     <svg
       width="12"
@@ -351,7 +352,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
         }`}
       >
         <div
-          className="relative overflow-hidden rounded-[40px] shadow-[0_24px_60px_rgba(0,0,0,.6)] transition-[height] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
+          className="mega-panel relative overflow-hidden rounded-[40px] shadow-[0_24px_60px_rgba(0,0,0,.6)] transition-[height] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
           style={{
             height: h,
             background: "linear-gradient(180deg, #080808 0%, #100726 88%)",
@@ -400,7 +401,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
                               aria-current={
                                 isActive(c.href) ? "page" : undefined
                               }
-                              className="group flex h-full items-center justify-between gap-4 rounded-2xl border border-white/10 p-5 transition-colors hover:border-[#7950e2] hover:bg-white/5"
+                              className="group flex h-full items-center justify-between gap-4 rounded-2xl border border-white/10 p-5 transition-colors hover:border-[var(--p-500)] hover:bg-white/5"
                             >
                               <span>
                                 <span className="block text-[18px] font-medium leading-[25px]">
@@ -456,6 +457,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
       </div>
 
       <div className="hdr-cta flex items-center gap-3" onMouseEnter={hideNow}>
+        <ThemeToggle />
         <Btn v="o" href="https://supportcomtech.net.pk/"
          className="support-login">
           Support Login
@@ -466,6 +468,7 @@ export function Header({ posts = [] }: { posts?: MenuPost[] }) {
       </div>
 
       <div className="mobile-actions">
+        <ThemeToggle />
         <a
           href="tel:+922134404440"
           className="mobile-call"

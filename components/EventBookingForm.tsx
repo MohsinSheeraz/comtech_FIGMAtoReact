@@ -16,7 +16,7 @@ import { FormPrivacyNotice } from "@/components/FormPrivacyNotice";
 import { collectFormValues } from "@/lib/form-submission";
 
 const field =
-  "h-[56px] w-full rounded-[10px] border border-[#1a2142] bg-transparent px-5 text-[16px] tracking-normal text-white outline-none placeholder:text-white/50 focus:border-[#7950e2]";
+  "h-[56px] w-full rounded-[10px] border border-[#1a2142] bg-transparent px-5 text-[16px] tracking-normal text-white outline-none placeholder:text-white/50 focus:border-[var(--p-500)]";
 const lab = "mb-2 block text-[14px] tracking-normal text-white/70";
 
 const formats = ["In person in Vancouver", "Video call", "Written Q and A"];
@@ -180,7 +180,7 @@ export function EventBookingForm() {
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             {formats.map((f) => (
               <label key={f} className="flex cursor-pointer items-center gap-2 text-[15px] tracking-normal">
-                <input type="radio" name="format" value={f} className="size-4 accent-[#7950e2]" />
+                <input type="radio" name="format" value={f} className="size-4 accent-[var(--p-500)]" />
                 {f}
               </label>
             ))}
@@ -198,7 +198,7 @@ export function EventBookingForm() {
           <div className="grid gap-2">
             {topics.map((t) => (
               <label key={t} className="flex cursor-pointer items-center gap-3 text-[15px] tracking-normal">
-                <input type="checkbox" name="topics" value={t} className="size-4 accent-[#7950e2]" />
+                <input type="checkbox" name="topics" value={t} className="size-4 accent-[var(--p-500)]" />
                 {t}
               </label>
             ))}

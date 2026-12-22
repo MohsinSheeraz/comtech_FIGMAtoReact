@@ -17,7 +17,7 @@ import {
 const MARQUEE_SPEED = 50;
 
 const frameBg =
-  "linear-gradient(180deg, transparent 8.06%, rgba(69, 22, 187, 0.42) 43.03%, #040404 80.62%)";
+  "linear-gradient(180deg, transparent 8.06%, rgba(var(--p-deep-rgb), 0.42) 43.03%, #040404 80.62%)";
 
 /* ---------- filter dropdown ---------- */
 
@@ -49,7 +49,7 @@ function FilterSelect({
           id={id}
           value={value}
           onChange={(e) => onChange(e.target.value)}
-          className="h-[56px] w-full cursor-pointer appearance-none rounded-2xl border border-white/10 bg-black px-5 pr-12 text-[18px] tracking-tight text-white outline-none transition-colors hover:border-[#7950e2] focus-visible:border-[#7950e2] focus-visible:ring-2 focus-visible:ring-[#7950e2]/40"
+          className="h-[56px] w-full cursor-pointer appearance-none rounded-2xl border border-white/10 bg-black px-5 pr-12 text-[18px] tracking-tight text-white outline-none transition-colors hover:border-[var(--p-500)] focus-visible:border-[var(--p-500)] focus-visible:ring-2 focus-visible:ring-[var(--p-500)]/40"
         >
           <option value="">{allLabel}</option>
           {options.map((o) => (

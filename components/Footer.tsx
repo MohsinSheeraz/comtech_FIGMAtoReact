@@ -107,7 +107,7 @@ export function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={label}
-                    className="p-2 rounded-full bg-[#6739DD] text-black hover:bg-[#5528C7] hover:text-white transition-colors"
+                    className="p-2 rounded-full bg-[var(--p-600)] text-black hover:bg-[#5528C7] hover:text-white transition-colors"
                   >
                     <Icon size={15} aria-hidden="true" />
                   </Link>

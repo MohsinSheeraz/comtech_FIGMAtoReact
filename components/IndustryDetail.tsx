@@ -416,7 +416,7 @@ export function IndustryDetail({ industry }: { industry: IndustryPageData }) {
         className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
         style={{
           background:
-            "linear-gradient(180deg, transparent 8.06%, rgba(69, 22, 187, 0.42) 43.03%, #040404 80.62%)",
+            "linear-gradient(180deg, transparent 8.06%, rgba(var(--p-deep-rgb), 0.42) 43.03%, #040404 80.62%)",
         }}
       >
         <section className="wrap sec">

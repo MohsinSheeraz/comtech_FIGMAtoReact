@@ -407,7 +407,7 @@ export default function Cisco() {
               ))}
               <span
                 aria-hidden
-                className="hidden w-[4px] rounded-full bg-[#6739DD] lg:col-start-2 lg:row-start-1 lg:block"
+                className="hidden w-[4px] rounded-full bg-[var(--p-600)] lg:col-start-2 lg:row-start-1 lg:block"
               />
             </div>
           </Container>
@@ -464,7 +464,7 @@ export default function Cisco() {
           className="pointer-events-none absolute left-1/2 top-[8%] -z-10 hidden h-[700px] w-[1100px] -translate-x-1/2 lg:block"
           style={{
             background:
-              "radial-gradient(closest-side, rgba(87,36,216,0.35), rgba(87,36,216,0) 100%)",
+              "radial-gradient(closest-side, rgba(var(--p-700-rgb),0.35), rgba(var(--p-700-rgb),0) 100%)",
           }}
         />
         <section className="mt-20 pb-10 pt-16 lg:pb-10 lg:pt-[40px]">
@@ -659,11 +659,11 @@ export default function Cisco() {
                       >
                         <span
                           aria-hidden
-                          className="pointer-events-none absolute inset-0 bg-[#7950e2]/12 opacity-0 transition-opacity duration-300 group-hover/event:opacity-100 group-focus-within/event:opacity-100"
+                          className="pointer-events-none absolute inset-0 bg-[var(--p-500)]/12 opacity-0 transition-opacity duration-300 group-hover/event:opacity-100 group-focus-within/event:opacity-100"
                         />
                         <div className="relative flex items-center justify-between gap-3">
                           <span className="flex items-center gap-2">
-                            <span className="rounded-full bg-[#6739DD]/25 px-3 py-1 text-[13px] leading-4 text-[#cdbbff]">
+                            <span className="rounded-full bg-[var(--p-600)]/25 px-3 py-1 text-[13px] leading-4 text-[#cdbbff]">
                               {e.year}
                             </span>
                             {e.latest && (

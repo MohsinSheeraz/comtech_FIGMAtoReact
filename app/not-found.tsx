@@ -55,7 +55,7 @@ export default function NotFound() {
 
 /* ---- 4 0 4 ---- */
 .nf-num{font-size:clamp(120px,22vw,290px);line-height:.85;font-weight:700;letter-spacing:-.06em;display:flex;align-items:center;justify-content:center;gap:.02em;position:relative;z-index:2}
-.nf-d{position:relative;display:inline-block;color:transparent;background:linear-gradient(180deg,#fff 10%,#a78bfa 62%,#5522d6 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 28px rgba(121,80,226,.55));animation:nf-bob 6s ease-in-out infinite}
+.nf-d{position:relative;display:inline-block;color:transparent;background:linear-gradient(180deg,#fff 10%,#a78bfa 62%,var(--p-700b) 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 28px rgba(var(--p-500-rgb),.55));animation:nf-bob 6s ease-in-out infinite}
 .nf-d2{animation-delay:-3s}
 @keyframes nf-bob{50%{transform:translateY(-.05em)}}
 
@@ -70,7 +70,7 @@ export default function NotFound() {
 
 /* ---- the zero = a little planet with two tilted orbit rings ---- */
 .nf-zero{position:relative;display:inline-block;width:.68em;height:.68em;perspective:700px;margin:0 .03em}
-.nf-core{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 34% 30%,#e9d5ff 0%,#8b5cf6 34%,#4c1fc4 68%,#14082e 100%);box-shadow:0 0 60px 8px rgba(121,80,226,.55),inset -14px -18px 40px rgba(10,4,40,.7);animation:nf-float 6s ease-in-out infinite}
+.nf-core{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 34% 30%,#e9d5ff 0%,var(--p-400) 34%,#4c1fc4 68%,#14082e 100%);box-shadow:0 0 60px 8px rgba(var(--p-500-rgb),.55),inset -14px -18px 40px rgba(10,4,40,.7);animation:nf-float 6s ease-in-out infinite}
 @keyframes nf-float{50%{transform:translateY(-.04em) scale(1.03)}}
 .nf-orbit{position:absolute;inset:-18%;border-radius:50%;border:2px solid rgba(167,139,250,.5);transform:rotateX(70deg) rotateZ(0);animation:nf-spin 9s linear infinite;z-index:3;box-shadow:0 0 14px rgba(139,92,246,.35)}
 .nf-orbit::after{content:"";position:absolute;top:-.045em;left:50%;width:.09em;height:.09em;margin-left:-.045em;border-radius:50%;background:#fff;box-shadow:0 0 16px 4px rgba(190,165,255,.9)}

@@ -9,7 +9,7 @@ export default function Credentials() {
           <h2 className="text-[34px] font-normal leading-[1.15] text-white lg:mt-[9px] lg:text-[48px] lg:leading-[56px]">
             {credentials.title}
           </h2>
-          <span className="mt-6 block h-1 w-[86px] rounded-full bg-[#6739DD] lg:mt-[35px]" />
+          <span className="mt-6 block h-1 w-[86px] rounded-full bg-[var(--p-600)] lg:mt-[35px]" />
           <div className="mt-8 space-y-6 text-[18px] leading-[30px] text-white lg:mt-[38px] lg:space-y-[38px] lg:text-[24px] lg:leading-[38px]">
             {credentials.blocks.map((b, i) => (
               <p key={i}>

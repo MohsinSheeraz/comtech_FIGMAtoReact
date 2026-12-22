@@ -183,10 +183,10 @@ const faq: [string, string][] = [
 ];
 
 const frameBg =
-  "linear-gradient(180deg, transparent 8.06%, rgba(69, 22, 187, 0.42) 43.03%, #040404 80.62%)";
+  "linear-gradient(180deg, transparent 8.06%, rgba(var(--p-deep-rgb), 0.42) 43.03%, #040404 80.62%)";
 
 const bandB =
-  "linear-gradient(179.11deg, rgba(4, 4, 4, 0) 10.61%, rgba(69, 22, 187, 0.36) 53.31%, rgba(4, 4, 4, 0) 99.23%)";
+  "linear-gradient(179.11deg, rgba(4, 4, 4, 0) 10.61%, rgba(var(--p-deep-rgb), 0.36) 53.31%, rgba(4, 4, 4, 0) 99.23%)";
 
 const H2 = "text-[46px] font-medium leading-[54px] tracking-tighter";
 
@@ -260,15 +260,15 @@ export default function Industries() {
           <div className="relative grid gap-12 min-[1101px]:grid-cols-3 min-[1101px]:gap-y-0">
             <span
               aria-hidden
-              className="pointer-events-none absolute inset-y-0 left-1/3 hidden w-[2px] -translate-x-1/2 bg-[#6739DD] min-[1101px]:block"
+              className="pointer-events-none absolute inset-y-0 left-1/3 hidden w-[2px] -translate-x-1/2 bg-[var(--p-600)] min-[1101px]:block"
             />
             <span
               aria-hidden
-              className="pointer-events-none absolute inset-y-0 left-2/3 hidden w-[2px] -translate-x-1/2 bg-[#6739DD] min-[1101px]:block"
+              className="pointer-events-none absolute inset-y-0 left-2/3 hidden w-[2px] -translate-x-1/2 bg-[var(--p-600)] min-[1101px]:block"
             />
             <span
               aria-hidden
-              className="pointer-events-none absolute inset-x-0 top-1/2 hidden h-[2px] -translate-y-1/2 bg-[#6739DD]/70 min-[1101px]:block"
+              className="pointer-events-none absolute inset-x-0 top-1/2 hidden h-[2px] -translate-y-1/2 bg-[var(--p-600)]/70 min-[1101px]:block"
             />
             <Dot left="33.3333%" />
             <Dot left="66.6667%" />
@@ -298,14 +298,14 @@ export default function Industries() {
             {sectorBenefits.map(([title, text], index) => (
               <article
                 key={title}
-                className="group relative overflow-hidden rounded-[26px] border border-white/10 bg-[#0b0a0f]/85 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#7950e2]/60 sm:p-8"
+                className="group relative overflow-hidden rounded-[26px] border border-white/10 bg-[#0b0a0f]/85 p-6 transition duration-300 hover:-translate-y-1 hover:border-[var(--p-500)]/60 sm:p-8"
               >
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute -right-10 -top-12 size-40 rounded-full bg-[#6739DD]/10 blur-3xl transition group-hover:bg-[#6739DD]/20"
+                  className="pointer-events-none absolute -right-10 -top-12 size-40 rounded-full bg-[var(--p-600)]/10 blur-3xl transition group-hover:bg-[var(--p-600)]/20"
                 />
                 <div className="relative flex items-start gap-5">
-                  <span className="grid size-11 shrink-0 place-items-center rounded-full border border-[#7950e2]/40 bg-[#6739DD]/10 text-[13px] font-medium tracking-wide text-[#c4adff]">
+                  <span className="grid size-11 shrink-0 place-items-center rounded-full border border-[var(--p-500)]/40 bg-[var(--p-600)]/10 text-[13px] font-medium tracking-wide text-[#c4adff]">
                     0{index + 1}
                   </span>
                   <div>
@@ -383,7 +383,7 @@ export default function Industries() {
             {provenDeployments.map((deployment, index) => {
               const cardClassName = `flex h-full flex-col overflow-hidden rounded-[28px] border bg-[#09090d] ${
                 deployment.href
-                  ? "group border-white/10 transition duration-300 hover:-translate-y-1 hover:border-[#7950e2]/70 hover:shadow-[0_20px_60px_rgba(74,38,150,0.18)]"
+                  ? "group border-white/10 transition duration-300 hover:-translate-y-1 hover:border-[var(--p-500)]/70 hover:shadow-[0_20px_60px_rgba(74,38,150,0.18)]"
                   : "border-white/10"
               }`;
               const cardContent = (

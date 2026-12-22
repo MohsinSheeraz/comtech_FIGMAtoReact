@@ -10,7 +10,7 @@ import {
 } from "@/components/InlineFormValidation";
 
 const field =
-  "w-full border-0 border-b border-white/15 bg-transparent py-4 text-[16px] tracking-normal text-white outline-none placeholder:text-white/40 focus:border-[#7950e2]";
+  "w-full border-0 border-b border-white/15 bg-transparent py-4 text-[16px] tracking-normal text-white outline-none placeholder:text-white/40 focus:border-[var(--p-500)]";
 
 const validationRules: FormFieldRule[] = [
   { name: "email", label: "email address", type: "email" },

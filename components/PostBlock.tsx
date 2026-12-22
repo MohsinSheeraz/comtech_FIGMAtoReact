@@ -30,7 +30,7 @@ export function PostBlock({ b, sizes }: { b: Block; sizes: TextSizes }) {
         return <p className={`${gap} ${textProps("p", sizes).className}`} style={textProps("p", sizes).style}>{b.text}</p>;
     if (b.t === "quote")
         return (
-            <blockquote className={`${gap} border-l-4 border-[#7b55e0] pl-5 italic text-white/90 ${textProps("p", sizes).className}`} style={textProps("p", sizes).style}>
+            <blockquote className={`${gap} border-l-4 border-[var(--p-500b)] pl-5 italic text-white/90 ${textProps("p", sizes).className}`} style={textProps("p", sizes).style}>
                 {b.text}
             </blockquote>
         );

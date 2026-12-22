@@ -23,7 +23,7 @@ export const CeoQuote = ({
         width: 900,
         height: 900,
         background:
-          "radial-gradient(circle at center, rgba(87,36,216,.6) 0%, rgba(87,36,216,.28) 38%, transparent 70%)",
+          "radial-gradient(circle at center, rgba(var(--p-700-rgb),.6) 0%, rgba(var(--p-700-rgb),.28) 38%, transparent 70%)",
       }}
     />
 
@@ -46,7 +46,7 @@ export const CeoQuote = ({
           that technology should empower people.&quot;
         </q>
 
-        <span className="my-10 block h-[3px] w-[54px] rounded-full bg-[#5b2fd8]" />
+        <span className="my-10 block h-[3px] w-[54px] rounded-full bg-[var(--p-650b)]" />
 
         <div className="text-[18px] text-white">Muhammad Farooq Zaheer</div>
         <div className="mt-1 text-[15px] text-white/40">

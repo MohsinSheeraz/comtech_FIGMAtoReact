@@ -215,7 +215,7 @@ export default function Services() {
                 </div>
               </div>
               <section className="wrap mt-50! mb-20!">
-                <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[#5724d8]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(87,36,216,0.12)] sm:p-10 flex flex-col items-center text-center!">
+                <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[var(--p-700)]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(var(--p-700-rgb),0.12)] sm:p-10 flex flex-col items-center text-center!">
                   <h2 className="text-[36px] font-medium leading-[1.08] tracking-[-.045em] text-white sm:text-[48px] sm:leading-[1.08]">
                     Unified Communications &amp; Collaboration
                   </h2>
@@ -280,7 +280,7 @@ export default function Services() {
         <div className="chips">
           {industries.map((industry) => (
             <Link
-              className="chip gborder-new cursor-pointer transition-colors hover:border-[#7950e2]/70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              className="chip gborder-new cursor-pointer transition-colors hover:border-[var(--p-500)]/70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               href={`/industries/${industry.slug}`}
               key={industry.slug}
             >

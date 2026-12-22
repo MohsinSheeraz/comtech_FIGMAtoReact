@@ -129,7 +129,7 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
-                  className="rounded-full bg-[#6739DD] p-2 text-black transition-colors hover:bg-[#5528C7] hover:text-white"
+                  className="rounded-full bg-[var(--p-600)] p-2 text-black transition-colors hover:bg-[#5528C7] hover:text-white"
                 >
                   <Icon size={15} aria-hidden="true" />
                 </a>
@@ -163,7 +163,7 @@ export default function Contact() {
                     href={href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-3 py-3 text-sm font-medium text-white/85 transition-colors hover:border-[#7950e2] hover:bg-[#6739DD]/15 hover:text-white"
+                    className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-3 py-3 text-sm font-medium text-white/85 transition-colors hover:border-[var(--p-500)] hover:bg-[var(--p-600)]/15 hover:text-white"
                   >
                     <Icon size={16} aria-hidden="true" />
                     <span>{label}</span>
@@ -216,7 +216,7 @@ export default function Contact() {
                 {i > 0 && (
                   <span
                     aria-hidden
-                    className="hidden w-[2px] self-stretch bg-[#6739DD] lg:block"
+                    className="hidden w-[2px] self-stretch bg-[var(--p-600)] lg:block"
                   />
                 )}
                 <div className="text-center">

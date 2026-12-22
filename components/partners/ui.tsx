@@ -10,7 +10,7 @@ export function Container({ className = "", children }: Props) {
 }
 
 export function Underline({ className = "" }: { className?: string }) {
-  return <span className={`block h-[5px] w-[74px] rounded-full bg-[#6739DD] ${className}`} />;
+  return <span className={`block h-[5px] w-[74px] rounded-full bg-[var(--p-600)] ${className}`} />;
 }
 
 export function SectionHeading({ children, className = "" }: Props) {
@@ -92,8 +92,8 @@ export function PurplePanel({ variant, children }: { variant: "top" | "bottom"; 
       ].join(" ")}
       style={{
         background: top
-          ? "linear-gradient(180deg, #040404 8.06%, rgba(69, 22, 187, 0.42) 43.03%, #040404 80.62%)"
-          : "linear-gradient(179.11deg, rgba(4, 4, 4, 0) 10.61%, rgba(69, 22, 187, 0.36) 53.31%, rgba(4, 4, 4, 0) 99.23%)",
+          ? "linear-gradient(180deg, #040404 8.06%, rgba(var(--p-deep-rgb), 0.42) 43.03%, #040404 80.62%)"
+          : "linear-gradient(179.11deg, rgba(4, 4, 4, 0) 10.61%, rgba(var(--p-deep-rgb), 0.36) 53.31%, rgba(4, 4, 4, 0) 99.23%)",
       }}
     >
       {children}

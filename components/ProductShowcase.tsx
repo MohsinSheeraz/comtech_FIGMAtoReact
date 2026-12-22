@@ -62,7 +62,7 @@ export function ProductShowcase({ items }: { items: Item[] }) {
           type="button"
           onClick={() => go(1)}
           aria-label="Next"
-          className="grid size-[42px] cursor-pointer place-items-center rounded-[4px] bg-gradient-to-b from-[#5724d8] to-[#7950e2] text-black transition hover:brightness-125"
+          className="grid size-[42px] cursor-pointer place-items-center rounded-[4px] bg-gradient-to-b from-[var(--p-700)] to-[var(--p-500)] text-black transition hover:brightness-125"
         >
           <Arrow dir="r" />
         </button>

@@ -104,7 +104,7 @@ export function TestimonialCarousel() {
               type="button"
               onClick={() => go(-1)}
               aria-label="Previous testimonial"
-              className="grid size-11 cursor-pointer place-items-center rounded-full border border-white/15 bg-white/[0.04] text-white/75 transition hover:border-white/30 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7950e2]"
+              className="grid size-11 cursor-pointer place-items-center rounded-full border border-white/15 bg-white/[0.04] text-white/75 transition hover:border-white/30 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--p-500)]"
             >
               <Arrow dir="l" />
             </button>
@@ -112,7 +112,7 @@ export function TestimonialCarousel() {
               type="button"
               onClick={() => go(1)}
               aria-label="Next testimonial"
-              className="grid size-11 cursor-pointer place-items-center rounded-full bg-gradient-to-b from-[#5724d8] to-[#7950e2] text-white shadow-[0_6px_24px_rgba(87,36,216,0.35)] transition hover:brightness-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="grid size-11 cursor-pointer place-items-center rounded-full bg-gradient-to-b from-[var(--p-700)] to-[var(--p-500)] text-white shadow-[0_6px_24px_rgba(var(--p-700-rgb),0.35)] transition hover:brightness-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               <Arrow dir="r" />
             </button>

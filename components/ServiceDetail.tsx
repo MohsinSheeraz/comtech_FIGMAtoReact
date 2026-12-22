@@ -732,7 +732,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
         className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
         style={{
           background:
-            "linear-gradient(180deg, transparent 8.06%, rgba(69, 22, 187, 0.42) 43.03%, #040404 80.62%)",
+            "linear-gradient(180deg, transparent 8.06%, rgba(var(--p-deep-rgb), 0.42) 43.03%, #040404 80.62%)",
         }}
       >
         {service.overviewCards && (
@@ -774,11 +774,11 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
               {service.capabilityList.map((item, index) => (
                 <li
                   key={item}
-                  className={`group flex min-h-[88px] items-center gap-4 rounded-[22px] border border-[#33234d] bg-gradient-to-br from-[#130923] via-[#0d0a15] to-[#09080d] px-5 py-5 text-[17px] leading-7 text-white transition-colors hover:border-[#7950e2] sm:px-6 ${index === 0 ? "is-active" : ""}`}
+                  className={`group flex min-h-[88px] items-center gap-4 rounded-[22px] border border-[#33234d] bg-gradient-to-br from-[#130923] via-[#0d0a15] to-[#09080d] px-5 py-5 text-[17px] leading-7 text-white transition-colors hover:border-[var(--p-500)] sm:px-6 ${index === 0 ? "is-active" : ""}`}
                 >
                   <span
                     aria-hidden="true"
-                    className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#6739DD]/20 text-[16px] font-semibold text-[#bd9cff]"
+                    className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[var(--p-600)]/20 text-[16px] font-semibold text-[#bd9cff]"
                   >
                     <svg
                       viewBox="0 0 16 16"
@@ -846,11 +846,11 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
                 usesStructuredContentCards ? (
                   <article
                     key={content.title}
-                    className="group relative flex h-full flex-col overflow-hidden rounded-[26px] gborder-new bg-[linear-gradient(145deg,rgba(30,18,57,.8),rgba(8,8,12,.96))] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#8052df]/60 hover:shadow-[0_20px_60px_rgba(87,36,216,.18)] sm:p-8"
+                    className="group relative flex h-full flex-col overflow-hidden rounded-[26px] gborder-new bg-[linear-gradient(145deg,rgba(30,18,57,.8),rgba(8,8,12,.96))] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#8052df]/60 hover:shadow-[0_20px_60px_rgba(var(--p-700-rgb),.18)] sm:p-8"
                   >
                     <span
                       aria-hidden="true"
-                      className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#8b5cf6]/80 to-transparent"
+                      className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[var(--p-400)]/80 to-transparent"
                     />
                     <div className="mb-6 flex items-center justify-between gap-4">
                       <p className="text-[12px] font-semibold uppercase leading-5 tracking-[0.16em] text-[#bd9cff]">
@@ -858,7 +858,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
                       </p>
                       <span
                         aria-hidden="true"
-                        className="grid size-9 shrink-0 place-items-center rounded-full border border-[#8b5cf6]/30 bg-[#8b5cf6]/10 text-[12px] font-semibold text-[#d3c0ff]"
+                        className="grid size-9 shrink-0 place-items-center rounded-full border border-[var(--p-400)]/30 bg-[var(--p-400)]/10 text-[12px] font-semibold text-[#d3c0ff]"
                       >
                         {String(index + 1).padStart(2, "0")}
                       </span>
@@ -924,7 +924,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
                   <CardText title={partner.title} text={partner.text} />
                   <Link
                     href={partner.href}
-                    className="mt-7 inline-flex min-h-11 items-center rounded-[10px] border border-[#7950e2]/70 px-5 text-[16px] text-[#c7adff] transition-colors hover:bg-[#6739DD]/15 hover:text-white"
+                    className="mt-7 inline-flex min-h-11 items-center rounded-[10px] border border-[var(--p-500)]/70 px-5 text-[16px] text-[#c7adff] transition-colors hover:bg-[var(--p-600)]/15 hover:text-white"
                   >
                     Explore {partner.title}
                   </Link>
@@ -1021,7 +1021,7 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
                 <CardText title={related.title} text={related.text} />
                 <Link
                   href={related.href}
-                  className="mt-7 inline-flex min-h-11 items-center rounded-[10px] border border-[#7950e2]/70 px-5 text-[16px] text-[#c7adff] transition-colors hover:bg-[#6739DD]/15 hover:text-white"
+                  className="mt-7 inline-flex min-h-11 items-center rounded-[10px] border border-[var(--p-500)]/70 px-5 text-[16px] text-[#c7adff] transition-colors hover:bg-[var(--p-600)]/15 hover:text-white"
                 >
                   {related.linkLabel}
                 </Link>

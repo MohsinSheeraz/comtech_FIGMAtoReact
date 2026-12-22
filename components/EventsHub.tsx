@@ -13,7 +13,7 @@ type EventItem = (typeof events)[number];
 type EventTab = "past" | "upcoming";
 
 const frameBg =
-  "linear-gradient(180deg, transparent 8.06%, rgba(69, 22, 187, 0.32) 43.03%, #040404 80.62%)";
+  "linear-gradient(180deg, transparent 8.06%, rgba(var(--p-deep-rgb), 0.32) 43.03%, #040404 80.62%)";
 
 const earlierEvents = [
   {
@@ -114,7 +114,7 @@ function EventCard({
   );
 
   const cardClass =
-    "group block h-full rounded-[30px] border border-white/10 bg-black/35 p-3 transition duration-300 hover:-translate-y-1 hover:border-[#8b5cf6]/60 hover:bg-black/55";
+    "group block h-full rounded-[30px] border border-white/10 bg-black/35 p-3 transition duration-300 hover:-translate-y-1 hover:border-[var(--p-400)]/60 hover:bg-black/55";
 
   return upcoming && !pageHref ? (
     <article className={cardClass}>{content}</article>
@@ -146,7 +146,7 @@ function EmptyEventsState({
 }) {
   return (
     <div className="rounded-[28px] border border-white/10 bg-[linear-gradient(135deg,rgba(30,18,57,0.72),rgba(8,8,12,0.92))] px-6 py-12 text-center shadow-[0_20px_60px_rgba(0,0,0,0.2)] sm:px-10">
-      <span className="mx-auto grid size-14 place-items-center rounded-full border border-[#8b5cf6]/35 bg-[#8b5cf6]/10 text-[#c2a8ff] shadow-[0_0_32px_rgba(139,92,246,0.16)]">
+      <span className="mx-auto grid size-14 place-items-center rounded-full border border-[var(--p-400)]/35 bg-[var(--p-400)]/10 text-[#c2a8ff] shadow-[0_0_32px_rgba(139,92,246,0.16)]">
         {icon}
       </span>
       <h3 className="mt-5 text-[24px] font-medium tracking-tight">{title}</h3>
@@ -197,7 +197,7 @@ export function EventsHub({ today }: { today: string }) {
                 : `/events/${featuredEvent.slug}`
             }
             aria-label={`${featuredIsActive ? "Explore" : "Read highlights from"} ${featuredEvent.title}`}
-            className="group mt-8 grid overflow-hidden rounded-[32px] border border-white/10 bg-[#08080c]/90 shadow-[0_24px_80px_rgba(0,0,0,0.3)] transition hover:border-[#8b5cf6]/60 lg:grid-cols-[1.05fr_0.95fr]"
+            className="group mt-8 grid overflow-hidden rounded-[32px] border border-white/10 bg-[#08080c]/90 shadow-[0_24px_80px_rgba(0,0,0,0.3)] transition hover:border-[var(--p-400)]/60 lg:grid-cols-[1.05fr_0.95fr]"
           >
             <div className="relative min-h-[260px] overflow-hidden bg-black sm:min-h-[360px]">
               <Image
@@ -226,7 +226,7 @@ export function EventsHub({ today }: { today: string }) {
               <p className="mt-5 text-[16px] leading-7 text-white/70 sm:text-[17px]">
                 {featuredEvent.excerpt}
               </p>
-              <span className="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-[#7435df] px-5 py-3 text-[15px] font-medium text-white transition group-hover:bg-[#8b5cf6]">
+              <span className="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-[#7435df] px-5 py-3 text-[15px] font-medium text-white transition group-hover:bg-[var(--p-400)]">
                 {"pageHref" in featuredEvent
                   ? "Explore Event Details"
                   : "Read Event Highlights"}{" "}
@@ -314,7 +314,7 @@ export function EventsHub({ today }: { today: string }) {
                     <span
                       className={`rounded-full px-2 py-0.5 text-[12px] ${
                         selected
-                          ? "bg-[#8b5cf6]/20 text-[#c8b2ff]"
+                          ? "bg-[var(--p-400)]/20 text-[#c8b2ff]"
                           : "bg-white/5 text-white/55"
                       }`}
                     >
@@ -376,7 +376,7 @@ export function EventsHub({ today }: { today: string }) {
                       href="https://www.linkedin.com/company/comtechassociates/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-[14px] font-medium text-white transition hover:border-[#8b5cf6]/70 hover:bg-white/5"
+                      className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-[14px] font-medium text-white transition hover:border-[var(--p-400)]/70 hover:bg-white/5"
                     >
                       <FaLinkedinIn aria-hidden="true" />
                       Follow Comtech Associates on LinkedIn for event announcements
@@ -479,7 +479,7 @@ export function EventsHub({ today }: { today: string }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Follow Comtech Associates on ${label}`}
-                className="grid size-12 place-items-center rounded-full border border-white/15 bg-white/[0.04] text-white/75 transition hover:border-[#8b5cf6]/70 hover:bg-[#8b5cf6]/15 hover:text-white"
+                className="grid size-12 place-items-center rounded-full border border-white/15 bg-white/[0.04] text-white/75 transition hover:border-[var(--p-400)]/70 hover:bg-[var(--p-400)]/15 hover:text-white"
               >
                 <Icon aria-hidden="true" />
               </a>

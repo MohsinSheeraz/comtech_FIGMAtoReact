@@ -326,7 +326,7 @@ export default function Home() {
                   className="card gborder-new bg-transparent! p-4!"
                 >
                   <div className="flex items-start gap-3">
-                    <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#7950e2]/15 text-[#b79cff]">
+                    <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[var(--p-500)]/15 text-[#b79cff]">
                       <Icon aria-hidden="true" size={20} />
                     </span>
                     <div className="min-w-0 flex-1">
@@ -463,7 +463,7 @@ export default function Home() {
         </div>
       </section>
       <section className="wrap mt-10! mb-20!">
-        <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[#5724d8]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(87,36,216,0.12)] sm:p-10 flex flex-col items-center text-center!">
+        <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[var(--p-700)]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(var(--p-700-rgb),0.12)] sm:p-10 flex flex-col items-center text-center!">
           <p className="mb-4 text-[12px] font-semibold uppercase tracking-[.18em] text-[#c2a4ff]">
             Connected collaboration
           </p>

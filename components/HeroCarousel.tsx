@@ -139,7 +139,7 @@ export function HeroCarousel({
                         variants={wordVariants}
                         className={`inline-block will-change-transform ${
                           w.accent
-                            ? "bg-gradient-to-r from-[#c4adff] to-[#8b5cf6] bg-clip-text text-transparent"
+                            ? "bg-gradient-to-r from-[#c4adff] to-[var(--p-400)] bg-clip-text text-transparent"
                             : ""
                         }`}
                       >

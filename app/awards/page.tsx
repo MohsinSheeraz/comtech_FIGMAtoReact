@@ -74,12 +74,12 @@ export default function Awards() {
         className="relative mt-16 py-16 lg:py-24"
         style={{
           background:
-            "linear-gradient(180deg, transparent 0%, rgba(69, 22, 187, 0.42) 40%, rgba(69, 22, 187, 0.3) 70%, #040404 100%)",
+            "linear-gradient(180deg, transparent 0%, rgba(var(--p-deep-rgb), 0.42) 40%, rgba(var(--p-deep-rgb), 0.3) 70%, #040404 100%)",
         }}
       >
         <div className="wrap grid items-center gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
           <div>
-            <span className="inline-block rounded-full bg-gradient-to-r from-[#7c3aed] to-[#5b21d6] px-5 py-2 text-[14px] font-semibold uppercase tracking-wide text-white">
+            <span className="inline-block rounded-full bg-gradient-to-r from-[var(--p-650)] to-[#5b21d6] px-5 py-2 text-[14px] font-semibold uppercase tracking-wide text-white">
               Cisco Partner Summit 2026
             </span>
             <h2 className="mt-5 text-[40px] font-medium leading-[1.1] tracking-[-0.05em] text-white lg:text-[64px]">
@@ -191,7 +191,7 @@ export default function Awards() {
               alt="Muhammad Farooq Zaheer, CEO, Comtech Associates"
               width={60}
               height={60}
-              className="size-[60px] shrink-0 rounded-full border-2 border-[#b79cff]/55 bg-gradient-to-b from-[#7950e2] to-[#2a0f7a] object-cover object-[50%_20%] shadow-[0_0_22px_rgba(121,80,226,.45)]"
+              className="size-[60px] shrink-0 rounded-full border-2 border-[#b79cff]/55 bg-gradient-to-b from-[var(--p-500)] to-[#2a0f7a] object-cover object-[50%_20%] shadow-[0_0_22px_rgba(var(--p-500-rgb),.45)]"
             />
             <div>
               <p className="text-2xl leading-[1.5] text-white">
@@ -232,7 +232,7 @@ export default function Awards() {
                     key={i.name}
                     className="grid grid-cols-[44px_minmax(0,1fr)] items-center gap-3.5 rounded-[18px] border border-white/10 bg-white/[0.04] p-3.5"
                   >
-                    <i className="grid size-11 place-items-center rounded-[14px] bg-gradient-to-br from-[#7c3aed] to-[#5b21d6] text-white">
+                    <i className="grid size-11 place-items-center rounded-[14px] bg-gradient-to-br from-[var(--p-650)] to-[#5b21d6] text-white">
                       <Cup />
                     </i>
                     <div>

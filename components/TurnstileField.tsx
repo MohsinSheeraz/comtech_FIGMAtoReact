@@ -82,7 +82,7 @@ export const TurnstileField = forwardRef<
         sitekey: siteKey,
         action,
         ...(visible
-          ? { size: "flexible" as const, execution: "render" as const, appearance: "always" as const, theme: "dark" as const }
+          ? { size: "flexible" as const, execution: "render" as const, appearance: "always" as const, theme: (document.documentElement.dataset.theme === "light" ? "light" : "dark") as "light" | "dark" }
           : { size: "invisible" as const, execution: "execute" as const, appearance: "interaction-only" as const }),
         callback: (token) => {
           if (visible) {

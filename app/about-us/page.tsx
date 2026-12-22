@@ -58,7 +58,7 @@ const aboutServiceDescriptions: Record<string, string> = {
 
 // Gradient frame behind Who We Are -> Mission/Vision -> What We Do
 const frameBg =
-  "linear-gradient(180deg, transparent 8.06%, rgba(69, 22, 187, 0.42) 43.03%, #040404 80.62%)";
+  "linear-gradient(180deg, transparent 8.06%, rgba(var(--p-deep-rgb), 0.42) 43.03%, #040404 80.62%)";
 
 export default function About() {
   return (

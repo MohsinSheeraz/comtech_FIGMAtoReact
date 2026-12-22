@@ -15,6 +15,7 @@ import { AnimGate } from "@/components/AnimGate";
 import { ChunkReload } from "@/components/ChunkReload";
 import { ScrollScaleReveal } from "@/components/ScrollScaleReveal";
 import { SectionReveal } from "@/components/SectionReveal";
+import { LightAdapter } from "@/components/LightAdapter";
 import { PageTransition } from "@/components/PageTransition";
 import { getPostsPage } from "@/lib/posts";
 import { DEFAULT_OG_IMAGE_URL } from "@/lib/og-image";
@@ -73,8 +74,14 @@ export default async function RootLayout({
   }));
 
   return (
-    <html lang="en" data-pt-theme="dark">
+    <html lang="en" data-pt-theme="dark" suppressHydrationWarning>
       <body>
+        {/* apply the saved light/dark choice before the first paint (components/ThemeToggle.tsx) */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("theme")==="light"&&!location.pathname.startsWith("/admin"))document.documentElement.dataset.theme="light"}catch(e){}`,
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -99,6 +106,7 @@ export default async function RootLayout({
         <ChunkReload />
         <ScrollScaleReveal />
         <SectionReveal />
+        <LightAdapter />
         <PageTransition />{" "}
         {/* .site-chrome lets a standalone landing page (e.g. GITEX) hide the site header/footer */}
         <div className="site-chrome contents">

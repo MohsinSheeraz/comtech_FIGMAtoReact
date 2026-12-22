@@ -21,7 +21,7 @@ const rules: FormFieldRule[] = [
 ];
 
 const input =
-  "h-[52px] w-full rounded-[10px] border border-white/12 bg-white/[0.03] px-4 text-[16px] text-white outline-none transition-colors placeholder:text-white/35 focus:border-[#7950e2]";
+  "h-[52px] w-full rounded-[10px] border border-white/12 bg-white/[0.03] px-4 text-[16px] text-white outline-none transition-colors placeholder:text-white/35 focus:border-[var(--p-500)]";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -144,7 +144,7 @@ export function SolutionsRequestButton({ children }: { children: React.ReactNode
 
                   {done ? (
                     <div className="relative py-6 text-center">
-                      <div className="mx-auto mb-5 grid size-14 place-items-center rounded-full bg-[#7950e2]/20 text-[#b79cff]">
+                      <div className="mx-auto mb-5 grid size-14 place-items-center rounded-full bg-[var(--p-500)]/20 text-[#b79cff]">
                         <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                           <path d="M5 13l4 4L19 7" />
                         </svg>

@@ -58,7 +58,7 @@ const H2 = "mt-8 text-[34px] font-medium leading-[44px] tracking-tighter";
 const P = "mt-4 text-[18px] leading-[31px] tracking-tighter";
 
 const frameBg =
-  "linear-gradient(180deg, transparent 0%, rgba(69, 22, 187, 0.42) 38%, rgba(69, 22, 187, 0.55) 62%, #040404 100%)";
+  "linear-gradient(180deg, transparent 0%, rgba(var(--p-deep-rgb), 0.42) 38%, rgba(var(--p-deep-rgb), 0.55) 62%, #040404 100%)";
 
 export default async function BlogPost({
   params,

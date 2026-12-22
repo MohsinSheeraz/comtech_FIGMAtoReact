@@ -49,8 +49,8 @@ export function PartnerSlider() {
       scrollerClassName="py-8 sm:py-14"
     >
       <style>{`@keyframes edge-wave{
-  0%{opacity:1;box-shadow:0 0 0 0 rgba(124,88,230,.36),0 0 0 1px rgba(210,190,255,.9),0 0 28px 7px rgba(121,80,226,.68)}
-  100%{opacity:0;box-shadow:0 0 0 48px rgba(124,88,230,0),0 0 0 49px rgba(190,165,255,0),0 0 52px 18px rgba(121,80,226,0)}
+  0%{opacity:1;box-shadow:0 0 0 0 rgba(124,88,230,.36),0 0 0 1px rgba(210,190,255,.9),0 0 28px 7px rgba(var(--p-500-rgb),.68)}
+  100%{opacity:0;box-shadow:0 0 0 48px rgba(124,88,230,0),0 0 0 49px rgba(190,165,255,0),0 0 52px 18px rgba(var(--p-500-rgb),0)}
 }
 
 .partner-card:hover{z-index:20}
@@ -60,9 +60,9 @@ export function PartnerSlider() {
 .partner-halo{
   transition:opacity .35s ease;
   box-shadow:
-    0 0 64px 16px rgba(121,80,226,.56),
-    0 0 128px 30px rgba(87,36,216,.32),
-    0 0 190px 48px rgba(87,36,216,.14),
+    0 0 64px 16px rgba(var(--p-500-rgb),.56),
+    0 0 128px 30px rgba(var(--p-700-rgb),.32),
+    0 0 190px 48px rgba(var(--p-700-rgb),.14),
     inset 0 0 42px 12px rgba(150,110,255,.44),
     inset 0 0 0 1px rgba(210,190,255,.74);
 }

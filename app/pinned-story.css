@@ -37,7 +37,7 @@
 .why-slider-arrow:hover {
   transform: scale(1.06);
   border-color: #b79cff;
-  background: #5724d8;
+  background: var(--p-700);
 }
 
 .why-slider-arrow:focus-visible,

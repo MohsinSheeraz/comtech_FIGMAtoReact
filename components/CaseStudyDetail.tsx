@@ -6,7 +6,7 @@ import { PageGlows } from "@/components/Glow";
 import { Underline } from "@/components/PartnersUI";
 
 const frameBg =
-  "linear-gradient(180deg, transparent 8.06%, rgba(69, 22, 187, 0.42) 43.03%, #040404 80.62%)";
+  "linear-gradient(180deg, transparent 8.06%, rgba(var(--p-deep-rgb), 0.42) 43.03%, #040404 80.62%)";
 
 export const Tag = ({ children }: { children: ReactNode }) => (
   <span className="rounded-full border border-white/15 bg-black/25 px-3 py-1.5 text-[11px] font-medium tracking-[0.12em] text-white/75">
@@ -89,7 +89,7 @@ export function CaseStudyDetail({
             {children}
           </div>
 
-          <div className="mx-auto mt-6 max-w-[1080px] rounded-[22px] border border-[#7950e2]/30 bg-[#6739DD]/10 p-6 sm:p-8">
+          <div className="mx-auto mt-6 max-w-[1080px] rounded-[22px] border border-[var(--p-500)]/30 bg-[var(--p-600)]/10 p-6 sm:p-8">
             <p className="text-[13px] font-medium tracking-[0.14em] text-[#c4adff]">
               FOCUS AREAS
             </p>

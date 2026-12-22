@@ -12,9 +12,9 @@ function pageList(current: number, total: number): (number | "…")[] {
 }
 
 const box =
-  "grid size-11 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-[14px] font-medium leading-none tracking-normal text-white/75 transition-colors hover:border-[#7950e2]/70 hover:bg-[#7950e2]/15 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9b7bf0]";
+  "grid size-11 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-[14px] font-medium leading-none tracking-normal text-white/75 transition-colors hover:border-[var(--p-500)]/70 hover:bg-[var(--p-500)]/15 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9b7bf0]";
 const selectedBox =
-  "border-[#7950e2] bg-gradient-to-b from-[#7950e2] to-[#5724d8] text-white shadow-[0_6px_20px_rgba(87,36,216,.35)]";
+  "border-[var(--p-500)] bg-gradient-to-b from-[var(--p-500)] to-[var(--p-700)] text-white shadow-[0_6px_20px_rgba(var(--p-700-rgb),.35)]";
 const disabledBox = "pointer-events-none border-white/5 bg-white/[0.02] text-white/25";
 
 export function Pagination({ current, total, base = "/blog" }: { current: number; total: number; base?: string }) {

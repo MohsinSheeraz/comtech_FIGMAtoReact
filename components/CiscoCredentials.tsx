@@ -42,7 +42,7 @@ export type CredentialsData = {
   locatorHref: string;
 };
 
-const GRADIENT_LINE = "linear-gradient(180deg,#9a6bff 0%,#5724d8 55%,#3b82f6 100%)";
+const GRADIENT_LINE = "linear-gradient(180deg,#9a6bff 0%,var(--p-700) 55%,#3b82f6 100%)";
 
 function CiscoMark() {
   return (
@@ -76,8 +76,8 @@ function Selector({
       aria-controls="cred-panel"
       className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-[14px] border px-4 py-3.5 text-left text-[17px] leading-[24px] transition-colors duration-200 ${
         active
-          ? "border-[#7950e2]/70 bg-[#7950e2]/20 text-[#c4adff]"
-          : "border-white/10 bg-white/[0.05] text-white hover:border-[#7950e2]/50 hover:bg-white/[0.09]"
+          ? "border-[var(--p-500)]/70 bg-[var(--p-500)]/20 text-[#c4adff]"
+          : "border-white/10 bg-white/[0.05] text-white hover:border-[var(--p-500)]/50 hover:bg-white/[0.09]"
       }`}
     >
       <span>{item.label ?? item.certTitle}</span>
@@ -139,7 +139,7 @@ function CertificateViewer({
   }, [onClose, go, multi]);
 
   const arrow =
-    "absolute top-1/2 z-10 grid size-11 -translate-y-1/2 cursor-pointer place-items-center rounded-full border border-white/20 bg-[#0d0a15]/90 text-white shadow-lg transition hover:bg-[#5724d8]";
+    "absolute top-1/2 z-10 grid size-11 -translate-y-1/2 cursor-pointer place-items-center rounded-full border border-white/20 bg-[#0d0a15]/90 text-white shadow-lg transition hover:bg-[var(--p-700)]";
 
   return createPortal(
     <div
@@ -205,7 +205,7 @@ function CertificateViewer({
             <a
               href={item.pdf}
               download
-              className="inline-flex items-center gap-2 rounded-[10px] border border-white/15 px-4 py-2 text-[15px] text-white transition hover:border-[#7950e2]"
+              className="inline-flex items-center gap-2 rounded-[10px] border border-white/15 px-4 py-2 text-[15px] text-white transition hover:border-[var(--p-500)]"
             >
               <FiDownload aria-hidden size={16} />
               Download PDF

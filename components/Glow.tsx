@@ -78,6 +78,6 @@ export const PageGlows = (_props: { variant?: "home" | "inner" }) => (
 export const SectionGlow = () => (
   <div
     aria-hidden
-    className="pointer-events-none absolute inset-x-[5%] inset-y-0 z-0 rounded-b-[80px] bg-[linear-gradient(0deg,#040404_8%,rgba(69,22,187,.45)_43%,#040404_81%)]"
+    className="pointer-events-none absolute inset-x-[5%] inset-y-0 z-0 rounded-b-[80px] bg-[linear-gradient(0deg,#040404_8%,rgba(var(--p-deep-rgb),.45)_43%,#040404_81%)]"
   />
 );

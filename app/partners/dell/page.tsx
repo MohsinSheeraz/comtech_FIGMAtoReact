@@ -22,7 +22,7 @@ const data: PartnerDetailData = {
     ),
     text: (
       <>
-        Servers, storage, backup and business PCs from one trusted source. Comtech Associates is an <b className="font-bold">Authorized Dell Partner</b>, supplying and supporting Dell technology across Pakistan.
+        Servers, storage, backup and business PCs from one trusted source. Comtech Associates is an <b className="font-bold">Authorized Dell Technologies Authorized Tier Partner,</b>, supplying and supporting Dell technology across Pakistan.
       </>
     ),
     cta: "Request a Dell Infrastructure Assessment",
@@ -33,7 +33,7 @@ const data: PartnerDetailData = {
       "Innovation drives sustainable business success, and Comtech Associates helps organizations use Dell technology for efficiency, security and scalability, from the data center to the workstation.",
       "We are authorized to sell Dell products with manufacturer-backed support and authenticity assurance. Our certified professionals handle consultation, solution design and post-deployment technical support for small and mid-sized enterprises and large corporations alike.",
     ],
-    tagline: "Every product is genuine and covered by Dell’s official warranty.",
+    tagline: "Every product is genuine, performance tested and covered by Dell’s official warranty.",
   },
   audience: {
     title: "Four jobs Dell helps you finish.",
@@ -126,6 +126,34 @@ const data: PartnerDetailData = {
       { big: "6", small: "Dell product categories we deliver" },
       { big: "Nationwide", small: "delivery across Pakistan" },
     ],
+  },
+  credentials: {
+    eyebrow: "Authorization",
+    placement: "beforeFaq",
+    title: "Authorized by Dell Technologies",
+    text: "Comtech Associates is an Authorized Tier Partner in the Dell Technologies Partner Program, recognized for the 2026 program year.",
+    stats: [
+      { big: "Comtech Associates", small: "Issued to" },
+      { big: "2026", small: "Program year" },
+      { big: "1 Feb 2026 to 30 Jan 2027", small: "Recognition period" },
+    ],
+    badge: {
+      src: "/documents/DELL-AUTHORIZED-PARTNER-2027.jpeg",
+      alt: "Dell Technologies Authorized Partner certificate for Comtech Associates",
+    },
+    seal: {
+      logo: "/images/partner-logos/dell.svg",
+      logoAlt: "Dell Technologies",
+      program: "Dell Technologies Partner Program",
+      status: "Authorized Tier Partner",
+      pill: "Valid until 30 January 2027",
+    },
+    letter: {
+      href: "/documents/DELL-AUTHORIZED-PARTNER-2027.jpeg",
+      viewLabel: "View Authorization Certificate",
+      downloadLabel: "Download Certificate",
+    },
+    specializations: [],
   },
   faq: {
     title: (

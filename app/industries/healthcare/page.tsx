@@ -104,7 +104,7 @@ const why = [
   },
   {
     title: "Compliance-Aligned Practices",
-    text: "Delivery designed to support the standards your facility answers to: applicable Pakistani healthcare and data protection requirements, ISO/IEC 27001 and ISO 27799, and GDPR where patient data from those regions is handled.",
+    text: "Delivery designed to support the standards your facility answers to.",
   },
   {
     title: "Multi-Vendor Infrastructure",

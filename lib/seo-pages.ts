@@ -248,7 +248,7 @@ const staticPages: SeoPage[] = [
   {
     path: "/partners/dell",
     label: "Partners › Dell",
-    title: "Dell Partner in Pakistan | Comtech Associates",
+    title: "Dell Technologies Authorized Tier Partner in Pakistan | Comtech Associates",
     description:
       "Dell servers, storage, PowerProtect backup and business PCs in Pakistan, supplied and supported by Comtech Associates, an authorized Dell partner.",
   },

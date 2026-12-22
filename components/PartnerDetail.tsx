@@ -8,6 +8,7 @@ import { CtaPanel } from "@/components/CtaPanel";
 import { PinnedFaq } from "@/components/PinnedFaq";
 import { NumberedCards } from "@/components/NumberedCards";
 import { PartnerStage } from "@/components/PartnerStage";
+import { SectionEyebrow } from "@/components/SectionEyebrow";
 import {
   BORDER_GRADIENT,
   CardText,
@@ -57,10 +58,15 @@ export type PartnerDetailData = {
   faq: { title: ReactNode; items: [string, string][] };
   cta: { title: string; text: string; label: string };
     credentials?: {
+    eyebrow?: string;
+    /** "beforeFaq" renders the block right above the FAQ instead of after the solution cards */
+    placement?: "afterLayers" | "beforeFaq";
     title: string;
     text: string;
     stats: { big: string; small: string }[];
     badge?: { src: string; alt: string };
+    /** header of the credential card shown when a badge/certificate image is given */
+    seal?: { logo: string; logoAlt: string; program: string; status: string; pill: string };
     letter: { href: string; viewLabel: string; downloadLabel: string };
     specializationsTitle?: string;
     specializations: { big: string; small: string }[];
@@ -102,7 +108,158 @@ function CredCard({ big, small }: { big: string; small: string }) {
 }
   
 
+function Credentials({ c }: { c: NonNullable<PartnerDetailData["credentials"]> }) {
+  return (
+    <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
+      <Container>
+        {c.eyebrow && (
+          <SectionEyebrow center className="mb-5 lg:mb-6">
+            {c.eyebrow}
+          </SectionEyebrow>
+        )}
+        <SectionHeading>{c.title}</SectionHeading>
+        <SectionIntro intro={c.text} className="mt-4 max-w-4xl! lg:mt-[24px]" />
+
+        {/* certificate image + facts in one framed panel */}
+        {c.badge && (
+          <div className="mx-auto mt-10 max-w-[1100px] rounded-[32px] border border-[#212121] bg-[#080808] p-3 lg:mt-[48px]">
+            <div className="rounded-[24px] p-px" style={{ background: BORDER_GRADIENT }}>
+              <div
+                className="relative grid overflow-hidden rounded-[23px] lg:grid-cols-[1fr_340px]"
+                style={{ background: "linear-gradient(180deg,#0a0a0a 0%,#050505 100%)" }}
+              >
+                {/* left: credential details */}
+                <div className="flex flex-col p-6 md:p-8 lg:p-10">
+                  {c.seal && (
+                    <div className="flex flex-col items-start gap-4 sm:flex-row lg:gap-5">
+                      <span className="flex h-14 min-w-14 shrink-0 items-center justify-center rounded-[14px] bg-white px-3 lg:h-16 lg:min-w-16">
+                        <Image
+                          src={c.seal.logo}
+                          alt={c.seal.logoAlt}
+                          width={160}
+                          height={40}
+                          className="h-8 w-auto object-contain lg:h-9"
+                          style={{ maxWidth: 132 }}
+                        />
+                      </span>
+                      <div className="min-w-0">
+                        <p className="text-[13px] uppercase tracking-[0.14em] text-white/55">{c.seal.program}</p>
+                        <p className="mt-1 text-[24px] leading-[30px] text-white lg:text-[28px] lg:leading-[34px]">
+                          {c.seal.status}
+                        </p>
+                        <span className="mt-3 inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1.5 text-[13px] text-emerald-300">
+                          <span className="size-1.5 rounded-full bg-emerald-400" />
+                          {c.seal.pill}
+                        </span>
+                      </div>
+                    </div>
+                  )}
+
+                  <dl className="mt-8 grid gap-6 border-t border-white/10 pt-8 sm:grid-cols-[1fr_auto_1.35fr] sm:gap-0 sm:divide-x sm:divide-white/10">
+                    {c.stats.map((s) => (
+                      <div key={s.big + s.small} className="sm:px-6 sm:first:pl-0 sm:last:pr-0">
+                        <dt className="text-[13px] uppercase tracking-[0.14em] text-white/55">{s.small}</dt>
+                        <dd className="mt-2 text-[17px] leading-[26px] text-white lg:whitespace-nowrap lg:text-[18px]">{s.big}</dd>
+                      </div>
+                    ))}
+                  </dl>
+
+                  {!!c.specializations?.length && (
+                    <div className="mt-8 border-t border-white/10 pt-8">
+                      <p className="text-[13px] uppercase tracking-[0.14em] text-white/55">
+                        {c.specializationsTitle ?? "Specializations"}
+                      </p>
+                      <ul className="mt-3 flex flex-wrap gap-2">
+                        {c.specializations.map((s) => (
+                          <li
+                            key={s.big}
+                            className="rounded-full border border-white/15 bg-white/[0.04] px-3.5 py-1.5 text-[14px] text-white"
+                          >
+                            {s.big}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+
+                  <div className="mt-8 flex flex-wrap gap-3 lg:mt-auto lg:pt-10">
+                    <a href={c.letter.href} target="_blank" rel="noopener noreferrer" className="btn p">
+                      {c.letter.viewLabel}
+                    </a>
+                    <a href={c.letter.href} download className="btn o">
+                      {c.letter.downloadLabel}
+                    </a>
+                  </div>
+                </div>
+
+                {/* right: certificate preview */}
+                <a
+                  href={c.letter.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={c.letter.viewLabel}
+                  className="group relative flex cursor-pointer items-center justify-center border-t border-white/10 px-8 pb-14 pt-10 lg:border-l lg:border-t-0"
+                  style={{
+                    background:
+                      "radial-gradient(70% 60% at 50% 50%, rgba(var(--p-500-rgb), .22) 0%, transparent 70%)",
+                  }}
+                >
+                  <Image
+                    src={c.badge.src}
+                    alt={c.badge.alt}
+                    width={600}
+                    height={450}
+                    className="h-auto max-h-[320px] w-auto max-w-[270px] -rotate-3 rounded-[8px] shadow-[0_24px_50px_-16px_rgba(0,0,0,.9)] ring-1 ring-white/10 transition-transform duration-200 ease-out group-hover:rotate-0 group-hover:scale-[1.03]"
+                  />
+                  <span className="absolute bottom-4 text-[13px] text-white/55 transition-colors duration-200 group-hover:text-white">
+                    Click to view full certificate
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {!c.badge && c.stats.length > 0 && (
+          <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-3 lg:mt-[48px]">
+            <div className={`grid gap-4 ${colsFor(c.stats.length)}`}>
+              {c.stats.map((s) => (
+                <CredCard key={s.big + s.small} {...s} />
+              ))}
+            </div>
+          </div>
+        )}
+
+        {!c.badge && c.letter && (
+          <div className="mt-10 flex flex-col items-center gap-6">
+            <div className="flex flex-wrap justify-center gap-3">
+              <a href={c.letter.href} target="_blank" rel="noopener noreferrer" className="btn p">
+                {c.letter.viewLabel}
+              </a>
+              <a href={c.letter.href} download className="btn o">
+                {c.letter.downloadLabel}
+              </a>
+            </div>
+          </div>
+        )}
+
+        {/* only rendered when there are specializations (the badge card shows them inline) */}
+        {!c.badge && !!c.specializations?.length && (
+          <div className="mt-12 rounded-[32px] border border-[#212121] bg-[#080808] p-3">
+            <div className={`grid gap-4 ${colsFor(c.specializations.length)}`}>
+              {c.specializations.map((s) => (
+                <CredCard key={s.big + s.small} {...s} />
+              ))}
+            </div>
+          </div>
+        )}
+      </Container>
+    </section>
+  );
+}
+
 export function PartnerDetail({ d }: { d: PartnerDetailData }) {
+  const credBeforeFaq = d.credentials?.placement === "beforeFaq";
   return (
     <main>
       <PageGlows variant="inner" />
@@ -249,65 +406,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         
                   {/* credentials + authorization letter (optional) */}
         {/* credentials + authorization letter (optional) */}
-        {d.credentials && (
-          <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
-            <Container>
-              <SectionHeading>{d.credentials.title}</SectionHeading>
-              <SectionIntro
-                intro={d.credentials.text}
-                className="mt-4 max-w-4xl! lg:mt-[24px]"
-              />
-
-              {d.credentials.stats.length > 0 && (
-                <div className="mt-10 rounded-[32px] border border-[#212121] bg-[#080808] p-3 lg:mt-[48px]">
-                  <div className={`grid gap-4 ${colsFor(d.credentials.stats.length)}`}>
-                    {d.credentials.stats.map((s) => (
-                      <CredCard key={s.big + s.small} {...s} />
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {(d.credentials.badge || d.credentials.letter) && (
-                <div className="mt-10 flex flex-col items-center gap-6">
-                  {d.credentials.badge && (
-                    <Image
-                      src={d.credentials.badge.src}
-                      alt={d.credentials.badge.alt}
-                      width={220}
-                      height={220}
-                      className="h-auto w-[160px] lg:w-[200px]"
-                    />
-                  )}
-                  <div className="flex flex-wrap justify-center gap-3">
-                    <a
-                      href={d.credentials.letter.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn p"
-                    >
-                      {d.credentials.letter.viewLabel}
-                    </a>
-                    <a href={d.credentials.letter.href} download className="btn o">
-                      {d.credentials.letter.downloadLabel}
-                    </a>
-                  </div>
-                </div>
-              )}
-
-              {/* only rendered when there are specializations */}
-              {!!d.credentials.specializations?.length && (
-                <div className="mt-12 rounded-[32px] border border-[#212121] bg-[#080808] p-3">
-                  <div className={`grid gap-4 ${colsFor(d.credentials.specializations.length)}`}>
-                    {d.credentials.specializations.map((s) => (
-                      <CredCard key={s.big + s.small} {...s} />
-                    ))}
-                  </div>
-                </div>
-              )}
-            </Container>
-          </section>
-        )}
+        {d.credentials && !credBeforeFaq && <Credentials c={d.credentials} />}
 
 
 
@@ -421,6 +520,8 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
             </Container>
           </section>
         ))}
+
+        {d.credentials && credBeforeFaq && <Credentials c={d.credentials} />}
 
         {/* FAQ */}
         <section className="mt-16 py-16 lg:mt-20 lg:py-20">

@@ -2887,8 +2887,8 @@ button.btn.p::after {
 
 /* always-visible faint contours, a little stronger toward the bottom */
 .liq-lines {
-    stroke: rgba(240, 230, 255, .42);
-    stroke-width: .7;
+    stroke: rgba(240, 230, 255, .18);
+    stroke-width: .6;
     -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, .12) 0%, rgba(0, 0, 0, .2) 42%, #000 100%);
     mask-image: linear-gradient(180deg, rgba(0, 0, 0, .12) 0%, rgba(0, 0, 0, .2) 42%, #000 100%);
 }
@@ -2907,6 +2907,7 @@ button.btn.p::after {
         linear-gradient(62deg, transparent calc(var(--sw) - 14%), #000 var(--sw), transparent calc(var(--sw) + 14%)),
         linear-gradient(180deg, rgba(0, 0, 0, .18) 0%, rgba(0, 0, 0, .3) 42%, #000 85%);
     mask-composite: intersect;
+    opacity: .4;
     animation: liq-sweep 9s linear infinite;
 }
 

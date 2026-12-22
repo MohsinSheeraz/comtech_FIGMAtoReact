@@ -22,7 +22,7 @@ const data: PartnerDetailData = {
     ),
     text: (
       <>
-       Hewlett Packard Enterprise technology, planned and supported by Comtech Associates, an <b className="font-bold">Authorized HPE Partner</b> in Pakistan.
+       Hewlett Packard Enterprise technology, planned and supported by Comtech Associates, an <b className="font-bold">Authorized HPE Business Partner in three areas</b> in Pakistan.
       </>
         
     ),
@@ -80,23 +80,31 @@ const data: PartnerDetailData = {
       },
     ],
   },
-   credentials: {
+  credentials: {
+    eyebrow: "Authorization",
+    placement: "beforeFaq",
     title: "Recognized by HPE Across Three Business Areas",
     text: "HPE recognized Comtech Associates for fiscal year 2026 as a Compute Business Partner, a Hybrid Cloud Business Partner and a Networking Business Partner.",
     stats: [
-      { big: "Compute Business Partner", small: "HPE partner membership, fiscal year 2026" },
-      { big: "Hybrid Cloud Business Partner", small: "HPE partner membership, fiscal year 2026" },
-      { big: "Networking Business Partner", small: "HPE partner membership, fiscal year 2026" },
-      // { big: "8 March 2026", small: "Valid through" },
+      { big: "Compute", small: "Membership" },
+      { big: "Hybrid Cloud", small: "Membership" },
+      { big: "Networking", small: "Membership" },
     ],
-    // badge: {
-    //   src: "/images/partner-logos/fortinet-advanced-partner-badge.png",
-    //   alt: "Fortinet Advanced Partner badge",
-    // },
+    badge: {
+      src: "/documents/HPE-PARTNER-CERTIFICATE-COMTECH.jpeg",
+      alt: "HPE fiscal year 2026 partner credentials certificate for Comtech Associates",
+    },
+    seal: {
+      logo: "/images/partner-logos/hpe-wordmark.svg",
+      logoAlt: "Hewlett Packard Enterprise",
+      program: "Hewlett Packard Enterprise",
+      status: "Recognized Business Partner",
+      pill: "HPE fiscal year 2026",
+    },
     letter: {
       href: "/documents/HPE-PARTNER-CERTIFICATE-COMTECH.jpeg",
-      viewLabel: "View Authorization Letter",
-      downloadLabel: "Download PDF",
+      viewLabel: "View Authorization Certificate",
+      downloadLabel: "Download Certificate",
     },
     specializations: [
       // { big: "SD-WAN", small: "Specialization" },

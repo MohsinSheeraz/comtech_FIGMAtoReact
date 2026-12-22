@@ -244,11 +244,14 @@ export function ContactForm() {
             );
           }
           setSent(true);
+          turnstileRef.current?.reset();
           setService("");
           setCity("");
           setOtherCity("");
           form.reset();
         } catch (error) {
+          // a tick is single-use; a failed send needs a fresh one
+          turnstileRef.current?.reset();
           setStatusMessage(
             error instanceof Error
               ? error.message
@@ -272,7 +275,6 @@ export function ContactForm() {
           autoComplete="off"
         />
       </div>
-      <TurnstileField ref={turnstileRef} siteKey={siteKey} action="contact" />
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="flex flex-col gap-2">
           <label className={fieldLabel} htmlFor="contact-fullName">
@@ -606,6 +608,12 @@ export function ContactForm() {
           />
         </div>
       </div>
+
+      {siteKey && (
+        <div className="mt-[30px]">
+          <TurnstileField ref={turnstileRef} siteKey={siteKey} action="contact" visible />
+        </div>
+      )}
 
       <div className="mt-[30px] flex flex-wrap items-center gap-5">
         <div className="flex flex-col items-start">

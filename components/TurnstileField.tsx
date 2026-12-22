@@ -12,9 +12,10 @@ import {
 type TurnstileOptions = {
   sitekey: string;
   action: string;
-  size: "invisible";
-  execution: "execute";
-  appearance: "interaction-only";
+  size: "invisible" | "flexible";
+  execution: "execute" | "render";
+  appearance: "interaction-only" | "always";
+  theme?: "dark" | "light" | "auto";
   callback: (token: string) => void;
   "error-callback": () => void;
   "expired-callback": () => void;
@@ -35,6 +36,8 @@ declare global {
 
 export type TurnstileFieldHandle = {
   execute: () => Promise<string>;
+  /* visible mode: clears the tick so the next submission needs a fresh one */
+  reset: () => void;
 };
 
 type PendingToken = {
@@ -45,13 +48,17 @@ type PendingToken = {
 
 export const TurnstileField = forwardRef<
   TurnstileFieldHandle,
-  { siteKey: string; action: string }
->(function TurnstileField({ siteKey, action }, ref) {
+  /* visible: shows the "Verify you are human" tick box instead of the invisible check */
+  { siteKey: string; action: string; visible?: boolean; onChange?: (ticked: boolean) => void }
+>(function TurnstileField({ siteKey, action, visible = false, onChange }, ref) {
   const containerRef = useRef<HTMLDivElement>(null);
   const widgetIdRef = useRef<string | null>(null);
   const pendingRef = useRef<PendingToken | null>(null);
   const [scriptLoaded, setScriptLoaded] = useState(false);
   const [scriptFailed, setScriptFailed] = useState(false);
+  const tokenRef = useRef("");
+  const onChangeRef = useRef(onChange);
+  onChangeRef.current = onChange;
 
   useEffect(() => {
     if (!siteKey || !scriptLoaded || !containerRef.current) return;
@@ -74,18 +81,31 @@ export const TurnstileField = forwardRef<
       widgetId = api.render(containerRef.current, {
         sitekey: siteKey,
         action,
-        size: "invisible",
-        execution: "execute",
-        appearance: "interaction-only",
+        ...(visible
+          ? { size: "flexible" as const, execution: "render" as const, appearance: "always" as const, theme: "dark" as const }
+          : { size: "invisible" as const, execution: "execute" as const, appearance: "interaction-only" as const }),
         callback: (token) => {
+          if (visible) {
+            tokenRef.current = token;
+            onChangeRef.current?.(true);
+            return;
+          }
           const pending = pendingRef.current;
           if (!pending) return;
           window.clearTimeout(pending.timeoutId);
           pendingRef.current = null;
           pending.resolve(token);
         },
-        "error-callback": () => rejectPending("Turnstile verification failed."),
-        "expired-callback": () => rejectPending("Turnstile verification expired."),
+        "error-callback": () => {
+          tokenRef.current = "";
+          onChangeRef.current?.(false);
+          rejectPending("Turnstile verification failed.");
+        },
+        "expired-callback": () => {
+          tokenRef.current = "";
+          onChangeRef.current?.(false);
+          rejectPending("Turnstile verification expired.");
+        },
       });
     } catch (error) {
       console.error("Could not render the Turnstile widget:", error);
@@ -99,15 +119,26 @@ export const TurnstileField = forwardRef<
       api.remove(widgetId);
       widgetIdRef.current = null;
     };
-  }, [action, scriptLoaded, siteKey]);
+  }, [action, scriptLoaded, siteKey, visible]);
 
   useImperativeHandle(
     ref,
     () => ({
+      reset: () => {
+        tokenRef.current = "";
+        onChangeRef.current?.(false);
+        const api = window.turnstile;
+        if (api && widgetIdRef.current) api.reset(widgetIdRef.current);
+      },
       execute: () =>
         new Promise((resolve, reject) => {
           const api = window.turnstile;
           const widgetId = widgetIdRef.current;
+          if (visible) {
+            if (tokenRef.current) resolve(tokenRef.current);
+            else reject(new Error("Please tick the “Verify you are human” box before sending."));
+            return;
+          }
           if (scriptFailed || !api || !widgetId) {
             reject(new Error("Turnstile is unavailable."));
             return;
@@ -140,7 +171,7 @@ export const TurnstileField = forwardRef<
           }
         }),
     }),
-    [scriptFailed],
+    [scriptFailed, visible],
   );
 
   return (
@@ -154,11 +185,15 @@ export const TurnstileField = forwardRef<
           onError={() => setScriptFailed(true)}
         />
       )}
-      <div
-        ref={containerRef}
-        aria-hidden="true"
-        className="absolute h-0 w-0 overflow-hidden"
-      />
+      {visible ? (
+        <div ref={containerRef} className="min-h-[65px] w-full max-w-[400px]" />
+      ) : (
+        <div
+          ref={containerRef}
+          aria-hidden="true"
+          className="absolute h-0 w-0 overflow-hidden"
+        />
+      )}
     </>
   );
 });

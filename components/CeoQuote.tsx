@@ -1,16 +1,43 @@
 import Image from "next/image";
 import { FaLinkedinIn } from "react-icons/fa";
 import { Btn } from "@/components/Button";
+import { QuoteSlides } from "@/components/QuoteSlides";
 import CEOBG from "@/public/images/ceobg.png";
+
+const LEAD_QUOTE =
+  "\u201CWe didn\u2019t start big; we started with belief. Every connection we built, every solution we delivered, came from the idea that technology should empower people.\u201D";
+
+// CEO message from the About Us brief, shown one part at a time.
+const CEO_MESSAGE = [
+  { text: LEAD_QUOTE, lead: true },
+  {
+    text: "\u201CComtech Associates was founded on a simple conviction: organizations should not have to choose between capable technology and dependable service. Too often, a business invests in the right platforms and is left to integrate, secure and support them alone. We set out to be the partner that remains accountable for the whole outcome.\u201D",
+  },
+  {
+    text: "\u201CThat conviction defines how we work. We listen before recommending, understand before proposing and solve before selling. Every engagement begins with our client\u2019s operations, risks and objectives, never with a product list.\u201D",
+  },
+  {
+    text: "\u201CEnterprise technology problems rarely sit inside a single product. A bank\u2019s disaster recovery, a hospital\u2019s network availability and a telecom operator\u2019s branch connectivity each depend on networking, security, data center and support working as one. For that reason we bring leading technology partners together under one accountable team, and take every project through discovery, design, deployment, validation and ongoing management.\u201D",
+  },
+  {
+    text: "\u201COur long-term goal is to be the technology partner that organizations rely on for years, not projects: supporting their digital transformation and sustainable growth through lasting relationships. Technical depth, accountability, integrity and respect for our clients\u2019 trust guide every decision we make.\u201D",
+  },
+  {
+    text: "\u201CI remain closely involved with our customers and engineering teams, because leadership at Comtech Associates means being present where the work happens. To every organization that has trusted us, and to those considering us, my commitment is the same: we will earn your confidence through the quality of what we deliver.\u201D",
+  },
+];
 
 export const CeoQuote = ({
   title,
   showLeadershipLink = false,
   wide = false,
+  slides = false,
 }: {
   title: string;
   showLeadershipLink?: boolean;
   wide?: boolean;
+  /** rotate through the full CEO message instead of showing only the lead quote */
+  slides?: boolean;
 }) => (
   <section className="relative p-5">
     {/* purple glow: centered on the section's top-left corner, spills up behind the previous section */}
@@ -35,16 +62,25 @@ export const CeoQuote = ({
       }`}
     >
       {/* LEFT: text column */}
-      <div className={wide ? "w-full max-w-[500px]" : ""}>
-        <h2 className="text-[32px] font-medium leading-[40px] tracking-tight text-white md:text-[46px] md:leading-[54px]">
+      <div
+        className={`${wide ? `w-full ${slides ? "max-w-[660px]" : "max-w-[500px]"}` : ""} ${
+          // slides change height, so pin the column to the top: the heading never moves
+          slides ? "min-[1200px]:self-start min-[1200px]:pt-[64px]" : ""
+        }`}
+      >
+        <h2 className="max-w-[500px] text-[32px] font-medium leading-[40px] tracking-tight text-white md:text-[46px] md:leading-[54px]">
           {title}
         </h2>
 
-        <q className="mt-5 block text-[24px] italic leading-[31px] tracking-tighter text-white [quotes:none] md:text-[36px] md:leading-[39px]">
-          &quot;We didn&apos;t start big; we started with belief. Every
-          connection we built, every solution we delivered, came from the idea
-          that technology should empower people.&quot;
-        </q>
+        {slides ? (
+          <div className="mt-5">
+            <QuoteSlides slides={CEO_MESSAGE} />
+          </div>
+        ) : (
+          <q className="mt-5 block text-[24px] italic leading-[31px] tracking-tighter text-white [quotes:none] md:text-[36px] md:leading-[39px]">
+            {LEAD_QUOTE}
+          </q>
+        )}
 
         <span className="my-10 block h-[3px] w-[54px] rounded-full bg-[#5b2fd8]" />
 
@@ -90,7 +126,7 @@ export const CeoQuote = ({
       {/* RIGHT: quote mark sits behind the photo, offset up-left like in Figma */}
       <div
         className={`relative h-[500px] max-w-full shrink-0 ${
-          wide ? "w-[620px]" : "w-[500px]"
+          wide ? (slides ? "w-[500px]" : "w-[620px]") : "w-[500px]"
         }`}
       >
         <Image

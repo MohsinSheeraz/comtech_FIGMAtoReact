@@ -207,12 +207,12 @@ export default function About() {
               </ul>
             </StatementCard>
           </div>
-        </section>
+      </section>
       </div>
 
       <div className="relative overflow-x-clip mt-24 md:mt-40">
         <Glow className="bottom-[8%] -left-[150px] size-[600px]" />
-        <CeoQuote title="The Faces Behind the Work" showLeadershipLink wide />
+        <CeoQuote title="Technology Should Empower People" showLeadershipLink wide slides />
       </div>
 
       <section className="wrap sec mt-32! max-w-6xl! md:mt-64!">

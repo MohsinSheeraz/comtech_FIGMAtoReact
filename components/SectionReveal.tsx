@@ -30,6 +30,7 @@ function topSections(main: Element): HTMLElement[] {
 function cardsOf(section: HTMLElement): HTMLElement[] {
   // the first grid with 3+ items, e.g. service, partner and stat cards
   for (const grid of Array.from(section.querySelectorAll<HTMLElement>(".grid"))) {
+    if (grid.hasAttribute("data-sr-skip")) continue; // e.g. stacked slides that manage their own opacity
     const kids = Array.from(grid.children).filter((c): c is HTMLElement => c instanceof HTMLElement);
     if (kids.length >= 3) return kids;
   }

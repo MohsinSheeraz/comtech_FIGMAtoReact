@@ -10,7 +10,6 @@ import { CtaPanel } from "@/components/CtaPanel";
 import { ServiceCard, StatementCard } from "@/components/ServiceCard";
 import { ResourcesCard } from "@/components/ResourcesCard";
 import { services } from "@/lib/services";
-// import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 import { PartnerSlider } from "@/components/PartnerSlider";
 import { TechnologySection } from "@/components/TechnologySection";
 import { PinnedStory } from "@/components/Pinnedstory";
@@ -292,7 +291,7 @@ export default function Home() {
                 .side grid (~2.3x too tall), so it spilled over the next section's heading. */}
             <div className="relative w-full max-[1100px]:aspect-[490/323]">
               <Image
-                src="/images/home1stImage.png"
+                src="/images/homeafterHeroSectionImage.png"
                 alt="Two business professionals shaking hands in front of network screens"
                 fill
                 sizes="(min-width: 1101px) 33vw, 100vw"
@@ -532,7 +531,7 @@ export default function Home() {
           media={
             <Reveal as="div" className="card why-media" delay={0.15}>
               <Image
-                src="/images/HomePageSlider_RightImage.png"
+                src="/images/homeWhyBusinessChooseComtechImage.png"
                 alt="Business professionals meeting beneath a connected globe graphic"
                 width={652}
                 height={641}
@@ -553,35 +552,33 @@ export default function Home() {
         />
         <div className="mx-auto my-10">
           <div className="mx-auto grid grid-cols-1 gap-x-6 gap-y-12 px-5 pb-5 pt-14 md:grid-cols-2 xl:grid-cols-3">
-            {ourClients.map(
-              ([title, subtitle, text, href, logo], index) => (
-                <Link
-                  href={href}
-                  className={`gborder-new card svc-hover relative flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""}`}
-                  key={title}
-                >
-                  <span className="svc-hover-bg" aria-hidden="true" />
-                  <span className="absolute -top-9 right-8 z-10 grid size-[88px] place-items-center rounded-full bg-white shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
-                    <Image
-                      src={logo}
-                      alt={`${title} logo`}
-                      width={64}
-                      height={64}
-                      className="h-auto max-h-[60px] w-auto max-w-[60px] object-contain"
-                    />
-                  </span>
-                  <h3 className="h3 pr-16 sm:pr-20">{title}</h3>
-                  {subtitle && (
-                    <p className="mt-2 text-[18px] leading-[28px] tracking-tighter text-white/90">
-                      {subtitle}
-                    </p>
-                  )}
-                  <p className="mt-4 text-[18px] leading-[27px] tracking-tighter text-white/75">
-                    {text}
+            {ourClients.map(([title, subtitle, text, href, logo], index) => (
+              <Link
+                href={href}
+                className={`gborder-new card svc-hover relative flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""}`}
+                key={title}
+              >
+                <span className="svc-hover-bg" aria-hidden="true" />
+                <span className="absolute -top-9 right-8 z-10 grid size-[88px] place-items-center rounded-full bg-white shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
+                  <Image
+                    src={logo}
+                    alt={`${title} logo`}
+                    width={64}
+                    height={64}
+                    className="h-auto max-h-[60px] w-auto max-w-[60px] object-contain"
+                  />
+                </span>
+                <h3 className="h3 pr-16 sm:pr-20">{title}</h3>
+                {subtitle && (
+                  <p className="mt-2 text-[18px] leading-[28px] tracking-tighter text-white/90">
+                    {subtitle}
                   </p>
-                </Link>
-              ),
-            )}
+                )}
+                <p className="mt-4 text-[18px] leading-[27px] tracking-tighter text-white/75">
+                  {text}
+                </p>
+              </Link>
+            ))}
             {/* <StatementCard
               className="col-span-1 hidden"
               heading="More Client Success Stories"
@@ -648,8 +645,8 @@ export default function Home() {
         <div className="card gborder-new mx-auto max-w-5xl rounded-[28px] bg-[#100a1b]/90 p-8 text-center sm:p-10 md:p-12">
           <p className="text-center font-medium text-white">
             Comtech Associates delivered a Pan-Pakistan SD-WAN for Samba Bank,
-            connecting the bank’s distributed ATM network with secure,
-            centrally managed connectivity.
+            connecting the bank’s distributed ATM network with secure, centrally
+            managed connectivity.
           </p>
           <div className="mt-6 flex justify-center">
             <Btn href="/case-study/samba-bank">View Case Study</Btn>

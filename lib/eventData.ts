@@ -104,7 +104,7 @@ export const events = [
     location: "NBP Sports Complex, Karachi",
     excerpt:
       "Comtech Associates hosted the Grand Finale of the corporate cricket tournament for Pakistan's banking sector.",
-    image: "/images/bpl/full/p01.webp",
+    image: "/images/BankersPremeirLeague_ThumbnailImage.jpeg",
     imageAlt: "Bankers Premier League Grand Finale 2026",
     pageHref: "/events/bankers-premier-league-2026",
   },

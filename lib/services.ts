@@ -39,7 +39,7 @@ export const services = [
     href: "/services/data-center",
     summary: "Build, migrate and support data centers and cloud.",
     p: DATA_CENTER,
-    img: "whatwedo_service3",
+    img: "datacenter&cloudServiceImage",
     bullets: [
       "Data center design & architecture (Tier II-IV aligned)",
       "Migration services, including Azure data center migration",
@@ -54,7 +54,7 @@ export const services = [
     href: "/services/managed-it-services",
     summary: "Keep IT operations, users and assets supported.",
     p: MANAGED_IT,
-    img: "whatwedo_service4",
+    img: "it&managedServiceImage",
     bullets: [
       "IT staff augmentation: hire Cisco-certified engineers, cloud engineers, DevOps engineers & cybersecurity analysts",
       "IT asset lifecycle management: procurement through secure disposition",
@@ -68,7 +68,7 @@ export const services = [
     href: "/services/licensing-support-turnkey",
     summary: "Licensing, warranty and turnkey deployment from one partner.",
     p: "Comtech Associates manages enterprise licensing, warranty and technical support, and delivers turnkey deployments so your technology works from day one and stays supported.",
-    img: "whatwedo_service5_licensing",
+    img: "licensingsupportServiceImage",
     bullets: [
       "Enterprise licensing: procured, tracked and renewed",
       "Warranty, extended warranty and vendor support management",

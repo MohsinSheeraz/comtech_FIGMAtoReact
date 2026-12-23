@@ -109,7 +109,7 @@ export default function BankersPremierLeague() {
             </div>
             <div className="itx-card overflow-hidden p-3">
               <Image
-                src="/images/bpl/full/p01.webp"
+                src="/images/BankersPremeirLeague_AfterHeroSectionImage.jpeg"
                 alt="Bankers Premier League Grand Finale 2026 trophy ceremony at NBP Sports Complex"
                 width={1800}
                 height={1200}

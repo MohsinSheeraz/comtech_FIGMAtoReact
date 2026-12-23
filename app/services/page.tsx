@@ -308,7 +308,7 @@ export default function Services() {
           </div>
           <div className="card stick aspect-[16/10] overflow-hidden">
             <Image
-              src={ComtechRightChoice_SectionImage}
+              src="/images/homeWhyBusinessChooseComtechImage.png"
               alt="Business professionals connected through a global network"
               width={652}
               height={641}

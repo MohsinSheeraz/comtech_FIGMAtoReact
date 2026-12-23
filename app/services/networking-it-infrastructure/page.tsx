@@ -278,7 +278,7 @@ export default function Networking() {
           <Feature
             title="Built for Environments Where Downtime Is Not an Option"
             flip
-            image="/images/networkingservicepageSection2.png"
+            image="/images/networkingservicepageSection2_Revamp.png"
             imageAlt="Two professionals reviewing a tablet outside an office building"
           >
             <p>
@@ -290,7 +290,7 @@ export default function Networking() {
 
           <Feature
             title="Results You Can Verify"
-            image="/images/networkingservicepageSection3.png"
+            image="/images/networkingservicepageSection3_Revamp.png"
             imageAlt="An hourglass beside a laptop during a work discussion"
           >
             <p>

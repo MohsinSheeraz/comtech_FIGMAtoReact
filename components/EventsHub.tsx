@@ -181,7 +181,7 @@ export function EventsHub({ today }: { today: string }) {
 
   return (
     <>
-      <section id="featured-events" className="wrap sec mt-20! scroll-mt-24">
+      <section id="featured-events" className="wrap sec scroll-mt-24">
         <SectionEyebrow>FEATURED HIGHLIGHT</SectionEyebrow>
         <h2 className="mt-4 text-[36px] font-medium leading-tight tracking-tight sm:text-[44px]">
           {featuredEvent
@@ -390,7 +390,7 @@ export function EventsHub({ today }: { today: string }) {
 
         <section
           aria-labelledby="earlier-events-heading"
-          className="wrap mt-20"
+          className="wrap mt-20!"
         >
           <SectionEyebrow>EARLIER EVENTS</SectionEyebrow>
           <h2
@@ -419,7 +419,7 @@ export function EventsHub({ today }: { today: string }) {
           </div>
         </section>
 
-        <section aria-labelledby="event-value-heading" className="wrap mt-20!">
+        <section aria-labelledby="event-value-heading" className="wrap mt-40!">
           <SectionEyebrow>WHAT WE BRING</SectionEyebrow>
           <div className="mt-4 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <h2
@@ -455,7 +455,7 @@ export function EventsHub({ today }: { today: string }) {
 
         <section
           aria-labelledby="stay-connected-heading"
-          className="wrap mt-20! grid gap-8 rounded-[30px] border border-white/10 bg-black/35 p-6! sm:p-9 lg:grid-cols-[1fr_auto] lg:items-center"
+          className="wrap mt-40! grid gap-8 rounded-[30px] border border-white/10 bg-black/35 p-6! sm:p-9 lg:grid-cols-[1fr_auto] lg:items-center"
         >
           <div>
             <SectionEyebrow>STAY CONNECTED</SectionEyebrow>

@@ -219,7 +219,7 @@ export default function Healthcare() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead
           eyebrow="CAPABILITY"
             title="Enterprise Infrastructure Capability"
@@ -240,12 +240,12 @@ export default function Healthcare() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead title="How We Protect Care Continuity" />
           <HowWeWork steps={steps} />
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead
             eyebrow="WHY COMTECH ASSOCIATES"
             title="Why Healthcare Teams Choose Comtech Associates"
@@ -256,7 +256,7 @@ export default function Healthcare() {
       </div>
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mt-5 mb-20 w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandB }}
       >
         <section className="wrap">

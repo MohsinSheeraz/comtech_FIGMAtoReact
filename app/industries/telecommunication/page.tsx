@@ -232,12 +232,12 @@ export default function Telecom() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead eyebrow="OUR APPROACH" title="How We Build a Backbone" />
           <HowWeWork steps={steps} />
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead
             eyebrow="WHY COMTECH ASSOCIATES"
             title="Why Telecom Teams Choose Comtech Associates"
@@ -248,7 +248,7 @@ export default function Telecom() {
       </div>
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mt-5 mb-20 w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandB }}
       >
         <section className="wrap">

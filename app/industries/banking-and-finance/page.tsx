@@ -225,7 +225,7 @@ export default function BankingAndFinance() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead
             title="Proven in Enterprise Banking"
             sub="Featured mission-critical infrastructure deployments delivered by Comtech Associates for leading financial institutions."
@@ -263,19 +263,19 @@ export default function BankingAndFinance() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead title="How We Keep Your Bank Secure and Stable" />
           <HowWeWork steps={steps} />
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead
             title="Built Around the Standards Banks Answer To"
             sub="Delivery practices are aligned to PCI DSS requirements and applied to the frameworks your institution reports against."
           />
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead
             title="Why Banks Choose Comtech Associates"
             sub="When uptime and compliance aren't optional, you need one team accountable for the whole stack."
@@ -285,7 +285,7 @@ export default function BankingAndFinance() {
       </div>
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mt-5 mb-20 w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandB }}
       >
         <section className="wrap">

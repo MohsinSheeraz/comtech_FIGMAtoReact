@@ -46,7 +46,7 @@ export default async function Blog({
       />
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-10"
+        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: frameBg }}
       >
         <section className="wrap sec">

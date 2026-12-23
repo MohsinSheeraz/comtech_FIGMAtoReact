@@ -81,10 +81,10 @@ export default function UnifiedCommunications() {
       </section>
 
       <div
-        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px] pb-24"
+        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandA }}
       >
-        <section className="wrap sec mt-16">
+        <section className="wrap sec">
           <SecHead eyebrow={ucApproach.eyebrow} title={ucApproach.title} />
           <HowWeWork steps={ucApproach.steps} compact />
         </section>
@@ -99,7 +99,7 @@ export default function UnifiedCommunications() {
           className="bottom-[2%] -right-[260px] size-[700px]"
           color="rgba(30,64,255,.4)"
         />
-        <section className="wrap sec mt-24!">
+        <section className="wrap sec">
           <SecHead eyebrow={ucWhy.eyebrow} title={ucWhy.title} />
           <div className="grid gap-6 md:grid-cols-2">
             {ucWhy.items.map(([title, text]) => (
@@ -112,7 +112,7 @@ export default function UnifiedCommunications() {
       </div>
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] py-10"
+        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandB }}
       >
         <section className="wrap sec">
@@ -131,7 +131,7 @@ export default function UnifiedCommunications() {
         </section>
       </div>
 
-      <section className="wrap sec mt-16">
+      <section className="wrap sec">
         <SecHead eyebrow={ucRelated.eyebrow} title={ucRelated.title} />
         <div className="grid gap-6 md:grid-cols-3">
           {ucRelated.items.map(([title, text, label, href]) => (

@@ -414,12 +414,12 @@ export default function Cisco() {
         </section>
 
         {/* The Cisco Portfolio We Deliver */}
-        <section className="pb-16 pt-[80px] lg:pb-[125px] lg:pt-[130px]">
+        <section className="pb-16 pt-[80px] lg:pb-[20px] lg:pt-[85px]">
           <Container className="pb-16!">
             <SectionHeading>The Cisco Portfolio We Deliver</SectionHeading>
             <SectionIntro
               intro={intro}
-              className="mt-4 lg:mt-[29px] max-w-4xl!"
+              className="mt-4 lg:mt-[20px] max-w-4xl!"
             />
           </Container>
 
@@ -543,7 +543,7 @@ export default function Cisco() {
             </SectionHeading>
             <SectionIntro
               intro={"What Cisco builds is above. What Comtech Associates does with it is below."}
-              className="mt-4 lg:mt-[28px] max-w-4xl!"
+              className="mt-4 lg:mt-[20px] max-w-4xl!"
             />
 
             <div className="mt-10 grid gap-6 md:grid-cols-2 lg:mt-[59px] lg:gap-x-[46px] lg:gap-y-[48px]">
@@ -574,7 +574,7 @@ export default function Cisco() {
             <SectionHeading>Cisco Certified Engineers, In-House</SectionHeading>
             <SectionIntro
               intro="Our engineers hold Cisco certifications from technician to professional level and train through Cisco's Black Belt Academy, so the team that designs your network also builds and supports it."
-              className="mt-4 max-w-4xl! lg:mt-[24px]"
+              className="mt-4 max-w-4xl! lg:mt-[20px]"
             />
 
             <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-[56px] lg:grid-cols-4 lg:gap-[28px]">
@@ -714,7 +714,7 @@ export default function Cisco() {
       <div className="relative isolate">
         <PurplePanel variant="bottom" />
 
-        <section className="mt-20 py-20">
+        <section className="mt-12 py-20">
           <Container>
             <PinnedFaq
               visual={<PartnerLockup layout="stack" />}

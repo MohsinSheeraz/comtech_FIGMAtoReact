@@ -15,7 +15,7 @@ export default function TrustedPartnership() {
             {partnership.titleBottom}
           </span>
         </h2>
-        <SectionIntro intro={partnership.intro} className="mt-4 lg:mt-[28px]" />
+        <SectionIntro intro={partnership.intro} className="mt-4 lg:mt-[20px]" />
 
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:mt-[59px] lg:gap-x-[46px] lg:gap-y-[48px]">
           {partnership.items.map((it) => (

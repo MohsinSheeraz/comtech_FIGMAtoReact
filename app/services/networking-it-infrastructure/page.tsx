@@ -222,7 +222,7 @@ export default function Networking() {
 
       {/* purple band: One Vendor + How We Get You Connected */}
       <div
-        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px] pb-24"
+        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandA }}
       >
         {/* <section className="wrap sec">
@@ -248,7 +248,7 @@ export default function Networking() {
           </div>
         </section> */}
 
-                <section className="wrap sec mt-16">
+                <section className="wrap sec">
           <div className="mx-auto max-w-[900px] text-center">
             <h2 className={H2}>
               One Team, Every System{" "}
@@ -262,7 +262,7 @@ export default function Networking() {
           </div>
         </section>
 
-        <section className="wrap flex flex-col gap-24 pb-10 pt-10 min-[1101px]:gap-32 text-center md:text-left">
+        <section className="wrap flex flex-col gap-24 pb-10 pt-10 min-[1101px]:gap-32 min-[1101px]:pt-[76px]! min-[1101px]:pb-[84px]! text-center md:text-left">
           <Feature
             title="Security Built Into the Network"
             image="/images/Privacy_Protection.webp"
@@ -330,7 +330,7 @@ export default function Networking() {
           color="rgba(30,64,255,.4)"
         />
 
-        <section className="wrap sec mt-40!">
+        <section className="wrap sec">
           <h2 className={`${H2} max-w-[900px] text-center! mx-auto`}>
             Why Enterprises Trust Comtech Associates With Their Network
           </h2>
@@ -346,7 +346,7 @@ export default function Networking() {
 
       {/* FAQ band */}
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] py-10"
+        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandB }}
       >
         <section className="wrap sec">
@@ -367,7 +367,7 @@ export default function Networking() {
         </section>
       </div>
 
-      <section className="wrap sec mt-16">
+      <section className="wrap sec">
         <SecHead
           title="You Might Also Need"
           sub="Explore related services that support a connected, secure and well-managed IT environment."

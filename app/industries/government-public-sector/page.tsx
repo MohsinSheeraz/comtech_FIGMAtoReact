@@ -199,7 +199,7 @@ export default function Government() {
           />
         </section> */}
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead 
           // eyebrow="WHAT PUBLIC SECTOR IT HAS TO PROVE"
           title="What Public Sector IT Has to Prove"
@@ -230,7 +230,7 @@ export default function Government() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead
             eyebrow="PROCUREMENT-READY"
             title="Procurement-Ready: What You Can Verify"
@@ -239,12 +239,12 @@ export default function Government() {
           <NumberedCards items={procurement} />
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead eyebrow="OUR APPROACH" title="How We Work With Public Sector Teams" />
           <HowWeWork steps={steps} />
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead
           eyebrow="WHY COMTECH ASSOCIATES"
             title="Why Public Entities Choose Comtech Associates"
@@ -255,7 +255,7 @@ export default function Government() {
       </div>
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mt-5 mb-20 w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandB }}
       >
         <section className="wrap">

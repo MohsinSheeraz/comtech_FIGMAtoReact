@@ -129,7 +129,7 @@ export default async function BlogPost({
       </section>
 
       <div
-        className="relative isolate mx-auto mt-6 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
+        className="relative isolate mx-auto mt-6 w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: frameBg }}
       >
         <section className="wrap sec">

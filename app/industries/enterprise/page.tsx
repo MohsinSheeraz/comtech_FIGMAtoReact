@@ -184,7 +184,7 @@ export default function Enterprise() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead title="What We Run for Enterprise" />
           <div className="grid gap-6 md:grid-cols-2 lg:gap-[28px]">
             {services.map((service) => (
@@ -201,7 +201,7 @@ export default function Enterprise() {
           </div>
         </section>
 
-        <section className="wrap sec my-28!">
+        <section className="wrap sec">
           <SecHead
             eyebrow="Scale"
             title="Scale We Have Already Run"
@@ -226,19 +226,19 @@ export default function Enterprise() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead title="How We Take Over Complex Environments" />
           <HowWeWork steps={steps} />
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead title="Why Enterprises Choose Comtech Associates" />
           <NumberedCards items={why} />
         </section>
       </div>
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mt-5 mb-20 w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandB }}
       >
         <section className="wrap">

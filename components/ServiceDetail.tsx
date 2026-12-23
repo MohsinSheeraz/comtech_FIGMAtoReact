@@ -836,7 +836,8 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
         )}
 
         {service.contentSections && (
-          <section className="wrap sec">
+          // this block carries 32px of inner padding of its own, so the section trims its outer padding to keep the 160px rhythm
+          <section className="wrap sec py-16!">
             <div
               className={`grid gap-5 md:grid-cols-2 ${
                 isManagedItService ? "lg:grid-cols-3" : ""
@@ -987,9 +988,9 @@ export function ServiceDetail({ service }: { service: ServicePageData }) {
         </section>
       )}
 
-      <section className="wrap">
+      <section className="wrap mb-20!">
         <PinnedFaq
-          className="mt-16!"
+          className="mt-5!"
           items={service.faq}
           head={
             <>

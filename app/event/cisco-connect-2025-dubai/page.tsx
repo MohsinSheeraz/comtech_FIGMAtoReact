@@ -35,7 +35,7 @@ const initials = (n: string) =>
 type Person = { name: string; role: string; image?: string };
 
 const Sec = ({ id, children }: { id: string; children: React.ReactNode }) => (
-  <section id={id} className="mx-auto max-w-[1200px] scroll-mt-4 px-5 py-14">
+  <section id={id} className="mx-auto max-w-[1200px] scroll-mt-4 px-5 py-14 lg:py-16">
     {children}
   </section>
 );

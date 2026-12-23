@@ -64,7 +64,7 @@ export default function CaseStudies() {
       <CaseStudyExplorer />
 
       {/* client voice */}
-      {/* <section className="wrap sec mt-16!">
+      {/* <section className="wrap sec">
         <SecHead
           title="Our Satisfied Clients"
           sub="A selection of further deployments across sectors. Each strip links to its own case study once approved."

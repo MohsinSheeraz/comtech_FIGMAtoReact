@@ -30,7 +30,7 @@ export default function WhatWeDeliver() {
     <section className="pb-16 pt-[80px] lg:mt-[150px] lg:pb-[125px] lg:pt-0">
       <Container>
         <SectionHeading>{deliver.title}</SectionHeading>
-        <SectionIntro intro={deliver.intro} className="mt-4 lg:mt-[29px]" />
+        <SectionIntro intro={deliver.intro} className="mt-4 lg:mt-[20px]" />
       </Container>
 
       {/* mobile / tablet: simple stack */}

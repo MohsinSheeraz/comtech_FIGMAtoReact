@@ -189,7 +189,7 @@ export default function Education() {
 
       <Stats items={stats} interactive />
 
-      <section className="wrap sec mt-16">
+      <section className="wrap sec">
         <SecHead
           eyebrow="SCHOOLS AND UNIVERSITIES"
           title="One Page, Two Kinds of Campus"
@@ -229,7 +229,7 @@ export default function Education() {
       </section>
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
+        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px] pb-16"
         style={{ background: frameBg }}
       >
         <section className="wrap sec">
@@ -295,7 +295,7 @@ export default function Education() {
       </div>
 
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mt-5 mb-20 w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandB }}
       >
         <section className="wrap">

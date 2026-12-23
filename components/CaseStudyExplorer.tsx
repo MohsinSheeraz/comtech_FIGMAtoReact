@@ -329,7 +329,7 @@ export function CaseStudyExplorer() {
     </div>
 
       {/* more client projects: always the full sliding strip */}
-      <section className="sec mt-16!" aria-labelledby="more-projects">
+      <section className="sec" aria-labelledby="more-projects">
         <div className="wrap">
           <SecHead
             title={<span id="more-projects">More Client Projects</span>}

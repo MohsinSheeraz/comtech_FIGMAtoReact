@@ -325,10 +325,10 @@ img {
 }
 
 /* generic */
+/* Section rhythm: two .sec blocks meet at 160px on desktop (80 + 80). Don't stack mt-/my- on a
+   .sec to change that; the site standard is one even gap between sections. */
 .sec {
-  padding-top: 60px;
-  padding-bottom: 60px;
-  padding: 60px 0;
+  padding: 80px 0;
   position: relative;
 }
 
@@ -343,6 +343,11 @@ img {
 
 .sechead .body {
   max-width: 738px;
+}
+
+/* heading -> subheading is 20px site-wide (the 16px flex gap stays for eyebrow -> heading) */
+.sechead .h2 + .body {
+  margin-top: 4px;
 }
 
 .panel {
@@ -388,7 +393,7 @@ img {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 28px;
-  padding: 17px 19px;
+  padding: 12px; /* nested-border spacing: 12px between the frame and its cards */
   margin-bottom: 20px;
 }
 
@@ -658,7 +663,7 @@ img {
 }
 
 .why .stack .card {
-  padding: 18px;
+  padding: 12px; /* nested-border spacing */
   border-radius: 35px;
 }
 
@@ -809,7 +814,8 @@ img {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  margin: 60px auto;
+  /* 18px on top + the 80px .sec padding above + the panel edge = the 160px section rhythm */
+  margin: 18px auto 60px;
   border-radius: 80px;
   text-align: center;
   padding: 76px 200px 80px;
@@ -990,7 +996,7 @@ img {
   display: grid;
   grid-template-columns: 1fr 3px 1fr;
   gap: 56px;
-  margin: 0 auto 80px;
+  margin: 0 auto; /* the surrounding .sec already gives the 160px section rhythm */
 }
 
 .two i {
@@ -1990,7 +1996,7 @@ a {
   }
 
   .stats {
-    padding: 10px;
+    padding: 12px;
     gap: 10px;
     border-radius: 22px;
   }
@@ -3008,11 +3014,6 @@ a.btn.o.support-login:focus-visible {
   color: #fff;
 }
 
-/* event recap pages: tighter section padding (heading spacing is the site standard) */
-.recap .sec {
-  padding-top: 28px;
-  padding-bottom: 28px;
-}
 
 /* Clickable controls show a pointer everywhere (Tailwind's reset leaves buttons on the default arrow) */
 button:not(:disabled),

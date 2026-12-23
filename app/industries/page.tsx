@@ -252,7 +252,7 @@ export default function Industries() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16!">
+        <section className="wrap sec">
           <SecHead
             title="What Each Sector Demands, and What We Lead With"
             sub="Same engineering team. A different starting point for every conversation."
@@ -288,7 +288,7 @@ export default function Industries() {
           </div>
         </section>
 
-        <section className="wrap sec mt-12!">
+        <section className="wrap sec">
           <SecHead
             eyebrow="WHAT EVERY SECTOR GETS"
             title="What Every Sector Gets"
@@ -322,7 +322,7 @@ export default function Industries() {
           </div>
         </section>
 
-           <section className="wrap sec my-32!">
+           <section className="wrap sec">
         <SecHead
           className="mb-4!"
           eyebrow="PROVEN DELIVERY"
@@ -372,7 +372,7 @@ export default function Industries() {
       </section>
 
 
-        {/* <section className="wrap sec mt-12!">
+        {/* <section className="wrap sec">
           <SecHead
             eyebrow="PROVEN DELIVERY"
             title="Proven Delivery"
@@ -436,7 +436,7 @@ export default function Industries() {
           </div>
         </section> */}
 
-        {/* <section className="wrap sec mt-16!">
+        {/* <section className="wrap sec">
           <SecHead
             title="Why Regulated Sectors Choose Comtech Associates"
             sub="When uptime and compliance aren’t optional, you need one team accountable for the whole stack."
@@ -447,7 +447,7 @@ export default function Industries() {
 
       {/* FAQ band */}
       <div
-        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mb-20 w-[94%] max-w-[1764px] rounded-[40px]"
         style={{ background: bandB }}
       >
         <section className="wrap">

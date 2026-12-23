@@ -85,7 +85,7 @@ function PersonCard({ p }: { p: Person }) {
 export function Team({ label, title, people }: { label: string; title: string; people: Person[] }) {
   return (
     <Reveal as="section" className="wrap sec">
-      <SectionEyebrow center className="mb-5">
+      <SectionEyebrow center className="mb-4">
         {label}
       </SectionEyebrow>
       <SecHead title={title} />
@@ -124,7 +124,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
         <Reveal as="section" id="the-event" className="wrap sec">
           <div className="card gborder-new rounded-[32px]! p-6! sm:p-10!">
             <div className="flex flex-col items-center justify-center">
-              <SectionEyebrow center className="mb-5">
+              <SectionEyebrow center className="mb-4">
                 {d.event.label}
               </SectionEyebrow>
               <SecHead title={d.event.title} />
@@ -141,7 +141,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
 
         {d.awards && (
           <Reveal as="section" id="awards" className="wrap sec">
-            <SectionEyebrow center className="mb-5">
+            <SectionEyebrow center className="mb-4">
               {d.awards.label}
             </SectionEyebrow>
             <SecHead title={d.awards.title} />
@@ -163,7 +163,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
 
         {d.happened && (
           <Reveal as="section" id="what-happened" className="wrap sec">
-            <SectionEyebrow center className="mb-5">
+            <SectionEyebrow center className="mb-4">
               {d.happened.label}
             </SectionEyebrow>
             <SecHead title={d.happened.title} />
@@ -182,7 +182,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
         )}
 
         <Reveal as="section" id="details" className="wrap sec">
-          <SectionEyebrow center className="mb-5">
+          <SectionEyebrow center className="mb-4">
             {d.details.label}
           </SectionEyebrow>
           <SecHead title={d.details.title} />
@@ -198,7 +198,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
 
         {d.highlights && (
           <Reveal as="section" id="highlights" className="wrap sec">
-            <SectionEyebrow center className="mb-5">
+            <SectionEyebrow center className="mb-4">
               {d.highlights.label}
             </SectionEyebrow>
             <SecHead title={d.highlights.title} />
@@ -217,7 +217,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
 
         {d.gallery && (
           <Reveal as="section" id="gallery" className="wrap sec recap-purple">
-            <SectionEyebrow center className="mb-5">
+            <SectionEyebrow center className="mb-4">
               {d.gallery.label}
             </SectionEyebrow>
             <SecHead title={d.gallery.title} />
@@ -227,7 +227,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
 
         {d.videos && (
           <Reveal as="section" id="videos" className="wrap sec recap-purple">
-            <SectionEyebrow center className="mb-5">
+            <SectionEyebrow center className="mb-4">
               {d.videos.label}
             </SectionEyebrow>
             <SecHead title={d.videos.title} />
@@ -242,7 +242,7 @@ export function EventRecap({ d }: { d: EventRecapData }) {
 
         {d.why && (
           <Reveal as="section" id="why-it-matters" className="wrap sec">
-            <SectionEyebrow center className="mb-5">
+            <SectionEyebrow center className="mb-4">
               {d.why.label}
             </SectionEyebrow>
             <article className="card gborder-new mx-auto flex max-w-[860px] flex-col items-center rounded-[28px]! px-6 py-10 text-center sm:px-10">
@@ -266,8 +266,8 @@ export function EventRecap({ d }: { d: EventRecapData }) {
         <Glow className="bottom-[8%] -right-[260px] size-[700px]" color="rgba(30,64,255,.35)" />
 
         {d.press && (
-          <Reveal as="section" id="press" className="wrap sec mt-0!">
-            <SectionEyebrow center className="mb-5">
+          <Reveal as="section" id="press" className="wrap sec">
+            <SectionEyebrow center className="mb-4">
               {d.press.label}
             </SectionEyebrow>
             <SecHead title={d.press.title} />
@@ -285,8 +285,8 @@ export function EventRecap({ d }: { d: EventRecapData }) {
         )}
 
         {d.related && (
-          <Reveal as="section" id="solutions" className="wrap sec mt-0!">
-            <SectionEyebrow center className="mb-5">
+          <Reveal as="section" id="solutions" className="wrap sec">
+            <SectionEyebrow center className="mb-4">
               {d.related.label}
             </SectionEyebrow>
             <SecHead title={d.related.title} />
@@ -304,8 +304,8 @@ export function EventRecap({ d }: { d: EventRecapData }) {
           </Reveal>
         )}
 
-        <Reveal as="section" id="posts" className="wrap sec mt-0!">
-          <SectionEyebrow center className="mb-5">
+        <Reveal as="section" id="posts" className="wrap sec">
+          <SectionEyebrow center className="mb-4">
             {d.social.label}
           </SectionEyebrow>
           <SecHead title={d.social.title} />

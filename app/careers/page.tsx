@@ -83,7 +83,7 @@ export default function Careers() {
         // secondaryHref="/services"
       />
 
-      <section className="wrap sec mt-16!">
+      <section className="wrap sec">
         <SecHead
           title="Why Work With Us?"
           sub="Join a team of passionate thinkers, creative minds, and talented professionals. We're always looking for people who love challenges, embrace innovation, and want to make a meaningful impact."
@@ -101,7 +101,7 @@ export default function Careers() {
         </div>
       </section>
 
-      <section id="openings" className="wrap sec mt-16! scroll-mt-28">
+      <section id="openings" className="wrap sec scroll-mt-28">
         <SecHead
           title="Current Openings"
           sub="Explore opportunities to join the Comtech Associates team."

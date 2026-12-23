@@ -127,7 +127,7 @@ export default function Partners() {
             <SectionHeading>
               Meet All of Comtech Associates' Partners.
             </SectionHeading>
-            <SectionIntro intro={intro} className="mt-4 lg:mt-[29px]" />
+            <SectionIntro intro={intro} className="mt-4 lg:mt-[20px]" />
             <div id="partner-solutions" className="scroll-mt-28" />
             <PartnersTabs />
           </div>
@@ -139,7 +139,7 @@ export default function Partners() {
           />
           <NumberedCards items={whychoose} />
         </section>
-        <section className="pb-10 pt-16 lg:pb-0 lg:pt-[130px]">
+        <section className="pb-10 pt-16 lg:pb-[80px] lg:pt-[85px]">
           <Container className="">
             <SectionHeading>{status.title}</SectionHeading>
             {status.sub && (
@@ -150,7 +150,7 @@ export default function Partners() {
                 {status.stats.map((s) => (
                   <div
                     key={s.big + s.small}
-                    className="rounded-[24px] p-px h-40 mx-2"
+                    className="rounded-[24px] p-px h-40"
                     style={{ background: BORDER_GRADIENT }}
                   >
                     <div

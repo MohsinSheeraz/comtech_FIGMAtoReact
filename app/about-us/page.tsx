@@ -155,7 +155,7 @@ export default function About() {
           />
         </section>
 
-        <section className="wrap mt-12! md:mt-20!">
+        <section className="wrap mt-12! md:mt-20! md:pb-[70px]!">
           <div className="grid gap-6 md:grid-cols-2 md:gap-10">
             {mv.map(([t, p]) => (
               <div className="card pad-outer h-full" key={t}>
@@ -168,7 +168,7 @@ export default function About() {
           </div>
         </section>
 
-        <section className="wrap sec mt-16! md:mt-24!">
+        <section className="wrap sec">
           <SecHead
             title="What We Do"
             
@@ -210,12 +210,12 @@ export default function About() {
       </section>
       </div>
 
-      <div className="relative overflow-x-clip mt-24 md:mt-40">
+      <div className="relative overflow-x-clip md:mb-16">
         <Glow className="bottom-[8%] -left-[150px] size-[600px]" />
         <CeoQuote title="Technology Should Empower People" showLeadershipLink wide slides />
       </div>
 
-      <section className="wrap sec mt-32! max-w-6xl! md:mt-64!">
+      <section className="wrap sec max-w-6xl!">
         <SecHead
           title="Recognized by Our Partners"
           sub="Recognition from Cisco and Fortinet, 2024 to 2026."

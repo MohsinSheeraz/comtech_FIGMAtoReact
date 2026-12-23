@@ -248,7 +248,7 @@ export default function Home() {
         <Stats />
       </section>
 
-      <section className="wrap sec">
+      <section className="wrap sec pt-[43px]!">
         <div className="split">
           <div className="card big">
             <p className="mb-5 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
@@ -397,7 +397,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="panel pan-a mb-40! hidden md:block">
+      <section className="panel pan-a mb-[53px]! hidden md:block">
         <div className="wrap">
           <SecHead
             eyebrow="WHAT WE DO"
@@ -461,7 +461,7 @@ export default function Home() {
           </div> */}
         </div>
       </section>
-      <section className="wrap mt-10! mb-20!">
+      <section className="wrap mt-10! mb-0!">
         <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[#5724d8]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(87,36,216,0.12)] sm:p-10 flex flex-col items-center text-center!">
           <p className="mb-4 text-[12px] font-semibold uppercase tracking-[.18em] text-[#c2a4ff]">
             Connected collaboration
@@ -541,7 +541,7 @@ export default function Home() {
         />
       </div>
 
-      <section className="wrap sec mt-12!">
+      <section className="wrap sec">
         <SecHead
           className="mb-4!"
           eyebrow="OUR CLIENTS"
@@ -551,7 +551,7 @@ export default function Home() {
           sub="Comtech Associates designs, deploys and supports the networks and data center infrastructure that banks and enterprises run on. These are three of the projects we are proud to have delivered."
         />
         <div className="mx-auto my-10">
-          <div className="mx-auto grid grid-cols-1 gap-x-6 gap-y-12 px-5 pb-5 pt-14 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mx-auto grid grid-cols-1 gap-x-6 gap-y-12 px-5 pb-5 pt-14 md:grid-cols-2 xl:grid-cols-2">
             {ourClients.map(([title, subtitle, text, href, logo], index) => (
               <Link
                 href={href}
@@ -591,7 +591,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="partners" className="panel pan-b-new">
+      <section id="partners" className="panel pan-b-new pt-5! pb-6!">
         <div className="wrap">
           <SecHead
             eyebrow="TECHNOLOGY PARTNERS"
@@ -605,7 +605,7 @@ export default function Home() {
         </div> */}
       </section>
 
-      <section className="wrap sec mt-12!">
+      <section className="wrap sec">
         <SecHead
           className="cta-spaced mb-8!"
           eyebrow="INDUSTRIES"
@@ -628,14 +628,14 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <div className="mb-20 my-10">
+      <div className="mb-5">
         <CeoQuote title="A Message from Our CEO" />
       </div>
       <div>
         <TechnologySection />
       </div>
 
-      <section className="wrap sec mt-16!">
+      <section className="wrap sec">
         <SecHead
           className="mb-4!"
           eyebrow="CUSTOMER SUCCESS"

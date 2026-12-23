@@ -132,7 +132,7 @@ export default function Services() {
       <div className="relative overflow-x-clip">
         {/* Gradient frame: About + What We Have to Offer + How We Work */}
         <div
-          className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px]"
+          className="relative isolate mx-auto mt-5 w-[94%] max-w-[1764px] rounded-[40px]"
           style={{ background: frameBg }}
         >
           {/* blue glows: left-middle + bottom-right, as in Figma */}
@@ -155,7 +155,7 @@ export default function Services() {
 
           <section className="wrap sec about-who">
             <div>
-              <SectionEyebrow className="mb-5">WHAT WE PROVIDE</SectionEyebrow>
+              <SectionEyebrow className="mb-4">WHAT WE PROVIDE</SectionEyebrow>
               <h2 className="h2 text-[46px] leading-[54px] tracking-tighter">
                 What services does <br /> Comtech Associates provide?
               </h2>
@@ -242,9 +242,9 @@ export default function Services() {
           </section>
         </div>
 
-        <section className="wrap sec two flex items-stretch">
+        <section className="wrap sec two mb-0! flex items-stretch">
           <div className="flex flex-col">
-            <SectionEyebrow className="mb-5">
+            <SectionEyebrow className="mb-4">
               TECHNOLOGY PARTNERS
             </SectionEyebrow>
             <h2 className="h2 text-[46px]! leading-[55px]! tracking-tighter!">
@@ -261,7 +261,7 @@ export default function Services() {
           <i />
 
           <div className="flex flex-col ml-10">
-            <SectionEyebrow className="mb-5">COMPLIANCE</SectionEyebrow>
+            <SectionEyebrow className="mb-4">COMPLIANCE</SectionEyebrow>
             <h2 className="h2 text-[46px]! leading-[55px]! tracking-tighter! ">
               Designed for regulated environments
             </h2>
@@ -290,10 +290,10 @@ export default function Services() {
         </div>
       </section>
 
-      <section className="wrap sec max-w-[1764px]! p-5 sm:p-20! mt-20! testing">
+      <section className="wrap sec max-w-[1764px]! p-5 sm:p-20! testing">
         <div className="why">
           <div>
-            <SectionEyebrow className="mb-5">WHY COMTECH ASSOCIATES</SectionEyebrow>
+            <SectionEyebrow className="mb-4">WHY COMTECH ASSOCIATES</SectionEyebrow>
             <h2 className="h2">Why enterprises choose Comtech Associates</h2>
             <div className="check">
               {checks.map(([title, text]) => (
@@ -318,11 +318,11 @@ export default function Services() {
         </div>
 
         <PinnedFaq
-          className="mt-60! mb-40!"
+          className="mt-40! mb-0!"
           items={faq as [string, string][]}
           head={
             <>
-              <SectionEyebrow className="mb-5">FAQ</SectionEyebrow>
+              <SectionEyebrow className="mb-4">FAQ</SectionEyebrow>
               <h2 className="h2">Frequently asked questions</h2>
               <p style={{ margin: "20px 0 30px" }}>
                 Have questions? Our FAQ section has you covered with quick

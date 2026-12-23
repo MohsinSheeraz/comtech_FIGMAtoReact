@@ -30,7 +30,7 @@ export default function CiscoProducts() {
     <section className="relative pb-0 pt-16 lg:pt-[8px]">
       <Container>
         <SectionHeading>{products.title}</SectionHeading>
-        <SectionIntro intro={products.intro} className="mt-4 lg:mt-[32px]" />
+        <SectionIntro intro={products.intro} className="mt-4 lg:mt-[20px]" />
 
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:mt-[53px] lg:grid-cols-3 lg:gap-x-[33px] lg:gap-y-[28px]">
           {products.items.map((item) => (

@@ -200,7 +200,7 @@ export default function Contact() {
         />
       </section>
 
-      <section className="py-12 lg:py-[90px]">
+      <section className="py-12 lg:pb-[76px] lg:pt-[164px]">
         <div className="wrap">
           <h2 className="text-center text-[34px] font-normal leading-[1.15] tracking-tighter text-white lg:text-[48px] lg:leading-[56px]">
             What Happens When You Reach Out

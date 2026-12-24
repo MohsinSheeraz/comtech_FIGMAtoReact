@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Security, Cloud and Infrastructure,{" "}
         <br />
-        Built to Work as One.
+        Built to Work as One
       </>
     ),
     text: (
@@ -31,7 +31,7 @@ const data: PartnerDetailData = {
     cta: "Request a Sangfor Security Assessment",
   },
   intro: {
-    title: <>Integrated protection for distributed businesses.</>,
+    title: <>Integrated protection for distributed businesses</>,
     paragraphs: [
       "Cybersecurity underpins sustainable growth, especially as networks, applications and data spread across sites and clouds. Comtech Associates and Sangfor deliver integrated, adaptive technology that improves protection, visibility and business continuity.",
       "The partnership gives clients in Pakistan access to Sangfor’s technology suite, tailored to local requirements.",
@@ -39,7 +39,7 @@ const data: PartnerDetailData = {
     tagline: "Innovation. Reliability. Customer-focused service.",
   },
   audience: {
-    title: "Tuned to the way each industry operates.",
+    title: "Tuned to the way each industry operates",
     sub: "Customized deployments for the sectors we serve.",
     items: [
       {
@@ -65,7 +65,7 @@ const data: PartnerDetailData = {
       <>
         Security, cloud and infrastructure{" "}
         <br />
-        on one design.
+        on one design
       </>
     ),
     sub: "Five Sangfor solutions, plus the thinking that joins them.",
@@ -99,7 +99,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-       Customized, certified and monitored.
+       Customized, certified and monitored
         {/* <br />
         not just installed. */}
       </>
@@ -124,7 +124,7 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized, integrated, across five sectors.",
+    title: "Authorized, integrated, across five sectors",
     sub: "Three facts at a glance.",
     stats: [
       { big: "Authorized", small: "Sangfor Partner" },
@@ -140,7 +140,7 @@ const data: PartnerDetailData = {
       <>
        Common questions about{" "}
         <br />
-        Sangfor.
+        Sangfor
       </>
     ),
     items: [
@@ -163,7 +163,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Secure today. Lead tomorrow.",
+    title: "Secure today, lead tomorrow",
     text: "Request an assessment, and we’ll show you how Sangfor can modernize legacy systems, move you to the cloud and harden your endpoints.",
     label: "Request a Sangfor Security Assessment",
   },

@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Networks That Stay Up,{" "}
         <br />
-        From Switch to Camera.
+        From Switch to Camera
       </>
     ),
     text: (
@@ -28,7 +28,7 @@ const data: PartnerDetailData = {
     cta: "Request a D-Link Network Assessment",
   },
   intro: {
-    title: <>Reliable, innovative and built around your success.</>,
+    title: <>Reliable, innovative and built around your success</>,
     paragraphs: [
       "With more than a decade of experience in IT supply and integration, Comtech Associates works with D-Link to deliver networking you can rely on. Every D-Link product we deliver is genuine and backed by the manufacturer’s warranty.",
       "Our certified professionals work with D-Link’s regional support teams on consultation, network design, deployment and maintenance.",
@@ -36,7 +36,7 @@ const data: PartnerDetailData = {
     tagline: "Secure office networks. Campus Wi-Fi. Smart surveillance.",
   },
   audience: {
-    title: "Hospitals, campuses, ministries and plants.",
+    title: "Hospitals, campuses, ministries and plants",
     sub: "Four sectors that rely on a stable network.",
     items: [
       {
@@ -58,7 +58,7 @@ const data: PartnerDetailData = {
     ],
   },
   layers: {
-    title: "Six products that cover a network end to end.",
+    title: "Six products that cover a network end to end",
     sub: "Core, edge, camera and cabling.",
     items: [
       {
@@ -88,7 +88,7 @@ const data: PartnerDetailData = {
     ],
   },
   why: {
-    title: "Genuine kit, certified people, and help on both sides of the sale.",
+    title: "Genuine kit, certified people, and help on both sides of the sale",
     items: [
       {
         title: "Genuine and warrantied",
@@ -110,7 +110,7 @@ const data: PartnerDetailData = {
   },
   beforeFaq: [
     {
-      title: "Karwan-e-Hayat: a hospital network built on D-Link.",
+      title: "Karwan-e-Hayat: a hospital network built on D-Link",
       centered: true,
       items: [
         {
@@ -125,7 +125,7 @@ const data: PartnerDetailData = {
     },
   ],
   status: {
-    title: "What you can rely on.",
+    title: "What you can rely on",
     sub: "Three assurances behind every order.",
     stats: [
       { big: "Authorized", small: "D-Link partner" },
@@ -137,7 +137,7 @@ const data: PartnerDetailData = {
     ],
   },
   faq: {
-    title: "Buying D-Link? Read this first.",
+    title: "Buying D-Link? Read this first",
     items: [
       ["How do we know the products are genuine?", "Comtech Associates states that every D-Link product it delivers is genuine and backed by manufacturer warranties."],
       ["What can D-Link do beyond switches?", "Routers and access points for indoor and outdoor Wi-Fi, CCTV and IP cameras, NAS storage, and network accessories."],
@@ -146,7 +146,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Upgrade the network you depend on.",
+    title: "Upgrade the network you depend on",
     text: "Tell us what you run today and we’ll show you what a D-Link design could do for it.",
     label: "Request a D-Link Network Assessment",
   },

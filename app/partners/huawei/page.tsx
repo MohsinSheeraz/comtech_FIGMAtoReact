@@ -16,7 +16,7 @@ const data: PartnerDetailData = {
     title: (
       <>
         Smarter Networks for Pakistan, <br />
-        Built on Huawei.
+        Built on Huawei
       </>
     ),
     text: (
@@ -30,7 +30,7 @@ const data: PartnerDetailData = {
     cta: "Request a Huawei Solutions Assessment",
   },
   intro: {
-    title: <>A partnership built to last.</>,
+    title: <>A partnership built to last</>,
     paragraphs: [
       "Huawei, founded in 1987, operates in more than 170 countries across networking, cloud, AI and telecommunications. Comtech Associates brings that technology to Pakistan and fits it to local conditions: infrastructure limits, fast-growing demand and tight budgets.",
       "Regular technical training and post-deployment support keep every Huawei deployment running the way it was designed.",
@@ -39,7 +39,7 @@ const data: PartnerDetailData = {
       "Authorized by Huawei, and committed to consistent performance and long-term partnership.",
   },
   audience: {
-    title: "Four ways Huawei powers a connected Pakistan.",
+    title: "Four ways Huawei powers a connected Pakistan",
     sub: "From the campus Wi-Fi to the telecom backbone.",
     items: [
       {
@@ -61,7 +61,7 @@ const data: PartnerDetailData = {
     ],
   },
   layers: {
-    title: "Four sectors, four very different networks.",
+    title: "Four sectors, four very different networks",
     sub: "Huawei fits each one differently.",
     items: [
       {
@@ -115,7 +115,7 @@ const data: PartnerDetailData = {
     ],
   },
   why: {
-    title: "We make Huawei fit Pakistan, not the other way round.",
+    title: "We make Huawei fit Pakistan, not the other way round",
     items: [
       {
         title: "Fitted to local conditions",
@@ -137,7 +137,7 @@ const data: PartnerDetailData = {
   },
   beforeFaq: [
     {
-      title: "A campus that runs on Huawei.",
+      title: "A campus that runs on Huawei",
       centered: true,
       items: [
         {
@@ -148,7 +148,7 @@ const data: PartnerDetailData = {
     },
   ],
   status: {
-    title: "Status, scope and scale.",
+    title: "Status, scope and scale",
     sub: "Three facts that frame the relationship.",
     stats: [
       { big: "Authorized", small: "Huawei Enterprise Business Partner" },
@@ -157,7 +157,7 @@ const data: PartnerDetailData = {
     ],
   },
   faq: {
-    title: "What people ask before choosing Huawei.",
+    title: "What people ask before choosing Huawei",
     items: [
       [
         "Is Huawei Wi-Fi 6 right for a university?",
@@ -179,7 +179,7 @@ const data: PartnerDetailData = {
   },
   // TODO: the design says the project story is still pending from the client; swap in the real story when supplied
   cta: {
-    title: "Let’s design your Huawei network.",
+    title: "Let’s design your Huawei network",
     text: "Tell us about your campus, enterprise or backbone, and we’ll sketch what a Huawei build could look like.",
     label: "Request a Huawei Solutions Assessment",
   },

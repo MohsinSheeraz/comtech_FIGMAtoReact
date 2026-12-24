@@ -102,7 +102,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </p>
           <h1 className="mt-4 text-4xl font-medium leading-tight tracking-tight md:text-6xl">
-            Your Information, Handled With Care.
+            Your Information, Handled With Care
           </h1>
           <p className="mt-6 text-lg leading-8 text-white/75">
             This page explains what Comtech Associates collects through
@@ -115,7 +115,7 @@ export default function PrivacyPolicyPage() {
 
         <PolicySection
           eyebrow="The short version"
-          title="What you should know first."
+          title="What you should know first"
         >
           <ul className="list-inside list-disc space-y-2">
             <li>
@@ -141,7 +141,7 @@ export default function PrivacyPolicyPage() {
 
         <PolicySection
           eyebrow="What we collect"
-          title="The information we ask for and receive."
+          title="The information we ask for and receive"
         >
           <p>Two kinds, depending on how you use the site.</p>
           <InfoCards items={collect} />
@@ -149,13 +149,13 @@ export default function PrivacyPolicyPage() {
 
         <PolicySection
           eyebrow="How we use it"
-          title="What we do with your information."
+          title="What we do with your information"
         >
           <p>Each use has a clear purpose.</p>
           <InfoCards items={uses} />
         </PolicySection>
 
-        <PolicySection eyebrow="Cookies" title="Cookies and similar tools.">
+        <PolicySection eyebrow="Cookies" title="Cookies and similar tools">
           <p>
             We use cookies and similar tools to make the site work better and to
             understand how it is used. You can manage or delete cookies in your
@@ -166,7 +166,7 @@ export default function PrivacyPolicyPage() {
 
         <PolicySection
           eyebrow="Keeping it safe"
-          title="How we protect your information."
+          title="How we protect your information"
         >
           <p>
             We use security measures to guard against unauthorized access,
@@ -174,7 +174,7 @@ export default function PrivacyPolicyPage() {
           </p>
         </PolicySection>
 
-        <PolicySection eyebrow="Sharing" title="Who else may see it.">
+        <PolicySection eyebrow="Sharing" title="Who else may see it">
           <p>
             We do not sell, trade or rent your information. We may share it with
             trusted partners who help us run the website and our services. They
@@ -182,12 +182,12 @@ export default function PrivacyPolicyPage() {
           </p>
         </PolicySection>
 
-        <PolicySection eyebrow="Your choices" title="You stay in control.">
+        <PolicySection eyebrow="Your choices" title="You stay in control">
           <p>Ask us at any time.</p>
           <InfoCards items={choices} />
         </PolicySection>
 
-        <PolicySection eyebrow="Updates" title="If this policy changes.">
+        <PolicySection eyebrow="Updates" title="If this policy changes">
           <p>
             We post changes on this page and update the effective date at the
             top.
@@ -199,7 +199,7 @@ export default function PrivacyPolicyPage() {
             Questions about your data?
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-4xl">
-            Write to us and a person will reply.
+            Write to us and a person will reply
           </h2>
           <a
             className="mt-5 inline-block text-lg text-violet-300 underline"

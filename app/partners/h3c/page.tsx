@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Networking, Computing and Security{" "}
         <br />
-        From One Digital Infrastructure Vendor.
+        From One Digital Infrastructure Vendor
       </>
     ),
     text: (
@@ -29,7 +29,7 @@ const data: PartnerDetailData = {
     cta: "Request an H3C Network Assessment",
   },
   intro: {
-    title: <>A Vendor that came to Pakistan through its partners.</>,
+    title: <>A Vendor that came to Pakistan through its partners</>,
     paragraphs: [
       "H3C announced its entry into the Pakistani market in November 2019 with a partner event in Islamabad.",
       "Comtech Associates brings H3C’s range to organizations that want one vendor across their network, servers, storage and security, with a local team to plan and support it.",
@@ -38,7 +38,7 @@ const data: PartnerDetailData = {
       "Global scale. Local support.",
   },
   audience: {
-    title: "Networks big and small.",
+    title: "Networks big and small",
     sub: "H3C also offers products for smaller businesses.",
     items: [
       {
@@ -64,7 +64,7 @@ const data: PartnerDetailData = {
       <>
         Six product families,{" "}
         <br />
-        one digital infrastructure vendor.
+        one digital infrastructure vendor
       </>
     ),
     sub: "H3C’s public portfolio, which we can scope with you.",
@@ -98,7 +98,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Fewer vendors, fewer handoffs.
+        Fewer vendors, fewer handoffs
       </>
     ),
     items: [
@@ -121,7 +121,7 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized, established and six product families wide.",
+    title: "Authorized, established and six product families wide",
     sub: "Where the relationship stands.",
     stats: [
       { big: "Authorized", small: "H3C Partner" },
@@ -134,7 +134,7 @@ const data: PartnerDetailData = {
       <>
         H3C,{" "}
         <br />
-        explained.
+        explained
       </>
     ),
     items: [
@@ -157,7 +157,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Talk to us about H3C.",
+    title: "Talk to us about H3C",
     text: "Request an assessment and we’ll show you where H3C fits in your network.",
     label: "Request an H3C Network Assessment",
   },

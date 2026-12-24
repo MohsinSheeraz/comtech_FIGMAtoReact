@@ -179,7 +179,7 @@ export default function Services() {
             <div>
               <SecHead
                 eyebrow="OUR SERVICES"
-                title="Five capabilities. One accountable partner."
+                title="Five capabilities, one accountable partner"
                 sub="Each service has a dedicated page with the full breakdown of sub-services, process and technical detail."
               />
               <div className="g2">
@@ -234,7 +234,7 @@ export default function Services() {
               <SecHead
                 className="mt-40"
                 eyebrow="HOW WE WORK"
-                title="One method, whatever the scope."
+                title="One method, whatever the scope"
                 sub="Every engagement follows the same five stages."
               />
               <HowWeWork steps={steps} />

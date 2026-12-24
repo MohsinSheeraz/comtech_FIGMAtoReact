@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Future-Proof Your Network{" "}
         <br />
-        and Your Calls.
+        and Your Calls
       </>
     ),
     text: (
@@ -28,7 +28,7 @@ const data: PartnerDetailData = {
     cta: "Request a Grandstream Network Assessment",
   },
   intro: {
-    title: <>Genuine Grandstream. Certified deployment.</>,
+    title: <>Genuine Grandstream, certified deployment</>,
     paragraphs: [
       "Reliable communication and connectivity are now business-critical. Comtech Associates and Grandstream bring scalable, high-speed and affordable systems to enterprises, educational institutions and service providers.",
       "Our Authorized Partner status guarantees genuine Grandstream solutions, and our engineers have the skills to deploy and support VoIP, Wi-Fi and networking.",
@@ -37,7 +37,7 @@ const data: PartnerDetailData = {
       "Bandwidth. Reliability. Protection. Simple management. Room to grow.",
   },
   audience: {
-    title: "Four environments that depend on connectivity.",
+    title: "Four environments that depend on connectivity",
     sub: "Where Grandstream is a good fit.",
     items: [
       {
@@ -63,7 +63,7 @@ const data: PartnerDetailData = {
       <>
         Wi-Fi, switching, routing,{" "}
         <br />
-        voice and cloud, together.
+        voice and cloud, together
       </>
     ),
     sub: "Six practices that work as one.",
@@ -99,7 +99,7 @@ const data: PartnerDetailData = {
       <>
         International experience,{" "}
         <br />
-        local relevance.
+        local relevance
       </>
     ),
     items: [
@@ -122,7 +122,7 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized, local and five categories wide.",
+    title: "Authorized, local and five categories wide",
     sub: "Status and range.",
     stats: [
       { big: "Authorized", small: "Grandstream Partner" },
@@ -135,7 +135,7 @@ const data: PartnerDetailData = {
       <>
         Grandstream,{" "}
         <br />
-        answered.
+        answered
       </>
     ),
     items: [
@@ -158,7 +158,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Don’t get left behind.",
+    title: "Don’t get left behind",
     text: "Future-proof your network today. Request an assessment and talk to our Grandstream specialists.",
     label: "Request a Grandstream Network Assessment",
   },

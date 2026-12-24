@@ -10,7 +10,7 @@ export const itcn = {
   showFloor: {
     label: "The Event",
     title: "The Show Floor",
-    sub: "Enterprise infrastructure, shown live.",
+    sub: "Enterprise infrastructure, shown live",
     description:
       "Across three days, Comtech Associates welcomed visitors to its booths in Hall 4. Our engineers presented networking, cybersecurity and data center solutions built for banks, telecom operators, healthcare providers and government bodies.",
     partner: "Cisco joined us on the floor as our technology partner.",

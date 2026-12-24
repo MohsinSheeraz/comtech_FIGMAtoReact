@@ -125,7 +125,7 @@ export default function Partners() {
         <section className="pb-12 pt-[80px] lg:pb-[76px] lg:pt-[150px]">
           <div className="wrap">
             <SectionHeading>
-              Meet All of Comtech Associates' Partners.
+              Meet All of Comtech Associates' Partners
             </SectionHeading>
             <SectionIntro intro={intro} className="mt-4 lg:mt-[20px]" />
             <div id="partner-solutions" className="scroll-mt-28" />

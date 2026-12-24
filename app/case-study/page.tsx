@@ -87,9 +87,9 @@ export default function CaseStudies() {
         </div>
       </section> */}
       <CtaPanel
-        title="Next-Generation Network Infrastructure"
-        text="Networking is the foundation of modern communication, connecting computers, servers, and devices to share information efficiently. From small office networks to large enterprise infrastructures, reliable networking ensures seamless connectivity, enhanced security, and better performance."
-        label="Request a Campus IT Assessment"
+        title="Planning a Similar Project?"
+        text="Tell us about your requirements. Our team will outline the architecture, platforms and delivery approach that fit your environment."
+        label="Discuss a Similar Project"
       />
     </main>
   );

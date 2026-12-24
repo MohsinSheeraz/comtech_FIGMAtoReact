@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Meetings That Feel Like Everyone{" "}
         <br />
-        is in the Room.
+        is in the Room
       </>
     ),
     text: (
@@ -28,7 +28,7 @@ const data: PartnerDetailData = {
     cta: "Request a Poly Collaboration Assessment",
   },
   intro: {
-    title: <>Formerly Polycom. Now HP Poly.</>,
+    title: <>Formerly Polycom, now HP Poly</>,
     paragraphs: [
       "Remote and hybrid work bring real challenges: staying connected, staying focused and staying productive. HP Poly, formerly Polycom, is a communication technology company focused on audio and video collaboration, now part of HP.",
       "Comtech Associates helps organizations choose, install and support Poly systems, and integrate them into the IT infrastructure they already run.",
@@ -36,7 +36,7 @@ const data: PartnerDetailData = {
     tagline: "Clear audio. Sharp video. Simple to manage.",
   },
   audience: {
-    title: "Four places where Poly changes the meeting.",
+    title: "Four places where Poly changes the meeting",
     sub: "Matched to how each group meets.",
     items: [
       {
@@ -62,7 +62,7 @@ const data: PartnerDetailData = {
       <>
         Everything between the headset{" "}
         <br />
-        and the boardroom.
+        and the boardroom
       </>
     ),
     sub: "Six categories that cover the whole meeting.",
@@ -98,7 +98,7 @@ const data: PartnerDetailData = {
       <>
         Great meeting rooms are designed,{" "}
         <br />
-        not just installed.
+        not just installed
       </>
     ),
     items: [
@@ -121,7 +121,7 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized, six categories, three platforms.",
+    title: "Authorized, six categories, three platforms",
     sub: "Status and range in three numbers.",
     stats: [
       { big: "Authorized", small: "HP Poly Partner" },
@@ -138,7 +138,7 @@ const data: PartnerDetailData = {
       <>
         Polycom and HP Poly,{" "}
         <br />
-        explained.
+        explained
       </>
     ),
     items: [
@@ -161,7 +161,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Make every meeting count.",
+    title: "Make every meeting count",
     text: "Request an assessment and we’ll review your rooms, platforms and devices.",
     label: "Request a Poly Collaboration Assessment",
   },

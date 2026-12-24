@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Private Cloud, Modernized:{" "}
         <br />
-        VMware Cloud Foundation in Pakistan.
+        VMware Cloud Foundation in Pakistan
       </>
     ),
     text: (
@@ -29,7 +29,7 @@ const data: PartnerDetailData = {
     cta: "Request a Private Cloud Assessment",
   },
   intro: {
-    title: <>From implementation expert to trusted partner.</>,
+    title: <>From implementation expert to trusted partner</>,
     paragraphs: [
       "Broadcom leads in enterprise software infrastructure across private cloud, cybersecurity and mainframe, with a focus on VMware Cloud Foundation. Comtech Associates is an authorized Broadcom partner supporting digital transformation in Pakistan.",
       "Our focus is enterprise VMware deployments and cloud infrastructure that move organizations toward a modern private cloud.",
@@ -38,7 +38,7 @@ const data: PartnerDetailData = {
       "Local knowledge. Full portfolio access. Consultation to support.",
   },
   audience: {
-    title: "The four building blocks of a private cloud.",
+    title: "The four building blocks of a private cloud",
     sub: "Platform, virtualization, networking and operations.",
     items: [
       {
@@ -64,7 +64,7 @@ const data: PartnerDetailData = {
       <>
         Who a private{" "}
         <br />
-        cloud suits best.
+        cloud suits best
       </>
     ),
     sub: "Four types of organization that benefit.",
@@ -92,7 +92,7 @@ const data: PartnerDetailData = {
       <>
         A VMware project is only as strong{" "}
         <br />
-        as the team behind it.
+        as the team behind it
       </>
     ),
     items: [
@@ -115,7 +115,7 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized and VMware-focused.",
+    title: "Authorized and VMware-focused",
     sub: "What stands behind our deployments.",
     stats: [
       { big: "Authorized", small: "Broadcom Partner" },
@@ -128,7 +128,7 @@ const data: PartnerDetailData = {
       <>
         Private cloud,{" "}
         <br />
-        explained.
+        explained
       </>
     ),
     items: [
@@ -152,7 +152,7 @@ const data: PartnerDetailData = {
   },
   // TODO: the design says the project story is still pending from the client; swap in the real story when supplied
   cta: {
-    title: "Start your private cloud journey.",
+    title: "Start your private cloud journey",
     text: "Request an assessment and we’ll scope what VMware Cloud Foundation could look like in your environment.",
     label: "Request a Private Cloud Assessment",
   },

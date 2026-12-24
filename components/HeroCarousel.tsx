@@ -11,7 +11,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 /**
  * title: use "\n" for a line break and {curly braces} to highlight words in purple,
- *        e.g. "Four Cisco Partner Categories.\n{One Trusted Team.}"
+ *        e.g. "Four Cisco Partner Categories\n{One Trusted Team}"
  * The main CTA is the same on every slide (set from the page). Each slide owns its secondary CTA.
  */
 export type HeroSlide = {

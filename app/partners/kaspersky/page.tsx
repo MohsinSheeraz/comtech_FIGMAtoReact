@@ -15,9 +15,9 @@ const data: PartnerDetailData = {
   hero: {
     title: (
       <>
-        Cyber Threats Don’t Wait.{" "}
+        Cyber Threats Don’t Wait{" "}
         <br />
-        Neither Should Your Defenses.
+        Neither Should Your Defenses
       </>
     ),
     text: (
@@ -31,7 +31,7 @@ const data: PartnerDetailData = {
     cta: "Request a Kaspersky Security Assessment",
   },
   intro: {
-    title: "Local expertise, global protection.",
+    title: "Local expertise, global protection",
     paragraphs: [
       "Ransomware, phishing, supply-chain breaches and insider risks keep growing. Comtech Associates pairs its local presence and certified expertise with Kaspersky’s technology to meet them. As an Authorized Kaspersky Partner, Comtech Associates implements, integrates and manages enterprise-level Kaspersky solutions.",
     ],
@@ -39,7 +39,7 @@ const data: PartnerDetailData = {
       "Local knowledge. Global threat intelligence. One accountable partner.",
   },
   audience: {
-    title: "Different organizations, different threats.",
+    title: "Different organizations, different threats",
     image: {
       src: "/images/Kaspersky_Booth_v2.png",
       alt: "Comtech Associates and Kaspersky exhibition booth",
@@ -69,7 +69,7 @@ const data: PartnerDetailData = {
       <>
         Eight layers of defense,{" "}
         <br />
-        from desk to plant floor.
+        from desk to plant floor
       </>
     ),
     sub: "Choose the layers that match your risk.",
@@ -111,9 +111,9 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        Threat intelligence is global.{" "}
+        Threat intelligence is global{" "}
         <br />
-        Response has to be local.
+        Response has to be local
       </>
     ),
     items: [
@@ -137,7 +137,7 @@ const data: PartnerDetailData = {
   },
   beforeFaq: [
     {
-      title: "In the room at Kaspersky Partner Summit 2025.",
+      title: "In the room at Kaspersky Partner Summit 2025",
       centered: true,
       items: [
         { title: "Track record", text: "Comtech Associates attended the Kaspersky Partner Summit 2025 and has delivered enterprise Kaspersky deployments." },
@@ -145,7 +145,7 @@ const data: PartnerDetailData = {
     },
   ],
   status: {
-    title: "Eight products, one authorized partner.",
+    title: "Eight products, one authorized partner",
     sub: "Status, range and recent activity.",
     stats: [
       { big: "Kaspersky Partner", small: "Authorized" },
@@ -158,7 +158,7 @@ const data: PartnerDetailData = {
       <>
         Security questions,{" "}
         <br />
-        answered.
+        answered
       </>
     ),
     // TODO: answers 2-4 are drafted from the card copy above (not in the design), replace with final copy
@@ -182,7 +182,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Close the gap before someone finds it.",
+    title: "Close the gap before someone finds it",
     text: "In cyber security, delay brings danger. Request an assessment and we’ll show you where to start.",
     label: "Request a Kaspersky Security Assessment",
   },

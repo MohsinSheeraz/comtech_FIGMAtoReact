@@ -15,13 +15,18 @@ export type Project = {
 export function CaseStudyCard({ p }: { p: Project }) {
   return (
     <GlowCard className="relative h-full">
-      <span className="absolute -top-9 right-8 z-10 grid size-[88px] place-items-center rounded-full bg-white shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
+      <span className="absolute -top-9 right-8 z-10 grid size-[88px] place-items-center overflow-hidden rounded-full bg-white shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
+        {/* /images/clients/* are ready-made round badges: they fill the circle; other logos sit inside it */}
         <Image
           src={p.logo}
           alt={`${p.client} logo`}
-          width={64}
-          height={64}
-          className="h-auto max-h-[60px] w-auto max-w-[60px] object-contain"
+          width={96}
+          height={96}
+          className={
+            p.logo.includes("/images/clients/")
+              ? "size-full object-cover"
+              : "h-auto max-h-[60px] w-auto max-w-[60px] object-contain"
+          }
         />
       </span>
       <div className="flex h-full flex-col">

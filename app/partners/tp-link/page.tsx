@@ -17,14 +17,14 @@ const data: PartnerDetailData = {
       <>
         Connectivity You Can Count On,{" "}
         <br />
-        Nationwide.
+        Nationwide
       </>
     ),
     text: "Whether it is a mesh system at home or a controller-managed network across a campus, Comtech Associates, an Authorized TP-Link Partner, will plan it, install it and keep it running.",
     cta: "Request a Wi-Fi Network Audit ",
   },
   intro: {
-    title: "An Authorized Partner with the engineering to design, deploy and support.",
+    title: "An Authorized Partner with the engineering to design, deploy and support",
     paragraphs: [
       "Seamless connectivity is now essential for businesses, institutions, service providers and homes. As an Authorized TP-Link Partner, Comtech Associates promotes and supports TP-Link products across Pakistan.",
       "We cover the whole journey: consultation, installation and ongoing support, delivered by certified engineers.",
@@ -32,7 +32,7 @@ const data: PartnerDetailData = {
     tagline: "A strategic technology partner, not only a seller of boxes.",
   },
   audience: {
-    title: "One brand, four very different customers.",
+    title: "One brand, four very different customers",
     sub: "What TP-Link looks like in each setting.",
     items: [
       { title: "Businesses", text: "Managed Wi-Fi and switching for offices and branches." },
@@ -42,7 +42,7 @@ const data: PartnerDetailData = {
     ],
   },
   layers: {
-    title: "From a mesh node at home to a CPE on a remote tower.",
+    title: "From a mesh node at home to a CPE on a remote tower",
     sub: "Six families that scale with you.",
     items: [
       { title: "Routers and Mesh Wi-Fi", text: "Archer routers and Deco mesh systems for homes, offices and small sites." },
@@ -54,7 +54,7 @@ const data: PartnerDetailData = {
     ],
   },
   why: {
-    title: "A strategic technology partner for design, deployment and support.",
+    title: "A strategic technology partner for design, deployment and support",
     items: [
       { title: "Authorized by TP-Link", text: "Permission to promote and support TP-Link products in Pakistan." },
       { title: "Start to finish", text: "Consultation, installation and ongoing support under one roof." },
@@ -63,7 +63,7 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized, broad and nationwide.",
+    title: "Authorized, broad and nationwide",
     sub: "Where the partnership stands.",
     stats: [
       { big: "Authorized", small: "TP-Link Partner" },
@@ -75,7 +75,7 @@ const data: PartnerDetailData = {
     ],
   },
   faq: {
-    title: "Wi-Fi questions we hear most.",
+    title: "Wi-Fi questions we hear most",
     items: [
       ["What happens in a Wi-Fi network audit?", "We review your coverage and performance, then recommend what to change."],
       ["What is the difference between Deco and Omada?", "Deco is TP-Link’s mesh Wi-Fi series. Omada is its cloud-managed range of controllers and access points for larger networks."],
@@ -84,7 +84,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Start with a Wi-Fi audit.",
+    title: "Start with a Wi-Fi audit",
     text: "Talk to our TP-Link experts and find out where your network is losing speed.",
     label: "Request a Wi-Fi Network Audit",
   },

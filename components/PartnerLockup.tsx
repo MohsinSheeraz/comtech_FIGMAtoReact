@@ -154,9 +154,7 @@ export function PartnerLockup({
 
       <motion.div variants={side(1)} className="lk-logo lk-logo-r">
         {(partner.src || partner.logoText) && (
-          <span
-            className={`lk-logo-plate${["HPE", "Broadcom", "Huawei", "Grandstream", "HP Poly"].includes(partner.name) ? " lk-mono" : ""}`}
-          >
+          <span className="lk-logo-plate lk-logo-plate--brand">
             {partner.name === "Sangfor" ? (
               <span className="lk-sangfor-lockup">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -170,7 +168,7 @@ export function PartnerLockup({
                 alt={`${partner.name} logo`}
                 style={
                   partner.name === "Ubiquiti"
-                    ? { transform: "scale(1.3)" }
+                    ? { transform: "scale(1.15)" }
                     : undefined
                 }
               />

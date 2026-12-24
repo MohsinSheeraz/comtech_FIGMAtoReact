@@ -59,10 +59,31 @@ export const featuredProjects: FilterableProject[] = [
     summary:
       "Comtech Associates took Karwan-e-Hayat from a bare facility to a complete, working network, and stayed on as its support partner.",
   },
+  {
+    slug: "iqra-university",
+    logo: "/images/clients/iqra-university.webp",
+    tags: ["EDUCATION", "CISCO SMARTNET", "NETWORK SUPPORT"],
+    client: "Iqra University",
+    sector: "Education",
+    capabilities: ["Managed Support & Licensing"],
+    title: "Continuity for a Campus Network",
+    summary:
+      "A university network is never idle. Comtech Associates supports Iqra University’s network and security infrastructure with Cisco SmartNet and SCA coverage.",
+  },
+  {
+    slug: "indus-hospital",
+    logo: "/images/clients/indus-hospital.webp",
+    tags: ["HEALTHCARE", "CISCO SMARTNET", "CRITICAL NETWORK SUPPORT"],
+    client: "Indus Hospital",
+    sector: "Healthcare",
+    capabilities: ["Managed Support & Licensing"],
+    title: "Support for a Network Clinicians Depend On",
+    summary:
+      "In a hospital, the network carries far more than data. Comtech Associates supports Indus Hospital’s critical network and security infrastructure with SmartNet and SCA coverage.",
+  },
 ];
 
-export const moreProjects: MoreProject[] = [
-  {
+export const moreProjects: MoreProject[] = [  {
     tag: "FIREWALL & NETWORK INFRASTRUCTURE",
     client: "NTS Pakistan",
     sector: "Enterprise",
@@ -85,14 +106,6 @@ export const moreProjects: MoreProject[] = [
     capabilities: ["Cybersecurity", "Surveillance"],
     logo: "/images/clients/pak-qatar.webp",
     text: "Comtech Associates successfully delivered firewall connectivity and infrastructure enhancement solutions for Pak Qatar Takaful Limited, along with a Pan-Pakistan CCTV project to strengthen security and surveillance across multiple locations.",
-  },
-  {
-    tag: "SMARTNET & SCA SUPPORT",
-    client: "Iqra University",
-    sector: "Education",
-    capabilities: ["Managed Support & Licensing"],
-    logo: "/images/clients/iqra-university.webp",
-    text: "Comtech Associates successfully provided SmartNet and SCA support for Iqra University, supporting its network and security infrastructure with reliable technical assistance and ongoing expertise.",
   },
   {
     tag: "CISCO ISE SUPPORT",
@@ -149,14 +162,6 @@ export const moreProjects: MoreProject[] = [
     capabilities: ["Data Center & Servers", "Networking"],
     logo: "/images/clients/idp.webp",
     text: "Comtech Associates successfully delivered the server infrastructure and network enhancement project for IDP, strengthening its IT environment with improved infrastructure, connectivity and overall network performance.",
-  },
-  {
-    tag: "SMARTNET & SCA SUPPORT",
-    client: "Indus Hospital",
-    sector: "Healthcare",
-    capabilities: ["Managed Support & Licensing"],
-    logo: "/images/clients/indus-hospital.webp",
-    text: "Comtech Associates successfully provided SmartNet and SCA support for Indus Hospital, ensuring reliable technical assistance for its critical network and security infrastructure.",
   },
   {
     tag: "MERAKI WI-FI",

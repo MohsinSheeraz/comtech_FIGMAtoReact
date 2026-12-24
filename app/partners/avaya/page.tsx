@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Business Communications,{" "}
         <br />
-        Without the Complexity.
+        Without the Complexity
       </>
     ),
     text: (
@@ -34,7 +34,7 @@ const data: PartnerDetailData = {
       <>
         Communication that keeps{" "}
         <br />
-        your business reachable.
+        your business reachable
       </>
     ),
     paragraphs: [
@@ -44,7 +44,7 @@ const data: PartnerDetailData = {
     tagline: "Plan it. Deploy it. Keep it running.",
   },
   audience: {
-    title: "Organizations that live on the phone.",
+    title: "Organizations that live on the phone",
     image: {
       src: "/images/Avaya_Booth_v2.png",
       alt: "Comtech Associates and Avaya exhibition booth",
@@ -74,7 +74,7 @@ const data: PartnerDetailData = {
       <>
         Four ways to keep customers and{" "}
         <br />
-        colleagues connected.
+        colleagues connected
       </>
     ),
     sub: "Four solution areas, one partner.",
@@ -102,7 +102,7 @@ const data: PartnerDetailData = {
       <>
         Communication is only as good{" "}
         <br />
-        as the deployment behind it.
+        as the deployment behind it
       </>
     ),
     items: [
@@ -125,7 +125,7 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized and local.",
+    title: "Authorized and local",
     sub: "Status and reach.",
     stats: [
       { big: "Avaya Partner", small: "Authorized" },
@@ -138,7 +138,7 @@ const data: PartnerDetailData = {
       <>
         Avaya,{" "}
         <br />
-        in plain terms.
+        in plain terms
       </>
     ),
     // TODO: answers 2-4 are drafted from the page copy (not in the design), replace with final copy
@@ -163,7 +163,7 @@ const data: PartnerDetailData = {
   },
   // TODO: the design says the project story is still pending from the client; swap in the real story when supplied
   cta: {
-    title: "Let’s fix how you communicate.",
+    title: "Let’s fix how you communicate",
     text: "Request an assessment and we’ll review your calling, collaboration and contact center needs.",
     label: "Request an Avaya Communications Assessment",
   },

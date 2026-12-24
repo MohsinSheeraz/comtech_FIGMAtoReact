@@ -211,7 +211,7 @@ const homeHeroSlides: HeroSlide[] = [
     secondaryHref: "/partners",
   },
   {
-    title: "Four Cisco Partner Categories.\n{One Trusted Team.}",
+    title: "Four Cisco Partner Categories\n{One Trusted Team}",
     text: "Comtech Associates is a Cisco partner across Networking, Security, Services, and Cloud and AI Infrastructure, with competencies including Extended Detection and Response. One team to design, deploy and support your Cisco environment.",
     secondary: "Explore Cisco Solutions",
     secondaryHref: "/partners/cisco",
@@ -258,7 +258,7 @@ export default function Home() {
               An enterprise infrastructure partner,
               <br />
               <span className="-mt-2 gt tracking-tighter! ">
-                accountable from design to support.
+                accountable from design to support
               </span>
             </h2>
             <span className="bar mt-2!" />
@@ -309,7 +309,7 @@ export default function Home() {
               What We Do
             </p>
             <h2 className="text-[30px] font-medium leading-[38px] tracking-tighter sm:text-[40px] sm:leading-[48px]">
-              Five capabilities. One accountable partner.
+              Five capabilities, one accountable partner
             </h2>
             <p className="mx-auto mt-3 max-w-[720px] text-[16px] leading-[26px] tracking-tight text-white/75 sm:text-[18px] sm:leading-[29px]">
               Each capability is designed to work with the others, so your
@@ -401,7 +401,7 @@ export default function Home() {
         <div className="wrap">
           <SecHead
             eyebrow="WHAT WE DO"
-            title="Five capabilities. One accountable partner."
+            title="Five capabilities, one accountable partner"
             sub="Each capability is designed to work with the others, so your network, security, data center and operations stay aligned."
           />
           <div className="g3">
@@ -506,7 +506,7 @@ export default function Home() {
                 as="h2"
                 className="h2 text-[46px]! leading-[54px]! tracking-tighter!"
               >
-                Why enterprises choose Comtech Associates.
+                Why enterprises choose Comtech Associates
               </Reveal>
               {/* <Btn v="p" href="/contact-us">
                 Get in touch
@@ -609,7 +609,7 @@ export default function Home() {
         <SecHead
           className="cta-spaced mb-8!"
           eyebrow="INDUSTRIES"
-          title={<>Infrastructure for sectors where uptime matters.</>}
+          title={<>Infrastructure for sectors where uptime matters</>}
           // cta
         />
         <div className="card mt-0!">

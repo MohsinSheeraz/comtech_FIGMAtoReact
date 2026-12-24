@@ -243,7 +243,7 @@ export function toPartnerDetail(page: PartnerPage): PartnerDetailData {
       ],
     },
     faq: {
-      title: <>{page.name} questions,{" "}<br />answered.</>,
+      title: <>{page.name} questions,{" "}<br />answered</>,
       items: [
         [`What ${page.name} solutions can Comtech Associates help with?`, `Comtech Associates can assess and plan ${page.keyword} based on your systems, requirements, and project scope.`],
         [`How do we choose the right ${page.name} solution?`, "Start by reviewing the current environment, business requirements, integration needs, and support expectations."],

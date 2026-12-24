@@ -142,6 +142,20 @@ const staticPages: SeoPage[] = [
       "Comtech Associates built a complete network for Karwan-e-Hayat from an empty facility and continues to support it.",
   },
   {
+    path: "/case-study/iqra-university",
+    label: "Case Studies › Iqra University Support",
+    title: "Iqra University Cisco SmartNet Support Case Study | Comtech Associates",
+    description:
+      "Comtech Associates supports Iqra University’s network and security infrastructure with Cisco SmartNet and SCA coverage.",
+  },
+  {
+    path: "/case-study/indus-hospital",
+    label: "Case Studies › Indus Hospital Support",
+    title: "Indus Hospital Critical Network Support Case Study | Comtech Associates",
+    description:
+      "Comtech Associates supports Indus Hospital’s critical network and security infrastructure with Cisco SmartNet and SCA coverage.",
+  },
+  {
     path: "/industries",
     label: "Industries",
     title: "Industries We Serve in Pakistan | Comtech Associates",

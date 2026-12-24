@@ -38,7 +38,7 @@ export default function NotFound() {
           <span className="nf-d nf-d2" data-text="4" aria-hidden>4</span>
         </div>
 
-        <h1 className="nf-title">Looks like this connection dropped.</h1>
+        <h1 className="nf-title">Looks like this connection dropped</h1>
         <p className="nf-text">
           The page you&apos;re looking for doesn&apos;t exist, was moved, or never made it onto our network.
           Let&apos;s get you back to something that&apos;s up and running.

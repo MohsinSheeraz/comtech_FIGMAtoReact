@@ -3,7 +3,7 @@ import type { EventRecapData } from "@/components/EventRecap";
 export const agm: EventRecapData = {
   hero: {
     eyebrow: "Company Event | 13 December 2025",
-    title: "One Team. One Vision. Many Achievements.",
+    title: "One Team, One Vision, Many Achievements",
     text: "Comtech Associates celebrates a year of growth and achievement at its 7th Annual General Meeting.",
     button: "Meet Our Leadership",
     href: "/leadership",

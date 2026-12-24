@@ -14,7 +14,7 @@ export function generateMetadata(): Promise<Metadata> {
 const data: PartnerDetailData = {
   hero: {
     title: <>
-          Your Network Is Only as Secure as Its Weakest Connection.
+          Your Network Is Only as Secure as Its Weakest Connection
           </>,
     text: (
       <>

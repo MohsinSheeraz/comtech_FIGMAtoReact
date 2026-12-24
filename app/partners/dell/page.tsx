@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Dependable Dell Technology,{" "}
         <br />
-        From Data Center to Desktop.
+        From Data Center to Desktop
       </>
     ),
     text: (
@@ -28,7 +28,7 @@ const data: PartnerDetailData = {
     cta: "Request a Dell Infrastructure Assessment",
   },
   intro: {
-    title: <>A strategic partner for design, deployment and support.</>,
+    title: <>A strategic partner for design, deployment and support</>,
     paragraphs: [
       "Innovation drives sustainable business success, and Comtech Associates helps organizations use Dell technology for efficiency, security and scalability, from the data center to the workstation.",
       "We are authorized to sell Dell products with manufacturer-backed support and authenticity assurance. Our certified professionals handle consultation, solution design and post-deployment technical support for small and mid-sized enterprises and large corporations alike.",
@@ -36,7 +36,7 @@ const data: PartnerDetailData = {
     tagline: "Every product is genuine, performance tested and covered by Dell’s official warranty.",
   },
   audience: {
-    title: "Four jobs Dell helps you finish.",
+    title: "Four jobs Dell helps you finish",
     sub: "The goals customers bring us most often.",
     items: [
       {
@@ -62,7 +62,7 @@ const data: PartnerDetailData = {
       <>
         Everything from the desktop{" "}
         <br />
-        to the data center.
+        to the data center
       </>
     ),
     sub: "Six product groups, each with Dell’s warranty behind it.",
@@ -96,7 +96,7 @@ const data: PartnerDetailData = {
   why: {
     title: (
       <>
-        An IT partner from procurement through support.
+        An IT partner from procurement through support
       </>
     ),
     items: [
@@ -119,7 +119,7 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized, six categories, delivered nationwide.",
+    title: "Authorized, six categories, delivered nationwide",
     sub: "What the partnership covers.",
     stats: [
       { big: "Authorized", small: "Dell Technologies Authorized Tier Partner" },
@@ -160,7 +160,7 @@ const data: PartnerDetailData = {
       <>
         Dell,{" "}
         <br />
-        answered.
+        answered
       </>
     ),
     items: [
@@ -183,7 +183,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Modernize on your terms.",
+    title: "Modernize on your terms",
     text: "Request an assessment and we’ll map your servers, storage and devices to what Dell can do for you.",
     label: "Request a Dell Infrastructure Assessment",
   },

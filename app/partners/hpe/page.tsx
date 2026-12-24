@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Infrastructure From the Data Center{" "}
         <br />
-        to the Wireless Edge.
+        to the Wireless Edge
       </>
     ),
     text: (
@@ -29,7 +29,7 @@ const data: PartnerDetailData = {
     cta: "Request an HPE Infrastructure Assessment",
   },
   intro: {
-    title: <>One vendor, edge to cloud.</>,
+    title: <>One vendor, edge to cloud</>,
     paragraphs: [
       "HPE’s portfolio spans compute, storage, networking, private cloud, AI, software and services. The hard part is choosing the pieces that suit your organization and making them work together.",
       "Comtech Associates helps with exactly that. As an authorized partner and system integrator, we start from what you need to run, not from a price list.",
@@ -37,7 +37,7 @@ const data: PartnerDetailData = {
     tagline: "Choose what you need. We’ll make it work together.",
   },
   audience: {
-    title: "Four situations where HPE earns its place.",
+    title: "Four situations where HPE earns its place",
     sub: "Written for the questions customers bring us.",
     items: [
       { title: "Replacing aging servers", text: "A planned move to current ProLiant compute." },
@@ -49,7 +49,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        Six areas we can scope with you.
+        Six areas we can scope with you
       </>
     ),
     sub: "HPE’s public portfolio, matched to the way Pakistani organizations buy.",
@@ -117,7 +117,7 @@ const data: PartnerDetailData = {
       <>
         A partner that designs{" "}
         <br />
-        before it quotes.
+        before it quotes
       </>
     ),
     items: [
@@ -140,7 +140,7 @@ const data: PartnerDetailData = {
     ],
   },
   status: {
-    title: "Authorized, broad and local.",
+    title: "Authorized, broad and local",
     sub: "Three facts at a glance.",
     stats: [
       { big: "Authorized", small: "HPE Business Partner in three areas" },
@@ -154,7 +154,7 @@ const data: PartnerDetailData = {
         HPE,{" "}
 
         <br />
-        in plain terms.
+        in plain terms
       </>
     ),
     items: [
@@ -177,7 +177,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Plan your HPE environment.",
+    title: "Plan your HPE environment",
     text: "Request an assessment and we’ll match HPE’s portfolio to your servers, storage and network.",
     label: "Request an HPE Infrastructure Assessment",
   },

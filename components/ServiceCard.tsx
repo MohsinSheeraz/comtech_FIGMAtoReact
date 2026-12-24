@@ -81,7 +81,7 @@ type StatementCardProps = {
 };
 
 const DEFAULT_STATEMENT =
-  "We bring five connected disciplines together because modern IT infrastructure works as one system, not four separate problems. Our network, security, data center and IT operations are designed to work together.";
+  "We bring five connected disciplines together because modern IT infrastructure works as one system, not four separate problems; our network, security, data center and IT operations are designed to work together";
 
 export const StatementCard = ({
   className = "",

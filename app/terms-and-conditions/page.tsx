@@ -96,7 +96,7 @@ export default function TermsAndConditionsPage() {
             Terms and Conditions
           </p>
           <h1 className="mt-4 text-4xl font-medium leading-tight tracking-tight md:text-6xl">
-            The Ground Rules for Using Our Website.
+            The Ground Rules for Using Our Website
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-white/75">
             These terms apply when you use Comtech Associates. Please read them,
@@ -109,7 +109,7 @@ export default function TermsAndConditionsPage() {
 
         <TermsSection
           eyebrow="The short version"
-          title="What you should know first."
+          title="What you should know first"
         >
           <ul className="list-inside list-disc space-y-2">
             <li>By using this website you agree to these terms.</li>
@@ -133,13 +133,13 @@ export default function TermsAndConditionsPage() {
 
         <TermsSection
           eyebrow="Using the site"
-          title="Fair use, in four points."
+          title="Fair use, in four points"
         >
           <p>We keep this simple.</p>
           <InfoCards items={fairUse} />
         </TermsSection>
 
-        <TermsSection eyebrow="Our content" title="Who owns what.">
+        <TermsSection eyebrow="Our content" title="Who owns what">
           <p>
             The text, design, logos and other material on this site belong to
             Comtech Associates or its licensors. You may read and share pages
@@ -155,14 +155,14 @@ export default function TermsAndConditionsPage() {
 
         <TermsSection
           eyebrow="Services and quotes"
-          title="A page is not a promise."
+          title="A page is not a promise"
         >
           <InfoCards items={services} />
         </TermsSection>
 
         <TermsSection
           eyebrow="Links and third parties"
-          title="Links we do not control."
+          title="Links we do not control"
         >
           <p>
             This site may link to other websites, including partner and event
@@ -173,7 +173,7 @@ export default function TermsAndConditionsPage() {
 
         <TermsSection
           eyebrow="Liability"
-          title="What we can and cannot stand behind."
+          title="What we can and cannot stand behind"
         >
           <p>
             We work to keep the site accurate and available, but we provide it
@@ -185,7 +185,7 @@ export default function TermsAndConditionsPage() {
 
         <TermsSection
           eyebrow="Your data"
-          title="Privacy lives on its own page."
+          title="Privacy lives on its own page"
         >
           <p>
             How we handle personal information is explained in our{" "}
@@ -201,11 +201,11 @@ export default function TermsAndConditionsPage() {
           </p>
         </TermsSection>
 
-        <TermsSection eyebrow="Governing law" title="Which laws apply.">
+        <TermsSection eyebrow="Governing law" title="Which laws apply">
           <p>These terms are governed by the laws of Pakistan.</p>
         </TermsSection>
 
-        <TermsSection eyebrow="Changes" title="If these terms change.">
+        <TermsSection eyebrow="Changes" title="If these terms change">
           <p>
             We may update these terms from time to time. Changes are posted on
             this page with a new effective date. Continuing to use the site
@@ -218,7 +218,7 @@ export default function TermsAndConditionsPage() {
             Questions about these terms?
           </p>
           <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-4xl">
-            Write to us and a person will reply.
+            Write to us and a person will reply
           </h2>
           <a
             className="mt-5 inline-block text-lg text-violet-300 underline"

@@ -17,7 +17,7 @@ const data: PartnerDetailData = {
       <>
         Wireless That Reaches Everything{" "}
         <br />
-        Your Business Does.
+        Your Business Does
       </>
     ),
     text: (
@@ -28,7 +28,7 @@ const data: PartnerDetailData = {
     cta: "Request a Ubiquiti Site Assessment",
   },
   intro: {
-    title: <>Design, deployment and support, from one partner.</>,
+    title: <>Design, deployment and support, from one partner</>,
     paragraphs: [
       "Comtech Associates handles the full Ubiquiti journey: design, deployment, installation and technical support. From Wi-Fi coverage in an office to long-distance links between sites, we make sure the network is planned before it is installed.",
       "We also showcase Ubiquiti technology at national IT exhibitions, so you can see it working before you decide.",
@@ -43,7 +43,7 @@ const data: PartnerDetailData = {
   layers: {
     title: (
       <>
-        One ecosystem, from the access point to the door lock.
+        One ecosystem, from the access point to the door lock
         {/* <br />
         on one design. */}
       </>
@@ -82,7 +82,7 @@ const data: PartnerDetailData = {
   },
   beforeFaq: [
     {
-      title: "Wherever people connect, we can cover it.",
+      title: "Wherever people connect, we can cover it",
       sub: "Four kinds of space, four kinds of brief.",
       items: [
         {
@@ -104,7 +104,7 @@ const data: PartnerDetailData = {
       ],
     },
     {
-      title: "Planning is what separates a good install from a patchy one.",
+      title: "Planning is what separates a good install from a patchy one",
       items: [
         {
           title: "Genuine hardware",
@@ -126,7 +126,7 @@ const data: PartnerDetailData = {
     },
   ],
   status: {
-    title: "Ten product lines, one wireless partner.",
+    title: "Ten product lines, one wireless partner",
     sub: "Counted from the products we deliver.",
     stats: [
       { big: "Authorized", small: "Ubiquiti wireless networking partner" },
@@ -138,7 +138,7 @@ const data: PartnerDetailData = {
     ],
   },
   faq: {
-    title: "Wireless questions, answered.",
+    title: "Wireless questions, answered",
     items: [
       ["Can Ubiquiti link two buildings?", "Yes. airMAX, airFiber and LTU systems are built for long-distance and point-to-point links."],
       ["Can cameras and door access share the same system?", "UniFi Protect covers IP surveillance with motion detection and UniFi Access covers door control, alongside UniFi networking."],
@@ -147,7 +147,7 @@ const data: PartnerDetailData = {
     ],
   },
   cta: {
-    title: "Let’s map your coverage.",
+    title: "Let’s map your coverage",
     text: "Book a site assessment and we’ll show you the access points, switches and links your space really needs.",
     label: "Request a Ubiquiti Site Assessment",
   },

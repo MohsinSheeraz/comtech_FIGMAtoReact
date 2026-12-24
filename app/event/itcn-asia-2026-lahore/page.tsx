@@ -42,7 +42,7 @@ const initials = (n: string) =>
 type Person = { name: string; role: string; image?: string };
 
 const Sec = ({ id, children }: { id: string; children: React.ReactNode }) => (
-  <section id={id} className="mx-auto max-w-[1200px] scroll-mt-4 px-5 py-14 lg:py-16">
+  <section id={id} className="mx-auto max-w-[1200px] scroll-mt-4 px-5 py-8 lg:py-16">
     {children}
   </section>
 );
@@ -217,7 +217,7 @@ export default function ItcnAsiaLahore() {
           <ItcnSocialPosts groups={d.social.groups} />
         </Sec>
 
-        <section className="mx-auto max-w-[900px] px-5 pb-16 pt-10 text-center">
+        <section className="mx-auto max-w-[900px] px-5 pb-16 pt-8 lg:pt-10 text-center">
           <h2 className="itx-h2">{d.cta.title}</h2>
           <p className="mx-auto mt-4 max-w-[680px] text-[16px] leading-7 text-white/90">{d.cta.text}</p>
           <Link href="/contact-us" className="itx-btn itx-btn-solid mt-7">

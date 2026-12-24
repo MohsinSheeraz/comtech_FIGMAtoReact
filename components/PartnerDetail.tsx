@@ -110,7 +110,7 @@ function CredCard({ big, small }: { big: string; small: string }) {
 
 function Credentials({ c }: { c: NonNullable<PartnerDetailData["credentials"]> }) {
   return (
-    <section className="pb-10 pt-16 lg:pb-0 lg:pt-[160px]">
+    <section className="pb-8 pt-8 lg:pb-0 lg:pt-[160px]">
       <Container>
         {c.eyebrow && (
           <SectionEyebrow center className="mb-4">
@@ -266,7 +266,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
       <PartnerHero title={d.hero.title} text={d.hero.text} cta={d.hero.cta} />
 
       {/* intro */}
-      <section className="pb-10 pt-10 lg:pb-0 lg:pt-[20px]">
+      <section className="pb-8 pt-8 lg:pb-0 lg:pt-[20px]">
         <Container>
           <SectionHeading>{d.intro.title}</SectionHeading>
           <div className="mx-auto mt-5 max-w-4xl! space-y-2 text-center text-lg leading-7 text-white lg:mt-[20px] lg:text-[18px] lg:leading-[32px]">
@@ -311,7 +311,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
 
         {/* audience */}
         {d.comparisonTable ? (
-          <section className="pb-10 pt-10 lg:pb-[40px] lg:pt-[143px]">
+          <section className="pb-8 pt-8 lg:pb-[40px] lg:pt-[143px]">
             <Container>
               <p className="mb-6 italic text-[15px] leading-6 text-white/70 md:text-[17px]">
                 {d.comparisonTable.subtitle}
@@ -351,7 +351,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
           </section>
         ) : (
           d.audience.items.length > 0 && (
-            <section className="pb-10 pt-16 lg:pb-[40px] lg:pt-[160px]">
+            <section className="pb-8 pt-8 lg:pb-[40px] lg:pt-[160px]">
               <Container>
                 <SectionHeading>{d.audience.title}</SectionHeading>
                 {d.audience.sub && (
@@ -395,7 +395,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
 
         {/* solution cards with the dashed snake */}
         <section
-          className={`pb-10 pt-16 lg:pb-0 ${
+          className={`pb-8 pt-8 lg:pb-0 ${
             // straight after the intro (no audience block) the intro adds no bottom space, so this one carries it
             d.comparisonTable || d.audience.items.length > 0 ? "lg:pt-[125px]" : "lg:pt-[161px]"
           }`}
@@ -420,7 +420,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
 
         {/* why Comtech Associates (numbered 01-04) */}
         {d.why.items.length > 0 && (
-          <section className="pb-10 pt-16 lg:pb-0 lg:pt-[150px]">
+          <section className="pb-8 pt-8 lg:pb-0 lg:pt-[150px]">
             <Container>
               <SectionHeading>{d.why.title}</SectionHeading>
               <div className="mt-10 lg:mt-[59px]">
@@ -432,7 +432,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
 
         {/* authorized and local */}
         {!d.hideStatus && (
-          <section className="pb-10 pt-16 lg:pb-0 lg:pt-[165px]">
+          <section className="pb-8 pt-8 lg:pb-0 lg:pt-[165px]">
             <Container className="">
               <SectionHeading>{d.status.title}</SectionHeading>
               <SectionIntro intro={d.status.sub} className="mt-4 lg:mt-[20px]" />
@@ -477,7 +477,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         {d.beforeFaq?.map((section) => (
           <section
             key={String(section.title)}
-            className="pb-10 pt-16 lg:pb-0 lg:pt-[160px]"
+            className="pb-8 pt-8 lg:pb-0 lg:pt-[160px]"
           >
             <Container>
               <div className="text-center">
@@ -529,7 +529,7 @@ export function PartnerDetail({ d }: { d: PartnerDetailData }) {
         {d.credentials && credBeforeFaq && <Credentials c={d.credentials} />}
 
         {/* FAQ */}
-        <section className="mt-16 py-16 lg:mt-20 lg:py-20">
+        <section className="py-8 lg:mt-20 lg:py-20">
           <Container>
             <PinnedFaq
               visual={<PartnerLockup layout="stack" />}

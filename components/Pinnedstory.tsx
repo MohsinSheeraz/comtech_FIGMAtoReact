@@ -110,6 +110,13 @@ export function PinnedStory({ glow, head, cards, media }: Props) {
             aria-label="Why businesses choose Comtech Associates"
           >
             <div className="stack">
+              {/* invisible copies of every card size the stack to the tallest one, so the
+                  visible card sits at the top with no empty band and nothing below jumps */}
+              {cards.map((card, index) => (
+                <div key={`size-${index}`} className="pin-card pin-sizer" aria-hidden="true" inert>
+                  {card}
+                </div>
+              ))}
               <AnimatePresence initial={false} mode="wait" custom={direction}>
                 <motion.div
                   key={active}

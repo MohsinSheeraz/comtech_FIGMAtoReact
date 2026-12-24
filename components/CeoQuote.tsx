@@ -55,7 +55,7 @@ export const CeoQuote = ({
     />
 
     <div
-      className={`relative mx-auto flex flex-col items-center gap-10 py-16 ${
+      className={`relative mx-auto flex flex-col items-center gap-10 py-16 max-md:py-3 ${
         wide
           ? "max-w-[1200px] min-[1200px]:min-h-[625px] min-[1200px]:flex-row min-[1200px]:items-center min-[1200px]:justify-center min-[1200px]:py-0"
           : "max-w-[1400px] md:min-h-[625px] md:flex-row md:items-center md:justify-between md:py-0 md:pl-[150px] md:pr-[127px]"
@@ -125,7 +125,7 @@ export const CeoQuote = ({
 
       {/* RIGHT: quote mark sits behind the photo, offset up-left like in Figma */}
       <div
-        className={`relative h-[500px] max-w-full shrink-0 ${
+        className={`relative h-[500px] max-lg:h-[407px] max-w-full shrink-0 ${
           wide ? (slides ? "w-[500px]" : "w-[620px]") : "w-[500px]"
         }`}
       >

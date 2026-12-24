@@ -34,7 +34,7 @@ export function HeroLogos({ className = "" }: { className?: string }) {
       label="Our technology partners"
       loopSeconds={46}
       className={`relative z-10 mx-auto w-full min-w-0 max-w-[980px] ${className}`}
-      scrollerClassName="py-4"
+      scrollerClassName="py-4 max-sm:pb-0"
     >
       {set(false)}
       {set(true)}

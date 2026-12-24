@@ -88,7 +88,7 @@ export default function Leadership() {
       />
 
       <div
-        className="relative isolate mx-auto mt-10 mb-10 w-[94%] max-w-[1764px] rounded-[40px] pt-10 pb-[59px]"
+        className="relative isolate mx-auto mt-10 mb-10 w-[94%] max-w-[1764px] rounded-[40px] pt-10 pb-[59px] max-sm:mt-0 max-sm:pt-7 max-sm:pb-0 max-sm:mb-16"
         style={{ background: frameBg }}
       >
         <section className="wrap">

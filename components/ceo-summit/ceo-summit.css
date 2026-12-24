@@ -69,6 +69,13 @@ html:has(.cps) {
     padding: 88px 0 0;
   }
 
+  /* phones: the site-wide 64px gap between sections */
+  @media (max-width: 640px) {
+    .cps-sec {
+      padding-top: 64px;
+    }
+  }
+
   .cps-card {
     border: 1px solid rgba(0, 185, 245, 0.35);
     background: #07172f;

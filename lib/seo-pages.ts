@@ -135,25 +135,32 @@ const staticPages: SeoPage[] = [
       "Comtech Associates connected Samba Bank’s ATMs across Pakistan on a centrally managed SD-WAN.",
   },
   {
+    path: "/case-study/mari-petroleum",
+    label: "Case Studies › Mari Petroleum Industrial Network",
+    title: "Mari Petroleum Industrial Network Case Study | Comtech Associates",
+    description:
+      "Comtech Associates upgraded Mari Petroleum’s industrial network switches for SCADA and telemetry and handed over with zero packet loss.",
+  },
+  {
+    path: "/case-study/ghulam-ishaq-khan-institute",
+    label: "Case Studies › GIK Institute FortiGate",
+    title: "GIK Institute FortiGate and SD-WAN Case Study | Comtech Associates",
+    description:
+      "Comtech Associates deployed a FortiGate 601F with dual-ISP SD-WAN to secure the Ghulam Ishaq Khan Institute campus network.",
+  },
+  {
     path: "/case-study/karwan-e-hayat",
     label: "Case Studies › Karwan-e-Hayat Network",
-    title: "Karwan-e-Hayat Network Infrastructure Case Study | Comtech Associates",
+    title: "Karwan-e-Hayat Network, Wi-Fi and Surveillance Case Study | Comtech Associates",
     description:
-      "Comtech Associates built a complete network for Karwan-e-Hayat from an empty facility and continues to support it.",
+      "Comtech Associates designed and deployed a secure, scalable network for Karwan-e-Hayat, with resilient switching, secure Wi-Fi and video surveillance.",
   },
   {
-    path: "/case-study/iqra-university",
-    label: "Case Studies › Iqra University Support",
-    title: "Iqra University Cisco SmartNet Support Case Study | Comtech Associates",
+    path: "/case-study/nts",
+    label: "Case Studies › NTS Fortinet Secure Access",
+    title: "NTS Fortinet Switching and Wi-Fi Case Study | Comtech Associates",
     description:
-      "Comtech Associates supports Iqra University’s network and security infrastructure with Cisco SmartNet and SCA coverage.",
-  },
-  {
-    path: "/case-study/indus-hospital",
-    label: "Case Studies › Indus Hospital Support",
-    title: "Indus Hospital Critical Network Support Case Study | Comtech Associates",
-    description:
-      "Comtech Associates supports Indus Hospital’s critical network and security infrastructure with Cisco SmartNet and SCA coverage.",
+      "Comtech Associates extended NTS’s FortiGate into a unified Fortinet network with centrally managed switching, Wi-Fi and voice.",
   },
   {
     path: "/industries",

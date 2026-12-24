@@ -38,7 +38,7 @@ export default function ItcnAsia() {
 
       <main>
         {/* The event */}
-        <section id="the-event" className="mx-auto grid max-w-[1200px] items-center gap-12 px-5 py-20 md:grid-cols-2">
+        <section id="the-event" className="mx-auto grid max-w-[1200px] items-center gap-12 px-5 py-8 lg:py-20 md:grid-cols-2">
           <div>
             <p className="itx-pill">{d.showFloor.label}</p>
             <h2 className="itx-h2">{d.showFloor.title}</h2>
@@ -58,7 +58,7 @@ export default function ItcnAsia() {
         </section>
 
         {/* What we presented */}
-        <section id="presented" className="mx-auto max-w-[1200px] px-5 py-14 lg:py-16">
+        <section id="presented" className="mx-auto max-w-[1200px] px-5 py-8 lg:py-16">
           <Head label={d.why.label} title={d.why.title} center={false} />
           <div className="grid gap-6 md:grid-cols-2">
             {d.why.items.map((s) => (
@@ -81,7 +81,7 @@ export default function ItcnAsia() {
         </section>
 
         {/* Team */}
-        <section id="team" className="mx-auto max-w-[1200px] px-5 py-14 lg:py-16">
+        <section id="team" className="mx-auto max-w-[1200px] px-5 py-8 lg:py-16">
           <Head label={d.team.label} title={d.team.title} />
           <div className="flex flex-wrap justify-center gap-6">
             {d.team.people.map((p) => (
@@ -101,7 +101,7 @@ export default function ItcnAsia() {
         </section>
 
         {/* Recognition */}
-        <section id="recognition" className="mx-auto max-w-[1200px] px-5 py-14 lg:py-16">
+        <section id="recognition" className="mx-auto max-w-[1200px] px-5 py-8 lg:py-16">
           <Head label={d.awards.label} title={d.awards.title} sub={d.awards.sub} />
           <div className="grid gap-6 sm:grid-cols-2">
             {d.awards.items.map((a) => (
@@ -114,7 +114,7 @@ export default function ItcnAsia() {
         </section>
 
         {/* Gallery */}
-        {/* <section id="gallery" className="mx-auto max-w-[1200px] px-5 py-14 lg:py-16">
+        {/* <section id="gallery" className="mx-auto max-w-[1200px] px-5 py-8 lg:py-16">
           <Head label={d.gallery.label} title={d.gallery.title} />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {Array.from({ length: d.gallery.placeholders }, (_, i) => (
@@ -133,7 +133,7 @@ export default function ItcnAsia() {
         </section> */}
 
         {/* CTA */}
-        <section className="mx-auto max-w-[900px] px-5 py-14 lg:py-16 text-center">
+        <section className="mx-auto max-w-[900px] px-5 py-8 lg:py-16 text-center">
           <h2 className="itx-h2">{d.cta.title}</h2>
           <p className="mx-auto mt-4 max-w-[680px] text-[16px] leading-7 text-white/90">{d.cta.text}</p>
           <Link href="/contact-us" className="itx-btn itx-btn-solid mt-8">

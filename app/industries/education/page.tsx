@@ -229,7 +229,7 @@ export default function Education() {
       </section>
 
       <div
-        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px] pb-16"
+        className="relative isolate mx-auto w-[94%] max-w-[1764px] rounded-[40px] pb-16 max-sm:pb-0"
         style={{ background: frameBg }}
       >
         <section className="wrap sec">
@@ -295,10 +295,10 @@ export default function Education() {
       </div>
 
       <div
-        className="relative isolate mx-auto mt-5 mb-20 w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mt-5 mb-20 w-[94%] max-w-[1764px] rounded-[40px] max-sm:mt-0 max-sm:mb-0"
         style={{ background: bandB }}
       >
-        <section className="wrap">
+        <section className="wrap max-sm:py-8!">
           <PinnedFaq
             items={faq}
             head={

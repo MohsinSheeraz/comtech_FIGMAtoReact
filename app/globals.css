@@ -345,6 +345,11 @@ img {
   max-width: 738px;
 }
 
+/* a heading-only section: no content below, so no gap below either */
+.sechead:last-child {
+  margin-bottom: 0;
+}
+
 /* heading -> subheading is 20px site-wide (the 16px flex gap stays for eyebrow -> heading) */
 .sechead .h2 + .body {
   margin-top: 4px;
@@ -1985,8 +1990,14 @@ a {
     gap: 16px;
   }
 
+  /* the stats row's 20px bottom margin escapes its wrapper and adds to the next section's gap */
+  .stats {
+    margin-bottom: 0;
+  }
+
   .panel {
-    margin: 0 8px;
+    /* 32px + the 32px .sec padding next to it = the 64px mobile section rhythm */
+    margin: 32px 8px;
     padding: 48px 0 32px;
     border-radius: 32px 32px 0 0;
   }
@@ -2856,7 +2867,7 @@ button.btn.p::after {
     border-radius: inherit;
     pointer-events: none;
     z-index: 0;
-    background: linear-gradient(180deg, #6a2be0 0%, #4516bb 55%, #2a0f7a 100%);
+    background: linear-gradient(180deg, #4a1fb0 0%, #2e1183 55%, #1a0950 100%); /* dimmed so the white text reads clearly */
 }
 
 /* light from above, slow breathing */
@@ -2866,7 +2877,7 @@ button.btn.p::after {
     left: 0;
     right: 0;
     height: 52%;
-    background: radial-gradient(ellipse 80% 55% at 50% 24%, rgba(196, 167, 255, .8), transparent 100%);
+    background: radial-gradient(ellipse 80% 55% at 50% 24%, rgba(196, 167, 255, .35), transparent 100%);
     animation: liq-breathe 8s ease-in-out infinite alternate;
 }
 
@@ -2913,7 +2924,7 @@ button.btn.p::after {
         linear-gradient(62deg, transparent calc(var(--sw) - 14%), #000 var(--sw), transparent calc(var(--sw) + 14%)),
         linear-gradient(180deg, rgba(0, 0, 0, .18) 0%, rgba(0, 0, 0, .3) 42%, #000 85%);
     mask-composite: intersect;
-    opacity: .4;
+    opacity: .25;
     animation: liq-sweep 9s linear infinite;
 }
 

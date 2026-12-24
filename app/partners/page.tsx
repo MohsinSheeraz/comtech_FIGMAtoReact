@@ -98,7 +98,7 @@ export default function Partners() {
           }}
         />
 
-        <section className="pb-10 pt-16 lg:pb-0 lg:pt-[240px]">
+        <section className="pb-8 pt-8 lg:pb-0 lg:pt-[240px]">
           <div className="wrap flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
             <div className="lg:w-[700px]">
               <h2 className="text-[34px] font-normal leading-[1.15] tracking-tighter text-white lg:text-[48px] lg:leading-[56px]">
@@ -122,7 +122,7 @@ export default function Partners() {
           </div>
         </section>
 
-        <section className="pb-12 pt-[80px] lg:pb-[76px] lg:pt-[150px]">
+        <section className="pb-8 pt-8 lg:pb-[76px] lg:pt-[150px]">
           <div className="wrap">
             <SectionHeading>
               Meet All of Comtech Associates' Partners
@@ -139,7 +139,7 @@ export default function Partners() {
           />
           <NumberedCards items={whychoose} />
         </section>
-        <section className="pb-10 pt-16 lg:pb-[80px] lg:pt-[85px]">
+        <section className="pb-8 pt-8 lg:pb-[80px] lg:pt-[85px]">
           <Container className="">
             <SectionHeading>{status.title}</SectionHeading>
             {status.sub && (

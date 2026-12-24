@@ -81,7 +81,7 @@ export function CaseStudyDetail({
       </section>
 
       <div
-        className="relative isolate mx-auto mt-6 w-[94%] max-w-[1764px] rounded-[40px] pb-16 pt-16"
+        className="relative isolate mx-auto mt-6 w-[94%] max-w-[1764px] rounded-[40px] pb-16 pt-16 max-sm:mt-0 max-sm:mb-16 max-sm:pb-0"
         style={{ background: frameBg }}
       >
         <section className="wrap">

@@ -13,38 +13,30 @@ export function generateMetadata(): Promise<Metadata> {
 export default function KarwanEHayatCaseStudy() {
   return (
     <CaseStudyDetail
-      tags={["NETWORK INFRASTRUCTURE", "AFTER-SALES SUPPORT"]}
-      client="Karwan-e-Hayat"
-      title="From an Empty Facility to a Working Network"
-      summary="Comtech Associates took Karwan-e-Hayat from a bare facility to a complete, working network, and stayed on as its support partner."
-      focusAreas={["Network Infrastructure", "After-Sales Support"]}
+      tags={["HEALTHCARE", "NETWORK, WIRELESS AND SURVEILLANCE"]}
+      client="Karwan-e-Hayat Psychiatric Care and Rehabilitation Center"
+      title="A Secure, Scalable Network for a Care Facility"
+      summary="Comtech Associates designed and deployed a new network for Karwan-e-Hayat, with resilient switching, secure Wi-Fi and integrated video surveillance."
+      focusAreas={["Network Infrastructure", "Wireless", "Video Surveillance", "Healthcare"]}
       ctaLabel="Plan My Facility Network"
     >
       <Block title="The Challenge">
         <p>
-          Some networks are upgrades. This one began with nothing: a bare
-          facility with no infrastructure at all. Karwan-e-Hayat needed a
-          complete network, designed and installed as one system, so that the
-          facility could operate with connectivity it could rely on.
+          A care and rehabilitation center depends on connectivity that is secure, always available and easy to extend. Karwan-e-Hayat needed a new network that improved security, scalability and wireless coverage, with video surveillance running safely alongside everyday systems.
         </p>
-        {/* TODO: confirm the organization’s sector and its approval to be named. */}
       </Block>
 
       <Block title="Our Approach">
         <p>
-          Comtech Associates built the full network infrastructure from the
-          ground up, using D-Link hardware, with a single team responsible for
-          the build.
+          Comtech Associates designed a hierarchical network. Redundant D-Link core switches share gateway duty through VRRP, so users stay connected if a core switch or an uplink fails, and each of the five PoE access switches links to both cores. A wireless controller manages indoor access points, with a WPA3-protected staff network and a separate guest network. A Dahua 64-channel NVR and cameras handle video surveillance, two internet providers add resilience, and five VLANs keep servers, internal users, other devices, wireless and surveillance apart.
         </p>
       </Block>
 
-      <Block title="Beyond Go-Live" wide>
+      <Block title="The Outcome" wide>
         <p>
-          The relationship did not end at handover. Comtech Associates
-          continues to provide after-sales support, so the people who built the
-          network are the people who look after it.
+          Core switching, VLAN connectivity, wireless authentication and roaming, and PoE endpoint connectivity were all tested before handover. The facility now runs on a network with better performance, stronger security and wider wireless coverage, with room to grow.
         </p>
-        {/* TODO: add approved details: scale, year, number of users, and any additional platforms such as Dahua. */}
+        {/* TODO: confirm that Comtech Associates continues to provide after-sales support before adding it back (it came from earlier site copy, not the project report). */}
       </Block>
     </CaseStudyDetail>
   );

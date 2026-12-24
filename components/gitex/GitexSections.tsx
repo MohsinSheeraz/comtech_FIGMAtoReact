@@ -79,7 +79,7 @@ export function GitexHero() {
 /* ------------------------------ about the event ---------------------------- */
 export function GitexAbout() {
   return (
-    <section id="about" className="pt-[60px] md:pt-[80px]">
+    <section id="about" className="pt-16 md:pt-[80px]">
       <div className="gx-wrap">
         <div className="grid gap-10 lg:grid-cols-[455px_700px] lg:justify-between">
           <div>
@@ -140,7 +140,7 @@ function LogoRow({ reverse = false }: { reverse?: boolean }) {
 
 export function GitexCompany() {
   return (
-    <section className="pt-[120px] md:pt-[160px]">
+    <section className="pt-16 md:pt-[160px]">
       <div className="gx-wrap text-center">
         <Pill>{company.eyebrow}</Pill>
         <h2 className="gx-h2 mt-[10px]">
@@ -178,7 +178,7 @@ export function GitexCompany() {
 /* --------------------------- the executive meeting ------------------------- */
 export function GitexExpect() {
   return (
-    <section id="why-meet-us" className="pb-[77px] pt-[120px] md:pt-[176px]">
+    <section id="why-meet-us" className="pb-16 pt-16 md:pb-[77px] md:pt-[176px]">
       <div className="gx-wrap grid gap-14 lg:grid-cols-[500px_minmax(0,560px)] lg:justify-between">
         <div className="lg:pt-[30px]">
           <Pill>{expect.eyebrow}</Pill>
@@ -209,7 +209,7 @@ function LaptopCodeIcon() {
 
 export function GitexValue() {
   return (
-    <section className="relative isolate overflow-hidden bg-white pb-[96px] pt-[80px] text-[#080f28]">
+    <section className="relative isolate overflow-hidden bg-white pb-16 pt-16 md:pb-[96px] md:pt-[80px] text-[#080f28]">
       <Image src="/images/gitex/value-bg.jpg" alt="" fill sizes="100vw" className="-z-10 object-cover" />
       <div className="gx-wrap text-center">
         <Pill variant="gx-pill--dark" className="text-white">
@@ -248,7 +248,7 @@ export function GitexAwardsAndLeaders() {
 
 function GitexAwards() {
   return (
-    <section id="awards" className="pt-[100px]">
+    <section id="awards" className="pt-16 md:pt-[100px]">
       <div className="gx-wrap text-center">
         <Pill variant="gx-pill--glass">{awards.eyebrow}</Pill>
         <h2 className="gx-h2 mt-[10px]">{awards.title}</h2>
@@ -314,7 +314,7 @@ function GitexAwards() {
 
 function GitexLeaders() {
   return (
-    <section id="leadership" className="pb-[120px] pt-[140px]">
+    <section id="leadership" className="pb-0 pt-16 md:pb-[120px] md:pt-[140px]">
       <div className="gx-wrap text-center">
         <Pill variant="gx-pill--warm">{leaders.eyebrow}</Pill>
         <h2 className="gx-h2 mt-[10px]">{leaders.title}</h2>
@@ -393,7 +393,7 @@ export function GitexBooking() {
   );
 
   return (
-    <section id="book" className="pb-[96px] pt-[80px]">
+    <section id="book" className="pb-[96px] pt-16 md:pt-[80px]">
       <div className="gx-wrap">
         <Pill>{booking.eyebrow}</Pill>
         <h2 className="gx-h2 mt-[10px]">{booking.title}</h2>

@@ -262,7 +262,7 @@ export default function Networking() {
           </div>
         </section>
 
-        <section className="wrap flex flex-col gap-24 pb-10 pt-10 min-[1101px]:gap-32 min-[1101px]:pt-[76px]! min-[1101px]:pb-[84px]! text-center md:text-left">
+        <section className="wrap flex flex-col gap-24 pb-10 pt-10 max-sm:py-8! min-[1101px]:gap-32 min-[1101px]:pt-[76px]! min-[1101px]:pb-[84px]! text-center md:text-left">
           <Feature
             title="Security Built Into the Network"
             image="/images/Privacy_Protection.webp"

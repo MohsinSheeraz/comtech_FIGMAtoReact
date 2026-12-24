@@ -378,9 +378,9 @@ export default function Cisco() {
         <PurplePanel variant="top" />
 
         {/* A Partnership That Grew Into Something Real */}
-        <section className="pb-10 pt-10 lg:pb-0 lg:pt-[40px]!">
+        <section className="pb-8 pt-8 lg:pb-0 lg:pt-[40px]!">
           <Container>
-            <SectionHeading className="pt-20! pb-10!">
+            <SectionHeading className="lg:pt-20! lg:pb-10!">
               A Partnership That Grew Into <br />
               Something Real
             </SectionHeading>
@@ -391,7 +391,7 @@ export default function Cisco() {
               className="max-w-4xl!"
             />
 
-            <div className="mx-auto mt-20! grid max-w-[1100px] gap-10 lg:mt-[60px] lg:max-w-[1320px] lg:grid-cols-[1fr_4px_1fr] lg:gap-[56px] pb-20!">
+            <div className="mx-auto mt-10 grid max-w-[1100px] gap-10 lg:mt-20! lg:max-w-[1320px] lg:grid-cols-[1fr_4px_1fr] lg:gap-[56px] lg:pb-20!">
               {journey.map((j, i) => (
                 <div
                   key={j.title}
@@ -414,8 +414,8 @@ export default function Cisco() {
         </section>
 
         {/* The Cisco Portfolio We Deliver */}
-        <section className="pb-16 pt-[80px] lg:pb-[20px] lg:pt-[85px]">
-          <Container className="pb-16!">
+        <section className="pb-8 pt-8 lg:pb-[20px] lg:pt-[85px]">
+          <Container className="lg:pb-16!">
             <SectionHeading>The Cisco Portfolio We Deliver</SectionHeading>
             <SectionIntro
               intro={intro}
@@ -467,14 +467,14 @@ export default function Cisco() {
               "radial-gradient(closest-side, rgba(87,36,216,0.35), rgba(87,36,216,0) 100%)",
           }}
         />
-        <section className="mt-20 pb-10 pt-16 lg:pb-10 lg:pt-[40px]">
+        <section className="pb-8 pt-8 lg:mt-20 lg:pb-10 lg:pt-[40px]">
           <Container>
             <CiscoCredentials data={credentials2nd} />
           </Container>
         </section>
 
         {/* OLD section: Four Partner Categories, Three Competencies
-        <section className="pb-10! pt-16 lg:pb-10 lg:pt-[130px]">
+        <section className="pb-8 pt-8 lg:pb-10! lg:pt-[130px]">
           <Container>
             <SectionHeading>Four Partner Categories, Three Competencies</SectionHeading>
             <div className="mx-auto mt-10 flex w-full max-w-[1100px] flex-wrap justify-center gap-6 lg:mt-[56px]">
@@ -490,7 +490,7 @@ export default function Cisco() {
       {/* Why Cisco scroll stage */}
       <div className="relative isolate">
         {/* Why Cisco (pinned: scroll moves through the 6 items) */}
-        <section className="relative pb-0 pt-16 lg:pt-[8px]">
+        <section className="relative pb-8 pt-8 lg:pb-0 lg:pt-[8px]">
           <Container>
             <WhyCisco
               heading={
@@ -535,7 +535,7 @@ export default function Cisco() {
           }}
         />
         {/* Why Businesses Choose Comtech Associates as Their Cisco Partner */}
-        <section className="relative pb-16 pt-20 lg:pb-0 lg:pt-[150px]">
+        <section className="relative pb-8 pt-8 lg:pb-0 lg:pt-[150px]">
           <Container>
             <SectionHeading>
               Why Businesses Choose Comtech Associates <br />
@@ -569,7 +569,7 @@ export default function Cisco() {
         </section>
 
         {/* Cisco Certified Engineers, In-House */}
-        <section className="relative pb-0 pt-20 lg:pt-[150px]">
+        <section className="relative pb-8 pt-8 lg:pb-0 lg:pt-[150px]">
           <Container>
             <SectionHeading>Cisco Certified Engineers, In-House</SectionHeading>
             <SectionIntro
@@ -606,7 +606,7 @@ export default function Cisco() {
         </section>
 
         {/* Recognized On the Regional Stage */}
-        <section className="relative pb-0 pt-20 lg:pt-[150px]">
+        <section className="relative pb-8 pt-8 lg:pb-0 lg:pt-[150px]">
           <Container>
             <SectionHeading>Recognized On the Regional Stage</SectionHeading>
 
@@ -714,7 +714,7 @@ export default function Cisco() {
       <div className="relative isolate">
         <PurplePanel variant="bottom" />
 
-        <section className="mt-12 py-20">
+        <section className="py-8 lg:mt-12 lg:py-20">
           <Container>
             <PinnedFaq
               visual={<PartnerLockup layout="stack" />}

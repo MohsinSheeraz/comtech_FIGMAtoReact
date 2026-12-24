@@ -244,7 +244,7 @@ export default function Home() {
         globe
       />
 
-      <section className="wrap mt-8!">
+      <section className="wrap mt-8! max-sm:mt-[59px]!">
         <p className="mb-3 text-center text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
           At a Glance
         </p>
@@ -254,7 +254,7 @@ export default function Home() {
         <Stats />
       </section>
 
-      <section className="wrap sec pt-[43px]!">
+      <section className="wrap sec pt-[43px]! max-sm:pt-16!">
         <div className="split">
           <div className="card big">
             <p className="mb-5 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
@@ -467,7 +467,7 @@ export default function Home() {
           </div> */}
         </div>
       </section>
-      <section className="wrap mt-10! mb-0!">
+      <section className="wrap sec">
         <div className="mx-auto w-full max-w-7xl rounded-[28px] gborder-new bg-gradient-to-br from-[#5724d8]/15 via-[#110e17] to-[#09080d] p-7 text-left shadow-[0_24px_80px_rgba(87,36,216,0.12)] sm:p-10 flex flex-col items-center text-center!">
           <p className="mb-4 text-[12px] font-semibold uppercase tracking-[.18em] text-[#c2a4ff]">
             Connected collaboration
@@ -504,7 +504,7 @@ export default function Home() {
             <>
               <Reveal
                 as="p"
-                className="mb-5 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]"
+                className="mb-4 text-[12px] font-semibold uppercase tracking-[.16em] text-[#b79cff]"
               >
                 WHY COMTECH ASSOCIATES
               </Reveal>
@@ -556,8 +556,8 @@ export default function Home() {
           }
           sub="Comtech Associates designs, deploys and supports the networks and data center infrastructure that banks and enterprises run on. These are three of the projects we are proud to have delivered."
         />
-        <div className="mx-auto my-10">
-          <div className="mx-auto grid grid-cols-1 gap-x-6 gap-y-12 px-5 pb-5 pt-14 md:grid-cols-2 xl:grid-cols-2">
+        <div className="mx-auto my-10 max-sm:mb-0">
+          <div className="mx-auto grid grid-cols-1 gap-x-6 gap-y-12 px-5 pb-5 max-sm:pb-0 pt-14 md:grid-cols-2 xl:grid-cols-2">
             {ourClients.map(([title, subtitle, text, href, logo], index) => (
               <Link
                 href={href}
@@ -634,7 +634,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <div className="mb-5">
+      <div className="mb-5 max-md:mb-0">
         <CeoQuote title="A Message from Our CEO" />
       </div>
       <div>

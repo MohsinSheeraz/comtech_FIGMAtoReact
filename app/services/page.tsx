@@ -132,7 +132,7 @@ export default function Services() {
       <div className="relative overflow-x-clip">
         {/* Gradient frame: About + What We Have to Offer + How We Work */}
         <div
-          className="relative isolate mx-auto mt-5 w-[94%] max-w-[1764px] rounded-[40px]"
+          className="relative isolate mx-auto mt-5 max-sm:-mt-1 w-[94%] max-w-[1764px] rounded-[40px]"
           style={{ background: frameBg }}
         >
           {/* blue glows: left-middle + bottom-right, as in Figma */}

@@ -17,6 +17,11 @@
   min-width: 0;
 }
 
+.why-slider .pin-sizer {
+  visibility: hidden;
+  pointer-events: none;
+}
+
 .why-slider-arrow {
   display: grid;
   width: 44px;
@@ -133,7 +138,8 @@
   }
 
   .why-slider .stack {
-    min-height: 340px;
+    min-height: 0;
+    align-items: start;
   }
 
   .why-media {
@@ -150,5 +156,16 @@
   .why-slider-arrow,
   .why-dots button span {
     transition: none;
+  }
+}
+
+/* mobile: heading -> first card matches .sechead (28px), not 22 + 32 */
+@media (max-width: 640px) {
+  .why h2 {
+    margin-bottom: 0;
+  }
+
+  .why-slider {
+    margin-top: 28px;
   }
 }

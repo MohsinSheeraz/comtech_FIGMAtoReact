@@ -246,7 +246,7 @@ export function EventsHub({ today }: { today: string }) {
       </section>
 
       <div
-        className="relative isolate mx-auto mt-20 w-[94%] max-w-[1764px] overflow-hidden rounded-[40px] border border-white/10 pb-10 sm:pb-16"
+        className="relative isolate mx-auto mt-20 w-[94%] max-w-[1764px] overflow-hidden rounded-[40px] border border-white/10 pb-10 sm:pb-16 max-sm:mt-8 max-sm:mb-16 max-sm:pb-8"
         style={{ background: frameBg }}
       >
         <section
@@ -390,7 +390,7 @@ export function EventsHub({ today }: { today: string }) {
 
         <section
           aria-labelledby="earlier-events-heading"
-          className="wrap mt-20!"
+          className="wrap mt-20! max-sm:mt-8!"
         >
           <SectionEyebrow>EARLIER EVENTS</SectionEyebrow>
           <h2
@@ -419,7 +419,7 @@ export function EventsHub({ today }: { today: string }) {
           </div>
         </section>
 
-        <section aria-labelledby="event-value-heading" className="wrap mt-40!">
+        <section aria-labelledby="event-value-heading" className="wrap mt-40! max-sm:mt-16!">
           <SectionEyebrow>WHAT WE BRING</SectionEyebrow>
           <div className="mt-4 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <h2
@@ -455,7 +455,7 @@ export function EventsHub({ today }: { today: string }) {
 
         <section
           aria-labelledby="stay-connected-heading"
-          className="wrap mt-40! grid gap-8 rounded-[30px] border border-white/10 bg-black/35 p-6! sm:p-9 lg:grid-cols-[1fr_auto] lg:items-center"
+          className="wrap mt-40! max-sm:mt-16! max-sm:mb-0! grid gap-8 rounded-[30px] border border-white/10 bg-black/35 p-6! sm:p-9 lg:grid-cols-[1fr_auto] lg:items-center"
         >
           <div>
             <SectionEyebrow>STAY CONNECTED</SectionEyebrow>

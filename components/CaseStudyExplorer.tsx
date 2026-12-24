@@ -1,8 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { CaseStudyCard } from "@/components/CaseStudyCard";
+import { CaseStudyCard, ClientBadge } from "@/components/CaseStudyCard";
 import { GlowCard } from "@/components/PartnersUI";
 import { SecHead } from "@/components/SecHead";
 import {
@@ -83,15 +82,7 @@ const MoreProjectCard = ({ tag, client, logo, text }: MoreProject) => (
   <div className="w-full">
     <GlowCard className="relative h-full">
       {/* circular client logo, same placement as the featured cards */}
-      <span className="absolute -top-9 right-8 z-10 block size-[88px] overflow-hidden rounded-full shadow-[0_8px_24px_rgba(0,0,0,0.45)] sm:size-[96px]">
-        <Image
-          src={logo}
-          alt={`${client} logo`}
-          width={96}
-          height={96}
-          className="size-full object-cover"
-        />
-      </span>
+      <ClientBadge client={client} logo={logo} />
       <p className="max-w-[60%] text-[13px] font-medium tracking-[0.12em] text-white/75 sm:text-[14px]">
         {tag}
       </p>
@@ -247,7 +238,7 @@ export function CaseStudyExplorer() {
   return (
     <>
     <div
-      className="relative isolate mx-auto mt-14 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
+      className="relative isolate mx-auto mt-14 w-[94%] max-w-[1764px] rounded-[40px] pb-16 max-sm:mt-16 max-sm:mb-8 max-sm:pb-0"
       // fixed: the purple glow stays put while the cards scroll over it
       style={{ background: frameBg, backgroundAttachment: "fixed" }}
     >
@@ -262,10 +253,11 @@ export function CaseStudyExplorer() {
         >
           <div className="rounded-[28px] border border-white/10 bg-[#080808] p-6 sm:p-8">
             <h2 className="text-[26px] font-medium leading-[32px] tracking-tight text-white">
-              Case Studies
+              Featured Projects
             </h2>
             <p className="mt-2 text-[16px] leading-[24px] text-white/70">
-              Narrow the list by sector or by what we delivered.
+              Each card opens to the full case study. Narrow the list by sector
+              or by what we delivered.
             </p>
             <div className="mt-6 flex flex-col gap-5">
               <FilterSelect
@@ -333,7 +325,7 @@ export function CaseStudyExplorer() {
         <div className="wrap">
           <SecHead
             title={<span id="more-projects">More Client Projects</span>}
-            sub="A selection of further deployments across sectors. Each strip links to its own case study once approved."
+            sub="Further projects delivered across sectors, each with a line on what we delivered."
           />
         </div>
         <Marquee items={moreProjects} />

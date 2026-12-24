@@ -222,7 +222,7 @@ export default function Industries() {
 
       {/* gradient frame: sectors + what each sector demands + why */}
       <div
-        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
+        className="relative isolate mx-auto mt-16 w-[94%] max-w-[1764px] rounded-[40px] pb-16 max-sm:mt-8 max-sm:pb-0"
         style={{ background: frameBg }}
       >
         <section id="sectors" className="wrap sec scroll-mt-28">
@@ -332,7 +332,7 @@ export default function Industries() {
           sub="Featured deployments delivered by Comtech Associates."
         />
         <div className="mx-auto ">
-          <div className="mx-auto grid grid-cols-1 gap-x-5 gap-y-16 px-5 pb-5 pt-14 lg:grid-cols-2">
+          <div className="mx-auto grid grid-cols-1 gap-x-5 gap-y-16 px-5 pb-5 max-sm:pb-0 pt-14 lg:grid-cols-2">
             {ourClients.map(([title, subtitle, text, cta, href, logo], index) => (
               <div
                 className={`gborder-new card relative flex h-full flex-col p-8 min-[1101px]:p-10 ${index === 0 ? "f" : ""} ${
@@ -447,10 +447,10 @@ export default function Industries() {
 
       {/* FAQ band */}
       <div
-        className="relative isolate mx-auto mb-20 w-[94%] max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mb-20 w-[94%] max-w-[1764px] rounded-[40px] max-sm:mb-0"
         style={{ background: bandB }}
       >
-        <section className="wrap">
+        <section className="wrap max-sm:py-8!">
           <StackedFaq
             items={faq}
             head={

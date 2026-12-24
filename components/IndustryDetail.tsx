@@ -457,7 +457,7 @@ export function IndustryDetail({ industry }: { industry: IndustryPageData }) {
         </section>
       </div>
 
-      <section className="wrap mb-20!">
+      <section className="wrap mb-20! max-sm:mb-0! max-sm:py-8!">
         <PinnedFaq
           className="mt-5!"
           items={industry.faq}

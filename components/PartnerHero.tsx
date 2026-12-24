@@ -32,7 +32,7 @@ export function PartnerHero({
         };
 
   return (
-    <section className="wrap relative pb-12 pt-10 md:pt-16 lg:pb-20 lg:pt-24 my-32!">
+    <section className="wrap relative pb-12 pt-10 md:pt-16 lg:pb-20 lg:pt-24 max-md:mt-10! max-md:mb-8! md:my-32!">
       <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-14 xl:gap-20">
         <div className="text-center lg:text-left">
           <motion.h1

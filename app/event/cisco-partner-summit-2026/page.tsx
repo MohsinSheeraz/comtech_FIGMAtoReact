@@ -65,7 +65,7 @@ const nav = [
 ];
 
 const Sec = ({ id, children }: { id: string; children: React.ReactNode }) => (
-  <section id={id} className="mx-auto max-w-[1200px] scroll-mt-4 px-5 py-14 lg:py-16">
+  <section id={id} className="mx-auto max-w-[1200px] scroll-mt-4 px-5 py-8 lg:py-16">
     {children}
   </section>
 );

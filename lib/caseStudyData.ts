@@ -11,6 +11,7 @@ export const sectors = [
   "Healthcare",
   "Government & Public Sector",
   "Education",
+  "Energy",
   "Enterprise",
 ] as const;
 
@@ -32,10 +33,16 @@ export type FilterableProject = Project & Filterable;
 export type MoreProject = {
   tag: string;
   client: string;
-  logo: string;
+  /** optional: without one the badge shows the client's initials */
+  logo?: string;
   text: string;
 } & Filterable;
 
+/*
+ * Featured cards, in the order of the revised case-study copy.
+ * Archived (kept out on purpose; bring back only when asked): BankIslami (/case-study/bankislami),
+ * Karakoram Bank (KCBL), Iqra University and Indus Hospital (now in "More Client Projects").
+ */
 export const featuredProjects: FilterableProject[] = [
   {
     slug: "samba-bank",
@@ -49,95 +56,67 @@ export const featuredProjects: FilterableProject[] = [
       "ATMs at petrol pumps across Pakistan have to behave like a single network. Comtech Associates connected them on a Pan-Pakistan SD-WAN built for reliability and central control.",
   },
   {
+    slug: "mari-petroleum",
+    tags: ["ENERGY", "INDUSTRIAL NETWORKING", "SCADA AND TELEMETRY"],
+    client: "Mari Petroleum Company Limited",
+    sector: "Energy",
+    capabilities: ["Networking"],
+    title: "Industrial Network Resilience for Critical Operations",
+    summary:
+      "Telemetry networks cannot afford instability. Comtech Associates upgraded Mari Petroleum’s industrial network switches and handed the network over with zero packet loss.",
+  },
+  {
+    slug: "ghulam-ishaq-khan-institute",
+    logo: "/images/clients/ghulam-ishaq-khan-university.webp",
+    tags: ["EDUCATION", "FORTINET FIREWALL", "DUAL-ISP SD-WAN"],
+    client: "Ghulam Ishaq Khan Institute",
+    sector: "Education",
+    capabilities: ["Cybersecurity", "Networking"],
+    title: "A Secure Gateway for a Leading Engineering Campus",
+    summary:
+      "A campus runs on its internet connection. Comtech Associates deployed a FortiGate 601F at the Ghulam Ishaq Khan Institute, securing the network and keeping dual-ISP connectivity resilient.",
+  },
+  {
     slug: "karwan-e-hayat",
     logo: "/images/karwanehayatLogo.png",
-    tags: ["NETWORK INFRASTRUCTURE", "AFTER-SALES SUPPORT"],
-    client: "Karwan-e-Hayat",
+    tags: ["HEALTHCARE", "NETWORK, WIRELESS AND SURVEILLANCE"],
+    client: "Karwan-e-Hayat Psychiatric Care and Rehabilitation Center",
     sector: "Healthcare",
-    capabilities: ["Networking", "Managed Support & Licensing"],
-    title: "From an Empty Facility to a Working Network",
+    capabilities: ["Networking", "Wi-Fi & Wireless", "Surveillance"],
+    title: "A Secure, Scalable Network for a Care Facility",
     summary:
-      "Comtech Associates took Karwan-e-Hayat from a bare facility to a complete, working network, and stayed on as its support partner.",
+      "Comtech Associates designed and deployed a new network for Karwan-e-Hayat, with resilient switching, secure Wi-Fi and integrated video surveillance.",
   },
   {
-    slug: "iqra-university",
-    logo: "/images/clients/iqra-university.webp",
-    tags: ["EDUCATION", "CISCO SMARTNET", "NETWORK SUPPORT"],
-    client: "Iqra University",
-    sector: "Education",
-    capabilities: ["Managed Support & Licensing"],
-    title: "Continuity for a Campus Network",
+    slug: "nts",
+    logo: "/images/clients/nts-pakistan.webp",
+    tags: ["ENTERPRISE", "FORTINET SECURE ACCESS", "SWITCHING AND WI-FI"],
+    client: "NTS",
+    sector: "Enterprise",
+    capabilities: ["Networking", "Wi-Fi & Wireless", "Cybersecurity"],
+    title: "One Fortinet Environment, Extended Across Every Floor",
     summary:
-      "A university network is never idle. Comtech Associates supports Iqra University’s network and security infrastructure with Cisco SmartNet and SCA coverage.",
-  },
-  {
-    slug: "indus-hospital",
-    logo: "/images/clients/indus-hospital.webp",
-    tags: ["HEALTHCARE", "CISCO SMARTNET", "CRITICAL NETWORK SUPPORT"],
-    client: "Indus Hospital",
-    sector: "Healthcare",
-    capabilities: ["Managed Support & Licensing"],
-    title: "Support for a Network Clinicians Depend On",
-    summary:
-      "In a hospital, the network carries far more than data. Comtech Associates supports Indus Hospital’s critical network and security infrastructure with SmartNet and SCA coverage.",
+      "Comtech Associates extended NTS’s FortiGate into a unified Fortinet network, adding centrally managed switching, Wi-Fi and a migrated IP phone system across a multi-floor building.",
   },
 ];
 
-export const moreProjects: MoreProject[] = [  {
-    tag: "FIREWALL & NETWORK INFRASTRUCTURE",
-    client: "NTS Pakistan",
-    sector: "Enterprise",
-    capabilities: ["Cybersecurity", "Networking"],
-    logo: "/images/clients/nts-pakistan.webp",
-    text: "Comtech Associates successfully delivered firewall security and network infrastructure solutions for NTS Pakistan, strengthening its network security, reliability, and overall infrastructure performance.",
-  },
-  {
-    tag: "WI-FI INFRASTRUCTURE",
-    client: "Punjab Development (PRIDE)",
-    sector: "Government & Public Sector",
-    capabilities: ["Wi-Fi & Wireless"],
-    logo: "/images/clients/punjab-pride.webp",
-    text: "Comtech Associates successfully delivered the Wi-Fi infrastructure project for Punjab Resource Improvement and Digital Effectiveness (PRIDE) program, providing reliable and efficient wireless connectivity to support seamless network access across the organization.",
-  },
-  {
-    tag: "FIREWALL & CCTV SURVEILLANCE",
-    client: "Pak Qatar",
-    sector: "Banking & Finance",
-    capabilities: ["Cybersecurity", "Surveillance"],
-    logo: "/images/clients/pak-qatar.webp",
-    text: "Comtech Associates successfully delivered firewall connectivity and infrastructure enhancement solutions for Pak Qatar Takaful Limited, along with a Pan-Pakistan CCTV project to strengthen security and surveillance across multiple locations.",
-  },
-  {
-    tag: "CISCO ISE SUPPORT",
-    client: "Jazz",
-    sector: "Telecommunications",
-    capabilities: ["Cybersecurity", "Managed Support & Licensing"],
-    logo: "/images/clients/jazz.webp",
-    text: "Comtech Associates successfully supported Cisco ISE renewal and contract requirements for Jazz, ensuring continued access to critical network security and identity services with reliable technical and contractual support.",
-  },
-  {
-    tag: "NETWORK & SECURITY",
-    client: "International Steels Limited",
-    sector: "Enterprise",
-    capabilities: ["Networking", "Cybersecurity"],
-    logo: "/images/clients/international-steels.webp",
-    text: "Comtech Associates successfully delivered a network infrastructure and security enhancement project for International Steels Limited, strengthening network performance, security and overall infrastructure reliability to support seamless business operations.",
-  },
+/* "More Client Projects", grouped by sector as in the revised copy */
+export const moreProjects: MoreProject[] = [
   {
     tag: "BUSINESS CRITICAL SERVICES",
     client: "JS Bank",
     sector: "Banking & Finance",
     capabilities: ["Managed Support & Licensing"],
     logo: "/images/clients/js-bank.webp",
-    text: "Comtech Associates delivered Business Critical Services (BCS) for JS Bank, providing expert support and advisory services to optimize, secure, and transform its IT infrastructure through proactive guidance, analytics, and automation.",
+    text: "Cisco Business Critical Services, with expert advisory to optimize, secure and transform its IT infrastructure.",
   },
   {
-    tag: "NETWORK & WIRELESS",
-    client: "Soorty Enterprises",
-    sector: "Enterprise",
-    capabilities: ["Networking", "Wi-Fi & Wireless"],
-    logo: "/images/clients/soorty-enterprises.webp",
-    text: "Comtech Associates successfully delivered a network and wireless enhancement project for Soorty Enterprises, improving connectivity, network performance, and overall infrastructure reliability to support seamless operations.",
+    tag: "FIREWALL & CCTV SURVEILLANCE",
+    client: "Pak Qatar Takaful",
+    sector: "Banking & Finance",
+    capabilities: ["Cybersecurity", "Surveillance"],
+    logo: "/images/clients/pak-qatar.webp",
+    text: "Firewall connectivity and infrastructure enhancement, with a Pan-Pakistan CCTV project across multiple locations.",
   },
   {
     tag: "LAPTOP SUPPLY",
@@ -145,7 +124,55 @@ export const moreProjects: MoreProject[] = [  {
     sector: "Banking & Finance",
     capabilities: ["Hardware Supply"],
     logo: "/images/clients/punjab-life-insurance.webp",
-    text: "Comtech Associates successfully delivered 268 laptops for Punjab Life Insurance, supporting the organization’s technology requirements with reliable computing solutions for its workforce.",
+    text: "268 laptops delivered for its workforce.",
+  },
+  {
+    tag: "WI-FI INFRASTRUCTURE",
+    client: "Punjab Resource Improvement and Digital Effectiveness (PRIDE) program",
+    sector: "Government & Public Sector",
+    capabilities: ["Wi-Fi & Wireless"],
+    logo: "/images/clients/punjab-pride.webp",
+    text: "Wi-Fi infrastructure for reliable wireless access across the organization.",
+  },
+  {
+    tag: "CISCO ISE SUPPORT",
+    client: "Jazz",
+    sector: "Telecommunications",
+    capabilities: ["Cybersecurity", "Managed Support & Licensing"],
+    logo: "/images/clients/jazz.webp",
+    text: "Cisco ISE renewal and contract support, keeping network security and identity services continuously available.",
+  },
+  {
+    tag: "SMARTNET & SCA SUPPORT",
+    client: "Iqra University",
+    sector: "Education",
+    capabilities: ["Managed Support & Licensing"],
+    logo: "/images/clients/iqra-university.webp",
+    text: "SmartNet and SCA support for its network and security infrastructure.",
+  },
+  {
+    tag: "SMARTNET & SCA SUPPORT",
+    client: "Indus Hospital",
+    sector: "Healthcare",
+    capabilities: ["Managed Support & Licensing"],
+    logo: "/images/clients/indus-hospital.webp",
+    text: "SmartNet and SCA support for its critical network and security infrastructure.",
+  },
+  {
+    tag: "NETWORK & SECURITY",
+    client: "International Steels Limited",
+    sector: "Enterprise",
+    capabilities: ["Networking", "Cybersecurity"],
+    logo: "/images/clients/international-steels.webp",
+    text: "Network infrastructure and security enhancement.",
+  },
+  {
+    tag: "NETWORK & WIRELESS",
+    client: "Soorty Enterprises",
+    sector: "Enterprise",
+    capabilities: ["Networking", "Wi-Fi & Wireless"],
+    logo: "/images/clients/soorty-enterprises.webp",
+    text: "Network and wireless enhancement.",
   },
   {
     tag: "WIRELESS & NETWORK",
@@ -153,46 +180,45 @@ export const moreProjects: MoreProject[] = [  {
     sector: "Enterprise",
     capabilities: ["Wi-Fi & Wireless", "Networking"],
     logo: "/images/clients/utopia-industries.webp",
-    text: "Comtech Associates successfully delivered a wireless and network enhancement project for Utopia Industries, improving connectivity, network performance, and overall infrastructure reliability to support seamless business operations.",
+    text: "Wireless and network enhancement.",
+  },
+  {
+    tag: "FORTIGATE MIGRATION & SD-WAN",
+    client: "Brookes Pharma",
+    sector: "Enterprise",
+    capabilities: ["Cybersecurity", "Networking"],
+    logo: "/images/clients/brookes-pharma.webp",
+    text: "FortiGate 200E to 121G migration with three-ISP SD-WAN, security profiles and remote-access VPN, completed in a single site visit.",
+  },
+  {
+    tag: "FIREWALL & WI-FI",
+    client: "Decagon Technologies",
+    sector: "Enterprise",
+    capabilities: ["Cybersecurity", "Networking", "Wi-Fi & Wireless"],
+    text: "Fortinet firewall, multi-ISP routing and heat-map-based Wi-Fi for a multi-floor office.",
   },
   {
     tag: "SERVER & NETWORK",
     client: "IDP",
-    sector: "Education",
+    sector: "Enterprise",
     capabilities: ["Data Center & Servers", "Networking"],
     logo: "/images/clients/idp.webp",
-    text: "Comtech Associates successfully delivered the server infrastructure and network enhancement project for IDP, strengthening its IT environment with improved infrastructure, connectivity and overall network performance.",
+    text: "Server infrastructure and network enhancement.",
   },
   {
     tag: "MERAKI WI-FI",
     client: "British Council",
-    sector: "Education",
+    sector: "Enterprise",
     capabilities: ["Wi-Fi & Wireless"],
     logo: "/images/clients/british-council.webp",
-    text: "Comtech Associates successfully delivered the Meraki Wi-Fi infrastructure project for British Council, enhancing wireless connectivity, network performance and reliability across its facilities.",
+    text: "Meraki Wi-Fi infrastructure.",
   },
   {
     tag: "MERAKI WI-FI",
-    client: "Komatsu Pakistan Soft (Pvt.) Ltd.",
+    client: "Komatsu Pakistan Soft",
     sector: "Enterprise",
     capabilities: ["Wi-Fi & Wireless"],
     logo: "/images/clients/komatsu-pakistan-soft.webp",
-    text: "Comtech Associates completed the Meraki Wi-Fi infrastructure deployment for Komatsu Pakistan Soft (Pvt.) Ltd., establishing a robust wireless environment designed for smooth connectivity, better network efficiency, and dependable day-to-day operations.",
-  },
-  {
-    tag: "FORTINET FIREWALL",
-    client: "Ghulam Ishaq Khan University",
-    sector: "Education",
-    capabilities: ["Cybersecurity"],
-    logo: "/images/clients/ghulam-ishaq-khan-university.webp",
-    text: "Comtech Associates successfully delivered the Fortinet firewall infrastructure and communication project for Ghulam Ishaq Khan Institute (GIK), strengthening network security while enabling reliable and efficient communication across the institute’s IT environment.",
-  },
-  {
-    tag: "WI-FI & SECURITY",
-    client: "Brookes Pharma",
-    sector: "Enterprise",
-    capabilities: ["Wi-Fi & Wireless", "Cybersecurity"],
-    logo: "/images/clients/brookes-pharma.webp",
-    text: "Comtech Associates successfully delivered a Wi-Fi and security enhancement project for Brookes Pharma, strengthening wireless connectivity, network security and overall infrastructure performance.",
+    text: "Meraki Wi-Fi infrastructure.",
   },
 ];

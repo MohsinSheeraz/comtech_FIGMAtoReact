@@ -35,7 +35,11 @@ export const Stats = ({
 
   return (
     <div
-      className={`${compact ? "w-full px-6 sm:px-10 lg:px-16" : "wrap"} ${className ?? ""}`}
+      className={`${compact ? "w-full px-6 sm:px-10 lg:px-16" : "wrap"} ${
+        // the interactive row sits right under a page hero: 28px + the hero's 36px = the 64px mobile rhythm;
+        // 32px below + the next section's 32px padding = 64px again
+        interactive && !compact ? "max-sm:mt-7! max-sm:mb-8!" : ""
+      } ${className ?? ""}`}
     >
       <div
         data-count={items.length}

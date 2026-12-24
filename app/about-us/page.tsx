@@ -84,7 +84,7 @@ export default function About() {
           secondaryDownload="CA Magazine (Summer)_261020_202243.pdf"
         />
 
-        <section className="wrap w-full mt-6! sm:-mt-8!">
+        <section className="wrap w-full mt-7! sm:-mt-8!">
           <div className="card gborder-new mx-auto max-w-[1080px] px-5 py-6 text-center sm:px-10 sm:py-9">
             <h2 className="text-[28px] font-medium leading-[36px] tracking-tighter text-white sm:text-[38px] sm:leading-[46px]">
               Technology Partnerships That Work as One
@@ -101,7 +101,7 @@ export default function About() {
           </div>
         </section>
         <Stats
-          className="mt-auto pt-10 pb-6! sm:pt-16"
+          className="mt-auto pt-16 pb-6!"
           compact
           boxed
           interactive
@@ -116,7 +116,7 @@ export default function About() {
 
       {/* Gradient frame: Who We Are + Mission/Vision + What We Do */}
       <div
-        className="relative isolate mx-auto mt-10 w-[94%] md:mt-16 max-w-[1764px] rounded-[40px]"
+        className="relative isolate mx-auto mt-10 w-[94%] max-sm:mt-2 md:mt-16 max-w-[1764px] rounded-[40px]"
         style={{ background: frameBg }}
       >
         <section className="wrap sec about-who">
@@ -155,7 +155,7 @@ export default function About() {
           />
         </section>
 
-        <section className="wrap mt-12! md:mt-20! md:pb-[70px]!">
+        <section className="wrap mt-8! pb-8! md:mt-20! md:pb-[70px]!">
           <div className="grid gap-6 md:grid-cols-2 md:gap-10">
             {mv.map(([t, p]) => (
               <div className="card pad-outer h-full" key={t}>

@@ -71,7 +71,7 @@ export default function Awards() {
       {/* Vancouver */}
       <section
         id="vancouver"
-        className="relative mt-16 py-16 lg:py-24"
+        className="relative mt-16 py-16 lg:py-24 max-sm:mt-7 max-sm:mb-8"
         style={{
           background:
             "linear-gradient(180deg, transparent 0%, rgba(69, 22, 187, 0.42) 40%, rgba(69, 22, 187, 0.3) 70%, #040404 100%)",

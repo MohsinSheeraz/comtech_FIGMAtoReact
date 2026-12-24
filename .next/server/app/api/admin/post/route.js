@@ -1,0 +1,11 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/admin/post/route.js")
+R.c("server/chunks/node_modules_@vercel_oidc_dist_0ae_26c._.js")
+R.c("server/chunks/_1rp85d2._.js")
+R.c("server/chunks/[root-of-the-server]__0fsvv4t._.js")
+R.c("server/chunks/[root-of-the-server]__0l3yhx4._.js")
+R.c("server/chunks/[root-of-the-server]__1uu1-cg._.js")
+R.c("server/chunks/[root-of-the-server]__0hblkhc._.js")
+R.c("server/chunks/_1lf10no._.js")
+R.c("server/chunks/_next-internal_server_app_api_admin_post_route_actions_05q7soy.js")
+R.m(5)
+module.exports=R.m(5).exports

@@ -1,0 +1,16 @@
+{
+  "node": {
+    "789a6a2cd56b10aaa80c15d47b9a425aebeb78461c": {
+      "workers": {
+        "app/admin/seo/page": {
+          "moduleId": 59677,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "saveSeo",
+      "filename": "app/admin/seo/actions.ts"
+    }
+  },
+  "edge": {}
+}

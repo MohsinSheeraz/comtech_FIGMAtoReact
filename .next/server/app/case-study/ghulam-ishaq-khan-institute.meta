@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-study/layout,_N_T_/case-study/ghulam-ishaq-khan-institute/layout,_N_T_/case-study/ghulam-ishaq-khan-institute/page,_N_T_/case-study/ghulam-ishaq-khan-institute"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/case-study/ghulam-ishaq-khan-institute/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/2b931629c24ba8b60ce742d3bb16bdc2f8afef54017c77b2d6f0bb8ae22f9913/$/case-study/ghulam-ishaq-khan-institute",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/case-study/ghulam-ishaq-khan-institute/page"
+    },
+    "isFallback": false
+  }
+}

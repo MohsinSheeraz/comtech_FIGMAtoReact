@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+3:I[97367,["/_next/static/chunks/0h2qsuyze9ds1.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/_next/static/chunks/0h2qsuyze9ds1.js"],"ViewportBoundary"]
+9:I[97367,["/_next/static/chunks/0h2qsuyze9ds1.js"],"MetadataBoundary"]
+a:I[27201,["/_next/static/chunks/0h2qsuyze9ds1.js"],"IconMark"]
+c:I[39756,["/_next/static/chunks/0h2qsuyze9ds1.js"],"default"]
+d:I[37457,["/_next/static/chunks/0h2qsuyze9ds1.js"],"default"]
+7:X
+f:X
+f:C
+0:{"buildId":"LZbalaRKvPvTtuOOCnUaT","data":[{"rsc":["$","$1","c",{"children":["$L2",null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#040404"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Comtech Associates | IT Solutions Provider in Pakistan"}],["$","meta","1",{"name":"description","content":"Comtech Associates delivers Cisco networking, cybersecurity, data center, and managed IT services across Pakistan, with 1000+ projects delivered."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"property":"og:title","content":"Comtech Associates | IT Solutions Provider in Pakistan"}],["$","meta","5",{"property":"og:description","content":"Comtech Associates delivers Cisco networking, cybersecurity, data center, and managed IT services across Pakistan, with 1000+ projects delivered."}],["$","meta","6",{"property":"og:url","content":"https://comtech.net.pk"}],["$","meta","7",{"property":"og:image","content":"https://comtech-phi.vercel.app/opengraph-image"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Comtech Associates IT solutions across Pakistan"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Comtech Associates | IT Solutions Provider in Pakistan"}],["$","meta","14",{"name":"twitter:description","content":"Comtech Associates delivers Cisco networking, cybersecurity, data center, and managed IT services across Pakistan, with 1000+ projects delivered."}],["$","meta","15",{"name":"twitter:image","content":"https://comtech-phi.vercel.app/opengraph-image"}],["$","link","16",{"rel":"icon","href":"/icon.png?icon.2suah47isdyg1.png","sizes":"256x256","type":"image/png"}],["$","link","17",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0a2jyk21_0md6.png","sizes":"180x180","type":"image/png"}],["$","$La","18",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@b","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@e","staleTime":"$7","varyParams":"$f"},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@10","staleTime":"$7","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@11","rootVaryParams":null,"needsRuntimeRequest":"$@12"}
+2:E{"digest":"NEXT_HTTP_ERROR_FALLBACK;404"}
+5:null
+12:true
+7:300
+7:C
+11:0
+b:"$undefined"
+e:"$undefined"
+10:"$undefined"
+6:"$undefined"

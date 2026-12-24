@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-study/layout,_N_T_/case-study/karwan-e-hayat/layout,_N_T_/case-study/karwan-e-hayat/page,_N_T_/case-study/karwan-e-hayat"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/case-study/karwan-e-hayat/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/7348dd1d907994cf376e66981ea2b04a2332ae8fa5f1f1bf8fd933274744f218/$/case-study/karwan-e-hayat",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/case-study/karwan-e-hayat/page"
+    },
+    "isFallback": false
+  }
+}

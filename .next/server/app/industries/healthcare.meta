@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/industries/layout,_N_T_/industries/healthcare/layout,_N_T_/industries/healthcare/page,_N_T_/industries/healthcare"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/industries/healthcare/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/f8d7725117e49a49fb7006d68efe19bdef6705fc2ed30a7d4b13b238f386ed2e/$/industries/healthcare",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/industries/healthcare/page"
+    },
+    "isFallback": false
+  }
+}

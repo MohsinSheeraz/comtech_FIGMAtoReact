@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-study/layout,_N_T_/case-study/nts/layout,_N_T_/case-study/nts/page,_N_T_/case-study/nts"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/case-study/nts/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/a4ddf8ff7bf085ac8866d5cb17534eed24fe333c4205812ff8e7c9b14e4e8441/$/case-study/nts",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/case-study/nts/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "status": 404,
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-study/layout,_N_T_/case-study/bankislami/layout,_N_T_/case-study/bankislami/page,_N_T_/case-study/bankislami"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/case-study/bankislami/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ac5bc4d8c13ef752217638841fb8a8d8aeb504e54abf7f7b46ce0ba3bc34d03f/$/case-study/bankislami",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/case-study/bankislami/page"
+    },
+    "isFallback": false
+  }
+}

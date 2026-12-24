@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/industries/layout,_N_T_/industries/[industry]/layout,_N_T_/industries/[industry]/page,_N_T_/industries/telecom"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/industries/$d$industry/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/f28423a41566f3d76745ac3e9d81cb43b2ee9ca265411908fb1a7a87ec9dd66c/$/industries/telecom",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/industries/[industry]/page"
+    },
+    "isFallback": false
+  }
+}

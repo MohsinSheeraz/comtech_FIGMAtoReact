@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/events/layout,_N_T_/events/bankers-premier-league-2026/layout,_N_T_/events/bankers-premier-league-2026/page,_N_T_/events/bankers-premier-league-2026"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/events/bankers-premier-league-2026/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/b8db39012c60a32e60d6fffb8b34d36b312833f8dab1cde310661d6f8509a7d9/$/events/bankers-premier-league-2026",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/events/bankers-premier-league-2026/page"
+    },
+    "isFallback": false
+  }
+}

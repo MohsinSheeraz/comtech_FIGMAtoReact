@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/event/layout,_N_T_/event/itcn-asia-2026/layout,_N_T_/event/itcn-asia-2026/page,_N_T_/event/itcn-asia-2026"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/event/itcn-asia-2026/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/2cf8fa54d9c487e20b7f2a54b957a6eea5024537b651385c5e255c655062a0fc/$/event/itcn-asia-2026",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/event/itcn-asia-2026/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/industries/layout,_N_T_/industries/government-public-sector/layout,_N_T_/industries/government-public-sector/page,_N_T_/industries/government-public-sector"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/industries/government-public-sector/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/bbb179fe3c38d1cb9326b97b1aa4f0432af09576e3e207058df5fff1cd9af105/$/industries/government-public-sector",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/industries/government-public-sector/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/comtech_staging/app
+    - /bin/mkdir -p $DEPLOYPATH/tmp
+    - /bin/rm -rf $DEPLOYPATH/.next $DEPLOYPATH/node_modules
+    - /bin/cp -R server.js package.json node_modules .next public $DEPLOYPATH/
+    - /bin/touch $DEPLOYPATH/tmp/restart.txt

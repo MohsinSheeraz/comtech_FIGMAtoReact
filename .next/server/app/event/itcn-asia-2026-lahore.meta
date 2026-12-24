@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/event/layout,_N_T_/event/itcn-asia-2026-lahore/layout,_N_T_/event/itcn-asia-2026-lahore/page,_N_T_/event/itcn-asia-2026-lahore"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/event/itcn-asia-2026-lahore/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/d293245894ab01ef9c38b6b50ecd138693b7e670d783eee9cc899336b0732a29/$/event/itcn-asia-2026-lahore",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/event/itcn-asia-2026-lahore/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "status": 404,
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-study/layout,_N_T_/case-study/indus-hospital/layout,_N_T_/case-study/indus-hospital/page,_N_T_/case-study/indus-hospital"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/case-study/indus-hospital/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/7ef463781385e47bfbb00a80195e4c31e39135062222faedf9ea7f973e26c9c4/$/case-study/indus-hospital",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/case-study/indus-hospital/page"
+    },
+    "isFallback": false
+  }
+}

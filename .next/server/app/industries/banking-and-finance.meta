@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/industries/layout,_N_T_/industries/banking-and-finance/layout,_N_T_/industries/banking-and-finance/page,_N_T_/industries/banking-and-finance"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/industries/banking-and-finance/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/f596925f8b80bf490c559362f3993b3c83c195c133bf9823896072484cc92664/$/industries/banking-and-finance",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/industries/banking-and-finance/page"
+    },
+    "isFallback": false
+  }
+}

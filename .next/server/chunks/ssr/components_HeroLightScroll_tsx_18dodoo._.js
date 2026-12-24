@@ -1,0 +1,3 @@
+module.exports=[9688,a=>{"use strict";var b=a.i(72131);a.s(["HeroLightScroll",0,function(){return(0,b.useEffect)(()=>{if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;let a=document.querySelector(".page-glows .hl");if(!a)return;let b=0,c=NaN,d=()=>{b=0;let d=Math.round(-(.16*window.scrollY));d!==c&&(c=d,a.style.setProperty("--hl-py",`${d}px`))},e=()=>{b||(b=requestAnimationFrame(d))};return d(),window.addEventListener("scroll",e,{passive:!0}),()=>{window.removeEventListener("scroll",e),cancelAnimationFrame(b)}},[]),null}])}];
+
+//# sourceMappingURL=components_HeroLightScroll_tsx_18dodoo._.js.map

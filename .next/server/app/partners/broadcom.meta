@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/partners/layout,_N_T_/partners/broadcom/layout,_N_T_/partners/broadcom/page,_N_T_/partners/broadcom"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/partners/broadcom/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/8379fa5fcf9c43447528626d91cba80dce25620a166f1bcd23fbc74a7552f640/$/partners/broadcom",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/partners/broadcom/page"
+    },
+    "isFallback": false
+  }
+}

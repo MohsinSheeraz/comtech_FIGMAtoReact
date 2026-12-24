@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/events/layout,_N_T_/events/cisco-ingram-micro-partner-awards-2026/layout,_N_T_/events/cisco-ingram-micro-partner-awards-2026/page,_N_T_/events/cisco-ingram-micro-partner-awards-2026"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/events/cisco-ingram-micro-partner-awards-2026/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/23d3dcc4bfee4456bd736a5b0d7dc3d5d06de3f8a1b6bc9da70b1ea073652d10/$/events/cisco-ingram-micro-partner-awards-2026",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/events/cisco-ingram-micro-partner-awards-2026/page"
+    },
+    "isFallback": false
+  }
+}

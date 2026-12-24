@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/events/layout,_N_T_/events/cisco-connect-2025-dubai/layout,_N_T_/events/cisco-connect-2025-dubai/page,_N_T_/events/cisco-connect-2025-dubai"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/events/cisco-connect-2025-dubai/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/65eacf0dd932f800854d7b21091eff03231e6f4a6a51b303608e1a27a8935917/$/events/cisco-connect-2025-dubai",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/events/cisco-connect-2025-dubai/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/partners/layout,_N_T_/partners/tp-link/layout,_N_T_/partners/tp-link/page,_N_T_/partners/tp-link"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/partners/tp-link/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/3f1bfd35dc58dee5d0acb2a447e41115903761bb14b7100e6174db47017946e1/$/partners/tp-link",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/partners/tp-link/page"
+    },
+    "isFallback": false
+  }
+}

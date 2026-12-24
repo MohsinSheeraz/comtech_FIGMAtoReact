@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-study/layout,_N_T_/case-study/mari-petroleum/layout,_N_T_/case-study/mari-petroleum/page,_N_T_/case-study/mari-petroleum"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/case-study/mari-petroleum/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/66060f4ba91eca28954ec3565a58735a48acf76d7100b81aed4ee545d71c10f9/$/case-study/mari-petroleum",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/case-study/mari-petroleum/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "app": {
+    "[project]/app/_not-found/page": [],
+    "[project]/app/about-us/page": [],
+    "[project]/app/admin/edit/[slug]/page": [],
+    "[project]/app/admin/login/page": [],
+    "[project]/app/admin/new/page": [],
+    "[project]/app/admin/page": [],
+    "[project]/app/admin/seo/page": [],
+    "[project]/app/awards/page": [],
+    "[project]/app/blog/[slug]/page": [],
+    "[project]/app/blog/page": [],
+    "[project]/app/careers/page": [],
+    "[project]/app/case-study/bankislami/page": [],
+    "[project]/app/case-study/ghulam-ishaq-khan-institute/page": [],
+    "[project]/app/case-study/indus-hospital/page": [],
+    "[project]/app/case-study/iqra-university/page": [],
+    "[project]/app/case-study/karwan-e-hayat/page": [],
+    "[project]/app/case-study/mari-petroleum/page": [],
+    "[project]/app/case-study/nts/page": [],
+    "[project]/app/case-study/page": [],
+    "[project]/app/case-study/samba-bank/page": [],
+    "[project]/app/contact-us/page": [],
+    "[project]/app/event/7th-annual-general-meeting-2025/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/event/bankers-premier-league-2026/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/event/cisco-connect-2025-dubai/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/event/cisco-ingram-micro-partner-awards-2026/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/event/cisco-partner-summit-2026-canada/page": [],
+    "[project]/app/event/cisco-partner-summit-2026/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/event/gitex-global-2026/page": [],
+    "[project]/app/event/itcn-asia-2026-lahore/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/event/itcn-asia-2026/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/event/page": [],
+    "[project]/app/events/7th-annual-general-meeting-2025/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/events/bankers-premier-league-2026/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/events/cisco-connect-2025-dubai/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/events/cisco-ingram-micro-partner-awards-2026/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/events/cisco-partner-summit-2026-canada/page": [],
+    "[project]/app/events/cisco-partner-summit-2026/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/events/gitex-global-2026/page": [],
+    "[project]/app/events/itcn-asia-2026-lahore/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/events/itcn-asia-2026/page": [
+      "static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2"
+    ],
+    "[project]/app/events/page": [],
+    "[project]/app/industries/[industry]/page": [],
+    "[project]/app/industries/banking-and-finance/page": [],
+    "[project]/app/industries/education/page": [],
+    "[project]/app/industries/enterprise/page": [],
+    "[project]/app/industries/government-public-sector/page": [],
+    "[project]/app/industries/healthcare/page": [],
+    "[project]/app/industries/page": [],
+    "[project]/app/industries/telecommunication/page": [],
+    "[project]/app/leadership/page": [],
+    "[project]/app/page": [],
+    "[project]/app/partners/[partner]/page": [],
+    "[project]/app/partners/avaya/page": [],
+    "[project]/app/partners/broadcom/page": [],
+    "[project]/app/partners/cisco/page": [],
+    "[project]/app/partners/d-link/page": [],
+    "[project]/app/partners/dell/page": [],
+    "[project]/app/partners/fortinet/page": [],
+    "[project]/app/partners/grandstream/page": [],
+    "[project]/app/partners/h3c/page": [],
+    "[project]/app/partners/hp-poly/page": [],
+    "[project]/app/partners/hpe/page": [],
+    "[project]/app/partners/huawei/page": [],
+    "[project]/app/partners/kaspersky/page": [],
+    "[project]/app/partners/page": [],
+    "[project]/app/partners/sangfor/page": [],
+    "[project]/app/partners/tp-link/page": [],
+    "[project]/app/partners/ubiquiti/page": [],
+    "[project]/app/privacy-policy/page": [],
+    "[project]/app/services/[service]/page": [],
+    "[project]/app/services/networking-it-infrastructure/page": [],
+    "[project]/app/services/page": [],
+    "[project]/app/services/unified-communications/page": [],
+    "[project]/app/terms-and-conditions/page": []
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

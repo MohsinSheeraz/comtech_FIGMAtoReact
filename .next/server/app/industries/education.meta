@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/industries/layout,_N_T_/industries/education/layout,_N_T_/industries/education/page,_N_T_/industries/education"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/industries/education/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9426ca036e768f3514fb789011bbcebc3ec5b2c0eb1a15570c1b618e8c5b9267/$/industries/education",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/industries/education/page"
+    },
+    "isFallback": false
+  }
+}

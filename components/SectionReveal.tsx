@@ -32,6 +32,8 @@ function cardsOf(section: HTMLElement): HTMLElement[] {
   for (const grid of Array.from(section.querySelectorAll<HTMLElement>(".grid"))) {
     if (grid.hasAttribute("data-sr-skip")) continue; // e.g. stacked slides that manage their own opacity
     const kids = Array.from(grid.children).filter((c): c is HTMLElement => c instanceof HTMLElement);
+    // stacked panels (all in one grid cell, cross-fading) are not cards: revealing them would show every panel at once
+    if (kids.length >= 2 && kids[0].offsetTop === kids[1].offsetTop && kids[0].offsetLeft === kids[1].offsetLeft) continue;
     if (kids.length >= 3) return kids;
   }
   return [];

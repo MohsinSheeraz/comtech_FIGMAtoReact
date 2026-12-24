@@ -201,6 +201,7 @@ export function WhyCisco({
               <div
                 aria-live="polite"
                 className="relative grid rounded-[27px] px-10 py-9"
+                data-sr-skip=""
                 style={{
                   background: "linear-gradient(180deg,#140b2a 0%,#0a0910 100%)",
                 }}
@@ -228,7 +229,7 @@ export function WhyCisco({
             </div>
 
             <Image
-              src="/images/CiscoPartner_Booth_v2.png"
+              src="/images/CiscoPartner_Booth_v7.png"
               alt="Comtech Associates and Cisco partner exhibition booth"
               width={926}
               height={436}

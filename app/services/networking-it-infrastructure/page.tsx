@@ -278,8 +278,8 @@ export default function Networking() {
           <Feature
             title="Built for Environments Where Downtime Is Not an Option"
             flip
-            image="/images/networkingservicepageSection2_Revamp.png"
-            imageAlt="Two professionals reviewing a tablet outside an office building"
+            image="/images/BuiltForEnvironmentsection_Image.png"
+            imageAlt="Rows of server racks in a brightly lit data center"
           >
             <p>
               Hospital networks where a dropped connection can delay patient
@@ -290,8 +290,8 @@ export default function Networking() {
 
           <Feature
             title="Results You Can Verify"
-            image="/images/networkingservicepageSection3_Revamp.png"
-            imageAlt="An hourglass beside a laptop during a work discussion"
+            image="/images/resultsyoucanverifyImage.jpeg"
+            imageAlt="A network operations desk with live monitoring dashboards"
           >
             <p>
               Comtech Associates deployed Fortinet Secure SD-WAN for Karakoram

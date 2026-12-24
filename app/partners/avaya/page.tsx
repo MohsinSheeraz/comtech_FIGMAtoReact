@@ -46,7 +46,7 @@ const data: PartnerDetailData = {
   audience: {
     title: "Organizations that live on the phone",
     image: {
-      src: "/images/Avaya_Booth_v2.png",
+      src: "/images/Avaya_Booth_v7.png",
       alt: "Comtech Associates and Avaya exhibition booth",
     },
     sub: "Four places where Avaya earns its keep.",

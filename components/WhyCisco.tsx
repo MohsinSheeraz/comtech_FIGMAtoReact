@@ -229,10 +229,10 @@ export function WhyCisco({
             </div>
 
             <Image
-              src="/images/CiscoPartner_Booth_v7.png"
-              alt="Comtech Associates and Cisco partner exhibition booth"
-              width={926}
-              height={436}
+              src="/images/ciscoPartnerBooth_SectionImage.jpeg"
+              alt="The Comtech Associates team at the Cisco stand at ITCN Asia"
+              width={1599}
+              height={899}
               sizes="(min-width: 1024px) 55vw, 100vw"
               style={
                 pinned

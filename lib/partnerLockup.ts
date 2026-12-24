@@ -49,7 +49,7 @@ export const LOCKUP_PARTNERS: Record<string, LockupPartner> = {
 /* Original, full-colour brand logos for the partner hero card. They sit on a white plate, so
    each brand shows in its official colours (no white/mono versions here). */
 export const OFFICIAL_LOGOS: Record<string, string> = {
-  cisco: "/images/CiscoTransparentBG.png",
+  cisco: "/images/CiscoPartnerOriginalLogo_Light.png", // official Cisco Partner badge on its own white square (CiscoPartnerLogo_OnDark.png = white-text version, kept for dark spots)
   huawei: "/images/partner-logos/huawei-official.png",
   hpe: "/images/partner-logos/hpe-wordmark.svg",
   h3c: "/images/partner-logos/h3c-official.png",

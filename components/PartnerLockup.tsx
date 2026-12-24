@@ -94,7 +94,7 @@ export function PartnerLockup({
       onPointerMove={onMove}
       onPointerLeave={onLeave}
       style={reduce ? undefined : { rotateX, rotateY, transformPerspective: 1000 }}
-      className={`lk ${float ? "lk--float" : ""} gborder-new ${className}`}
+      className={`lk ${float ? "lk--float" : ""} ${partner.name === "Cisco" ? "lk--big" : ""} gborder-new ${className}`}
     >
       <div className="lk-bg" aria-hidden>
         <span className="lk-glow" />
@@ -154,7 +154,7 @@ export function PartnerLockup({
 
       <motion.div variants={side(1)} className="lk-logo lk-logo-r">
         {(partner.src || partner.logoText) && (
-          <span className="lk-logo-plate lk-logo-plate--brand">
+          <span className={`lk-logo-plate${partner.name === "Cisco" ? "" : " lk-logo-plate--brand"}`}>
             {partner.name === "Sangfor" ? (
               <span className="lk-sangfor-lockup">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -169,7 +169,9 @@ export function PartnerLockup({
                 style={
                   partner.name === "Ubiquiti"
                     ? { transform: "scale(1.15)" }
-                    : undefined
+                    : partner.name === "Cisco"
+                      ? { width: "auto", borderRadius: "10%" } // white Cisco Partner badge: keep it square with soft corners
+                      : undefined
                 }
               />
             ) : (

@@ -121,6 +121,11 @@
   background: transparent;
   padding: 2.2cqw;
 }
+/* Cisco card: bigger Comtech seal and Cisco Partner badge (hero + FAQ panel) */
+.lk--big .lk-logo { width: 36cqw; }
+.lk--big .lk-logo img { max-height: 22cqw; }
+.lk--big .lk-logo-r .lk-logo-plate { aspect-ratio: auto; padding: 0; }
+
 /* white plate so the partner logo shows in its official brand colours */
 .lk-logo-plate--brand {
   background: #fff;

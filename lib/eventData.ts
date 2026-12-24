@@ -40,7 +40,7 @@ export const events = [
   //   location: "Vancouver, Canada",
   //   excerpt:
   //     "Farooq Zaheer, CEO of Comtech Associates, joined Cisco’s global partner community in Vancouver and was available for interviews before, during and after the summit.",
-  //   image: "/images/CiscoPartner_Booth_v7.webp",
+  //   image: "/images/CiscoPartner_Booth_v9.webp",
   //   imageAlt: "Comtech Associates and Cisco booth",
   //   pageHref: "/events/cisco-partner-summit-2026-canada",
   // },

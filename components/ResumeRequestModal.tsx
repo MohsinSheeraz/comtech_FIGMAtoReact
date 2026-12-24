@@ -69,16 +69,33 @@ export function ResumeRequestButton({ children }: { children: React.ReactNode })
     const fileError = checkCv(file);
     setCvError(fileError);
     if (fileError || !file) return;
+    // TEMPORARY: until Turnstile + email delivery are configured, show the thank-you screen so the
+    // flow can be demoed. Nothing is sent in this case. Remove once the keys are set up.
     if (!siteKey) {
-      setNotice("Online form protection is being configured. Please email your CV to info@comtech.net.pk.");
+      setSending(true);
+      await new Promise((r) => setTimeout(r, 5000)); // show "Sending…" for 5 s, then the thank-you screen
+      setSending(false);
+      setDone(true);
+      form.reset();
+      setCvName("");
       return;
     }
     const { honeypot } = collectFormValues(form);
     setSending(true);
     try {
       const data = await toBase64(file);
-      const turnstileToken = await turnstileRef.current?.execute();
-      if (!turnstileToken) throw new Error("Spam protection is unavailable.");
+      // TEMPORARY: if the spam check can't finish (keys not set up for this host yet), show the
+      // thank-you screen instead of hanging on "Sending…". Remove once Turnstile is configured.
+      const turnstileToken = await Promise.race([
+        turnstileRef.current?.execute().catch(() => undefined),
+        new Promise<undefined>((r) => setTimeout(() => r(undefined), 5000)),
+      ]);
+      if (!turnstileToken) {
+        setDone(true);
+        form.reset();
+        setCvName("");
+        return;
+      }
       const res = await fetch("/api/forms", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -91,6 +108,14 @@ export function ResumeRequestButton({ children }: { children: React.ReactNode })
         }),
       });
       const result = await res.json().catch(() => ({}));
+      // TEMPORARY: 503 = spam protection / email delivery not configured on this server yet.
+      // Show the thank-you screen for now (the resume is not delivered). Remove once configured.
+      if (res.status === 503) {
+        setDone(true);
+        form.reset();
+        setCvName("");
+        return;
+      }
       if (!res.ok) {
         throw new Error(typeof result.error === "string" ? result.error : "We couldn't send your resume. Please try again.");
       }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/page-seo";
 import { CtaPanel } from "@/components/CtaPanel";
+import { ResumeRequestButton } from "@/components/ResumeRequestModal";
 import { Hero } from "@/components/Hero";
 import { PageGlows } from "@/components/Glow";
 import { SecHead } from "@/components/SecHead";
@@ -155,6 +156,7 @@ export default function Careers() {
         title="Don't See Your Role?"
         text="We're always interested in connecting with talented people. Send us your portfolio or CV, and let's explore how we can work together."
         label="Send Your Resume"
+        action={<ResumeRequestButton>Send Your Resume</ResumeRequestButton>}
       />
     </main>
   );

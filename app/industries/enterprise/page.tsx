@@ -88,7 +88,7 @@ const why = [
   },
   {
     title: "Multi-Vendor Expertise",
-    text: "15 technology partners, with platforms chosen to fit each requirement.",
+    text: "15+ technology partners, with platforms chosen to fit each requirement.",
   },
   {
     title: "Support After Go-Live",

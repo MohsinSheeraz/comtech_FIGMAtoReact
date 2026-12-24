@@ -35,11 +35,11 @@ export const gitexAbout = {
 export const gitexCompany = {
   eyebrow: "ABOUT COMTECH ASSOCIATES",
   title: ["Enterprise Infrastructure, Delivered", "and Supported"],
-  text: "For more than a decade, Comtech Associates has designed, deployed and supported the networking, security and data center infrastructure that banks, hospitals, telecom operators and large enterprises depend on. We are a Cisco partner across Networking, Security, Services, and Cloud and AI Infrastructure, and work with 15 technology partners.",
+  text: "For more than a decade, Comtech Associates has designed, deployed and supported the networking, security and data center infrastructure that banks, hospitals, telecom operators and large enterprises depend on. We are a Cisco partner across Networking, Security, Services, and Cloud and AI Infrastructure, and work with 15+ technology partners.",
   stats: [
     { value: "10+", label: "years in operation", tone: "blue" },
     { value: "1000+", label: "projects delivered", tone: "orange" },
-    { value: "15", label: "technology partners", tone: "blue" },
+    { value: "15+", label: "technology partners", tone: "blue" },
     { value: "5", label: "Cisco awards in 2026", tone: "orange" },
   ] as const,
   approach: "Our approach: listen before recommending, understand before proposing,",

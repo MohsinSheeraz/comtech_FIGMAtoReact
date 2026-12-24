@@ -251,7 +251,7 @@ export default function Services() {
               Built on enterprise-grade technology
             </h2>
             <p className="text-[18px]! leading-[31px]! font-normal! tracking-tighter!">
-              Comtech Associates works with 15 leading technology partners, including Cisco, Fortinet, Huawei, HPE, H3C, Dell Technologies, Broadcom / VMware, Kaspersky, Sangfor, Avaya, Poly, Grandstream, D-Link, TP-Link and Ubiquiti. Each service page lists the platforms it is built on.
+              Comtech Associates works with 15+ leading technology partners, including Cisco, Fortinet, Huawei, HPE, H3C, Dell Technologies, Broadcom / VMware, Kaspersky, Sangfor, Avaya, Poly, Grandstream, D-Link, TP-Link and Ubiquiti. Each service page lists the platforms it is built on.
             </p>
             <div className="mt-auto">
               <Btn href="/partners">View Partner Solutions</Btn>

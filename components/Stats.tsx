@@ -5,7 +5,7 @@ type Stat = [string, string];
 const DEFAULT_STATS: Stat[] = [
   ["10+ Years", "In Operation"],
   ["1000+", "Projects Delivered"],
-  ["15", "Technology Partners"],
+  ["15+", "Technology Partners"],
   ["24/7", "Security Operations Support"],
 ];
 

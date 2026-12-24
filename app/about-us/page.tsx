@@ -108,7 +108,7 @@ export default function About() {
           items={[
             ["10+", "years in operation"],
             ["1000+", "projects delivered"],
-            ["15", "technology partners"],
+            ["15+", "technology partners"],
             ["24/7", "security operations support"],
           ]}
         />
@@ -131,7 +131,7 @@ export default function About() {
               infrastructure that banks, hospitals, telecom operators and large
               enterprises run on. We are a Cisco partner across Networking,
               Security, Services, and Cloud and AI Infrastructure, and work with
-              15 technology partners in total.
+              15+ technology partners.
               <br />
               <br />
               We deliver cybersecurity, networking, data center, and managed IT

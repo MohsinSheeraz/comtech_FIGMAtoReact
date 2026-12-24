@@ -9,7 +9,7 @@ export const hero = {
       as a Cisco
     </>
   ),
-  text: "15 certified technology partnerships, one accountable team designing, deploying and supporting all of it.",
+  text: "15+ certified technology partnerships, one accountable team designing, deploying and supporting all of it.",
   primaryCta: { label: "Talk to Our Solutions Team", href: "/contact-us" },
   secondaryCta: { label: "Explore our Services", href: "/services" },
 };

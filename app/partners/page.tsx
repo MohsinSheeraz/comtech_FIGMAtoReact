@@ -62,7 +62,7 @@ const status = {
   title: "Partnership Highlights",
   sub: "",
   stats: [
-    { big: "15", small: "technology partners" },
+    { big: "15+", small: "technology partners" },
     { big: "4", small: "Cisco partner categories" },
     { big: "10+", small: "years in operation" },
   ],
@@ -78,7 +78,7 @@ export default function Partners() {
         title={<>Meet Our Technology Partners</>}
         text={
           <>
-            Comtech Associates works with 15 leading global technology
+            Comtech Associates works with 15+ leading global technology
             providers, with one team designing, deploying and supporting the
             combined solution.
           </>

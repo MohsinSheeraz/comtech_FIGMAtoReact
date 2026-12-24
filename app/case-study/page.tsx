@@ -56,7 +56,7 @@ export default function CaseStudies() {
         interactive
         items={[
           ["1000+", "Projects Delivered"],
-          ["15", "Technology Partners"],
+          ["15+", "Technology Partners"],
           ["6", "Sectors Served"],
         ]}
       />

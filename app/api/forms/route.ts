@@ -10,7 +10,33 @@ type EmailSubmission = {
   subject: string;
   replyTo: string;
   text: string;
+  attachments?: { filename: string; content: string }[];
 };
+
+/* Careers CV upload: PDF or Word, up to 5 MB. It travels base64-encoded inside the JSON body,
+   so only this form type gets the larger body limit; every other form keeps 16 KB. */
+const CV_MAX_BYTES = 5 * 1024 * 1024;
+const CV_TYPES: Record<string, string> = {
+  pdf: "application/pdf",
+  doc: "application/msword",
+  docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+};
+const CAREER_BODY_LIMIT = Math.ceil((CV_MAX_BYTES * 4) / 3) + 32_768;
+
+function readCv(value: unknown): { filename: string; content: string } | null {
+  if (!isRecord(value)) return null;
+  const { name, type, data } = value;
+  if (typeof name !== "string" || typeof type !== "string" || typeof data !== "string") return null;
+  const ext = name.split(".").pop()?.toLowerCase() ?? "";
+  if (!(ext in CV_TYPES) || name.length > 180) return null;
+  if (type && type !== CV_TYPES[ext]) return null;
+  if (!/^[A-Za-z0-9+/]+={0,2}$/.test(data)) return null;
+  const bytes = Math.floor((data.length * 3) / 4);
+  if (bytes === 0 || bytes > CV_MAX_BYTES) return null;
+  // keep the original extension, drop anything odd from the file name
+  const safe = name.replace(/[^\w.\- ]+/g, "_").slice(0, 120);
+  return { filename: safe, content: data };
+}
 
 const fail = (error: string, status = 400, headers?: HeadersInit) =>
   NextResponse.json({ ok: false, error }, { status, headers });
@@ -198,6 +224,19 @@ function parseSubmission(
     };
   }
 
+  if (kind === "career_application") {
+    // the Careers pop-up sends only the resume file (attached below), no text fields
+    return {
+      subject: "New resume submitted from the Careers page",
+      replyTo: "",
+      text: [
+        "A visitor uploaded their resume from the Careers page (\"Send Your Resume\").",
+        "",
+        "The resume is attached.",
+      ].join("\n"),
+    };
+  }
+
   return null;
 }
 
@@ -217,7 +256,8 @@ export async function POST(request: Request) {
   }
 
   const rawBody = await request.text();
-  if (new TextEncoder().encode(rawBody).length > 16_384) {
+  const bodyBytes = new TextEncoder().encode(rawBody).length;
+  if (bodyBytes > CAREER_BODY_LIMIT) {
     return fail("The form submission is too large.", 413);
   }
 
@@ -236,9 +276,14 @@ export async function POST(request: Request) {
     kind !== "contact" &&
     kind !== "event_booking" &&
     kind !== "event_registration" &&
-    kind !== "solutions_request"
+    kind !== "solutions_request" &&
+    kind !== "career_application"
   ) {
     return fail("The form type is not supported.");
+  }
+  // only the careers form carries a file; everything else keeps the small limit
+  if (kind !== "career_application" && bodyBytes > 16_384) {
+    return fail("The form submission is too large.", 413);
   }
 
   if (typeof body.honeypot !== "string" || body.honeypot.trim()) {
@@ -247,6 +292,11 @@ export async function POST(request: Request) {
 
   const submission = parseSubmission(kind, body.fields);
   if (!submission) return fail("Please check the form details and try again.");
+  if (kind === "career_application") {
+    const cv = readCv(body.cv);
+    if (!cv) return fail("Please upload your resume as a PDF or Word file (up to 5 MB).");
+    submission.attachments = [cv];
+  }
   if (
     typeof body.turnstileToken !== "string" ||
     body.turnstileToken.length > 2048 ||
@@ -335,8 +385,9 @@ export async function POST(request: Request) {
         ...(submission.replyTo ? { reply_to: submission.replyTo } : {}),
         subject: submission.subject,
         text: submission.text,
+        ...(submission.attachments ? { attachments: submission.attachments } : {}),
       }),
-      signal: AbortSignal.timeout(10_000),
+      signal: AbortSignal.timeout(submission.attachments ? 30_000 : 10_000),
     });
   } catch (error) {
     console.error("Form email delivery request failed:", error);

@@ -236,7 +236,7 @@ const staticPages: SeoPage[] = [
     label: "Partners",
     title: "Technology Partners in Pakistan | Comtech Associates",
     description:
-      "Comtech Associates works with 15 leading technology partners across networking, cybersecurity, data center and communications.",
+      "Comtech Associates works with 15+ leading technology partners across networking, cybersecurity, data center and communications.",
   },
   {
     path: "/partners/avaya",

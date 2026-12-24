@@ -127,7 +127,7 @@ export const ucFaq = {
     ],
     [
       "Which vendors do you work with?",
-      "Cisco, Avaya, Poly and Grandstream, among our 15 technology partners.",
+      "Cisco, Avaya, Poly and Grandstream, among our 15+ technology partners.",
     ],
     [
       "Do you support what we already run?",

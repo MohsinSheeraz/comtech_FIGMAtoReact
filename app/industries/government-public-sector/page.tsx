@@ -71,7 +71,7 @@ const procurement = [
   },
   {
     title: "Technology partnerships",
-    text: "15 technology partners, including Fortinet, HPE, Dell and H3C.",
+    text: "15+ technology partners, including Fortinet, HPE, Dell and H3C.",
   },
   {
     title: "Documented delivery",
@@ -140,7 +140,7 @@ const faq: [string, string][] = [
   ],
   [
     "Is Comtech Associates a recognized technology partner?",
-    "Yes. Comtech Associates works with 15 technology partners, including Cisco, Huawei and Fortinet. See the Technology Partners page for each partnership.",
+    "Yes. Comtech Associates works with 15+ technology partners, including Cisco, Huawei and Fortinet. See the Technology Partners page for each partnership.",
   ],
 ];
 

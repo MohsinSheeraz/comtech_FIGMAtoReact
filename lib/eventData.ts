@@ -156,7 +156,7 @@ export const summit = {
     name: "Farooq Zaheer",
     role: "CEO, Comtech Associates",
     image: "/images/Muhammad_Farooq_Zaheer.webp",
-    text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15 technology partners. At the summit, he represented Comtech Associates in Cisco’s global partner community and took part in conversations about the direction of the partner ecosystem.",
+    text: "Farooq Zaheer leads Comtech Associates, a Pakistani IT solutions company delivering enterprise networking, cybersecurity, and data center infrastructure through a network of 15+ technology partners. At the summit, he represented Comtech Associates in Cisco’s global partner community and took part in conversations about the direction of the partner ecosystem.",
   },
 
   schedule: {

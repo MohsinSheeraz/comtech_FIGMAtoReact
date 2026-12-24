@@ -121,9 +121,13 @@
   background: transparent;
   padding: 2.2cqw;
 }
-/* Cisco card: bigger Comtech seal and Cisco Partner badge (hero + FAQ panel) */
-.lk--big .lk-logo { width: 36cqw; }
-.lk--big .lk-logo img { max-height: 22cqw; }
+/* Comtech seal: the larger size on every partner card (hero + FAQ panel) */
+.lk .lk-logo-l { width: 36cqw; }
+.lk .lk-logo-l img { max-height: 22cqw; }
+
+/* Cisco card only: the Cisco Partner badge is shown at the same larger size */
+.lk--big .lk-logo-r { width: 36cqw; }
+.lk--big .lk-logo-r img { max-height: 22cqw; }
 .lk--big .lk-logo-r .lk-logo-plate { aspect-ratio: auto; padding: 0; }
 
 /* white plate so the partner logo shows in its official brand colours */

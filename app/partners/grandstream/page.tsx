@@ -126,7 +126,7 @@ const data: PartnerDetailData = {
     sub: "Status and range.",
     stats: [
       { big: "Authorized", small: "Grandstream Partner" },
-      { big: "250+", small: "projects delivered" },
+      { big: "1000+", small: "projects delivered" },
       { big: "5", small: "Grandstream product categories we deliver" },
     ],
   },

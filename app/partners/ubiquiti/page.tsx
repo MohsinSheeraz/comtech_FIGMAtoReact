@@ -132,7 +132,7 @@ const data: PartnerDetailData = {
       { big: "Authorized", small: "Ubiquiti wireless networking partner" },
       { big: "10", small: "Ubiquiti product lines we deliver" },
       {
-        big: "250+",
+        big: "1000+",
         small: "projects delivered",
       },
     ],

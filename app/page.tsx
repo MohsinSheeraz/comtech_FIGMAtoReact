@@ -205,6 +205,12 @@ const homeServices = services.map((service) => ({
 // title: "\n" = line break, {curly braces} = purple highlight.
 const homeHeroSlides: HeroSlide[] = [
   {
+    title: "Pakistan’s Trusted\n{IT Solutions Provider}",
+    text: "For more than 10 years, Comtech Associates has designed, deployed and supported enterprise IT for banks, hospitals, universities, government and businesses across Pakistan. With 1,000+ projects delivered and 15 technology partners, one accountable team takes you from the first assessment to day-to-day support.",
+    secondary: "Explore Our Services",
+    secondaryHref: "/services",
+  },
+  {
     title: "Networking, Cybersecurity,\n{Cloud AI & Data Centers}",
     text: "Comtech Associates brings together leading technology partnerships, technical expertise and comprehensive IT capabilities to deliver integrated solutions for organizations worldwide. From consulting and procurement to implementation, integration and ongoing support, we help enterprises build secure, reliable and future-ready IT environments through one trusted partner.",
     secondary: "Meet Our Technology Partners",

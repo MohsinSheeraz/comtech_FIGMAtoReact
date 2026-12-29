@@ -156,9 +156,8 @@ function Marquee({ items }: { items: MoreProject[] }) {
   return (
     <div
       ref={ref}
-      className={`cs-marquee mt-4 select-none overflow-x-auto overflow-y-hidden pt-12 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden touch-pan-x ${
-        grabbing ? "cursor-grabbing" : "cursor-grab"
-      }`}
+      className={`cs-marquee mt-4 select-none overflow-x-auto overflow-y-hidden pt-12 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden touch-pan-x ${grabbing ? "cursor-grabbing" : "cursor-grab"
+        }`}
       role="region"
       aria-label="More client projects. Scroll or drag sideways to browse."
       onMouseEnter={() => (hovered.current = true)}
@@ -237,6 +236,7 @@ export function CaseStudyExplorer() {
 
   return (
     <>
+<<<<<<< Updated upstream
     <div
       className="relative isolate mx-auto mt-14 w-[94%] max-w-[1764px] rounded-[40px] pb-16 max-sm:mt-16 max-sm:mb-8 max-sm:pb-0"
       // fixed: the purple glow stays put while the cards scroll over it
@@ -245,12 +245,18 @@ export function CaseStudyExplorer() {
       <section
         id="featured-projects"
         className="wrap flex scroll-mt-28 flex-col items-start gap-10 pt-12 lg:flex-row lg:gap-12 lg:pt-20"
+=======
+      <div
+        className="relative isolate mx-auto mt-14 w-[94%] max-w-[1764px] rounded-[40px] pb-16"
+        // fixed: the purple glow stays put while the cards scroll over it
+        style={{ background: frameBg, backgroundAttachment: "fixed" }}
+>>>>>>> Stashed changes
       >
-        {/* controls: 35% on desktop. mt-9 lines it up with the first card (cards have pt-9 for the logo badge); top-32 is the gap it keeps from the top of the screen while scrolling */}
-        <aside
-          aria-label="Filter case studies"
-          className="w-full lg:sticky lg:top-32 lg:mt-9 lg:w-[35%] lg:shrink-0"
+        <section
+          id="featured-projects"
+          className="wrap flex scroll-mt-28 flex-col items-start gap-10 pt-12 lg:flex-row lg:gap-12 lg:pt-20"
         >
+<<<<<<< Updated upstream
           <div className="rounded-[28px] border border-white/10 bg-[#080808] p-6 sm:p-8">
             <h2 className="text-[26px] font-medium leading-[32px] tracking-tight text-white">
               Featured Projects
@@ -279,6 +285,40 @@ export function CaseStudyExplorer() {
             </div>
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-5">
               {/* <p
+=======
+          {/* controls: 35% on desktop. mt-9 lines it up with the first card (cards have pt-9 for the logo badge); top-32 is the gap it keeps from the top of the screen while scrolling */}
+          <aside
+            aria-label="Filter case studies"
+            className="w-full lg:sticky lg:top-32 lg:mt-9 lg:w-[35%] lg:shrink-0"
+          >
+            <div className="rounded-[28px] border border-white/10 bg-[#080808] p-6 sm:p-8">
+              <h2 className="text-[26px] font-medium leading-[32px] tracking-tight text-white">
+                Case Studies
+              </h2>
+              <p className="mt-2 text-[16px] leading-[24px] text-white/70">
+                Narrow the list by sector or by what we delivered.
+              </p>
+              <div className="mt-6 flex flex-col gap-5">
+                <FilterSelect
+                  id="cs-sector"
+                  label="Filter by Sector"
+                  allLabel="All Sectors"
+                  options={sectors}
+                  value={sector}
+                  onChange={setSector}
+                />
+                <FilterSelect
+                  id="cs-capability"
+                  label="Filter by Capability"
+                  allLabel="All Capabilities"
+                  options={capabilities}
+                  value={capability}
+                  onChange={setCapability}
+                />
+              </div>
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-5">
+                {/* <p
+>>>>>>> Stashed changes
                 className="text-[18px] font-medium tracking-tight text-white"
                 aria-live="polite"
               >
@@ -286,39 +326,39 @@ export function CaseStudyExplorer() {
                   ? `Showing ${total} of ${all} case studies`
                   : `Showing all ${all} case studies`}
               </p> */}
-              {filtering && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSector("");
-                    setCapability("");
-                  }}
-                  className="text-[16px] text-[#c4adff] underline-offset-4 transition-colors hover:text-white hover:underline"
-                >
-                  Clear filters
-                </button>
-              )}
+                {filtering && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSector("");
+                      setCapability("");
+                    }}
+                    className="text-[16px] text-[#c4adff] underline-offset-4 transition-colors hover:text-white hover:underline"
+                  >
+                    Clear filters
+                  </button>
+                )}
+              </div>
             </div>
-          </div>
-        </aside>
+          </aside>
 
-        {/* cards: 65%, one per row. gap-y > 36px so the logo badges clear the card above */}
-        <div className="flex w-full min-w-0 flex-col gap-y-16 pt-9 lg:w-[65%]">
-          {total === 0 && (
-            <p className="rounded-[28px] border border-white/10 bg-[#080808] p-8 text-center text-[20px] text-white/80">
-              No case studies match these filters yet. Try another sector or
-              capability.
-            </p>
-          )}
-          {featured.map((p) => (
-            <CaseStudyCard key={p.slug} p={p} />
-          ))}
-          {/* the other projects join the column only while a filter is on; the strip below always shows all */}
-          {filtering &&
-            more.map((p) => <MoreProjectCard key={p.client} {...p} />)}
-        </div>
-      </section>
-    </div>
+          {/* cards: 65%, one per row. gap-y > 36px so the logo badges clear the card above */}
+          <div className="flex w-full min-w-0 flex-col gap-y-16 pt-9 lg:w-[65%]">
+            {total === 0 && (
+              <p className="rounded-[28px] border border-white/10 bg-[#080808] p-8 text-center text-[20px] text-white/80">
+                No case studies match these filters yet. Try another sector or
+                capability.
+              </p>
+            )}
+            {featured.map((p) => (
+              <CaseStudyCard key={p.slug} p={p} />
+            ))}
+            {/* the other projects join the column only while a filter is on; the strip below always shows all */}
+            {filtering &&
+              more.map((p) => <MoreProjectCard key={p.client} {...p} />)}
+          </div>
+        </section>
+      </div>
 
       {/* more client projects: always the full sliding strip */}
       <section className="sec" aria-labelledby="more-projects">

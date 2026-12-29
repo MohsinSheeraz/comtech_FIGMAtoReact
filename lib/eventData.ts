@@ -65,7 +65,7 @@ export const events = [
     location: "Expo Centre Lahore, Pakistan",
     excerpt:
       "Comtech Associates exhibited as Bronze Partner at the 27th ITCN Asia, in collaboration with Cisco.",
-    image: "/images/ITCNLahore2026_TitleImage.webp",
+    image: "/images/itcn-lahore/thumb/d1-05.webp",
     imageAlt: "27th ITCN Asia 2026 Lahore, Hall 01, Expo Centre Lahore, 17 to 19 January 2026",
     pageHref: "/events/itcn-asia-2026-lahore",
   },

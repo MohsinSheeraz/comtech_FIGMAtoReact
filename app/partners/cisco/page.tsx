@@ -285,7 +285,7 @@ const events = [
     year: "2025",
     title: "Cisco Connect 2025, Dubai",
     desc: "Comtech Associates represented at Cisco's regional flagship event.",
-    href: "/events",
+    href: "/events/cisco-connect-2025-dubai",
   },
   {
     year: "2025",

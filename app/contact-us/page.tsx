@@ -14,10 +14,44 @@ export function generateMetadata(): Promise<Metadata> {
 const details = {
   email: "info@comtech.net.pk",
   phone: "+92 21 3440 4440",
-  address:
-    "B-12, Marine Faisal 10/A, Block-6, PECHS, Shahrah-e-Faisal, Karachi, Pakistan",
-  addressHref: "https://maps.app.goo.gl/9Fgj1dndq3DPC2sP7",
 };
+
+const officeAddresses = [
+  {
+    label: "Comtech Associates Store Karachi",
+    address:
+      "B-12, Marine Faisal 10/A, Block-6, PECHS, Shahrah-e-Faisal, Karachi, Pakistan",
+    addressHref: "https://maps.app.goo.gl/9Fgj1dndq3DPC2sP7",
+  },
+  {
+    label: "COMTECH ASSOCIATES OFFICE KARACHI",
+    address:
+      "Office # 53/3, Sheet # 17 Khadim Ave, near Jinnah International Airport, Model Colony Block 17, Karachi, Pakistan",
+    addressHref:
+      "https://www.google.com/maps/search/?api=1&query=Office%2053%2F3%20Sheet%2017%20Khadim%20Ave%20near%20Jinnah%20International%20Airport%20Model%20Colony%20Karachi%20Pakistan",
+  },
+  {
+    label: "COMTECH ASSOCIATES ISLAMABAD OFFICE",
+    address:
+      "Office 207, 2nd Floor, Emirates Tower, F-7 Markaz, F-7, Islamabad, Pakistan",
+    addressHref:
+      "https://www.google.com/maps/search/?api=1&query=Office%20207%202nd%20Floor%20Emirates%20Tower%20F-7%20Markaz%20Islamabad%20Pakistan",
+  },
+  {
+    label: "COMTECH ASSOCIATES OFFICE LAHORE",
+    address:
+      "9th Floor, Tricon Corporate Center, Jail Rd, Block H 73 Gulberg, Lahore, 54660, Pakistan",
+    addressHref:
+      "https://www.google.com/maps/search/?api=1&query=9th%20Floor%20Tricon%20Corporate%20Center%20Jail%20Rd%20Block%20H%2073%20Gulberg%20Lahore%2054660%20Pakistan",
+  },
+  {
+    label: "COMTECH ASSOCIATES OFFICE DUBAI",
+    address:
+      "AL HANAA CENTER - 2nd floor - near Satwa Roundabout - Al Jafiliya - Dubai - United Arab Emirates",
+    addressHref:
+      "https://www.google.com/maps/search/?api=1&query=AL%20HANAA%20CENTER%202nd%20floor%20near%20Satwa%20Roundabout%20Al%20Jafiliya%20Dubai%20United%20Arab%20Emirates",
+  },
+];
 
 const socials = [
   {
@@ -102,24 +136,84 @@ export default function Contact() {
 
             <span className="bar mb-9! mt-9!" />
 
-            <div className="space-y-[14px] text-[18px] leading-[31px] tracking-tighter">
+            <div className="space-y-3 text-[18px] leading-[31px] tracking-tighter">
               <p>
                 <a href={`mailto:${details.email}`}>{details.email}</a>
               </p>
               <p>
                 <a href="tel:+922134404440">{details.phone}</a>
               </p>
-              <p className="max-w-[611px]">
-                <a
-                  href={details.addressHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:underline"
-                >
-                  {details.address}
-                </a>
-              </p>
             </div>
+
+            <section aria-labelledby="office-locations" className="mt-8">
+              <div className="mb-4 flex items-end justify-between gap-4">
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-[.16em] text-[#b79cff]">
+                    Visit Us
+                  </p>
+                  <h2
+                    id="office-locations"
+                    className="mt-1 text-[24px] font-medium leading-[32px] tracking-tight text-white"
+                  >
+                    Our Locations
+                  </h2>
+                </div>
+                <span className="mb-1 text-[13px] text-white/45">
+                  {officeAddresses.length} locations
+                </span>
+              </div>
+
+              <div className="grid gap-3">
+                {officeAddresses.map((office) => (
+                  <a
+                    key={office.label}
+                    href={office.addressHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group grid grid-cols-[44px_minmax(0,1fr)_24px] items-start gap-3 rounded-[18px] border border-white/10 bg-white/[0.035] p-4 transition duration-300 hover:border-[#7950e2]/60 hover:bg-[#7950e2]/10"
+                  >
+                    <span className="grid size-11 place-items-center rounded-full border border-[#7950e2]/35 bg-[#7950e2]/10 text-[#c4adff]">
+                      <svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                        <circle cx="12" cy="10" r="2.5" />
+                      </svg>
+                    </span>
+                    <span className="min-w-0">
+                      <span className="block text-[11px] font-semibold uppercase tracking-[.14em] text-[#b79cff]">
+                        {office.label}
+                      </span>
+                      <span className="mt-1.5 block text-[15px] leading-[23px] text-white/78">
+                        {office.address}
+                      </span>
+                    </span>
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      className="mt-1 text-white/45 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#c4adff]"
+                    >
+                      <path d="M7 17 17 7M8 7h9v9" />
+                    </svg>
+                  </a>
+                ))}
+              </div>
+            </section>
 
             <div className="mt-10 flex gap-3">
               {socials.map(({ label, Icon, href }) => (

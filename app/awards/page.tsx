@@ -216,7 +216,7 @@ export default function Awards() {
 
       {/* 2025 and 2024 */}
       <section className="wrap sec pt-0">
-        <SecHead eyebrow="2025 and 2024" title={<>Recognition from Cisco and Fortinet</>} />
+        <SecHead eyebrow="2024 to 2027" title={<>Recognition from Cisco and Fortinet</>} />
         <div className="mx-auto mt-9 grid max-w-[1100px] gap-5 md:grid-cols-[1.5fr_1fr]">
           {earlier.map((g) => (
             <div

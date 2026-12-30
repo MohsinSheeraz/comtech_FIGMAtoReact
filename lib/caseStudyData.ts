@@ -57,6 +57,7 @@ export const featuredProjects: FilterableProject[] = [
   },
   {
     slug: "mari-petroleum",
+    logo: "/images/clients/mari-petroleum-logo.webp",
     tags: ["ENERGY", "INDUSTRIAL NETWORKING", "SCADA AND TELEMETRY"],
     client: "Mari Petroleum Company Limited",
     sector: "Energy",

@@ -3,7 +3,7 @@ import { pageMetadata } from "@/lib/page-seo";
 import { PageGlows } from "@/components/Glow";
 import { CtaPanel } from "@/components/CtaPanel";
 import { ContactForm } from "@/components/Contactform";
-import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaMapMarkerAlt } from "react-icons/fa";
 
 export function generateMetadata(): Promise<Metadata> {
   return pageMetadata("/contact-us", {
@@ -36,6 +36,41 @@ const socials = [
     href: "https://www.instagram.com/comtech_associate",
   },
 ];
+
+/* the other offices; the Karachi store above stays the main contact address */
+const offices = [
+  {
+    city: "Karachi",
+    country: "Pakistan",
+    name: "Karachi Office",
+    address:
+      "Office # 53/3, Sheet # 17, Khadim Ave, near Jinnah International Airport, Model Colony Block 17, Karachi, Pakistan",
+  },
+  {
+    city: "Lahore",
+    country: "Pakistan",
+    name: "Lahore Office",
+    address:
+      "9th Floor, Tricon Corporate Center, Jail Rd, Block H 73, Gulberg, Lahore, 54660, Pakistan",
+  },
+  {
+    city: "Islamabad",
+    country: "Pakistan",
+    name: "Islamabad Office",
+    address:
+      "Office 207, 2nd Floor, Emirates Tower, F-7 Markaz, Islamabad, Pakistan",
+  },
+  {
+    city: "Dubai",
+    country: "United Arab Emirates",
+    name: "Dubai Office",
+    address:
+      "Al Hanaa Center, 2nd Floor, near Satwa Roundabout, Al Jafiliya, Dubai, United Arab Emirates",
+  },
+].map((office) => ({
+  ...office,
+  mapHref: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`Comtech Associates, ${office.address}`)}`,
+}));
 
 const steps = [
   {
@@ -198,6 +233,53 @@ export default function Contact() {
           aria-hidden
           className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#040404] to-transparent"
         />
+      </section>
+
+      <section aria-labelledby="offices-heading" className="pt-16 lg:pt-[164px]">
+        <div className="wrap">
+          <h2
+            id="offices-heading"
+            className="text-center text-[34px] font-normal leading-[1.15] tracking-tighter text-white lg:text-[48px] lg:leading-[56px]"
+          >
+            Our Offices
+          </h2>
+          <p className="mx-auto mt-4 max-w-[762px] text-center text-[16px] leading-7 tracking-tighter lg:mt-[22px] lg:text-[18px] lg:leading-[31px]">
+            Teams in Karachi, Lahore, Islamabad and Dubai, so there is always
+            someone close to your site.
+          </p>
+
+          <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:mt-[70px] xl:grid-cols-4">
+            {offices.map((office) => (
+              <li key={office.name} className="card gborder-new flex rounded-[30px] p-3">
+                <div className="flex w-full flex-col rounded-[22px] border border-white/10 bg-[#0b0814] p-6">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="grid size-11 place-items-center rounded-2xl bg-[#6739DD]/15 text-[#b79cff]">
+                      <FaMapMarkerAlt size={18} aria-hidden="true" />
+                    </span>
+                    <span className="rounded-full border border-white/10 px-3 py-1 text-[12px] tracking-tight text-white/60">
+                      {office.country}
+                    </span>
+                  </div>
+                  <h3 className="mt-6 text-[24px] font-medium leading-[30px] tracking-tight text-white">
+                    {office.name}
+                  </h3>
+                  <address className="mt-3 flex-1 text-[15px] not-italic leading-6 tracking-tight text-white/75">
+                    {office.address}
+                  </address>
+                  <a
+                    href={office.mapHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Get directions to the ${office.name}`}
+                    className="mt-6 inline-flex w-fit items-center gap-2 text-[15px] font-medium text-[#c4adff] transition-colors hover:text-white"
+                  >
+                    Get directions <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <section className="pb-8 pt-16 lg:pb-[76px] lg:pt-[164px]">

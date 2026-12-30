@@ -226,7 +226,7 @@ const homeHeroSlides: HeroSlide[] = [
     title: "ITCN Asia 2026\n{Highlights}",
     text: "Comtech Associates took part in the 28th ITCN Asia as Silver Sponsor with Cisco, presenting networking, cybersecurity and data center solutions at Expo Centre Karachi, 22 to 24 September 2026.",
     secondary: "View Event Highlights",
-    secondaryHref: "/events",
+    secondaryHref: "/events/itcn-asia-2026",
   },
 ];
 

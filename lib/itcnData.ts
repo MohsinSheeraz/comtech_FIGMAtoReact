@@ -76,8 +76,7 @@ export const itcn = {
   gallery: {
     label: "Gallery",
     title: "Event Gallery",
-    // Placeholders until client-supplied event photographs arrive.
-    placeholders: 6,
+    sub: "Three days at Expo Centre Karachi, 22 to 24 September 2026.",
   },
 
   cta: {

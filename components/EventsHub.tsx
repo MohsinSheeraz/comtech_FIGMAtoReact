@@ -389,8 +389,9 @@ export function EventsHub({ today }: { today: string }) {
         </section>
 
         <section
+          id="earlier-events"
           aria-labelledby="earlier-events-heading"
-          className="wrap mt-20! max-sm:mt-8!"
+          className="wrap mt-20! max-sm:mt-8! scroll-mt-28"
         >
           <SectionEyebrow>EARLIER EVENTS</SectionEyebrow>
           <h2

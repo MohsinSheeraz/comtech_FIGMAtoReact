@@ -285,19 +285,19 @@ const events = [
     year: "2025",
     title: "Cisco Connect 2025, Dubai",
     desc: "Comtech Associates represented at Cisco's regional flagship event.",
-    href: "/events",
+    href: "/events/cisco-connect-2025-dubai",
   },
   {
     year: "2025",
     title: "Reseller Event 2025",
     desc: "Hosted by Comtech Associates for the Cisco partner community.",
-    href: "/events",
+    href: "/events#earlier-events",
   },
   {
     year: "2025",
     title: "ITCN Asia 2025",
     desc: "Showcased Cisco innovations at Pakistan's largest IT expo.",
-    href: "/events",
+    href: "/events#earlier-events",
   },
   {
     year: "2026",

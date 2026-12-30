@@ -53,8 +53,8 @@ export const events = [
     location: "Expo Centre Karachi, Pakistan",
     excerpt:
       "Comtech Associates exhibited as Silver Sponsor at the 28th ITCN Asia, alongside Cisco.",
-    image: "/images/ITCNAsia2026_TitleImage.webp",
-    imageAlt: "ITCN Asia 2026 event artwork for Comtech Associates and Cisco",
+    image: "/images/itcn-karachi/full/d2-01.webp",
+    imageAlt: "The Comtech Associates and Cisco team at the 28th ITCN Asia 2026, Expo Centre Karachi",
   },
   {
     slug: "itcn-asia-2026-lahore",
@@ -65,8 +65,8 @@ export const events = [
     location: "Expo Centre Lahore, Pakistan",
     excerpt:
       "Comtech Associates exhibited as Bronze Partner at the 27th ITCN Asia, in collaboration with Cisco.",
-    image: "/images/ITCNLahore2026_TitleImage.webp",
-    imageAlt: "27th ITCN Asia 2026 Lahore, Hall 01, Expo Centre Lahore, 17 to 19 January 2026",
+    image: "/images/itcn-lahore/full/d2-04.webp",
+    imageAlt: "The Comtech Associates team at the 27th ITCN Asia 2026, Expo Centre Lahore",
     pageHref: "/events/itcn-asia-2026-lahore",
   },
   {

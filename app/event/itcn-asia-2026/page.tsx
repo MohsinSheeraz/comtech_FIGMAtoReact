@@ -5,7 +5,9 @@ import Link from "next/link";
 import "@/components/itcn/itcn.css";
 import { ItcnFooter } from "@/components/itcn/ItcnFooter";
 import { ItcnHeader } from "@/components/itcn/ItcnHeader";
+import { ItcnGallery } from "@/components/itcn/ItcnGallery";
 import { ItcnHero } from "@/components/itcn/ItcnHero";
+import { karachiGallery } from "@/lib/itcnKarachiGallery";
 import { itcn as d } from "@/lib/itcnData";
 import { pageMetadata } from "@/lib/page-seo";
 
@@ -114,23 +116,14 @@ export default function ItcnAsia() {
         </section>
 
         {/* Gallery */}
-        {/* <section id="gallery" className="mx-auto max-w-[1200px] px-5 py-8 lg:py-16">
-          <Head label={d.gallery.label} title={d.gallery.title} />
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {Array.from({ length: d.gallery.placeholders }, (_, i) => (
-              <div key={i} className="itx-card overflow-hidden p-3">
-                <Image
-                  src="/images/event-placeholder.svg"
-                  alt="Event photograph coming soon"
-                  width={1194}
-                  height={692}
-                  className="aspect-[4/3] w-full rounded-[14px] object-cover"
-                />
-              </div>
-            ))}
-          </div>
-          <p className="mt-6 text-center text-[14px] text-white/60">Event photographs coming soon.</p>
-        </section> */}
+        <section id="gallery" className="mx-auto max-w-[1200px] scroll-mt-4 px-5 py-8 lg:py-16">
+          <Head label={d.gallery.label} title={d.gallery.title} sub={d.gallery.sub} />
+          <ItcnGallery
+            items={karachiGallery}
+            dir="/images/itcn-karachi"
+            alt="28th ITCN Asia 2026 Karachi, Comtech Associates booth"
+          />
+        </section>
 
         {/* CTA */}
         <section className="mx-auto max-w-[900px] px-5 py-8 lg:py-16 text-center">

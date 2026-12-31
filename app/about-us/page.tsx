@@ -80,8 +80,8 @@ export default function About() {
           }
           primary="Connect with Us"
           secondary="Download Company Profile"
-          secondaryHref="/documents/CA%20Magazine%20(Summer)_261020_202243.pdf"
-          secondaryDownload="CA Magazine (Summer)_261020_202243.pdf"
+          secondaryHref="/documents/Comtech_Profile_Updated.pdf"
+          secondaryDownload="Comtech_Profile_Updated.pdf"
         />
 
         <section className="wrap w-full mt-7! sm:-mt-8!">

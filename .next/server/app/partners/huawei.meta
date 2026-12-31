@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/partners/layout,_N_T_/partners/huawei/layout,_N_T_/partners/huawei/page,_N_T_/partners/huawei"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/partners/huawei/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c46081aeef9e6aa4d6f3ece2be3a147e5e12abc3004236c35569bf1c12855551/$/partners/huawei",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/partners/huawei/page"
+    },
+    "isFallback": false
+  }
+}

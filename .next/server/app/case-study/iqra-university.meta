@@ -1,0 +1,41 @@
+{
+  "status": 404,
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-study/layout,_N_T_/case-study/iqra-university/layout,_N_T_/case-study/iqra-university/page,_N_T_/case-study/iqra-university"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/case-study/iqra-university/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/7130a98c0d5095cb4c001ca36af37172d80d8047fc20d9a8f726952ec98e5774/$/case-study/iqra-university",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/case-study/iqra-university/page"
+    },
+    "isFallback": false
+  }
+}

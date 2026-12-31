@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-study/layout,_N_T_/case-study/page,_N_T_/case-study"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/case-study/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c7e0cbbd65de9b98f0747a5f089cf6994d2235b94b3b67c25856ef3a1b0647dc/$/case-study",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/case-study/page"
+    },
+    "isFallback": false
+  }
+}

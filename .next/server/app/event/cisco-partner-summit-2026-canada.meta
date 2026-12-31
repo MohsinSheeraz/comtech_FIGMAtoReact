@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/event/layout,_N_T_/event/cisco-partner-summit-2026-canada/layout,_N_T_/event/cisco-partner-summit-2026-canada/page,_N_T_/event/cisco-partner-summit-2026-canada"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/event/cisco-partner-summit-2026-canada/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/46c2bc882262c7c51d63c4ff201cf822561d5a77d0df66786a4a1e290da74d56/$/event/cisco-partner-summit-2026-canada",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/event/cisco-partner-summit-2026-canada/page"
+    },
+    "isFallback": false
+  }
+}

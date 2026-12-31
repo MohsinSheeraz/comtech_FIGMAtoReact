@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/partners/layout,_N_T_/partners/cisco/layout,_N_T_/partners/cisco/page,_N_T_/partners/cisco"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/partners/cisco/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/d865911a61e4faa8874eb366c149eff63bc5ac641214e085e3c67efed5b1cab4/$/partners/cisco",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/partners/cisco/page"
+    },
+    "isFallback": false
+  }
+}

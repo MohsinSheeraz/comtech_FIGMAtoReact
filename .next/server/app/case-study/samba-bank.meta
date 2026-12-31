@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-study/layout,_N_T_/case-study/samba-bank/layout,_N_T_/case-study/samba-bank/page,_N_T_/case-study/samba-bank"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/case-study/samba-bank/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/33de72d9a9c490f5825b16ecf9eb9788d4ad0ec3db2e13b5d649149aa1c3bdc0/$/case-study/samba-bank",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/case-study/samba-bank/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/events/layout,_N_T_/events/7th-annual-general-meeting-2025/layout,_N_T_/events/7th-annual-general-meeting-2025/page,_N_T_/events/7th-annual-general-meeting-2025"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/events/7th-annual-general-meeting-2025/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9c983b16fcd6ac04c58636a5dabfa19f5d7ce4ecaa286bb77506b2c0bcaf9661/$/events/7th-annual-general-meeting-2025",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/events/7th-annual-general-meeting-2025/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/awards/layout,_N_T_/awards/page,_N_T_/awards"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/awards/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/aa3898ff2facd1d0e208dc86dfcd204bf89e5381c1d89e4721f41a343f731137/$/awards",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/awards/page"
+    },
+    "isFallback": false
+  }
+}

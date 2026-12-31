@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/partners/layout,_N_T_/partners/sangfor/layout,_N_T_/partners/sangfor/page,_N_T_/partners/sangfor"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/partners/sangfor/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/3cba58065c6856d0ee15b3c91822ddba59f7b4f89d2fc52cb3c9586c9d88dc59/$/partners/sangfor",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/partners/sangfor/page"
+    },
+    "isFallback": false
+  }
+}

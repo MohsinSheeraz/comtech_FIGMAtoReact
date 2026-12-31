@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/industries/layout,_N_T_/industries/telecommunication/layout,_N_T_/industries/telecommunication/page,_N_T_/industries/telecommunication"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/industries/telecommunication/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ace56ad5755fa93603b591241125c93c391594c1672886b14abc6c419f11c392/$/industries/telecommunication",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/industries/telecommunication/page"
+    },
+    "isFallback": false
+  }
+}

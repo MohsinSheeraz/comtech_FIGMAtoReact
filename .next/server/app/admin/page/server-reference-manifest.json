@@ -1,0 +1,27 @@
+{
+  "node": {
+    "0084e6cdb1c3119d064c58653233a3d2beabe6c836": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": 74657,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "logout",
+      "filename": "app/admin/action.ts"
+    },
+    "40ffe73b20df2ad61f4de860c50baf74c140f4d982": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": 74657,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "login",
+      "filename": "app/admin/action.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/partners/layout,_N_T_/partners/fortinet/layout,_N_T_/partners/fortinet/page,_N_T_/partners/fortinet"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/partners/fortinet/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9e317165431c9438ea733c17ee02cb02caa9be98358c75914d9a0ba80c3c16ab/$/partners/fortinet",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/partners/fortinet/page"
+    },
+    "isFallback": false
+  }
+}

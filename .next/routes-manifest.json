@@ -1,0 +1,783 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    },
+    {
+      "source": "/about",
+      "destination": "/about-us",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/about(?:/)?$"
+    },
+    {
+      "source": "/industries/banking",
+      "destination": "/industries/banking-and-finance",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/industries/banking(?:/)?$"
+    },
+    {
+      "source": "/event",
+      "destination": "/events",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/event(?:/)?$"
+    },
+    {
+      "source": "/event/:path*",
+      "destination": "/events/:path*",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/event(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/partners/dlink",
+      "destination": "/partners/d-link",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/partners/dlink(?:/)?$"
+    },
+    {
+      "source": "/partners/polycom",
+      "destination": "/partners/hp-poly",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/partners/polycom(?:/)?$"
+    },
+    {
+      "source": "/industries/government",
+      "destination": "/industries/government-public-sector",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/industries/government(?:/)?$"
+    },
+    {
+      "source": "/industries/telecomunication",
+      "destination": "/industries/telecommunication",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/industries/telecomunication(?:/)?$"
+    },
+    {
+      "source": "/industries/telecom",
+      "destination": "/industries/telecommunication",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/industries/telecom(?:/)?$"
+    },
+    {
+      "source": "/unified-communications",
+      "destination": "/services/unified-communications",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/unified-communications(?:/)?$"
+    },
+    {
+      "source": "/resources/unified-communications",
+      "destination": "/services/unified-communications",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/resources/unified-communications(?:/)?$"
+    },
+    {
+      "source": "/services/cybersecurity",
+      "destination": "/services/cyber-security",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/cybersecurity(?:/)?$"
+    },
+    {
+      "source": "/services/network-it-infrastructure",
+      "destination": "/services/networking-it-infrastructure",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/network-it-infrastructure(?:/)?$"
+    },
+    {
+      "source": "/services/data-center-cloud",
+      "destination": "/services/data-center",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/data-center-cloud(?:/)?$"
+    },
+    {
+      "source": "/services/it-managed-services",
+      "destination": "/services/managed-it-services",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/it-managed-services(?:/)?$"
+    },
+    {
+      "source": "/services/custom-software",
+      "destination": "/services",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/custom-software(?:/)?$"
+    },
+    {
+      "source": "/services/custom-software-development",
+      "destination": "/services",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/custom-software-development(?:/)?$"
+    },
+    {
+      "source": "/services/resourcing",
+      "destination": "/services/managed-it-services",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/resourcing(?:/)?$"
+    },
+    {
+      "source": "/services/managed-it",
+      "destination": "/services/managed-it-services",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/managed-it(?:/)?$"
+    },
+    {
+      "source": "/services/it-services",
+      "destination": "/services/managed-it-services",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/it-services(?:/)?$"
+    },
+    {
+      "source": "/services/it-resourcing",
+      "destination": "/services/managed-it-services",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/it-resourcing(?:/)?$"
+    },
+    {
+      "source": "/services/it-asset-lifecycle",
+      "destination": "/services/managed-it-services",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/it-asset-lifecycle(?:/)?$"
+    },
+    {
+      "source": "/services/desktop-support",
+      "destination": "/services/managed-it-services",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/services/desktop-support(?:/)?$"
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/case-study",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/case-studies(?:/)?$"
+    },
+    {
+      "source": "/case-studies/:path*",
+      "destination": "/case-study/:path*",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/case-studies(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/index(?:/)?$"
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/icon",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/favicon\\.ico(?:/)?$"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ],
+      "regex": "^(?:/(.*))(?:/)?$"
+    },
+    {
+      "source": "/((?!_next/|images/).*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ],
+      "regex": "^(?:/((?!_next/|images/).*))(?:/)?$"
+    },
+    {
+      "source": "/images/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ],
+      "regex": "^/images(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    }
+  ],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/admin/edit/[slug]",
+      "regex": "^/admin/edit/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/admin/edit/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/blog/[slug]",
+      "regex": "^/blog/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/blog/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/industries/[industry]",
+      "regex": "^/industries/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPindustry": "nxtPindustry"
+      },
+      "namedRegex": "^/industries/(?<nxtPindustry>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/partners/[partner]",
+      "regex": "^/partners/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPpartner": "nxtPpartner"
+      },
+      "namedRegex": "^/partners/(?<nxtPpartner>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/services/[service]",
+      "regex": "^/services/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPservice": "nxtPservice"
+      },
+      "namedRegex": "^/services/(?<nxtPservice>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/about-us",
+      "regex": "^/about\\-us(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about\\-us(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/admin/login",
+      "regex": "^/admin/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/login(?:/)?$"
+    },
+    {
+      "page": "/admin/new",
+      "regex": "^/admin/new(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/new(?:/)?$"
+    },
+    {
+      "page": "/admin/seo",
+      "regex": "^/admin/seo(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/seo(?:/)?$"
+    },
+    {
+      "page": "/api/admin/author",
+      "regex": "^/api/admin/author(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/author(?:/)?$"
+    },
+    {
+      "page": "/api/admin/post",
+      "regex": "^/api/admin/post(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/post(?:/)?$"
+    },
+    {
+      "page": "/api/admin/post/edit",
+      "regex": "^/api/admin/post/edit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/post/edit(?:/)?$"
+    },
+    {
+      "page": "/api/admin/post/image",
+      "regex": "^/api/admin/post/image(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/post/image(?:/)?$"
+    },
+    {
+      "page": "/api/forms",
+      "regex": "^/api/forms(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/forms(?:/)?$"
+    },
+    {
+      "page": "/api/health/db",
+      "regex": "^/api/health/db(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/health/db(?:/)?$"
+    },
+    {
+      "page": "/apple-icon.png",
+      "regex": "^/apple\\-icon\\.png(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/apple\\-icon\\.png(?:/)?$"
+    },
+    {
+      "page": "/awards",
+      "regex": "^/awards(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/awards(?:/)?$"
+    },
+    {
+      "page": "/blog",
+      "regex": "^/blog(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog(?:/)?$"
+    },
+    {
+      "page": "/careers",
+      "regex": "^/careers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/careers(?:/)?$"
+    },
+    {
+      "page": "/case-study",
+      "regex": "^/case\\-study(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-study(?:/)?$"
+    },
+    {
+      "page": "/case-study/bankislami",
+      "regex": "^/case\\-study/bankislami(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-study/bankislami(?:/)?$"
+    },
+    {
+      "page": "/case-study/ghulam-ishaq-khan-institute",
+      "regex": "^/case\\-study/ghulam\\-ishaq\\-khan\\-institute(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-study/ghulam\\-ishaq\\-khan\\-institute(?:/)?$"
+    },
+    {
+      "page": "/case-study/indus-hospital",
+      "regex": "^/case\\-study/indus\\-hospital(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-study/indus\\-hospital(?:/)?$"
+    },
+    {
+      "page": "/case-study/iqra-university",
+      "regex": "^/case\\-study/iqra\\-university(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-study/iqra\\-university(?:/)?$"
+    },
+    {
+      "page": "/case-study/karwan-e-hayat",
+      "regex": "^/case\\-study/karwan\\-e\\-hayat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-study/karwan\\-e\\-hayat(?:/)?$"
+    },
+    {
+      "page": "/case-study/mari-petroleum",
+      "regex": "^/case\\-study/mari\\-petroleum(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-study/mari\\-petroleum(?:/)?$"
+    },
+    {
+      "page": "/case-study/nts",
+      "regex": "^/case\\-study/nts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-study/nts(?:/)?$"
+    },
+    {
+      "page": "/case-study/samba-bank",
+      "regex": "^/case\\-study/samba\\-bank(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-study/samba\\-bank(?:/)?$"
+    },
+    {
+      "page": "/contact-us",
+      "regex": "^/contact\\-us(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contact\\-us(?:/)?$"
+    },
+    {
+      "page": "/event",
+      "regex": "^/event(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event(?:/)?$"
+    },
+    {
+      "page": "/event/7th-annual-general-meeting-2025",
+      "regex": "^/event/7th\\-annual\\-general\\-meeting\\-2025(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event/7th\\-annual\\-general\\-meeting\\-2025(?:/)?$"
+    },
+    {
+      "page": "/event/bankers-premier-league-2026",
+      "regex": "^/event/bankers\\-premier\\-league\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event/bankers\\-premier\\-league\\-2026(?:/)?$"
+    },
+    {
+      "page": "/event/cisco-connect-2025-dubai",
+      "regex": "^/event/cisco\\-connect\\-2025\\-dubai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event/cisco\\-connect\\-2025\\-dubai(?:/)?$"
+    },
+    {
+      "page": "/event/cisco-ingram-micro-partner-awards-2026",
+      "regex": "^/event/cisco\\-ingram\\-micro\\-partner\\-awards\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event/cisco\\-ingram\\-micro\\-partner\\-awards\\-2026(?:/)?$"
+    },
+    {
+      "page": "/event/cisco-partner-summit-2026",
+      "regex": "^/event/cisco\\-partner\\-summit\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event/cisco\\-partner\\-summit\\-2026(?:/)?$"
+    },
+    {
+      "page": "/event/cisco-partner-summit-2026-canada",
+      "regex": "^/event/cisco\\-partner\\-summit\\-2026\\-canada(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event/cisco\\-partner\\-summit\\-2026\\-canada(?:/)?$"
+    },
+    {
+      "page": "/event/gitex-global-2026",
+      "regex": "^/event/gitex\\-global\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event/gitex\\-global\\-2026(?:/)?$"
+    },
+    {
+      "page": "/event/itcn-asia-2026",
+      "regex": "^/event/itcn\\-asia\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event/itcn\\-asia\\-2026(?:/)?$"
+    },
+    {
+      "page": "/event/itcn-asia-2026-lahore",
+      "regex": "^/event/itcn\\-asia\\-2026\\-lahore(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/event/itcn\\-asia\\-2026\\-lahore(?:/)?$"
+    },
+    {
+      "page": "/events",
+      "regex": "^/events(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events(?:/)?$"
+    },
+    {
+      "page": "/events/7th-annual-general-meeting-2025",
+      "regex": "^/events/7th\\-annual\\-general\\-meeting\\-2025(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events/7th\\-annual\\-general\\-meeting\\-2025(?:/)?$"
+    },
+    {
+      "page": "/events/bankers-premier-league-2026",
+      "regex": "^/events/bankers\\-premier\\-league\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events/bankers\\-premier\\-league\\-2026(?:/)?$"
+    },
+    {
+      "page": "/events/cisco-connect-2025-dubai",
+      "regex": "^/events/cisco\\-connect\\-2025\\-dubai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events/cisco\\-connect\\-2025\\-dubai(?:/)?$"
+    },
+    {
+      "page": "/events/cisco-ingram-micro-partner-awards-2026",
+      "regex": "^/events/cisco\\-ingram\\-micro\\-partner\\-awards\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events/cisco\\-ingram\\-micro\\-partner\\-awards\\-2026(?:/)?$"
+    },
+    {
+      "page": "/events/cisco-partner-summit-2026",
+      "regex": "^/events/cisco\\-partner\\-summit\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events/cisco\\-partner\\-summit\\-2026(?:/)?$"
+    },
+    {
+      "page": "/events/cisco-partner-summit-2026-canada",
+      "regex": "^/events/cisco\\-partner\\-summit\\-2026\\-canada(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events/cisco\\-partner\\-summit\\-2026\\-canada(?:/)?$"
+    },
+    {
+      "page": "/events/gitex-global-2026",
+      "regex": "^/events/gitex\\-global\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events/gitex\\-global\\-2026(?:/)?$"
+    },
+    {
+      "page": "/events/itcn-asia-2026",
+      "regex": "^/events/itcn\\-asia\\-2026(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events/itcn\\-asia\\-2026(?:/)?$"
+    },
+    {
+      "page": "/events/itcn-asia-2026-lahore",
+      "regex": "^/events/itcn\\-asia\\-2026\\-lahore(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events/itcn\\-asia\\-2026\\-lahore(?:/)?$"
+    },
+    {
+      "page": "/icon.png",
+      "regex": "^/icon\\.png(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/icon\\.png(?:/)?$"
+    },
+    {
+      "page": "/industries",
+      "regex": "^/industries(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries(?:/)?$"
+    },
+    {
+      "page": "/industries/banking-and-finance",
+      "regex": "^/industries/banking\\-and\\-finance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/banking\\-and\\-finance(?:/)?$"
+    },
+    {
+      "page": "/industries/education",
+      "regex": "^/industries/education(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/education(?:/)?$"
+    },
+    {
+      "page": "/industries/enterprise",
+      "regex": "^/industries/enterprise(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/enterprise(?:/)?$"
+    },
+    {
+      "page": "/industries/government-public-sector",
+      "regex": "^/industries/government\\-public\\-sector(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/government\\-public\\-sector(?:/)?$"
+    },
+    {
+      "page": "/industries/healthcare",
+      "regex": "^/industries/healthcare(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/healthcare(?:/)?$"
+    },
+    {
+      "page": "/industries/telecommunication",
+      "regex": "^/industries/telecommunication(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/telecommunication(?:/)?$"
+    },
+    {
+      "page": "/leadership",
+      "regex": "^/leadership(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/leadership(?:/)?$"
+    },
+    {
+      "page": "/manifest.webmanifest",
+      "regex": "^/manifest\\.webmanifest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/manifest\\.webmanifest(?:/)?$"
+    },
+    {
+      "page": "/opengraph-image",
+      "regex": "^/opengraph\\-image(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/opengraph\\-image(?:/)?$"
+    },
+    {
+      "page": "/partners",
+      "regex": "^/partners(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners(?:/)?$"
+    },
+    {
+      "page": "/partners/avaya",
+      "regex": "^/partners/avaya(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/avaya(?:/)?$"
+    },
+    {
+      "page": "/partners/broadcom",
+      "regex": "^/partners/broadcom(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/broadcom(?:/)?$"
+    },
+    {
+      "page": "/partners/cisco",
+      "regex": "^/partners/cisco(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/cisco(?:/)?$"
+    },
+    {
+      "page": "/partners/d-link",
+      "regex": "^/partners/d\\-link(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/d\\-link(?:/)?$"
+    },
+    {
+      "page": "/partners/dell",
+      "regex": "^/partners/dell(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/dell(?:/)?$"
+    },
+    {
+      "page": "/partners/fortinet",
+      "regex": "^/partners/fortinet(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/fortinet(?:/)?$"
+    },
+    {
+      "page": "/partners/grandstream",
+      "regex": "^/partners/grandstream(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/grandstream(?:/)?$"
+    },
+    {
+      "page": "/partners/h3c",
+      "regex": "^/partners/h3c(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/h3c(?:/)?$"
+    },
+    {
+      "page": "/partners/hp-poly",
+      "regex": "^/partners/hp\\-poly(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/hp\\-poly(?:/)?$"
+    },
+    {
+      "page": "/partners/hpe",
+      "regex": "^/partners/hpe(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/hpe(?:/)?$"
+    },
+    {
+      "page": "/partners/huawei",
+      "regex": "^/partners/huawei(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/huawei(?:/)?$"
+    },
+    {
+      "page": "/partners/kaspersky",
+      "regex": "^/partners/kaspersky(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/kaspersky(?:/)?$"
+    },
+    {
+      "page": "/partners/sangfor",
+      "regex": "^/partners/sangfor(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/sangfor(?:/)?$"
+    },
+    {
+      "page": "/partners/tp-link",
+      "regex": "^/partners/tp\\-link(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/tp\\-link(?:/)?$"
+    },
+    {
+      "page": "/partners/ubiquiti",
+      "regex": "^/partners/ubiquiti(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners/ubiquiti(?:/)?$"
+    },
+    {
+      "page": "/privacy-policy",
+      "regex": "^/privacy\\-policy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/privacy\\-policy(?:/)?$"
+    },
+    {
+      "page": "/robots.txt",
+      "regex": "^/robots\\.txt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/robots\\.txt(?:/)?$"
+    },
+    {
+      "page": "/services",
+      "regex": "^/services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services(?:/)?$"
+    },
+    {
+      "page": "/services/networking-it-infrastructure",
+      "regex": "^/services/networking\\-it\\-infrastructure(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/networking\\-it\\-infrastructure(?:/)?$"
+    },
+    {
+      "page": "/services/unified-communications",
+      "regex": "^/services/unified\\-communications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/unified\\-communications(?:/)?$"
+    },
+    {
+      "page": "/sitemap.xml",
+      "regex": "^/sitemap\\.xml(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sitemap\\.xml(?:/)?$"
+    },
+    {
+      "page": "/terms-and-conditions",
+      "regex": "^/terms\\-and\\-conditions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/terms\\-and\\-conditions(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

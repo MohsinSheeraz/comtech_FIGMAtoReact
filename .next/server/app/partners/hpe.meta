@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/partners/layout,_N_T_/partners/hpe/layout,_N_T_/partners/hpe/page,_N_T_/partners/hpe"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/partners/hpe/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ed9a4d7b4951d68248ffdbec86ecd7476cd0f916a478a13282ad044fa7b9dcf6/$/partners/hpe",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/partners/hpe/page"
+    },
+    "isFallback": false
+  }
+}
